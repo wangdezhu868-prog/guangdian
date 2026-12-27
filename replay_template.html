@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>光电象棋 · 双车对抗回放</title>
+<style>
+  :root{--ink:#192829;--dim:#526465;--line:#cfdbd8;--red:#b63737;--blue:#365f93;--green:#0a665a;--paper:#f4f6f2;font:15px/1.5 "Source Sans 3","Microsoft YaHei",sans-serif;color:var(--ink)}
+  *{box-sizing:border-box}body{margin:0;background:var(--paper)}header{background:#173b37;color:white;padding:18px max(4vw,20px);display:flex;align-items:center;justify-content:space-between;gap:12px}h1{font-size:clamp(18px,2.2vw,28px);margin:0;letter-spacing:.04em}header small{color:#c9d8ce;white-space:nowrap}.workspace{max-width:1510px;margin:auto;padding:clamp(12px,2.5vw,36px);display:grid;grid-template-columns:minmax(0,1fr) 306px;gap:20px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden}.top,.ctrl{display:flex;gap:12px;align-items:center;flex-wrap:wrap;padding:12px 16px}.top{border-bottom:1px solid var(--line);justify-content:space-between}.top strong{font-size:15px}.top select,.ctrl select{padding:6px;border:1px solid var(--line);background:white;border-radius:6px;font:inherit;font-size:13px}.field{background:#eef2ed;padding:10px 14px 4px}canvas{display:block}#arena{width:100%;aspect-ratio:3/2}#bar{width:100%;accent-color:var(--green);cursor:pointer}.ctrl{border-top:1px solid var(--line)}button{font:inherit;color:white;background:var(--green);border:0;border-radius:6px;padding:7px 16px;cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #dc9d29}.ctrl output{font:600 14px monospace}.ctrl .end{margin-left:auto}aside{display:grid;gap:12px}.content{padding:15px 17px}.kicker{font-size:12px;color:var(--dim);font-weight:600}.scores{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:8px 0 0}.team{text-align:center}.team b{display:block;font:700 36px/1.18 "Barlow",sans-serif;font-variant-numeric:tabular-nums}.r{color:var(--red)}.w{color:var(--blue)}.scores i{color:#7d8b83;font-style:normal}.team span{font-size:13px}.trend{width:100%;height:62px;margin:8px 0 0}.plan{border-top:1px solid var(--line);padding:13px 17px}.plan strong{font-size:17px}.plan p,.foot{font-size:13px;color:var(--dim);margin:5px 0 0}.mark{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;background:currentColor}.sub{margin-top:9px;display:grid;gap:2px}.legend{display:flex;flex-wrap:wrap;gap:7px 16px;padding:8px 16px;color:var(--dim);font-size:12px}.swatch{background:var(--green);width:18px;height:2px;display:inline-block;vertical-align:middle;margin-right:5px}.band{height:8px;background:#71ac9170}.meta{font-size:13px;color:var(--dim);margin:0}.meta b{color:var(--ink)}@media(max-width:860px){.workspace{grid-template-columns:1fr}aside{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}header{flex-wrap:wrap}.ctrl .end{margin-left:0}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+<header><h1>光电象棋 · 双车对抗回放</h1><small>赛题一　/　常规赛 120 s</small></header>
+<main class="workspace">
+ <section class="panel" aria-label="赛场回放">
+  <div class="top"><strong>场地俯视图</strong><label>视角 <select id="eye"><option value="-1">裁判全景</option><option value="0">红方输入</option><option value="1">白方输入</option></select></label></div>
+  <div class="field"><canvas id="arena" width="1200" height="800" aria-label="棋子、车辆与当前推行路线"></canvas></div>
+  <div class="legend"><span><i class="swatch" style="background:linear-gradient(to right,#b64e43 50%,#4272a1 50%)"></i>红白双方计划路线</span><span><i class="swatch band"></i>推板预计扫过带</span><span>金环表示入门有效，受限视角取观测估计</span></div>
+  <div class="ctrl"><input id="bar" type="range" min="0" max="1" value="0" aria-label="回放进度"><button id="play">播放</button><output id="clock">0.0 s</output><label class="end">倍速 <select id="speed"><option>0.5</option><option>1</option><option selected>2</option><option>4</option><option>8</option></select></label></div>
+ </section>
+ <aside>
+  <section class="panel content"><div class="kicker">当前有效比分</div><div class="scores"><div class="team r"><span>甲队 · 红</span><b id="rs">0</b></div><i>∶</i><div class="team w"><span>乙队 · 白</span><b id="ws">0</b></div></div><canvas id="trend" class="trend" width="500" height="110" aria-label="本局双方比分走势"></canvas><p class="foot" id="result"></p></section>
+  <section class="panel"><div class="content kicker">控制器当前决策</div><div class="plan" id="rp"></div><div class="plan" id="wp"></div></section>
+  <section class="panel content"><p class="meta" id="info"></p><p class="foot" id="viewNote"></p></section>
+ </aside>
+</main>
+<script type="application/json" id="record">__MATCH_DATA__</script>
+<script>
+"use strict";
+const data=JSON.parse(document.getElementById("record").textContent), frames=data.frames;
+const el=id=>document.getElementById(id);
+const cn={direct:"直接送棋",wall:"先推长边",linucb:"学习选开局",nash:"对策分布开局",return:"整片送入己门",free_gate:"清出己门空间",visit_opponent_goal:"前出至对方球门",rush:"中央抢棋",raid:"清对方球门",scatter:"先打散",edge:"先推边",adaptive:"择机攻防",score:"送棋入门",deposit:"送棋入门",clear:"清门",stage:"侧推留身位",search:"搜索棋堆",wait:"等待",attack:"送棋入门",defend:"守门",collect:"整片送棋入门",yield:"侧移避让",observe:"观察待机",raid_empty:"前出至对方空门",gather:"聚棋",align:"对准推带",approach:"接近推带",idle:"等待"};
+Object.assign(cn,{poach:"侦察并清对方得分棋",intercept:"横切高价值棋带",sweep:"连续向长边扫棋",lock:"按估计分差切换",geometry:"几何推带评估",mean:"按平均回应选推带",minimax:"按最不利回应选推带",late_table:"末段胜率表",late_poach:"末段清门",late_sweep:"末段扫边",late_lock:"末段按分差切换",scout_goal:"侦察对方门区",clear_goal:"推出对方得分棋",intercept_lane:"横切对方棋带",freeze_enemy:"向长边推出高价值敌棋",sweep_edge:"整片扫向长边",scan_field:"换位找棋"});
+Object.assign(cn,{freeze:"压向长边",hold:"等待",scout:"查对方门区",guard:"保护己门",switch_raid_return:"清门与回送切换",switch_lead_lock:"按领先局势选攻守",switch_split_score:"打开棋堆后抢分",switch_gate_race:"两门机会切换",adaptive_balanced:"均衡择机",adaptive_press:"中场施压",adaptive_guard:"领先守门",adaptive_boundary:"沿边拒止",adaptive_clock:"按剩余时间切换",adaptive_cautious:"审慎取棋",adaptive_burst:"开局拆堆",adaptive_denial:"切断对手棋带",adaptive_scout:"主动观察",adaptive_value:"高分棋优先",adaptive_recover:"落后追回",adaptive_mix:"临场攻防切换"});
+const label=s=>cn[s]||s||"巡场";
+const red="#a33232",white="#315a8e",green="#15795e";
+const glyph={red:{king:"帅",elephant:"相",advisor:"仕",pawn:"兵"},white:{king:"将",elephant:"象",advisor:"士",pawn:"卒"},all:{rook:"车",horse:"马",cannon:"炮"}};
+if(data.engine==="cuda")Object.assign(glyph.all,{"1":"1","2":"2","3":"3","5":"5","10":"10"});
+const fmt=n=>Number.isFinite(n)?(n>0?"+":"")+Number(n).toFixed(1):"—";
+const side=["red","white"], sideText=["红方","白方"];
+let index=0,playing=false,last=0,cursor=0;
+const bar=el("bar");bar.max=frames.length-1;
+function prepare(canvas,w,h){const ratio=Math.min(window.devicePixelRatio||1,2),box=canvas.getBoundingClientRect();const bw=Math.max(10,Math.round(box.width*ratio)),bh=Math.max(10,Math.round(box.height*ratio));if(canvas.width!==bw||canvas.height!==bh){canvas.width=bw;canvas.height=bh}const ctx=canvas.getContext("2d");ctx.setTransform(bw/w,0,0,bh/h,0,0);ctx.clearRect(0,0,w,h);return ctx}
+function field(){
+ const f=frames[index],e=+el("eye").value,ctx=prepare(el("arena"),3000,2000);
+ function rect(x,y,w,h,fill,stroke){if(fill){ctx.fillStyle=fill;ctx.fillRect(x,y,w,h)}if(stroke){ctx.strokeStyle=stroke;ctx.strokeRect(x,y,w,h)}}
+ function txt(s,x,y,size,color){ctx.fillStyle=color;ctx.textAlign="center";ctx.textBaseline="middle";ctx.font="600 "+size+"px 'Microsoft YaHei',sans-serif";ctx.fillText(s,x,y)}
+ function line(points,color,width,dash=[]){if(!points||points.length<2)return;ctx.beginPath();ctx.setLineDash(dash);ctx.strokeStyle=color;ctx.lineWidth=width;ctx.moveTo(...points[0]);for(const p of points.slice(1))ctx.lineTo(...p);ctx.stroke();ctx.setLineDash([])}
+ rect(0,0,3000,2000,"#fcfcf8");rect(0,0,400,2000,"#f8eee8");rect(2600,0,400,2000,"#edf1f4");
+ ctx.lineWidth=2;for(let x=250;x<3000;x+=250)line([[x,0],[x,2000]],"#e7ece6",2);for(let y=250;y<2000;y+=250)line([[0,y],[3000,y]],"#e7ece6",2);
+ ctx.lineWidth=6;rect(0,700,400,600,"#f5d9d2","#b5786a");rect(2600,700,400,600,"#dee7ef","#7a95ae");
+ txt("甲队球门",200,995,49,"#aa6f62");txt("乙队球门",2800,995,49,"#6a859e");
+ ctx.setLineDash([23,18]);rect(1200,700,600,600,null,"#a9b4a6");rect(50,1650,300,300,null,"#b5786a");rect(2650,50,300,300,null,"#7a95ae");ctx.setLineDash([]);
+ const v=e>=0&&f.v?f.v[e]:null,cars=v?side.map(t=>v.c[t]):f.c;
+ for(let i=0;i<2;i++){if(e>=0&&e!==i)continue;const a=f.a[i],car=cars[i];if(!a||!car)continue;const col=i?"#4272a1":"#b64e43";
+ if(a.push_start&&a.push_end){const s=a.push_start,z=a.push_end,dx=z[0]-s[0],dy=z[1]-s[1],axis=Math.abs(dx)>Math.abs(dy)?0:1;
+ const face=(axis===0?Math.sign(dx)*data.car[0]:Math.sign(dy)*data.car[1])/2;
+ const start=[s[0]+(axis===0?face:0),s[1]+(axis===1?face:0)],end=[z[0]+(axis===0?face:0),z[1]+(axis===1?face:0)];
+ line([start,end],i?"#4272a125":"#b64e4329",axis===0?data.car[1]:data.car[0]);}
+ if(a.route)line([car,...a.route],col,8,[17,14]);}
+ const pieces=v?v.p:f.p.map((p,j)=>[data.meta[j][0],p[0],p[1],data.meta[j][1],data.meta[j][2],0]);
+ for(const [id,x,y,team,kind,age] of pieces){
+ ctx.globalAlpha=age>0.21?0.48:1;const inside=!v?f.g.includes(id):(team==="red"?x>33.5&&x<366.5:team==="white"&&x>2633.5&&x<2966.5)&&y>733.5&&y<1266.5;
+ ctx.beginPath();ctx.arc(x,y,33.5,0,Math.PI*2);ctx.fillStyle="#242e2b";ctx.fill();ctx.lineWidth=inside?7:2;ctx.strokeStyle=inside?"#c59423":"#070e0c";ctx.stroke();
+ txt(glyph[team]?.[kind]||glyph.all[kind]||"?",x,y+1,43,team==="red"?"#ff7970":team==="white"?"#f5f7ef":"#d6bf88");}
+ ctx.globalAlpha=1;
+ cars.forEach((p,i)=>{if(!p)return;const [x,y]=p,[w,h]=data.car;ctx.lineWidth=9;rect(x-w/2,y-h/2,w,h,i?"#d2e2ef":"#e9b6a9",i?white:red);
+ for(const k of [-1,1]){rect(x+k*w*.42-7,y-h*.3,14,h*.16,"#293d37");rect(x+k*w*.42-7,y+h*.14,14,h*.16,"#293d37")}
+ txt(i?"乙":"甲",x,y,70,i?white:red)});
+ ctx.lineWidth=14;rect(0,0,3000,2000,null,"#50665e");
+}
+function render(){
+ const f=frames[index];bar.value=index;el("clock").textContent=f.t.toFixed(1)+" / "+data.time.toFixed(0)+" s";el("rs").textContent=f.s[0];el("ws").textContent=f.s[1];
+ const e=+el("eye").value;
+ el("viewNote").textContent=e>=0&&data.view==="local"?"此视角只显示控制器收到的棋子与车辆。半透明为短时记忆。比分栏来自裁判全景。":data.view==="ideal"?"双方均读取完整场地状态。本局用于比较策略。":"双方依据模拟车载观测决策。裁判全景显示物理引擎中的实际位置。";
+ for(let i=0;i<2;i++){
+   const a=f.a[i],box=el(i?"wp":"rp");
+   box.replaceChildren();
+   const tag=document.createElement("div");tag.className="kicker "+(i?"w":"r");
+   tag.textContent=sideText[i]+" · "+label(data.policies[i]);box.append(tag);
+   const title=document.createElement("strong");title.textContent=a?label(a.action):"等待下一次决策";box.append(title);
+   if(!a)continue;
+   const p=document.createElement("p");
+   if(a.expert)p.textContent="当前打法　"+label(a.expert)+"　已换打法 "+a.expert_switches+" 次";
+   else p.textContent="预计触棋 "+(a.piece_ids||[]).length+" 枚　用时 "+(Number.isFinite(a.eta_s)?a.eta_s.toFixed(1)+" s":"—");
+   box.append(p);
+   const score=document.createElement("p");
+   score.textContent="预测分数变化　己 "+fmt(a.expected_own_delta)+"　对 "+fmt(a.expected_opp_delta);
+   if(Number.isFinite(a.expected_own_delta))box.append(score)
+ }
+ el("result").textContent=index===frames.length-1?(f.s[0]===f.s[1]?"常规赛平分，进入金球加赛。":(f.s[0]>f.s[1]?"甲队":"乙队")+"赢得常规赛。"):"计分以终场静止位置为准。";
+ field();const ctx=prepare(el("trend"),500,110),peak=Math.max(5,...frames.map(f=>Math.max(...f.s)));ctx.strokeStyle="#dce4df";ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(1,105);ctx.lineTo(499,105);ctx.stroke();
+ for(let i=0;i<2;i++){ctx.strokeStyle=i?white:red;ctx.lineWidth=3;ctx.beginPath();for(let j=0;j<=index;j++){const x=4+frames[j].t/data.time*492,y=100-frames[j].s[i]/peak*92;if(!j)ctx.moveTo(x,y);else{ctx.lineTo(x,100-frames[j-1].s[i]/peak*92);ctx.lineTo(x,y)}}ctx.stroke()}
+}
+function toggle(on){playing=on;el("play").textContent=on?"暂停":index===frames.length-1?"重播":"播放";last=0;if(on)requestAnimationFrame(tick)}
+function tick(t){if(!playing)return;if(last)cursor+=(t-last)/1000*Number(el("speed").value);last=t;let changed=false;while(index+1<frames.length&&frames[index+1].t<=cursor){index++;changed=true}if(changed)render();if(index===frames.length-1)toggle(false);else requestAnimationFrame(tick)}
+el("play").onclick=()=>{if(!playing&&index===frames.length-1){index=0;cursor=0;render()}toggle(!playing)};
+bar.oninput=()=>{index=Number(bar.value);cursor=frames[index].t;toggle(false);render()};el("eye").onchange=render;
+el("info").textContent="布局种子 "+data.seed+(data.mirror?" · 旋转换边":"")+"　/　"+data.car.join(" × ")+" mm　/　"+(data.view==="ideal"?"全局观测":"受限车载观测");
+window.addEventListener("resize",render);render();
+</script>
+</html>
