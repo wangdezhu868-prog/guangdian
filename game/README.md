@@ -8,7 +8,7 @@
 
 ## 从一局开始
 
-在仓库根目录安装依赖后，执行 `python -m game.server --open`。前端已经构建，无需安装 Node.js。需要支持 WebGL 2 的 Edge 或 Chrome，启动时只在本机 127.0.0.1 随机端口提供服务，关闭最后一个窗口约 5 秒后退出。没有外部账号、素材下载或外网服务。手动模式的 WASD、方向键、Shift 慢推、场地拖动或手柄左摇杆仅用于练习。
+在仓库根目录安装依赖后，执行 `python -m game.server --open`。前端已经构建，无需安装 Node.js。需要支持 WebGL 2 的 Edge 或 Chrome，启动时只在本机 127.0.0.1 的 8766 端口提供服务，按 Ctrl+C 退出。没有外部账号、素材下载或外网服务。手动模式的 WASD、方向键、Shift 慢推、场地拖动或手柄左摇杆仅用于练习。
 
 - 默认玩家红方对动态守门。左下切换双人同屏或自主对抗，红方目标在左，白方在右。点击记分牌也可在赛前修改双方控制器、质量和棋阵。
 - 复核整局可选自主对抗，关闭裁判随机布棋，棋阵填 18957，两车均 2200 g，红方动态守门、白方清门型。测试环境下常规赛 0 比 0，金球白方率先进球。各机数值误差可能改变轨迹。
@@ -35,17 +35,17 @@ AI 每 150 ms 使用带噪声的本地位置、5 Hz 模拟相机的识别包，�
 
 [服务](server.py) · [桌面启动器](desktop.py) · [赛场](web/stadium.js) · [车模和棋子](web/models.js) · [音频](web/sound.js) · [回放](web/replay.js)
 
-在 E:\guangdian 执行。运行源码直接使用已有 dist，改过 web 目录再构建。
+在仓库根目录执行。运行源码直接使用已有 dist，改过 web 目录再构建。
 
 ```powershell
-$py = ".\.venv-strategy-gpu\Scripts\python.exe"
+$py = ".\.venv\Scripts\python.exe"
 & $py -m game.server --open
 ```
 
 另开终端执行前端构建或测试。浏览器测试使用系统 Python 中的 Playwright 和本机 Edge，要求前述服务在 8766 端口运行。
 
 ```powershell
-$py = ".\.venv-strategy-gpu\Scripts\python.exe"
+$py = ".\.venv\Scripts\python.exe"
 npm.cmd --prefix game ci
 npm.cmd --prefix game run build
 & $py -m pytest game -q
@@ -54,12 +54,12 @@ python game/qa/sealed.py
 python game/qa/viewport.py
 ```
 
-重打包时只需执行下面三个步骤。仅修改前端时第二行加 `--assets`。最后一步会在临时目录解压并使用排除 Python 和 Conda 的 PATH 自测。
+下方原机打包流程仅供开发参考，需要额外安装 PyInstaller 并准备匹配的依赖许可文件。仅修改前端时第二行加 `--assets`。最后一步会在临时目录解压并使用排除 Python 和 Conda 的 PATH 自测。
 
 ```powershell
 npm.cmd --prefix game run build
-& .\.venv-strategy-gpu\Scripts\python.exe game/pack_win.py
-& .\.venv-strategy-gpu\Scripts\python.exe game/archive.py
+& .\.venv\Scripts\python.exe game/pack_win.py
+& .\.venv\Scripts\python.exe game/archive.py
 ```
 
 本机运行测试包括 27 项物理和服务测试、8 个子项、完整 AI 赛、双人控制、暂停及复位、判罚、导出 CSV、进球回放和多种窗口尺寸。桌面包未进行数字签名。依赖许可证见分发目录 licenses 和 dist。
