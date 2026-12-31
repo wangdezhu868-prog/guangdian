@@ -1,0 +1,26 @@
+{
+  "inputs": "Three local frames ending at 5.10 s. Active eligible only.",
+  "labels": "Opponent executed skill at 5.10, four 0.30 s steps and three comparison heads. Ended is a separate class.",
+  "seeds": [
+    77,
+    307,
+    491
+  ],
+  "epochs": 30,
+  "hidden": 24,
+  "main_endpoint": "5.70s skill forecast and skill-change among both alive",
+  "source": {
+    "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+    "plan.json": "1b60b91920af8094f046a405ad917b4bac1bc36a644e41fd746080c6c6579b33",
+    "train_main.npz": "b15b7dc8b4721b1317d11f1bc7c0c2c61355357a079bf8d07252208f13f396f3",
+    "train_main.json": "6d4a729e3060eb6d001d21738ee801d688a6097511127fb06f610cd2255538b8",
+    "train_dr.npz": "6049bd6b33827dcb8c3ed1e2e85a232ab42501a3375713f4f1a073e715af38f8",
+    "train_dr.json": "e44e4a3e241b2f1ba6276de5f4ccb96885287ba4f978e8abc2cd374943150735"
+  },
+  "base_route": "8e05bf7fa1c32be222ae76658c518c705e97d22d49829619ee989bbfe96a5f68",
+  "code": {
+    "g7_intent.py": "3729f863791a73b6dd5e978065da51d9d18dcbb27f2d8589d0cd4470d819aec7",
+    "g7_intent_fit.py": "d9bea7f1cba7ca2e6cade8981e8a2fbb841772e5c2f0bd25e7cfa5f5a95c368f",
+    "g7_skill_data.py": "aa9970e550e541942873e9b3816f0f0d658fe173b14ea1f96f183f20cc621a01"
+  }
+}

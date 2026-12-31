@@ -1,0 +1,48 @@
+{
+  "sklearn": "1.6.1",
+  "C": 0.0002,
+  "folds": 6,
+  "seed": 294,
+  "sources": {
+    "reserve/fixed": {
+      "n": 1536,
+      "unresolved": 3,
+      "manifest": "9cd09b279ad1f7f19eff0ca1f21de5259900165ecca4a7286bdc7bc4384e5fe6",
+      "gold": "e8a1c9465711572181a9e1651e5564328d7d642af76c3bbb652a42c827f67311"
+    },
+    "reserve/noise": {
+      "n": 1536,
+      "unresolved": 11,
+      "manifest": "e96325d5f9bb1725ebc0cd057f3293ed817c4a246278a2c83338c649fa291250",
+      "gold": "e85ed82f202e45b534eb092a3214c36bfa7405bcb3c3550c63efb889abd17fc6"
+    },
+    "confirm294/fixed": {
+      "n": 1536,
+      "unresolved": 1,
+      "manifest": "572be2fa7b7d3ca680137a64e4b1b8f53513c5dfc892dc29431c41bb9f879708",
+      "gold": "8538c7d3423f0eca5dff07b90bd41a6c2f121dc56a1b42d366029a08b2e6b1e6"
+    },
+    "confirm294/noise": {
+      "n": 1536,
+      "unresolved": 10,
+      "manifest": "eecdfda2f722234a2462443cbe5fd2fc610a8444a600d6e0d4fd3604eaf219a7",
+      "gold": "882871853bbfd304f0463241863fa9d082a0709ca0e850e9269bfc80b4f88c00"
+    },
+    "whole294/standard": {
+      "n": 1536,
+      "unresolved": 2,
+      "manifest": "f86e4af26772a3e67a64ccb1fb8f59b8fc0bba23c44878bc5a66947ad84177bb",
+      "gold": "5406e14d24eec67ad78dc9b7e6656480a1065ea7acfaf1af88b3b5177617126a"
+    },
+    "whole294/random": {
+      "n": 1536,
+      "unresolved": 12,
+      "manifest": "34331415eec54ce7c4b6ce656c30d767ce59cbe4d88bfe540d2174e8361722ce",
+      "gold": "950161411f134f95c1609ec271aca231af50ef9a422d8749bf17741ae1a52a7d"
+    }
+  },
+  "model": "dd709febb90356c4e95d7edbda6662f55dcd95138077b77d3dfc0ebb03f811f8",
+  "implementation": "a678a281caf5369fba9a088fc5890b270e11a902bfb6fb52006ea22296caaee3",
+  "primary": "All valid external PPO golden trials pooled, Brier vs old mean. No threshold tuning.",
+  "evaluation": "reply294 fixed + noise, by domain and pooled. Grouped by board. Unresolved non-win."
+}

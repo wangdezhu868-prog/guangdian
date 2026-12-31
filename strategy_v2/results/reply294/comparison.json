@@ -1,0 +1,31 @@
+{
+  "paths": [
+    "whole",
+    "reply",
+    "commit",
+    "late_reply",
+    "mid_reply",
+    "network",
+    "direct",
+    "blind",
+    "trees",
+    "greedy_net",
+    "pooled"
+  ],
+  "protocol": "24a1117e5eb783b0da164671394d922c23b02de1b68f0d8147464c7840a11b64",
+  "model": "acc731652eb8f8f12ecb6bb53b6d96b3a748d40c22f92f3c5d2d59441a48d219",
+  "metadata": [
+    "7f89762256407f5f0396677a771613f1f20f16dc62c36ca7d7d6378d4f8f60df",
+    "1e55f03a4ea094a2f493570a2bc50a5b48ebcd8d1ab7a145ca608c70d86189b3",
+    "2e79a4f596c9be7e9260d4530d6164b37f1266514a8cd3a0e002caf5d7f3025e"
+  ],
+  "files": {
+    "reply294_eval.py": "031f77ad65d7cfd5baaac11ef8156525eff7ac0521272db61fb229d82f3f9f37",
+    "reply294_metrics.py": "fca583041d4b35ef781e8f8974d2f6d322afdb527bcb323eb685f7cb234e0d77",
+    "whole294_metrics.py": "357bac5b0e4955563e649644191f365d53a86f1e68e04cf6b5bb6408f7e480dc",
+    "whole294_eval.py": "b5ebeb38eccc586eb7af9b85faacfb3ae7e0012433f2939b125b9bfd997d8518",
+    "whole294_plan.py": "6b9af093c8c1f3498ff3be65696d677b213770eba098f46d8d69ff66c5611fb1"
+  },
+  "scores": "reply minus whole; other comparisons descriptive. Commit follows the frozen tentative action at 111 only if fresh; all alternatives obey the same stale measurement gate. Family regulation only.",
+  "predictions": "Eligibility on fresh, unique, valid reached histories. At 111, take the parent reached by reply. Truth for the forecast prior was hidden until after the previous choice."
+}

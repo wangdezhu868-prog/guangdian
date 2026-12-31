@@ -1,0 +1,20 @@
+{
+  "run": "a41c808c31b7fd576e1d9134f8f2e7fa3f4b2e00e50e864672183bf72de47439",
+  "file": {
+    "reserve_inputs.py": "f4992e44047dee28a24754edbb9e728112c9b2b231c800c7d5fffad4dc7f3d70",
+    "reserve_net.py": "d80419b1419a8d3bd3812bbba7a8ed5d01ac100717dbc67916ed54ed7c93304e",
+    "reserve_data.py": "a1677b0c54609c53cc1262ccd94ce31e31e0685f7474f03250fd2af67680b445"
+  },
+  "seeds": [
+    607,
+    937,
+    1471
+  ],
+  "epochs": 26,
+  "split": "Only random fit. Board mod 5 == 0 held for early stop. Mask stale. All sides, roles and times grouped.",
+  "raw": "11x58 historical rows and 8 deltas, 32 observed chess tracks (14 features), 10 stages and 2 past interventions, 1 time flag.",
+  "targets": "3 first alternatives x 3 horizons x paired 25 directions. By plan: change in regulation utility, occurrence of new warning, lost and gained score of each side between choice and static settlement / 10.",
+  "routing": "Direct prediction of nine joint 105/111 schedules. After actual second move, reassess with 111 measurements. Crop last output to 3 options.",
+  "cost": "Paired gain minus 0.4 SD, 0.15 excess warning probability, 0.08 excess own lost value and 0.04 additional other gain in 10-point units. Require >0.025.",
+  "measure": "Score static after stopping. Comparator regular win=1 draw=0.5 loss=0. Shared rerun of gold only used for held-out leaderboard."
+}

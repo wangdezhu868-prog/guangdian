@@ -1,0 +1,98 @@
+{
+  "protocol": "14f7ed3f15c4bdbd1c7faa6e1ecd927694f679a1b6051842f5b10b2128703c7b",
+  "fixtures": {
+    "ppo": {
+      "g12_observations": 1920,
+      "gate_matches": 182,
+      "vision_prefix_early_or_late": 0
+    },
+    "vision": {
+      "g12_observations": 1920,
+      "gate_matches": 184,
+      "vision_prefix_early_or_late": 303
+    },
+    "approximate_portable_support": {
+      "ppo": {
+        "double_alert": 182,
+        "portable11": 90,
+        "boards": [
+          28710001,
+          28710002,
+          28710004,
+          28710005,
+          28710006,
+          28710009,
+          28710011,
+          28710014,
+          28710020,
+          28710021,
+          28710022,
+          28710028,
+          28710029,
+          28710030,
+          28710040,
+          28710045
+        ],
+        "by_batch": {
+          "main_A": [
+            44,
+            20
+          ],
+          "main_B": [
+            47,
+            14
+          ],
+          "random_A": [
+            48,
+            35
+          ],
+          "random_B": [
+            43,
+            21
+          ]
+        }
+      },
+      "vision": {
+        "double_alert": 184,
+        "portable11": 88,
+        "boards": [
+          28710002,
+          28710003,
+          28710004,
+          28710005,
+          28710006,
+          28710009,
+          28710011,
+          28710014,
+          28710020,
+          28710021,
+          28710022,
+          28710028,
+          28710029,
+          28710030,
+          28710031,
+          28710045
+        ],
+        "by_batch": {
+          "main_A": [
+            42,
+            17
+          ],
+          "main_B": [
+            43,
+            9
+          ],
+          "random_A": [
+            56,
+            41
+          ],
+          "random_B": [
+            43,
+            21
+          ]
+        }
+      }
+    }
+  },
+  "inspection": "Synthetic guard cases and CPU mock tick, calibrated against G12 actual camera prefixes. No G13 match data or CUDA execution."
+}

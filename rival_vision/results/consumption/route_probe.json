@@ -1,0 +1,3567 @@
+[
+  {
+    "clock": "synthetic_ns",
+    "boot": "synthetic",
+    "run_id": "shadow-red-130406020614900",
+    "source": "synthetic",
+    "team": "red",
+    "golden": false,
+    "timed_gold": false,
+    "start_ns": 130406020614900,
+    "deadline_ns": 130526020614900,
+    "phase_ms": 50.0,
+    "alternate_chess": true,
+    "shadow_only": true,
+    "sent_frames": 0,
+    "first_use_ms": {
+      "p50": 159.9087,
+      "p95": 164.4511,
+      "p99": 165.0878,
+      "max": 165.247
+    },
+    "fresh": 13,
+    "policy_trace_version": 1,
+    "policy_usage": {
+      "status": "recorded",
+      "calls": 12,
+      "late_calls": 0,
+      "delayed": {
+        "camera": 0,
+        "fix": 0
+      },
+      "cameras": 11,
+      "fixes": 10,
+      "ready_wait_ge150": 0,
+      "age_ge150": 11,
+      "stages_ms": {
+        "ready_to_policy": {
+          "p50": 53.5821,
+          "p95": 57.1468,
+          "p99": 57.2463,
+          "max": 57.2712
+        },
+        "exposure_to_policy": {
+          "p50": 156.7163,
+          "p95": 161.6102,
+          "p99": 162.1692,
+          "max": 162.3089
+        },
+        "policy_to_done": {
+          "p50": 2.9024,
+          "p95": 3.647,
+          "p99": 4.0915,
+          "max": 4.2026
+        },
+        "exposure_to_done": {
+          "p50": 159.3331,
+          "p95": 164.5838,
+          "p99": 165.1144,
+          "max": 165.247
+        },
+        "exposure_to_timely_done": {
+          "p50": 159.3331,
+          "p95": 164.5838,
+          "p99": 165.1144,
+          "max": 165.247
+        },
+        "fix_ready_to_policy": {
+          "p50": 54.0435,
+          "p95": 57.1592,
+          "p99": 57.2488,
+          "max": 57.2712
+        }
+      }
+    },
+    "policy_execution_version": 1,
+    "route_trace_version": 1,
+    "fixes": 10,
+    "counters": {
+      "skipped_ticks": 0,
+      "processed": 14
+    },
+    "rejected": {
+      "skew": 0
+    },
+    "windows": [],
+    "rows": [
+      {
+        "tick_ns": 130406078760300,
+        "done_ns": 130406078853800,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 130406233871900,
+        "done_ns": 130406233983600,
+        "observation": {
+          "exposure_ns": {
+            "front": 130406070614900,
+            "rear": 130406070614900
+          },
+          "begin_ns": 130406094753800,
+          "ready_ns": 130406182985100,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 130406373188800,
+        "done_ns": 130406377391400,
+        "observation": {
+          "exposure_ns": {
+            "front": 130406220614900,
+            "rear": 130406220614900
+          },
+          "begin_ns": 130406234014300,
+          "ready_ns": 130406318683900,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.2,
+            "xy": [
+              1288.9532343355636,
+              871.3939532112432
+            ],
+            "velocity": [
+              -26.488407899585166,
+              48.091755142969824
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              38.518266846465174,
+              31.090640302500013
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130406318683900,
+            "delivered_ns": 130406373188800,
+            "exposure_ns": {
+              "front": 130406220614900,
+              "rear": 130406220614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130406318683900,
+            "delivered_ns": 130406373188800,
+            "exposure_ns": 130406220614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00257,
+          "camera": 0.15257,
+          "radar": 0.15257
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 0,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130406373470300,
+          "forward": {
+            "start_ns": 130406374169200,
+            "done_ns": 130406374487500,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.27965107560157776,
+              -0.06430301070213318,
+              -0.040751393884420395,
+              0.07398731261491776
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": -1,
+            "active_skill": 8,
+            "route": "committed",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1288.9532470703125,
+              871.3939819335938,
+              -26.488407135009766,
+              48.09175491333008,
+              1.0
+            ],
+            "kin_xyva": [
+              1288.9532470703125,
+              871.3939819335938,
+              -26.488407135009766,
+              48.09175491333008,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130406377375600,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": null
+        }
+      },
+      {
+        "tick_ns": 130406528290900,
+        "done_ns": 130406529948000,
+        "observation": {
+          "exposure_ns": {
+            "front": 130406370614900,
+            "rear": 130406370614900
+          },
+          "begin_ns": 130406395856100,
+          "ready_ns": 130406477649700,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.35,
+            "xy": [
+              1257.4952536162386,
+              888.6490835576036
+            ],
+            "velocity": [
+              -203.18922529193938,
+              115.5156650688952
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.77439407765175,
+              30.20616694768013
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130406477649700,
+            "delivered_ns": 130406528290900,
+            "exposure_ns": {
+              "front": 130406370614900,
+              "rear": 130406370614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130406477649700,
+            "delivered_ns": 130406528290900,
+            "exposure_ns": 130406370614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00768,
+          "camera": 0.15768,
+          "radar": 0.15768
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 1,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130406528396200,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1257.4952392578125,
+              888.6491088867188,
+              -203.18922424316406,
+              115.51566314697266,
+              1.0
+            ],
+            "kin_xyva": [
+              1268.5054931640625,
+              882.6098022460938,
+              -123.67385864257812,
+              85.1749038696289,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130406529937600,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130406682923800,
+        "done_ns": 130406685861900,
+        "observation": {
+          "exposure_ns": {
+            "front": 130406520614900,
+            "rear": 130406520614900
+          },
+          "begin_ns": 130406544147100,
+          "ready_ns": 130406629341700,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.5,
+            "xy": [
+              1251.4408258277979,
+              897.663486128585
+            ],
+            "velocity": [
+              -40.362958355793666,
+              58.11268780739833
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.241627094688674,
+              30.038215975491344
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130406629341700,
+            "delivered_ns": 130406682923800,
+            "exposure_ns": {
+              "front": 130406520614900,
+              "rear": 130406520614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130406629341700,
+            "delivered_ns": 130406682923800,
+            "exposure_ns": 130406520614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.01231,
+          "camera": 0.16231,
+          "radar": 0.16231
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 2,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130406683038400,
+          "forward": {
+            "start_ns": 130406683385100,
+            "done_ns": 130406683555000,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.26913782954216003,
+              -0.05380264297127724,
+              -0.11977362632751465,
+              0.1081395223736763
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1251.4407958984375,
+              897.6635131835938,
+              -40.36295700073242,
+              58.11268615722656,
+              1.0
+            ],
+            "kin_xyva": [
+              1257.4134521484375,
+              892.3947143554688,
+              -77.85285949707031,
+              70.29068756103516,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130406685849100,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130406822865000,
+        "done_ns": 130406824550300,
+        "observation": {
+          "exposure_ns": {
+            "front": 130406670614900,
+            "rear": 130406670614900
+          },
+          "begin_ns": 130406685893300,
+          "ready_ns": 130406769869000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.65,
+            "xy": [
+              1249.850339260746,
+              905.198315606948
+            ],
+            "velocity": [
+              -10.485027568097276,
+              49.99250563336283
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.861674337132285,
+              29.89478890530766
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130406769869000,
+            "delivered_ns": 130406822865000,
+            "exposure_ns": {
+              "front": 130406670614900,
+              "rear": 130406670614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130406769869000,
+            "delivered_ns": 130406822865000,
+            "exposure_ns": 130406670614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.05225,
+          "camera": 0.15225,
+          "radar": 0.15225
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 3,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130406822989600,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1249.850341796875,
+              905.1983032226562,
+              -10.485027313232422,
+              49.99250411987305,
+              1.0
+            ],
+            "kin_xyva": [
+              1252.4974365234375,
+              900.717041015625,
+              -40.80055236816406,
+              59.126686096191406,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130406824537400,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130406977331200,
+        "done_ns": 130406980523600,
+        "observation": {
+          "exposure_ns": {
+            "front": 130406820614900,
+            "rear": 130406820614900
+          },
+          "begin_ns": 130406838537600,
+          "ready_ns": 130406921720300,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.8,
+            "xy": [
+              1243.3502639963413,
+              912.3309888350084
+            ],
+            "velocity": [
+              -43.726647123751576,
+              47.058957278481344
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              37.866365618369855,
+              30.41239659622828
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130406921720300,
+            "delivered_ns": 130406977331200,
+            "exposure_ns": {
+              "front": 130406820614900,
+              "rear": 130406820614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130406921720300,
+            "delivered_ns": 130406977331200,
+            "exposure_ns": 130406820614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00672,
+          "camera": 0.15672,
+          "radar": 0.15672
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 4,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130406977464900,
+          "forward": {
+            "start_ns": 130406977933100,
+            "done_ns": 130406978119300,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.2655172646045685,
+              -0.0458669438958168,
+              -0.06524600833654404,
+              0.08075297623872757
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1243.3502197265625,
+              912.3309936523438,
+              -43.726646423339844,
+              47.058956146240234,
+              1.0
+            ],
+            "kin_xyva": [
+              1246.5517578125,
+              908.26611328125,
+              -42.40990447998047,
+              52.48943328857422,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130406980509600,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130407132001100,
+        "done_ns": 130407134140600,
+        "observation": null,
+        "policy_use": {
+          "camera": null,
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.01139,
+          "camera": 0.31139,
+          "radar": 0.31139
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 5,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130407132085800,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              -1.0,
+              -1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "kin_xyva": [
+              1246.5517578125,
+              908.26611328125,
+              -42.40990447998047,
+              52.48943328857422,
+              0.1546698957681656
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130407134128400,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130407272408900,
+        "done_ns": 130407272463300,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 130407422862900,
+        "done_ns": 130407422910000,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 130407577000300,
+        "done_ns": 130407577049800,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 130407732320100,
+        "done_ns": 130407732426600,
+        "observation": {
+          "exposure_ns": {
+            "front": 130407570614900,
+            "rear": 130407570614900
+          },
+          "begin_ns": 130407594129600,
+          "ready_ns": 130407677674900,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 130407871624200,
+        "done_ns": 130407874808000,
+        "observation": {
+          "exposure_ns": {
+            "front": 130407720614900,
+            "rear": 130407720614900
+          },
+          "begin_ns": 130407732457900,
+          "ready_ns": 130407816386300,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.7,
+            "xy": [
+              1200.3979601865599,
+              966.9996339723294
+            ],
+            "velocity": [
+              -55.247361285778425,
+              36.20602500218995
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              32.990017094428985,
+              28.841633589492602
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130407816386300,
+            "delivered_ns": 130407871624200,
+            "exposure_ns": {
+              "front": 130407720614900,
+              "rear": 130407720614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130407816386300,
+            "delivered_ns": 130407871624200,
+            "exposure_ns": 130407720614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00101,
+          "camera": 0.15101,
+          "radar": 0.15101
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 0,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130407871951900,
+          "forward": {
+            "start_ns": 130407872266100,
+            "done_ns": 130407872438300,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.25013265013694763,
+              -0.016500182449817657,
+              -0.08499594032764435,
+              0.05570157617330551
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": -1,
+            "active_skill": 8,
+            "route": "committed",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1200.39794921875,
+              966.9996337890625,
+              -55.24736022949219,
+              36.206024169921875,
+              1.0
+            ],
+            "kin_xyva": [
+              1200.39794921875,
+              966.9996337890625,
+              -55.24736022949219,
+              36.206024169921875,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130407874791200,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": null
+        }
+      },
+      {
+        "tick_ns": 130408026720100,
+        "done_ns": 130408028373900,
+        "observation": {
+          "exposure_ns": {
+            "front": 130407870614900,
+            "rear": 130407870614900
+          },
+          "begin_ns": 130407886708900,
+          "ready_ns": 130407974718400,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.85,
+            "xy": [
+              1199.5268039243122,
+              977.0994131840091
+            ],
+            "velocity": [
+              -4.564674915402591,
+              69.8983507291592
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.75561437005185,
+              29.223926548230608
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130407974718400,
+            "delivered_ns": 130408026720100,
+            "exposure_ns": {
+              "front": 130407870614900,
+              "rear": 130407870614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130407974718400,
+            "delivered_ns": 130408026720100,
+            "exposure_ns": 130407870614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00611,
+          "camera": 0.15611,
+          "radar": 0.15611
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 1,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130408026822300,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1199.52685546875,
+              977.0994262695312,
+              -4.5646748542785645,
+              69.89835357666016,
+              1.0
+            ],
+            "kin_xyva": [
+              1199.831787109375,
+              973.5645141601562,
+              -27.371883392333984,
+              54.7368049621582,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130408028364000,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130408181526500,
+        "done_ns": 130408184535400,
+        "observation": {
+          "exposure_ns": {
+            "front": 130408020614900,
+            "rear": 130408020614900
+          },
+          "begin_ns": 130408042299000,
+          "ready_ns": 130408124255300,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.0,
+            "xy": [
+              1201.4244346816936,
+              999.7015340686482
+            ],
+            "velocity": [
+              13.055720197405414,
+              157.37838293614521
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              42.46710844422745,
+              31.019799829346017
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130408124255300,
+            "delivered_ns": 130408181526500,
+            "exposure_ns": {
+              "front": 130408020614900,
+              "rear": 130408020614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130408124255300,
+            "delivered_ns": 130408181526500,
+            "exposure_ns": 130408020614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.01091,
+          "camera": 0.16091,
+          "radar": 0.16091
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 2,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130408181649300,
+          "forward": {
+            "start_ns": 130408181993700,
+            "done_ns": 130408182176300,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.25028902292251587,
+              -0.0047232056967914104,
+              -0.007902616634964943,
+              0.17106103897094727
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1201.4244384765625,
+              999.7015380859375,
+              13.055720329284668,
+              157.37838745117188,
+              1.0
+            ],
+            "kin_xyva": [
+              1200.8670654296875,
+              990.5535888671875,
+              -5.1367011070251465,
+              111.1896743774414,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130408184522200,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130408322518900,
+        "done_ns": 130408325385500,
+        "observation": {
+          "exposure_ns": {
+            "front": 130408170614900,
+            "rear": 130408170614900
+          },
+          "begin_ns": 130408196734200,
+          "ready_ns": 130408280841600,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.15,
+            "xy": [
+              1193.0247610308277,
+              1006.0291651503455
+            ],
+            "velocity": [
+              -50.54288614827991,
+              35.81483843631605
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              30.876149890283035,
+              28.367974841101912
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130408280841600,
+            "delivered_ns": 130408322518900,
+            "exposure_ns": {
+              "front": 130408170614900,
+              "rear": 130408170614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130408280841600,
+            "delivered_ns": 130408322518900,
+            "exposure_ns": 130408170614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0019,
+          "camera": 0.1519,
+          "radar": 0.1519
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 3,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130408322675000,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1193.0247802734375,
+              1006.0291748046875,
+              -50.542884826660156,
+              35.81483840942383,
+              1.0
+            ],
+            "kin_xyva": [
+              1195.76953125,
+              1000.6127319335938,
+              -30.1101016998291,
+              69.73351287841797,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130408325371200,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130408477955100,
+        "done_ns": 130408480989000,
+        "observation": {
+          "exposure_ns": {
+            "front": 130408320614900,
+            "rear": 130408320614900
+          },
+          "begin_ns": 130408337507100,
+          "ready_ns": 130408420932700,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.3,
+            "xy": [
+              1180.8046581418623,
+              1011.155845364772
+            ],
+            "velocity": [
+              -83.64618119922005,
+              34.027399604670286
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.09432337956095,
+              29.12200948530989
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130408420932700,
+            "delivered_ns": 130408477955100,
+            "exposure_ns": {
+              "front": 130408320614900,
+              "rear": 130408320614900
+            }
+          },
+          "fix": {
+            "ready_ns": 130408420932700,
+            "delivered_ns": 130408477955100,
+            "exposure_ns": 130408320614900
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00734,
+          "camera": 0.15734,
+          "radar": 0.15734
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 4,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130408478051600,
+          "forward": {
+            "start_ns": 130408478400400,
+            "done_ns": 130408478579000,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.24534745514392853,
+              0.0037328796461224556,
+              -0.0916229858994484,
+              0.07706946134567261
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1180.8046875,
+              1011.1558227539062,
+              -83.64617919921875,
+              34.027400970458984,
+              1.0
+            ],
+            "kin_xyva": [
+              1186.0423583984375,
+              1007.4657592773438,
+              -59.5549430847168,
+              50.095149993896484,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130408480974100,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130408630133500,
+        "done_ns": 130408632448800,
+        "observation": {
+          "exposure_ns": {
+            "front": 130408470614900,
+            "rear": 130408470614900
+          },
+          "begin_ns": 130408492355900,
+          "ready_ns": 130408577140900,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130408577140900,
+            "delivered_ns": 130408630133500,
+            "exposure_ns": {
+              "front": 130408470614900,
+              "rear": 130408470614900
+            }
+          },
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00952,
+          "camera": 0.15952,
+          "radar": 0.30952
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 5,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 130408630737900,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              -1.0,
+              -1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "kin_xyva": [
+              1186.0423583984375,
+              1007.4657592773438,
+              -59.5549430847168,
+              50.095149993896484,
+              0.15217840671539307
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130408632439400,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130408728128100,
+        "done_ns": 130408728128100,
+        "observation": null,
+        "action": "stop",
+        "reason": "end",
+        "ages_s": null,
+        "policy_use": null,
+        "policy_execution": null
+      }
+    ]
+  },
+  {
+    "clock": "synthetic_ns",
+    "boot": "synthetic",
+    "run_id": "shadow-red-130409123716800",
+    "source": "synthetic",
+    "team": "red",
+    "golden": true,
+    "timed_gold": false,
+    "start_ns": 130409123716800,
+    "deadline_ns": 130469123716800,
+    "phase_ms": 50.0,
+    "alternate_chess": true,
+    "shadow_only": true,
+    "sent_frames": 0,
+    "first_use_ms": {
+      "p50": 157.4716,
+      "p95": 166.542,
+      "p99": 167.4766,
+      "max": 167.7103
+    },
+    "fresh": 13,
+    "policy_trace_version": 1,
+    "policy_usage": {
+      "status": "recorded",
+      "calls": 15,
+      "late_calls": 0,
+      "delayed": {
+        "camera": 0,
+        "fix": 0
+      },
+      "cameras": 13,
+      "fixes": 10,
+      "ready_wait_ge150": 0,
+      "age_ge150": 13,
+      "stages_ms": {
+        "ready_to_policy": {
+          "p50": 55.3967,
+          "p95": 59.1407,
+          "p99": 60.255,
+          "max": 60.5336
+        },
+        "exposure_to_policy": {
+          "p50": 156.8405,
+          "p95": 165.6453,
+          "p99": 166.7313,
+          "max": 167.0028
+        },
+        "policy_to_done": {
+          "p50": 0.7075,
+          "p95": 1.0443,
+          "p99": 1.0844,
+          "max": 1.0944
+        },
+        "exposure_to_done": {
+          "p50": 157.4716,
+          "p95": 166.542,
+          "p99": 167.4766,
+          "max": 167.7103
+        },
+        "exposure_to_timely_done": {
+          "p50": 157.4716,
+          "p95": 166.542,
+          "p99": 167.4766,
+          "max": 167.7103
+        },
+        "fix_ready_to_policy": {
+          "p50": 56.7779,
+          "p95": 59.4889,
+          "p99": 60.3247,
+          "max": 60.5336
+        }
+      }
+    },
+    "policy_execution_version": 1,
+    "route_trace_version": 1,
+    "fixes": 10,
+    "counters": {
+      "skipped_ticks": 0,
+      "processed": 14
+    },
+    "rejected": {
+      "skew": 0
+    },
+    "windows": [],
+    "rows": [
+      {
+        "tick_ns": 130409187012400,
+        "done_ns": 130409187043900,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 130409325982700,
+        "done_ns": 130409326871300,
+        "observation": {
+          "exposure_ns": {
+            "front": 130409173716800,
+            "rear": 130409173716800
+          },
+          "begin_ns": 130409185408500,
+          "ready_ns": 130409282253900,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130409282253900,
+            "delivered_ns": 130409325982700,
+            "exposure_ns": {
+              "front": 130409173716800,
+              "rear": 130409173716800
+            }
+          },
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.05227,
+          "camera": 0.15227
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 0,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130409326197300,
+          "forward": {
+            "start_ns": 130409326531200,
+            "done_ns": 130409326775000,
+            "opponent_memory_valid": false,
+            "opponent_obs": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": -1,
+            "active_skill": 8,
+            "route": "committed",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              -1.0,
+              -1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "kin_xyva": [
+              -1.0,
+              -1.0,
+              0.0,
+              0.0,
+              99.1500015258789
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130409326862800,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": null
+        }
+      },
+      {
+        "tick_ns": 130409480557300,
+        "done_ns": 130409481188400,
+        "observation": {
+          "exposure_ns": {
+            "front": 130409323716800,
+            "rear": 130409323716800
+          },
+          "begin_ns": 130409340263700,
+          "ready_ns": 130409425917500,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.2,
+            "xy": [
+              1288.9532343355636,
+              871.3939532112432
+            ],
+            "velocity": [
+              -26.488407899585166,
+              48.091755142969824
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              38.518266846465174,
+              31.090640302500013
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130409425917500,
+            "delivered_ns": 130409480557300,
+            "exposure_ns": {
+              "front": 130409323716800,
+              "rear": 130409323716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130409425917500,
+            "delivered_ns": 130409480557300,
+            "exposure_ns": 130409323716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00684,
+          "camera": 0.15684
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 1,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130409480728700,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1288.9532470703125,
+              871.3939819335938,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "kin_xyva": [
+              1288.9532470703125,
+              871.3939819335938,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130409481176600,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130409638457100,
+        "done_ns": 130409639479900,
+        "observation": {
+          "exposure_ns": {
+            "front": 130409473716800,
+            "rear": 130409473716800
+          },
+          "begin_ns": 130409496669100,
+          "ready_ns": 130409577923500,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.35,
+            "xy": [
+              1257.4952536162386,
+              888.6490835576036
+            ],
+            "velocity": [
+              -203.18922529193938,
+              115.5156650688952
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.77439407765175,
+              30.20616694768013
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130409577923500,
+            "delivered_ns": 130409638457100,
+            "exposure_ns": {
+              "front": 130409473716800,
+              "rear": 130409473716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130409577923500,
+            "delivered_ns": 130409638457100,
+            "exposure_ns": 130409473716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.01474,
+          "camera": 0.16474
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 2,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130409638603800,
+          "forward": {
+            "start_ns": 130409639159800,
+            "done_ns": 130409639367100,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.2728351652622223,
+              -0.058695100247859955,
+              -0.09271740913391113,
+              0.050856757909059525
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1257.4952392578125,
+              888.6491088867188,
+              -109.57511901855469,
+              60.10344314575195,
+              1.0
+            ],
+            "kin_xyva": [
+              1268.5054931640625,
+              882.6098022460938,
+              -60.26631546020508,
+              33.05689239501953,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130409639468400,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130409778114700,
+        "done_ns": 130409778624700,
+        "observation": {
+          "exposure_ns": {
+            "front": 130409623716800,
+            "rear": 130409623716800
+          },
+          "begin_ns": 130409639514900,
+          "ready_ns": 130409719902600,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.5,
+            "xy": [
+              1251.4408258277979,
+              897.663486128585
+            ],
+            "velocity": [
+              -40.362958355793666,
+              58.11268780739833
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.241627094688674,
+              30.038215975491344
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130409719902600,
+            "delivered_ns": 130409778114700,
+            "exposure_ns": {
+              "front": 130409623716800,
+              "rear": 130409623716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130409719902600,
+            "delivered_ns": 130409778114700,
+            "exposure_ns": 130409623716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0044,
+          "camera": 0.1544
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 3,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130409778226200,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1251.4407958984375,
+              897.6635131835938,
+              -73.1523666381836,
+              62.547096252441406,
+              1.0
+            ],
+            "kin_xyva": [
+              1257.4134521484375,
+              892.3947143554688,
+              -67.35364532470703,
+              49.27650451660156,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130409778615000,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130409932004400,
+        "done_ns": 130409932822900,
+        "observation": {
+          "exposure_ns": {
+            "front": 130409773716800,
+            "rear": 130409773716800
+          },
+          "begin_ns": 130409794507100,
+          "ready_ns": 130409876607700,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.65,
+            "xy": [
+              1249.850339260746,
+              905.198315606948
+            ],
+            "velocity": [
+              -10.485027568097276,
+              49.99250563336283
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.861674337132285,
+              29.89478890530766
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130409876607700,
+            "delivered_ns": 130409932004400,
+            "exposure_ns": {
+              "front": 130409773716800,
+              "rear": 130409773716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130409876607700,
+            "delivered_ns": 130409932004400,
+            "exposure_ns": 130409773716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00829,
+          "camera": 0.15829
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 4,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130409932107500,
+          "forward": {
+            "start_ns": 130409932557800,
+            "done_ns": 130409932740200,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.2674991488456726,
+              -0.049641478806734085,
+              -0.07929347455501556,
+              0.08071692287921906
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1249.850341796875,
+              905.1983032226562,
+              -38.60294723510742,
+              55.07558822631836,
+              1.0
+            ],
+            "kin_xyva": [
+              1252.4974365234375,
+              900.717041015625,
+              -51.5407600402832,
+              52.465999603271484,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130409932814300,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130410087784900,
+        "done_ns": 130410088389600,
+        "observation": {
+          "exposure_ns": {
+            "front": 130409923716800,
+            "rear": 130409923716800
+          },
+          "begin_ns": 130409948195700,
+          "ready_ns": 130410029983800,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.8,
+            "xy": [
+              1243.3502639963413,
+              912.3309888350084
+            ],
+            "velocity": [
+              -43.726647123751576,
+              47.058957278481344
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              37.866365618369855,
+              30.41239659622828
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130410029983800,
+            "delivered_ns": 130410087784900,
+            "exposure_ns": {
+              "front": 130409923716800,
+              "rear": 130409923716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130410029983800,
+            "delivered_ns": 130410087784900,
+            "exposure_ns": 130409923716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.01407,
+          "camera": 0.16407
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 5,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130410087895700,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1243.3502197265625,
+              912.3309936523438,
+              -40.32054901123047,
+              49.96669387817383,
+              1.0
+            ],
+            "kin_xyva": [
+              1246.5517578125,
+              908.26611328125,
+              -45.36964416503906,
+              51.09138107299805,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130410088368200,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130410227980800,
+        "done_ns": 130410228848800,
+        "observation": null,
+        "policy_use": {
+          "camera": null,
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00426,
+          "camera": 0.30426
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 6,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130410228069800,
+          "forward": {
+            "start_ns": 130410228488200,
+            "done_ns": 130410228717600,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.2648235559463501,
+              -0.044545866549015045,
+              -0.06552714109420776,
+              0.07765046507120132
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1243.3502197265625,
+              912.3309936523438,
+              -40.32054901123047,
+              49.96669387817383,
+              1.0
+            ],
+            "kin_xyva": [
+              1244.470703125,
+              910.9082641601562,
+              -42.59264373779297,
+              50.472801208496094,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130410228837000,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130410383126800,
+        "done_ns": 130410383694500,
+        "observation": null,
+        "policy_use": {
+          "camera": null,
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00941,
+          "camera": 0.45941
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 7,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130410383182100,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1243.3502197265625,
+              912.3309936523438,
+              -40.32054901123047,
+              49.96669387817383,
+              1.0
+            ],
+            "kin_xyva": [
+              1243.742431640625,
+              911.8330078125,
+              -41.34299087524414,
+              50.19444274902344,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130410383681400,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130410536545300,
+        "done_ns": 130410536579700,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 130410675275100,
+        "done_ns": 130410675309900,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 130410828414700,
+        "done_ns": 130410829292200,
+        "observation": {
+          "exposure_ns": {
+            "front": 130410673716800,
+            "rear": 130410673716800
+          },
+          "begin_ns": 130410691409900,
+          "ready_ns": 130410773690900,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130410773690900,
+            "delivered_ns": 130410828414700,
+            "exposure_ns": {
+              "front": 130410673716800,
+              "rear": 130410673716800
+            }
+          },
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0047,
+          "camera": 0.1547
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 0,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130410828634100,
+          "forward": {
+            "start_ns": 130410829002900,
+            "done_ns": 130410829195000,
+            "opponent_memory_valid": false,
+            "opponent_obs": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": -1,
+            "active_skill": 8,
+            "route": "committed",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              -1.0,
+              -1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "kin_xyva": [
+              -1.0,
+              -1.0,
+              0.0,
+              0.0,
+              99.1500015258789
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130410829282800,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": null
+        }
+      },
+      {
+        "tick_ns": 130410982882500,
+        "done_ns": 130410983438400,
+        "observation": {
+          "exposure_ns": {
+            "front": 130410823716800,
+            "rear": 130410823716800
+          },
+          "begin_ns": 130410844733300,
+          "ready_ns": 130410929725400,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.7,
+            "xy": [
+              1200.3979601865599,
+              966.9996339723294
+            ],
+            "velocity": [
+              -55.247361285778425,
+              36.20602500218995
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              32.990017094428985,
+              28.841633589492602
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130410929725400,
+            "delivered_ns": 130410982882500,
+            "exposure_ns": {
+              "front": 130410823716800,
+              "rear": 130410823716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130410929725400,
+            "delivered_ns": 130410982882500,
+            "exposure_ns": 130410823716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00917,
+          "camera": 0.15917
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 1,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130410983022100,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1200.39794921875,
+              966.9996337890625,
+              0.0,
+              0.0,
+              1.0
+            ],
+            "kin_xyva": [
+              1200.39794921875,
+              966.9996337890625,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130410983428400,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130411140719600,
+        "done_ns": 130411141427100,
+        "observation": {
+          "exposure_ns": {
+            "front": 130410973716800,
+            "rear": 130410973716800
+          },
+          "begin_ns": 130410998360600,
+          "ready_ns": 130411083119700,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.85,
+            "xy": [
+              1199.5268039243122,
+              977.0994131840091
+            ],
+            "velocity": [
+              -4.564674915402591,
+              69.8983507291592
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.75561437005185,
+              29.223926548230608
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130411083119700,
+            "delivered_ns": 130411140719600,
+            "exposure_ns": {
+              "front": 130410973716800,
+              "rear": 130410973716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130411083119700,
+            "delivered_ns": 130411140719600,
+            "exposure_ns": 130410973716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.017,
+          "camera": 0.167
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 2,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130411140799600,
+          "forward": {
+            "start_ns": 130411141131100,
+            "done_ns": 130411141334800,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.24994392693042755,
+              -0.013217742554843426,
+              -0.0025686149019747972,
+              0.02977932244539261
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1199.52685546875,
+              977.0994262695312,
+              -3.0356357097625732,
+              35.19374465942383,
+              1.0
+            ],
+            "kin_xyva": [
+              1199.831787109375,
+              973.5645141601562,
+              -1.6695996522903442,
+              19.35655975341797,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130411141417800,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130411276882200,
+        "done_ns": 130411277432600,
+        "observation": {
+          "exposure_ns": {
+            "front": 130411123716800,
+            "rear": 130411123716800
+          },
+          "begin_ns": 130411137982900,
+          "ready_ns": 130411220926300,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.0,
+            "xy": [
+              1201.4244346816936,
+              999.7015340686482
+            ],
+            "velocity": [
+              13.055720197405414,
+              157.37838293614521
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              42.46710844422745,
+              31.019799829346017
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130411220926300,
+            "delivered_ns": 130411276882200,
+            "exposure_ns": {
+              "front": 130411123716800,
+              "rear": 130411123716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130411220926300,
+            "delivered_ns": 130411276882200,
+            "exposure_ns": 130411123716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00317,
+          "camera": 0.15317
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 3,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130411276999900,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1201.4244384765625,
+              999.7015380859375,
+              6.299041748046875,
+              107.1336669921875,
+              1.0
+            ],
+            "kin_xyva": [
+              1200.8670654296875,
+              990.5535888671875,
+              2.713153123855591,
+              67.63397216796875,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130411277422200,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130411432375500,
+        "done_ns": 130411433299500,
+        "observation": {
+          "exposure_ns": {
+            "front": 130411273716800,
+            "rear": 130411273716800
+          },
+          "begin_ns": 130411291905800,
+          "ready_ns": 130411374477200,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.15,
+            "xy": [
+              1193.0247610308277,
+              1006.0291651503455
+            ],
+            "velocity": [
+              -50.54288614827991,
+              35.81483843631605
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              30.876149890283035,
+              28.367974841101912
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130411374477200,
+            "delivered_ns": 130411432375500,
+            "exposure_ns": {
+              "front": 130411273716800,
+              "rear": 130411273716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130411374477200,
+            "delivered_ns": 130411432375500,
+            "exposure_ns": 130411273716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00866,
+          "camera": 0.15866
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 4,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130411432490700,
+          "forward": {
+            "start_ns": 130411432977200,
+            "done_ns": 130411433192600,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.24858984351158142,
+              0.00030636595329269767,
+              -0.020863035693764687,
+              0.1065550446510315
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1193.0247802734375,
+              1006.0291748046875,
+              -26.87616729736328,
+              70.59180450439453,
+              1.0
+            ],
+            "kin_xyva": [
+              1195.76953125,
+              1000.6127319335938,
+              -13.560973167419434,
+              69.26078033447266,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130411433287500,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130411574607700,
+        "done_ns": 130411575123600,
+        "observation": {
+          "exposure_ns": {
+            "front": 130411423716800,
+            "rear": 130411423716800
+          },
+          "begin_ns": 130411447923300,
+          "ready_ns": 130411531250700,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.3,
+            "xy": [
+              1180.8046581418623,
+              1011.155845364772
+            ],
+            "velocity": [
+              -83.64618119922005,
+              34.027399604670286
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.09432337956095,
+              29.12200948530989
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130411531250700,
+            "delivered_ns": 130411574607700,
+            "exposure_ns": {
+              "front": 130411423716800,
+              "rear": 130411423716800
+            }
+          },
+          "fix": {
+            "ready_ns": 130411531250700,
+            "delivered_ns": 130411574607700,
+            "exposure_ns": 130411423716800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.05089,
+          "camera": 0.15089
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 5,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130411574738900,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              1180.8046875,
+              1011.1558227539062,
+              -59.348388671875,
+              51.590755462646484,
+              1.0
+            ],
+            "kin_xyva": [
+              1186.0423583984375,
+              1007.4657592773438,
+              -38.74405288696289,
+              59.542266845703125,
+              0.0
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130411575115300,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130411725936500,
+        "done_ns": 130411727030900,
+        "observation": {
+          "exposure_ns": {
+            "front": 130411573716800,
+            "rear": 130411573716800
+          },
+          "begin_ns": 130411588064100,
+          "ready_ns": 130411686858400,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 130411686858400,
+            "delivered_ns": 130411725936500,
+            "exposure_ns": {
+              "front": 130411573716800,
+              "rear": 130411573716800
+            }
+          },
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00222,
+          "camera": 0.15222
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 6,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 130411726070100,
+          "forward": {
+            "start_ns": 130411726579900,
+            "done_ns": 130411726860200,
+            "opponent_memory_valid": true,
+            "opponent_obs": [
+              1.0,
+              0.24534745514392853,
+              0.0037328796461224556,
+              -0.05960623547434807,
+              0.09160348773002625
+            ],
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "route_input": {
+            "car_v2": [
+              450.0,
+              1000.0,
+              -1.0,
+              -1.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "kin_xyva": [
+              1186.0423583984375,
+              1007.4657592773438,
+              -38.74405288696289,
+              59.542266845703125,
+              0.15132880210876465
+            ],
+            "phase": 0,
+            "push_phase": 5,
+            "remaining_mm": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ]
+          },
+          "exit_ns": 130411727012800,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 130411824385500,
+        "done_ns": 130411824385500,
+        "observation": null,
+        "action": "stop",
+        "reason": "end",
+        "ages_s": null,
+        "policy_use": null,
+        "policy_execution": null
+      }
+    ]
+  }
+]

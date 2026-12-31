@@ -1,0 +1,137 @@
+{
+  "data": "6a06d78481592ae30ad174001b1334eccbeeb3cb5780c98076ee51cb1dbe8fa3",
+  "source": "53999dc844d72be0f62368b149ba59130ce6208989924794095d925fe5601d03",
+  "turn": {
+    "n": 132,
+    "plus": 9,
+    "minus": 8
+  },
+  "depart": {
+    "n": 4,
+    "plus": 0,
+    "minus": 1
+  },
+  "returned": {
+    "n": 5,
+    "plus": 0,
+    "minus": 2
+  },
+  "acted": {
+    "n": 817,
+    "plus": 64,
+    "minus": 41
+  },
+  "drivenhome": {
+    "n": 23,
+    "plus": 1,
+    "minus": 2
+  },
+  "pressure": {
+    "n": 43,
+    "plus": 3,
+    "minus": 5
+  },
+  "stable": {
+    "n": 685,
+    "plus": 55,
+    "minus": 33
+  },
+  "mid": {
+    "n": 656,
+    "true": 104,
+    "expected": 106.4743881225586,
+    "n_depart": 4,
+    "n_return": 4,
+    "near": 226,
+    "dist150": 122,
+    "turn_without150": 23,
+    "displacement_without_turn": 41,
+    "matrix": [
+      [
+        259,
+        0,
+        2,
+        4,
+        2
+      ],
+      [
+        3,
+        93,
+        5,
+        8,
+        7
+      ],
+      [
+        2,
+        5,
+        70,
+        8,
+        10
+      ],
+      [
+        0,
+        4,
+        11,
+        60,
+        5
+      ],
+      [
+        0,
+        8,
+        14,
+        6,
+        70
+      ]
+    ],
+    "auc": 0.7845770624303233
+  },
+  "late": {
+    "n": 326,
+    "true": 32,
+    "expected": 46.802879333496094,
+    "n_depart": 0,
+    "n_return": 1,
+    "near": 111,
+    "dist150": 33,
+    "turn_without150": 9,
+    "displacement_without_turn": 10,
+    "matrix": [
+      [
+        132,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        47,
+        4,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        37,
+        1,
+        2
+      ],
+      [
+        2,
+        3,
+        4,
+        38,
+        3
+      ],
+      [
+        0,
+        2,
+        3,
+        1,
+        40
+      ]
+    ],
+    "auc": 0.7932610544217688
+  }
+}

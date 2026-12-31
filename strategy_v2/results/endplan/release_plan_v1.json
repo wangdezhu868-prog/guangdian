@@ -1,0 +1,48 @@
+{
+  "sets": {
+    "release": [
+      17400000,
+      false,
+      80
+    ],
+    "release_dr": [
+      17410000,
+      true,
+      80
+    ]
+  },
+  "arms": [
+    "read",
+    "probe",
+    "direct",
+    "repeat"
+  ],
+  "opponents": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender"
+  ],
+  "files": {
+    "end_release.py": "c806dd29f43b81577796505d885237af83686c169f1f4eb41258c25a913ae59a",
+    "end_trigger.py": "0e2dd02f0c6886e01e8f5a6c3bebad60d18d13e8c74ca6fc5c9cc0f94e75e742",
+    "feint_plan.py": "fec7b21ebe1e61c7aeb263a1ac8eae242eeaf1e8b87e3ee46c96e1e68c95aa6e",
+    "mind_features.py": "e815c9bf0eae22bd268965add87f9e52d7b78b66e795b67d799ef2ba7f793656"
+  },
+  "sim": {
+    "end_actions.py": "db8088cb270a0c1e578de1d085c21c4360e90cc1d70e144903de65a8b01cc247",
+    "end_collect.py": "f4c274fd0f5f02dab6214bc4721224850a52a81cf321194667f159dc4597e971",
+    "mind_arena.py": "9e5cdabb3c5e1c52611ae7a74ad58156f7521bf89ec8b6451bc64981952d5570",
+    "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+    "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae"
+  },
+  "discovery": "30310daef47adc7303792a408aec1ebe1ed7f7ee294bfcdd9fc430b9973e02dd",
+  "trigger": "At 102s, before deciding, state stage 8, current local predicted lead minus behind below -0.14, rival fresh.",
+  "primary": "Only triggered, four valid. Probe vs mean of read and duplicate, final wins including same PPO tiebreak, paired board bootstrap within domain 16384 draws. Require lower two-sided 95% bound >0, report adverse missing bound and contact alerts.",
+  "secondary": "Direct vs same baseline and probe vs direct, arm-specific reactions after 3s, nontriggered same-action control, realized full rollouts, estimate switching only triggered cases. No interaction at 111 seconds. All branches resume read immediately after priming.",
+  "discovery_note": "Subgroup discovered by inspecting training, validation and held-out endplan trees including their outcomes. Those boards excluded from this trial."
+}

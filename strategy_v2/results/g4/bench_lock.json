@@ -1,0 +1,37 @@
+{
+  "design": "Supplementary only. dev and confirm DR fit. Unseen extra DR only. One calibrated CART split on known simulation parameters; positive leaf means progress, else PPO. Paired pure wins vs PPO and progress, risk secondary. No retraining.",
+  "sklearn": "1.6.1",
+  "variables": [
+    "max_speed_m_s",
+    "lateral_scale",
+    "drive_scale"
+  ],
+  "used": 0,
+  "feature": "max_speed_m_s",
+  "threshold": 0.6769309341907501,
+  "layouts": 60,
+  "leaves": [
+    {
+      "condition": "le",
+      "n": 42,
+      "gain": 0.07142857142857142,
+      "arm": "progress"
+    },
+    {
+      "condition": "gt",
+      "n": 18,
+      "gain": -0.08333333333333331,
+      "arm": "ppo"
+    }
+  ],
+  "inputs": {
+    "results\\g4\\dev\\dr.json": "b0511754c08691680f5096205ae591ec8e682828726611907692a68b1406bc37",
+    "results\\g4\\dev\\manifest.json": "ee6e8581b96f0c86998a7af38e3fcb1ed0332b4db48e8fb63471095ef7e00b37",
+    "results\\g4\\confirm\\dr.json": "e874cb034ec7d1d000b0e3e69fd1dbbaf98fedf15700f41c7763f533647a7945",
+    "results\\g4\\confirm\\manifest.json": "aa3534897b863e87958fa293b032eec2a590b7edd3ccd808a0a2c4eb8faba65d",
+    "g4_calibration.py": "1cee5d613adc223c59e7c797417a7e49ae89bd491c382ec8183efa30c36b6665",
+    "g4_report.py": "18b1a1ca05c3153475405bd360dae7db04f36d96e8f466964f2731dfde0d580a",
+    "g3_report.py": "3fca2333b9efa6803822e72a2dbf0bc91f6ad696a51b0c49b1092c071f12419a",
+    "results\\g4\\selection.json": "8684243297c62f1364132f1159c319ce50538abc3025086c2b8c5bda681c6412"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "sources": [
+    "de6a81d3b6b6322b5eaa74ab21eb00f8b2c9ca7013eecefa326452d02a0c6e16",
+    "a199e9ce5b2d6bfe55ec674f44006890f3cb090d41fa1474a1952a4bbb48fc63"
+  ],
+  "rule": "5 mm grid. Local measured pose and fixed rival. D54 front and near facing home. Trip distance / 650 mm/s, no inertia or sensing time. Endpoint proximity is not a collision-free path test. Geometry only.",
+  "script": "1bffcea9980f2b940a1e1e99a932b297eb72d283a8f99ae89be59bf95d05e45d",
+  "all": {
+    "current": {
+      "n": 245,
+      "mean_front": 0.039170842508626215,
+      "mean_complete": 0.28106422063890873,
+      "median_front": 0.0,
+      "median_complete": 0.26454330086864963,
+      "no_front": 232,
+      "nearby": 2,
+      "both_95_unblocked": 2,
+      "median_round_trip_at_650_s": 0.0
+    },
+    "550": {
+      "n": 245,
+      "mean_front": 0.6108334922754151,
+      "mean_complete": 0.8065207056459073,
+      "median_front": 0.616822429906542,
+      "median_complete": 0.8175477751429767,
+      "no_front": 2,
+      "nearby": 3,
+      "both_95_unblocked": 0,
+      "median_round_trip_at_650_s": 0.7891374230384827
+    },
+    "625": {
+      "n": 245,
+      "mean_front": 0.768148006866298,
+      "mean_complete": 0.9272155340026933,
+      "median_front": 0.7757009345794392,
+      "median_complete": 0.9408564653368671,
+      "no_front": 2,
+      "nearby": 3,
+      "both_95_unblocked": 0,
+      "median_round_trip_at_650_s": 0.9828791618347168
+    },
+    "750": {
+      "n": 245,
+      "mean_front": 0.9899675758153729,
+      "mean_complete": 0.9832908697026028,
+      "median_front": 1.0,
+      "median_complete": 1.0,
+      "no_front": 1,
+      "nearby": 4,
+      "both_95_unblocked": 227,
+      "median_round_trip_at_650_s": 1.348361611366272
+    }
+  },
+  "actual_lead": {
+    "current": {
+      "n": 60,
+      "mean_front": 0.011370716510903427,
+      "mean_complete": 0.2701803854876126,
+      "median_front": 0.0,
+      "median_complete": 0.2421912443281355,
+      "no_front": 59,
+      "nearby": 0,
+      "both_95_unblocked": 0,
+      "median_round_trip_at_650_s": 0.0
+    },
+    "550": {
+      "n": 60,
+      "mean_front": 0.6168224299065419,
+      "mean_complete": 0.8175477751429767,
+      "median_front": 0.616822429906542,
+      "median_complete": 0.8175477751429767,
+      "no_front": 0,
+      "nearby": 0,
+      "both_95_unblocked": 0,
+      "median_round_trip_at_650_s": 0.8118460476398468
+    },
+    "625": {
+      "n": 60,
+      "mean_front": 0.7757009345794393,
+      "mean_complete": 0.9408564653368668,
+      "median_front": 0.7757009345794392,
+      "median_complete": 0.9408564653368671,
+      "no_front": 0,
+      "nearby": 0,
+      "both_95_unblocked": 0,
+      "median_round_trip_at_650_s": 1.0195135474205017
+    },
+    "750": {
+      "n": 60,
+      "mean_front": 1.0,
+      "mean_complete": 1.0,
+      "median_front": 1.0,
+      "median_complete": 1.0,
+      "no_front": 0,
+      "nearby": 0,
+      "both_95_unblocked": 60,
+      "median_round_trip_at_650_s": 1.3460558652877808
+    }
+  }
+}

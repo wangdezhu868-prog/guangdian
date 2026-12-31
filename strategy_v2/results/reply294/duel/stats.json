@@ -1,0 +1,203 @@
+{
+  "plan": "df8d6a5f9a5b1e85523347773d0ccd2bc5738215a829a691e23346191eadfb0b",
+  "archive": "b82223f452d5baa6ad2cbf2e75ae24e562ff9ad8dab5ad764462a9f525996594",
+  "games": 7680,
+  "valid": 7680,
+  "complete": 768,
+  "incomplete": 0,
+  "timing": 226.57800000000861,
+  "comparisons": {
+    "reply_vs_whole": {
+      "n": 1536,
+      "win": 661,
+      "draw": 265,
+      "loss": 610,
+      "red": 52.1484375,
+      "white": 51.171875,
+      "rate": {
+        "points": 793.5,
+        "pp": 51.66015625,
+        "ci": [
+          49.44661458333333,
+          53.80859375
+        ]
+      },
+      "vs_control": {
+        "points": -8.5,
+        "pp": -0.5533854166666667,
+        "ci": [
+          -1.3346354166666665,
+          0.1953125
+        ]
+      },
+      "improved": 27,
+      "worse": 36,
+      "ours_changed": 277,
+      "theirs_changed": 32,
+      "warnings": 33,
+      "alert_vs_control": {
+        "points": 3.0,
+        "pp": 0.1953125,
+        "ci": [
+          -0.06510416666666666,
+          0.5208333333333333
+        ]
+      },
+      "all_warnings": 302
+    },
+    "whole_vs_whole": {
+      "n": 1536,
+      "win": 668,
+      "draw": 268,
+      "loss": 600,
+      "red": 52.60416793823242,
+      "white": 51.82291793823242,
+      "rate": {
+        "points": 802.0,
+        "pp": 52.213541666666664,
+        "ci": [
+          50.0,
+          54.427083333333336
+        ]
+      },
+      "vs_control": {
+        "points": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "improved": 0,
+      "worse": 0,
+      "ours_changed": 0,
+      "theirs_changed": 0,
+      "warnings": 30,
+      "alert_vs_control": {
+        "points": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "all_warnings": 301
+    },
+    "reply_vs_reply": {
+      "n": 1536,
+      "win": 649,
+      "draw": 262,
+      "loss": 625,
+      "red": 51.62760543823242,
+      "white": 49.934898376464844,
+      "rate": {
+        "points": 780.0,
+        "pp": 50.78125,
+        "ci": [
+          48.56770833333333,
+          52.994791666666664
+        ]
+      },
+      "vs_control": {
+        "points": -22.0,
+        "pp": -1.4322916666666665,
+        "ci": [
+          -2.5390625,
+          -0.35807291666666663
+        ]
+      },
+      "improved": 49,
+      "worse": 71,
+      "ours_changed": 291,
+      "theirs_changed": 289,
+      "warnings": 30,
+      "alert_vs_control": {
+        "points": 0.0,
+        "pp": 0.0,
+        "ci": [
+          -0.390625,
+          0.390625
+        ]
+      },
+      "all_warnings": 298
+    },
+    "network_vs_whole": {
+      "n": 1536,
+      "win": 667,
+      "draw": 262,
+      "loss": 607,
+      "red": 51.5625,
+      "white": 52.34375,
+      "rate": {
+        "points": 798.0,
+        "pp": 51.953125,
+        "ci": [
+          49.73958333333333,
+          54.1015625
+        ]
+      },
+      "vs_control": {
+        "points": -4.0,
+        "pp": -0.26041666666666663,
+        "ci": [
+          -1.3997395833333335,
+          0.8463541666666666
+        ]
+      },
+      "improved": 60,
+      "worse": 64,
+      "ours_changed": 553,
+      "theirs_changed": 63,
+      "warnings": 34,
+      "alert_vs_control": {
+        "points": 4.0,
+        "pp": 0.26041666666666663,
+        "ci": [
+          -0.06510416666666666,
+          0.6510416666666667
+        ]
+      },
+      "all_warnings": 301
+    },
+    "repeat": {
+      "n": 1536,
+      "win": 668,
+      "draw": 264,
+      "loss": 604,
+      "red": 52.40885543823242,
+      "white": 51.7578125,
+      "rate": {
+        "points": 800.0,
+        "pp": 52.083333333333336,
+        "ci": [
+          49.83723958333333,
+          54.296875
+        ]
+      },
+      "vs_control": {
+        "points": -2.0,
+        "pp": -0.13020833333333331,
+        "ci": [
+          -0.4557291666666667,
+          0.16276041666666669
+        ]
+      },
+      "improved": 5,
+      "worse": 5,
+      "ours_changed": 0,
+      "theirs_changed": 2,
+      "warnings": 32,
+      "alert_vs_control": {
+        "points": 2.0,
+        "pp": 0.13020833333333331,
+        "ci": [
+          0.0,
+          0.32552083333333337
+        ]
+      },
+      "all_warnings": 303
+    }
+  },
+  "note": "Candidate view. Rates = 100*(wins+draws/2)/games, 95% percentile interval resampling paired layouts 16384 times. Regulation only. Warnings are candidate-side episodes after 102 s, not official penalties.",
+  "csv": "da5f3c5e1ded6b33949def2658a88303abf5d4eef549a71b18f867e95d8a7601"
+}

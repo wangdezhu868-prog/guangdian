@@ -1,0 +1,39 @@
+{
+  "data": "a41c808c31b7fd576e1d9134f8f2e7fa3f4b2e00e50e864672183bf72de47439",
+  "versions": {
+    "reserve_play.py": "a1cbf15656b95eb517514be024f8283eb8aac2020b8529c19ef3c0b0aa71db9e",
+    "reserve_inputs.py": "f4992e44047dee28a24754edbb9e728112c9b2b231c800c7d5fffad4dc7f3d70",
+    "reserve_metrics.py": "0b35155d8cc5a1cbc64d9b952512abe414ed6c6c6bcdb9dec68d4f7097e3b1ea",
+    "reserve_live.py": "0dcbd42f7a77b72a4413746e3774edca9cf7461d0d664a38314c3a0a13e010b2",
+    "reserve_tree.py": "bd4ba88c0604b4319283fb9893d320d894a3ad0ca828a48ff7bf7e3c18902fc8",
+    "relay_tree.py": "c44271144f8d08e3945563c26ac17a3cb93fc555e53553cbfa6095f002b1cce3",
+    "reserve_data.py": "a1677b0c54609c53cc1262ccd94ce31e31e0685f7474f03250fd2af67680b445",
+    "reserve_net.py": "d80419b1419a8d3bd3812bbba7a8ed5d01ac100717dbc67916ed54ed7c93304e",
+    "pulse_forest.py": "e79b56aa991e7221c73720f86b4c76d95cb077d16b6aaea69c5d382e7c6fab18",
+    "watch_metric.py": "c6d6411227858a1d4d265cee1c73adfa4823df5ecf9c8ced92d79eef8c1b126a",
+    "pulse_live.py": "e17dd748491c2ca2c83d2302903b049b7ac1d367db6fcef75f97456004a7148e",
+    "reserve_report.py": "14efda23ce31fcc9d216efe017fa2dea6966b25330fd9ccbca0d8c338a98211d"
+  },
+  "weights": {
+    "reserve.onnx": "47174acba0628535b1a1393543ad68962a46261b809e194703149de52e52f49f",
+    "tree_mid.npz": "48af3bfb38fe9b8bb29abb7018757abc39a2340a1a7bdeaf9f9c2a61cdc19343",
+    "tree_late.npz": "a101b6ab91961631eb15979b94c960bdfc93d530c08c5e1a7d67b2b67cd87457",
+    "trained.json": "338b111db4b7c57068316b2805c5e26850380e53b7e404c0baaa2899bc552d44",
+    "trees.json": "94208622ed6dc1e35d1a81cffaec6285a468ac60fbdd694798e48699e1451725"
+  },
+  "primary": "reserve vs selective. Only paths used. Both external domains. Same tactical implementation online and offline.",
+  "secondary": [
+    "reserve",
+    "commit",
+    "single",
+    "late",
+    "clear_only",
+    "plain",
+    "raw"
+  ],
+  "role": "Eight external and four frozen relatives scored separately",
+  "test": [
+    "fixed",
+    "noise"
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "input_sha256": "44a5d1aa00c5c53f6d62c5c1f2057ff2b68cdb3a2e1f294a371b4f849255d0fa",
+  "team": "red",
+  "source": "synthetic",
+  "sent_frames": 0,
+  "wheel_limit": 0.3,
+  "actor_sha256": "c07fb35777ed15c435d027f604c431baaef09ba3bef575c594038e71333dc95b",
+  "arms": {
+    "push": {
+      "end_reason": "piece",
+      "decisions": 5,
+      "camera_pairs": 4,
+      "new_fixes": 3,
+      "longest_consecutive_fixes": 3,
+      "first_fix_ms": 300,
+      "forced_ms": [],
+      "calls": [
+        {
+          "now_ms": 0,
+          "odom_mm": [
+            1500.0,
+            1000.0
+          ],
+          "request_m_s": [
+            0.0,
+            0.0
+          ],
+          "wire_body": [
+            0,
+            0,
+            0
+          ],
+          "active_skill": null,
+          "proposal": null,
+          "forced": false,
+          "new_fix": false,
+          "pieces": null,
+          "fix_age_ms": null,
+          "forward": false
+        },
+        {
+          "now_ms": 150,
+          "odom_mm": [
+            1500.0,
+            1000.0
+          ],
+          "request_m_s": [
+            -0.48336,
+            0.0
+          ],
+          "wire_body": [
+            -298,
+            0,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": false,
+          "pieces": 14,
+          "fix_age_ms": null,
+          "forward": true
+        },
+        {
+          "now_ms": 300,
+          "odom_mm": [
+            1488.0000012740493,
+            1000.0
+          ],
+          "request_m_s": [
+            -0.41933,
+            0.0
+          ],
+          "wire_body": [
+            -298,
+            0,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": true,
+          "pieces": 14,
+          "fix_age_ms": 100.0,
+          "forward": false
+        },
+        {
+          "now_ms": 450,
+          "odom_mm": [
+            1453.519999049604,
+            1000.0
+          ],
+          "request_m_s": [
+            -0.64997,
+            -0.00634
+          ],
+          "wire_body": [
+            -295,
+            3,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": true,
+          "pieces": 14,
+          "fix_age_ms": 100.0,
+          "forward": true
+        },
+        {
+          "now_ms": 600,
+          "odom_mm": [
+            1409.2700010165572,
+            999.5499999960884
+          ],
+          "request_m_s": [
+            -0.64997,
+            -0.00633
+          ],
+          "wire_body": [
+            -295,
+            3,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": true,
+          "pieces": 10,
+          "fix_age_ms": 100.0,
+          "forward": false
+        }
+      ]
+    },
+    "twice": {
+      "end_reason": "piece",
+      "decisions": 5,
+      "camera_pairs": 4,
+      "new_fixes": 3,
+      "longest_consecutive_fixes": 3,
+      "first_fix_ms": 300,
+      "forced_ms": [],
+      "calls": [
+        {
+          "now_ms": 0,
+          "odom_mm": [
+            1500.0,
+            1000.0
+          ],
+          "request_m_s": [
+            0.0,
+            0.0
+          ],
+          "wire_body": [
+            0,
+            0,
+            0
+          ],
+          "active_skill": null,
+          "proposal": null,
+          "forced": false,
+          "new_fix": false,
+          "pieces": null,
+          "fix_age_ms": null,
+          "forward": false
+        },
+        {
+          "now_ms": 150,
+          "odom_mm": [
+            1500.0,
+            1000.0
+          ],
+          "request_m_s": [
+            -0.48336,
+            0.0
+          ],
+          "wire_body": [
+            -298,
+            0,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": false,
+          "pieces": 14,
+          "fix_age_ms": null,
+          "forward": true
+        },
+        {
+          "now_ms": 300,
+          "odom_mm": [
+            1488.0000012740493,
+            1000.0
+          ],
+          "request_m_s": [
+            -0.41933,
+            0.0
+          ],
+          "wire_body": [
+            -298,
+            0,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": true,
+          "pieces": 14,
+          "fix_age_ms": 100.0,
+          "forward": false
+        },
+        {
+          "now_ms": 450,
+          "odom_mm": [
+            1453.519999049604,
+            1000.0
+          ],
+          "request_m_s": [
+            -0.64997,
+            -0.00634
+          ],
+          "wire_body": [
+            -295,
+            3,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": true,
+          "pieces": 14,
+          "fix_age_ms": 100.0,
+          "forward": true
+        },
+        {
+          "now_ms": 600,
+          "odom_mm": [
+            1409.2700010165572,
+            999.5499999960884
+          ],
+          "request_m_s": [
+            -0.64997,
+            -0.00633
+          ],
+          "wire_body": [
+            -295,
+            3,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": true,
+          "pieces": 10,
+          "fix_age_ms": 100.0,
+          "forward": false
+        }
+      ]
+    },
+    "two_fixes": {
+      "end_reason": "piece",
+      "decisions": 5,
+      "camera_pairs": 4,
+      "new_fixes": 3,
+      "longest_consecutive_fixes": 3,
+      "first_fix_ms": 300,
+      "forced_ms": [],
+      "calls": [
+        {
+          "now_ms": 0,
+          "odom_mm": [
+            1500.0,
+            1000.0
+          ],
+          "request_m_s": [
+            0.0,
+            0.0
+          ],
+          "wire_body": [
+            0,
+            0,
+            0
+          ],
+          "active_skill": null,
+          "proposal": null,
+          "forced": false,
+          "new_fix": false,
+          "pieces": null,
+          "fix_age_ms": null,
+          "forward": false
+        },
+        {
+          "now_ms": 150,
+          "odom_mm": [
+            1500.0,
+            1000.0
+          ],
+          "request_m_s": [
+            -0.48336,
+            0.0
+          ],
+          "wire_body": [
+            -298,
+            0,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": false,
+          "pieces": 14,
+          "fix_age_ms": null,
+          "forward": true
+        },
+        {
+          "now_ms": 300,
+          "odom_mm": [
+            1488.0000012740493,
+            1000.0
+          ],
+          "request_m_s": [
+            -0.41933,
+            0.0
+          ],
+          "wire_body": [
+            -298,
+            0,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": true,
+          "pieces": 14,
+          "fix_age_ms": 100.0,
+          "forward": false
+        },
+        {
+          "now_ms": 450,
+          "odom_mm": [
+            1453.519999049604,
+            1000.0
+          ],
+          "request_m_s": [
+            -0.64997,
+            -0.00634
+          ],
+          "wire_body": [
+            -295,
+            3,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": true,
+          "pieces": 14,
+          "fix_age_ms": 100.0,
+          "forward": true
+        },
+        {
+          "now_ms": 600,
+          "odom_mm": [
+            1409.2700010165572,
+            999.5499999960884
+          ],
+          "request_m_s": [
+            -0.64997,
+            -0.00633
+          ],
+          "wire_body": [
+            -295,
+            3,
+            0
+          ],
+          "active_skill": 0,
+          "proposal": 0,
+          "forced": false,
+          "new_fix": true,
+          "pieces": 10,
+          "fix_age_ms": 100.0,
+          "forward": false
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "twice": {
+      "common_decisions": 5,
+      "first_forced_ms": null,
+      "first_smoothed_target_change_ms": null,
+      "first_integrated_position_change_ms": null,
+      "first_changed_pair_ready_ms": null,
+      "first_changed_pair_decision_ms": null,
+      "first_change_ms": {
+        "active_skill": null,
+        "request_m_s": null,
+        "wire_body": null,
+        "odom_mm": null,
+        "image_sha256": null
+      },
+      "changed_ms": {
+        "active_skill": [],
+        "request_m_s": [],
+        "wire_body": [],
+        "odom_mm": [],
+        "image_sha256": []
+      }
+    },
+    "two_fixes": {
+      "common_decisions": 5,
+      "first_forced_ms": null,
+      "first_smoothed_target_change_ms": null,
+      "first_integrated_position_change_ms": null,
+      "first_changed_pair_ready_ms": null,
+      "first_changed_pair_decision_ms": null,
+      "first_change_ms": {
+        "active_skill": null,
+        "request_m_s": null,
+        "wire_body": null,
+        "odom_mm": null,
+        "image_sha256": null
+      },
+      "changed_ms": {
+        "active_skill": [],
+        "request_m_s": [],
+        "wire_body": [],
+        "odom_mm": [],
+        "image_sha256": []
+      }
+    }
+  }
+}

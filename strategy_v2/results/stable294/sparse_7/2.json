@@ -1,0 +1,68 @@
+{
+  "model": {
+    "mask": 2,
+    "options": [
+      "CONSTRAINT"
+    ],
+    "versions": {
+      "warp-lang": "1.17.0",
+      "mujoco-warp": "4.0.1",
+      "mujoco": "4.0.1"
+    },
+    "source": "1673e66f20c0813963f61f2d22672b706707213c6abfaad11ee03a42fdb142d7",
+    "arena": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae"
+  },
+  "seed": 30710000,
+  "random": true,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "steps": [
+    24,
+    100
+  ],
+  "worlds": 480,
+  "code": "6ea057d586ac1ca113409d3ff86ada5573d2504043765d0e3055befe95231d6c",
+  "capture": 0.01731090000248514,
+  "seconds": 31.24117739999201,
+  "comparisons": [
+    {
+      "qpos_post": {
+        "n": 480,
+        "first": 24,
+        "at24": 355,
+        "peak": 15.093203201889992
+      },
+      "cmd": {
+        "n": 448,
+        "first": 26,
+        "at24": 0,
+        "peak": 1.2999961376190186
+      },
+      "active": {
+        "n": 70,
+        "first": 39,
+        "at24": 0,
+        "peak": 1.0
+      }
+    },
+    {
+      "qpos_post": {
+        "n": 480,
+        "first": 24,
+        "at24": 357,
+        "peak": 9.59872019290924
+      },
+      "cmd": {
+        "n": 443,
+        "first": 26,
+        "at24": 0,
+        "peak": 1.299990713596344
+      },
+      "active": {
+        "n": 72,
+        "first": 40,
+        "at24": 0,
+        "peak": 1.0
+      }
+    }
+  ]
+}

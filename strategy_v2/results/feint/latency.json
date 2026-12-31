@@ -1,0 +1,32 @@
+{
+  "cold_ms": 6275.68,
+  "warmup": 20,
+  "n": 200,
+  "stages": [
+    "base",
+    "cash",
+    "pull",
+    "show"
+  ],
+  "image_to_packet_ms": {
+    "p50": 20.886,
+    "p95": 26.983,
+    "p99": 28.941,
+    "max": 44.295
+  },
+  "packet_to_command_ms": {
+    "p50": 2.857,
+    "p95": 4.058,
+    "p99": 4.655,
+    "max": 5.564
+  },
+  "serial_ms": {
+    "p50": 23.716,
+    "p95": 30.401,
+    "p99": 33.111,
+    "max": 47.411
+  },
+  "over_150ms": 0,
+  "detector": "cuda:0",
+  "policy": "ONNX CPU"
+}

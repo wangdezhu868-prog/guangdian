@@ -1,0 +1,17 @@
+{
+  "sha256": "e8c57acd9cda25ed9a6f8db21094a6e2490aa14ca37b045d0ce2263a13fedbc4",
+  "bytes": 12830330,
+  "example": "reply294/fixed/4",
+  "smoke": [
+    "105 s {'both': 2, 'both_guard': 2, 'whole': 2, 'tentative': 0} elapsed ms 3.823",
+    "111 s {'both': 2, 'both_guard': 0, 'whole': 0, 'tentative': None} elapsed ms 2.109",
+    "PASS: both and both_guard matched the frozen reference"
+  ],
+  "disabled": [
+    "torch",
+    "warp",
+    "sklearn",
+    "onnxruntime",
+    "scipy"
+  ]
+}

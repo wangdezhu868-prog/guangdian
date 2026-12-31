@@ -1,0 +1,411 @@
+{
+  "source": "synthetic",
+  "sent_frames": 0,
+  "cases": {
+    "center": {
+      "input_sha256": "9bbb30f18c9420ab7a1d72fa8abc59bd60400562ba99efb58964465e59dbf81c",
+      "scores": {
+        "physical": {
+          "n": 168,
+          "hits": 157,
+          "extra": 11,
+          "exact": 156,
+          "value": 157,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "kalman": {
+          "n": 168,
+          "hits": 53,
+          "extra": 14,
+          "exact": 53,
+          "value": 53,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "two_frame": {
+          "n": 168,
+          "hits": 62,
+          "extra": 5,
+          "exact": 62,
+          "value": 62,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "hold": {
+          "n": 168,
+          "hits": 57,
+          "extra": 39,
+          "exact": 47,
+          "value": 47,
+          "opposite": 0,
+          "unknown": 3
+        },
+        "translate": {
+          "n": 168,
+          "hits": 91,
+          "extra": 5,
+          "exact": 82,
+          "value": 82,
+          "opposite": 0,
+          "unknown": 4
+        },
+        "full": {
+          "n": 168,
+          "hits": 168,
+          "extra": 0,
+          "exact": 168,
+          "value": 168,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "all": {
+          "n": 168,
+          "hits": 162,
+          "extra": 6,
+          "exact": 161,
+          "value": 162,
+          "opposite": 0,
+          "unknown": 0
+        }
+      }
+    },
+    "upper": {
+      "input_sha256": "46c92d22bd1ea62356a912f3e9498c4136a11cd93ea8d1894a5906a4e1c56bef",
+      "scores": {
+        "physical": {
+          "n": 98,
+          "hits": 91,
+          "extra": 0,
+          "exact": 70,
+          "value": 70,
+          "opposite": 0,
+          "unknown": 14
+        },
+        "kalman": {
+          "n": 98,
+          "hits": 13,
+          "extra": 27,
+          "exact": 9,
+          "value": 9,
+          "opposite": 0,
+          "unknown": 4
+        },
+        "two_frame": {
+          "n": 98,
+          "hits": 40,
+          "extra": 0,
+          "exact": 26,
+          "value": 26,
+          "opposite": 0,
+          "unknown": 14
+        },
+        "hold": {
+          "n": 98,
+          "hits": 28,
+          "extra": 23,
+          "exact": 27,
+          "value": 27,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "translate": {
+          "n": 98,
+          "hits": 48,
+          "extra": 3,
+          "exact": 46,
+          "value": 46,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "full": {
+          "n": 98,
+          "hits": 91,
+          "extra": 0,
+          "exact": 70,
+          "value": 70,
+          "opposite": 0,
+          "unknown": 14
+        },
+        "all": {
+          "n": 98,
+          "hits": 91,
+          "extra": 0,
+          "exact": 70,
+          "value": 70,
+          "opposite": 0,
+          "unknown": 14
+        }
+      }
+    },
+    "lower": {
+      "input_sha256": "44d53632d094954d655e331b30355b12e2a4bbf548acfc740066a2a8b80a91db",
+      "scores": {
+        "physical": {
+          "n": 84,
+          "hits": 75,
+          "extra": 3,
+          "exact": 61,
+          "value": 61,
+          "opposite": 2,
+          "unknown": 0
+        },
+        "kalman": {
+          "n": 84,
+          "hits": 13,
+          "extra": 23,
+          "exact": 13,
+          "value": 13,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "two_frame": {
+          "n": 84,
+          "hits": 33,
+          "extra": 3,
+          "exact": 33,
+          "value": 33,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "hold": {
+          "n": 84,
+          "hits": 30,
+          "extra": 18,
+          "exact": 29,
+          "value": 29,
+          "opposite": 0,
+          "unknown": 1
+        },
+        "translate": {
+          "n": 84,
+          "hits": 47,
+          "extra": 1,
+          "exact": 47,
+          "value": 47,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "full": {
+          "n": 84,
+          "hits": 76,
+          "extra": 2,
+          "exact": 62,
+          "value": 62,
+          "opposite": 2,
+          "unknown": 0
+        },
+        "all": {
+          "n": 84,
+          "hits": 75,
+          "extra": 3,
+          "exact": 61,
+          "value": 61,
+          "opposite": 2,
+          "unknown": 0
+        }
+      }
+    },
+    "stagger": {
+      "input_sha256": "ac41f6170218039e46c7a7d8106230079db9db6c68077053670400376ce94496",
+      "scores": {
+        "physical": {
+          "n": 112,
+          "hits": 112,
+          "extra": 0,
+          "exact": 112,
+          "value": 112,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "kalman": {
+          "n": 112,
+          "hits": 17,
+          "extra": 30,
+          "exact": 17,
+          "value": 17,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "two_frame": {
+          "n": 112,
+          "hits": 47,
+          "extra": 0,
+          "exact": 47,
+          "value": 47,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "hold": {
+          "n": 112,
+          "hits": 31,
+          "extra": 29,
+          "exact": 29,
+          "value": 29,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "translate": {
+          "n": 112,
+          "hits": 54,
+          "extra": 6,
+          "exact": 50,
+          "value": 50,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "full": {
+          "n": 112,
+          "hits": 112,
+          "extra": 0,
+          "exact": 112,
+          "value": 112,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "all": {
+          "n": 112,
+          "hits": 112,
+          "extra": 0,
+          "exact": 112,
+          "value": 112,
+          "opposite": 0,
+          "unknown": 0
+        }
+      }
+    },
+    "near": {
+      "input_sha256": "25a3cb49d26bfe23530973b0b8e725d647e2251b82f41790fce3fbe0ea76c3f5",
+      "scores": {
+        "physical": {
+          "n": 196,
+          "hits": 73,
+          "extra": 53,
+          "exact": 38,
+          "value": 38,
+          "opposite": 29,
+          "unknown": 0
+        },
+        "kalman": {
+          "n": 196,
+          "hits": 88,
+          "extra": 8,
+          "exact": 88,
+          "value": 88,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "two_frame": {
+          "n": 196,
+          "hits": 94,
+          "extra": 2,
+          "exact": 94,
+          "value": 94,
+          "opposite": 0,
+          "unknown": 0
+        },
+        "hold": {
+          "n": 196,
+          "hits": 72,
+          "extra": 42,
+          "exact": 64,
+          "value": 64,
+          "opposite": 0,
+          "unknown": 5
+        },
+        "translate": {
+          "n": 196,
+          "hits": 105,
+          "extra": 9,
+          "exact": 96,
+          "value": 96,
+          "opposite": 0,
+          "unknown": 5
+        },
+        "full": {
+          "n": 196,
+          "hits": 66,
+          "extra": 60,
+          "exact": 4,
+          "value": 4,
+          "opposite": 62,
+          "unknown": 0
+        },
+        "all": {
+          "n": 196,
+          "hits": 103,
+          "extra": 23,
+          "exact": 16,
+          "value": 16,
+          "opposite": 79,
+          "unknown": 0
+        }
+      }
+    }
+  },
+  "additional": {
+    "physical": {
+      "n": 490,
+      "hits": 351,
+      "extra": 56,
+      "exact": 281,
+      "value": 281,
+      "opposite": 31,
+      "unknown": 14
+    },
+    "kalman": {
+      "n": 490,
+      "hits": 131,
+      "extra": 88,
+      "exact": 127,
+      "value": 127,
+      "opposite": 0,
+      "unknown": 4
+    },
+    "two_frame": {
+      "n": 490,
+      "hits": 214,
+      "extra": 5,
+      "exact": 200,
+      "value": 200,
+      "opposite": 0,
+      "unknown": 14
+    },
+    "hold": {
+      "n": 490,
+      "hits": 161,
+      "extra": 112,
+      "exact": 149,
+      "value": 149,
+      "opposite": 0,
+      "unknown": 6
+    },
+    "translate": {
+      "n": 490,
+      "hits": 254,
+      "extra": 19,
+      "exact": 239,
+      "value": 239,
+      "opposite": 0,
+      "unknown": 5
+    },
+    "full": {
+      "n": 490,
+      "hits": 345,
+      "extra": 62,
+      "exact": 248,
+      "value": 248,
+      "opposite": 64,
+      "unknown": 14
+    },
+    "all": {
+      "n": 490,
+      "hits": 381,
+      "extra": 26,
+      "exact": 259,
+      "value": 259,
+      "opposite": 81,
+      "unknown": 14
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "files": {
+    "g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "g8_data.py": "0435a23be8d3b27ad07b5fdcd146d6c7c75fc7eb96be61649219f39c8efa5a20",
+    "g8_fit.py": "8fc54b21276e39da55bcd58eb47d46a88edf713307be110b9a75c738ee0e2ab9",
+    "g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8",
+    "g7_fit.py": "2aab8fa7bd2251f67ba582c1e95e309407ca05987f125ba273e6d933a2aa9ce1"
+  },
+  "design": "3c0f74d08de89b9e1922f2e24c953b7fe761596173eabd624f0ed56ce505f3a9",
+  "seed": 7121,
+  "methods": [
+    "ridge",
+    "forest"
+  ],
+  "thresholds": [
+    0.0,
+    0.04,
+    0.08,
+    0.12
+  ],
+  "sklearn": "1.6.1",
+  "numpy": "2.1.3",
+  "primary": "First PPO vs frozen race gate, paired pure wins on all held-out boards incl passes.",
+  "control": "Repeat and hold independent. Hold is a negative control after no meaningful first training batch differences.",
+  "selection": "Board mod4 train OOF win gain vs both PPO paths minus one board standard error. At least 32 triggers.",
+  "labels": "Estimate plate-disc contacts at sampled boundaries, same own disc at now and 600ms prior, its progress >=60mm toward home, PPO final win.",
+  "reaction": "At 3.60 s compare rival commanded direction changes under race vs PPO among both alive. No treatment response input."
+}

@@ -1,0 +1,866 @@
+{
+  "scope": "switch vs gain, final wins; 95% paired board bootstrap within domain, require lower bound above zero. Keep both colors if all four complete. Never pool previous results.",
+  "plan": "850a8486531f905c5b78ed8bc81955f3f8922bba70704dd0480a0449ef330e09",
+  "league": {
+    "valid": 384,
+    "ran": 384,
+    "source": "5761a9294d2f7bd97384b5b5c58124b048563ab05bcf1d70f93117d5e274ceb7",
+    "gain-switch": {
+      "n": 64,
+      "w": 20,
+      "l": 26,
+      "draw": 18
+    },
+    "gain-react": {
+      "n": 64,
+      "w": 30,
+      "l": 21,
+      "draw": 13
+    },
+    "gain-read": {
+      "n": 64,
+      "w": 21,
+      "l": 27,
+      "draw": 16
+    },
+    "switch-react": {
+      "n": 64,
+      "w": 27,
+      "l": 28,
+      "draw": 9
+    },
+    "switch-read": {
+      "n": 64,
+      "w": 27,
+      "l": 20,
+      "draw": 17
+    },
+    "react-read": {
+      "n": 64,
+      "w": 18,
+      "l": 28,
+      "draw": 18
+    }
+  },
+  "combined": {
+    "n": 500,
+    "records": {
+      "gain": {
+        "wins": 290.0,
+        "regulation": 219.0,
+        "golden": 139.0,
+        "alerts": 119.0,
+        "draws": 0.0,
+        "points": 290.0,
+        "tactics": {
+          "opportunities": 823.0,
+          "read": 0.0,
+          "gain": 823.0,
+          "switches": 0.0,
+          "last_expert_sum": 382.0,
+          "overrides": 0.0,
+          "draw": 114.0,
+          "recall": 109.0,
+          "turns": 82.0,
+          "replanned": 41.0
+        }
+      },
+      "switch": {
+        "wins": 291.0,
+        "regulation": 210.0,
+        "golden": 157.0,
+        "alerts": 128.0,
+        "draws": 0.0,
+        "points": 291.0,
+        "tactics": {
+          "opportunities": 919.0,
+          "read": 0.0,
+          "gain": 919.0,
+          "switches": 0.0,
+          "last_expert_sum": 397.0,
+          "overrides": 0.0,
+          "draw": 130.0,
+          "recall": 120.0,
+          "turns": 92.0,
+          "replanned": 39.0
+        }
+      },
+      "react": {
+        "wins": 297.0,
+        "regulation": 199.0,
+        "golden": 177.0,
+        "alerts": 125.0,
+        "draws": 0.0,
+        "points": 297.0,
+        "tactics": {
+          "opportunities": 743.0,
+          "read": 315.0,
+          "gain": 428.0,
+          "switches": 280.0,
+          "last_expert_sum": 277.0,
+          "overrides": 315.0,
+          "draw": 216.0,
+          "recall": 198.0,
+          "turns": 130.0,
+          "replanned": 62.0
+        }
+      },
+      "read": {
+        "wins": 305.0,
+        "regulation": 209.0,
+        "golden": 179.0,
+        "alerts": 135.0,
+        "draws": 1.0,
+        "points": 305.5,
+        "tactics": {
+          "opportunities": 666.0,
+          "read": 666.0,
+          "gain": 0.0,
+          "switches": 0.0,
+          "last_expert_sum": 0.0,
+          "overrides": 0.0,
+          "draw": 275.0,
+          "recall": 234.0,
+          "turns": 158.0,
+          "replanned": 0.0
+        }
+      }
+    },
+    "comparisons": {
+      "switch-gain": {
+        "net": 1,
+        "pp": 0.2,
+        "ci": [
+          -4.2,
+          4.216867469879518
+        ],
+        "better": 96,
+        "worse": 95,
+        "worst_case_ci": [
+          -5.078125,
+          3.515625
+        ],
+        "possible_net": [
+          -3.0,
+          1.0
+        ],
+        "pair_only_n": 504,
+        "pair_only_pp": 0.0,
+        "by_rival": {
+          "buzzer": -1.0,
+          "br3": -4.0,
+          "ppo": 5.0,
+          "raid": 4.0,
+          "br2": -1.0,
+          "shadow": -2.0,
+          "mirror": 4.0,
+          "defender": -4.0
+        },
+        "by_side": [
+          -15.0,
+          16.0
+        ]
+      },
+      "react-gain": {
+        "net": 7,
+        "pp": 1.4,
+        "ci": [
+          -4.355158730158729,
+          7.028112449799197
+        ],
+        "better": 93,
+        "worse": 86,
+        "worst_case_ci": [
+          -5.078125,
+          5.46875
+        ],
+        "possible_net": [
+          1.0,
+          6.0
+        ],
+        "pair_only_n": 502,
+        "pair_only_pp": 1.3944223107569722,
+        "by_rival": {
+          "buzzer": 6.0,
+          "br3": -2.0,
+          "ppo": 2.0,
+          "raid": 1.0,
+          "br2": 2.0,
+          "shadow": -3.0,
+          "mirror": 7.0,
+          "defender": -6.0
+        },
+        "by_side": [
+          -3.0,
+          10.0
+        ]
+      },
+      "read-gain": {
+        "net": 15,
+        "pp": 3.0,
+        "ci": [
+          -1.9796176046176042,
+          8.333333333333334
+        ],
+        "better": 99,
+        "worse": 84,
+        "worst_case_ci": [
+          -2.9296875,
+          7.2265625
+        ],
+        "possible_net": [
+          10.0,
+          13.0
+        ],
+        "pair_only_n": 506,
+        "pair_only_pp": 2.569169960474308,
+        "by_rival": {
+          "buzzer": 3.0,
+          "br3": -1.0,
+          "ppo": 5.0,
+          "raid": 1.0,
+          "br2": 3.0,
+          "shadow": 2.0,
+          "mirror": 1.0,
+          "defender": 1.0
+        },
+        "by_side": [
+          2.0,
+          13.0
+        ]
+      },
+      "switch-read": {
+        "net": -14,
+        "pp": -2.8,
+        "ci": [
+          -8.446838535243334,
+          2.8225806451612905
+        ],
+        "better": 94,
+        "worse": 108,
+        "worst_case_ci": [
+          -8.203125,
+          3.3203125
+        ],
+        "possible_net": [
+          -13.0,
+          -12.0
+        ],
+        "pair_only_n": 510,
+        "pair_only_pp": -2.3529411764705883,
+        "by_rival": {
+          "buzzer": -4.0,
+          "br3": -3.0,
+          "ppo": 0.0,
+          "raid": 3.0,
+          "br2": -4.0,
+          "shadow": -4.0,
+          "mirror": 3.0,
+          "defender": -5.0
+        },
+        "by_side": [
+          -17.0,
+          3.0
+        ]
+      },
+      "react-read": {
+        "net": -8,
+        "pp": -1.6,
+        "ci": [
+          -6.772908366533865,
+          3.252032520325203
+        ],
+        "better": 92,
+        "worse": 100,
+        "worst_case_ci": [
+          -6.723632812499991,
+          2.734375
+        ],
+        "possible_net": [
+          -9.0,
+          -7.0
+        ],
+        "pair_only_n": 508,
+        "pair_only_pp": -1.3779527559055118,
+        "by_rival": {
+          "buzzer": 3.0,
+          "br3": -1.0,
+          "ppo": -3.0,
+          "raid": 0.0,
+          "br2": -1.0,
+          "shadow": -5.0,
+          "mirror": 6.0,
+          "defender": -7.0
+        },
+        "by_side": [
+          -5.0,
+          -3.0
+        ]
+      }
+    }
+  },
+  "standard": {
+    "valid": 1022,
+    "ran": 1024,
+    "source": "c165ae9ed9be95a01e22316256b33f8f8a7b5310b9c391470495a431aad6ee30",
+    "golden_valid": 256,
+    "golden_ran": 256,
+    "probe_times": [
+      6,
+      12,
+      19.8,
+      30,
+      45,
+      60,
+      90,
+      111
+    ],
+    "observed_type_accuracy": [
+      0.1171875,
+      0.201171875,
+      0.2587890625,
+      0.2744140625,
+      0.2490234375,
+      0.265625,
+      0.28125,
+      0.2744140625
+    ],
+    "n": 252,
+    "records": {
+      "gain": {
+        "wins": 156.0,
+        "regulation": 114.0,
+        "golden": 86.0,
+        "alerts": 63.0,
+        "draws": 0.0,
+        "points": 156.0,
+        "tactics": {
+          "opportunities": 404.0,
+          "read": 0.0,
+          "gain": 404.0,
+          "switches": 0.0,
+          "last_expert_sum": 192.0,
+          "overrides": 0.0,
+          "draw": 61.0,
+          "recall": 58.0,
+          "turns": 42.0,
+          "replanned": 18.0
+        }
+      },
+      "switch": {
+        "wins": 159.0,
+        "regulation": 107.0,
+        "golden": 90.0,
+        "alerts": 60.0,
+        "draws": 0.0,
+        "points": 159.0,
+        "tactics": {
+          "opportunities": 416.0,
+          "read": 0.0,
+          "gain": 416.0,
+          "switches": 0.0,
+          "last_expert_sum": 199.0,
+          "overrides": 0.0,
+          "draw": 71.0,
+          "recall": 57.0,
+          "turns": 46.0,
+          "replanned": 17.0
+        }
+      },
+      "react": {
+        "wins": 155.0,
+        "regulation": 96.0,
+        "golden": 105.0,
+        "alerts": 61.0,
+        "draws": 0.0,
+        "points": 155.0,
+        "tactics": {
+          "opportunities": 381.0,
+          "read": 154.0,
+          "gain": 227.0,
+          "switches": 136.0,
+          "last_expert_sum": 141.0,
+          "overrides": 154.0,
+          "draw": 103.0,
+          "recall": 104.0,
+          "turns": 65.0,
+          "replanned": 33.0
+        }
+      },
+      "read": {
+        "wins": 161.0,
+        "regulation": 110.0,
+        "golden": 92.0,
+        "alerts": 64.0,
+        "draws": 0.0,
+        "points": 161.0,
+        "tactics": {
+          "opportunities": 325.0,
+          "read": 325.0,
+          "gain": 0.0,
+          "switches": 0.0,
+          "last_expert_sum": 0.0,
+          "overrides": 0.0,
+          "draw": 141.0,
+          "recall": 113.0,
+          "turns": 86.0,
+          "replanned": 0.0
+        }
+      }
+    },
+    "comparisons": {
+      "switch-gain": {
+        "net": 3,
+        "pp": 1.1904761904761905,
+        "ci": [
+          -4.724409448818897,
+          6.4
+        ],
+        "better": 43,
+        "worse": 40,
+        "worst_case_ci": [
+          -5.078125,
+          5.46875
+        ],
+        "possible_net": [
+          1.0,
+          2.0
+        ],
+        "pair_only_n": 254,
+        "pair_only_pp": 0.7874015748031497,
+        "by_rival": {
+          "buzzer": -1.0,
+          "br3": -1.0,
+          "ppo": 0.0,
+          "raid": 3.0,
+          "br2": 3.0,
+          "shadow": -2.0,
+          "mirror": -1.0,
+          "defender": 2.0
+        },
+        "by_side": [
+          -1.0,
+          4.0
+        ]
+      },
+      "react-gain": {
+        "net": -1,
+        "pp": -0.3968253968253968,
+        "ci": [
+          -8.0,
+          6.692913385826771
+        ],
+        "better": 39,
+        "worse": 40,
+        "worst_case_ci": [
+          -8.984375,
+          5.078125
+        ],
+        "possible_net": [
+          -4.0,
+          -2.0
+        ],
+        "pair_only_n": 252,
+        "pair_only_pp": -0.3968253968253968,
+        "by_rival": {
+          "buzzer": 2.0,
+          "br3": 0.0,
+          "ppo": 0.0,
+          "raid": 0.0,
+          "br2": 2.0,
+          "shadow": -3.0,
+          "mirror": -1.0,
+          "defender": -1.0
+        },
+        "by_side": [
+          -4.0,
+          3.0
+        ]
+      },
+      "read-gain": {
+        "net": 5,
+        "pp": 1.9841269841269842,
+        "ci": [
+          -6.191086065573765,
+          10.483870967741936
+        ],
+        "better": 43,
+        "worse": 38,
+        "worst_case_ci": [
+          -7.8125,
+          9.765625
+        ],
+        "possible_net": [
+          2.0,
+          3.0
+        ],
+        "pair_only_n": 254,
+        "pair_only_pp": 1.5748031496062993,
+        "by_rival": {
+          "buzzer": 1.0,
+          "br3": 0.0,
+          "ppo": 3.0,
+          "raid": 2.0,
+          "br2": 4.0,
+          "shadow": -4.0,
+          "mirror": -2.0,
+          "defender": 1.0
+        },
+        "by_side": [
+          4.0,
+          1.0
+        ]
+      },
+      "switch-read": {
+        "net": -2,
+        "pp": -0.7936507936507936,
+        "ci": [
+          -9.448818897637794,
+          8.333333333333334
+        ],
+        "better": 44,
+        "worse": 46,
+        "worst_case_ci": [
+          -9.375,
+          8.984375
+        ],
+        "possible_net": [
+          -1.0,
+          -1.0
+        ],
+        "pair_only_n": 256,
+        "pair_only_pp": -0.390625,
+        "by_rival": {
+          "buzzer": -2.0,
+          "br3": -1.0,
+          "ppo": -3.0,
+          "raid": 1.0,
+          "br2": -1.0,
+          "shadow": 2.0,
+          "mirror": 1.0,
+          "defender": 1.0
+        },
+        "by_side": [
+          -5.0,
+          3.0
+        ]
+      },
+      "react-read": {
+        "net": -6,
+        "pp": -2.380952380952381,
+        "ci": [
+          -10.9375,
+          5.158730158730159
+        ],
+        "better": 43,
+        "worse": 49,
+        "worst_case_ci": [
+          -10.9375,
+          5.078125
+        ],
+        "possible_net": [
+          -6.0,
+          -5.0
+        ],
+        "pair_only_n": 254,
+        "pair_only_pp": -1.968503937007874,
+        "by_rival": {
+          "buzzer": 1.0,
+          "br3": 0.0,
+          "ppo": -3.0,
+          "raid": -2.0,
+          "br2": -2.0,
+          "shadow": 1.0,
+          "mirror": 1.0,
+          "defender": -2.0
+        },
+        "by_side": [
+          -8.0,
+          2.0
+        ]
+      }
+    }
+  },
+  "dr": {
+    "valid": 1020,
+    "ran": 1024,
+    "source": "47572cb1dc9fdab1adb7a01bc7c13ba9dfd4e26cf3cdf5cc97a3044d923dd7cd",
+    "golden_valid": 256,
+    "golden_ran": 256,
+    "probe_times": [
+      6,
+      12,
+      19.8,
+      30,
+      45,
+      60,
+      90,
+      111
+    ],
+    "observed_type_accuracy": [
+      0.13671875,
+      0.1611328125,
+      0.1943359375,
+      0.2158203125,
+      0.2294921875,
+      0.2412109375,
+      0.2529296875,
+      0.2509765625
+    ],
+    "n": 248,
+    "records": {
+      "gain": {
+        "wins": 134.0,
+        "regulation": 105.0,
+        "golden": 53.0,
+        "alerts": 56.0,
+        "draws": 0.0,
+        "points": 134.0,
+        "tactics": {
+          "opportunities": 419.0,
+          "read": 0.0,
+          "gain": 419.0,
+          "switches": 0.0,
+          "last_expert_sum": 190.0,
+          "overrides": 0.0,
+          "draw": 53.0,
+          "recall": 51.0,
+          "turns": 40.0,
+          "replanned": 23.0
+        }
+      },
+      "switch": {
+        "wins": 132.0,
+        "regulation": 103.0,
+        "golden": 67.0,
+        "alerts": 68.0,
+        "draws": 0.0,
+        "points": 132.0,
+        "tactics": {
+          "opportunities": 503.0,
+          "read": 0.0,
+          "gain": 503.0,
+          "switches": 0.0,
+          "last_expert_sum": 198.0,
+          "overrides": 0.0,
+          "draw": 59.0,
+          "recall": 63.0,
+          "turns": 46.0,
+          "replanned": 22.0
+        }
+      },
+      "react": {
+        "wins": 142.0,
+        "regulation": 103.0,
+        "golden": 72.0,
+        "alerts": 64.0,
+        "draws": 0.0,
+        "points": 142.0,
+        "tactics": {
+          "opportunities": 362.0,
+          "read": 161.0,
+          "gain": 201.0,
+          "switches": 144.0,
+          "last_expert_sum": 136.0,
+          "overrides": 161.0,
+          "draw": 113.0,
+          "recall": 94.0,
+          "turns": 65.0,
+          "replanned": 29.0
+        }
+      },
+      "read": {
+        "wins": 144.0,
+        "regulation": 99.0,
+        "golden": 87.0,
+        "alerts": 71.0,
+        "draws": 1.0,
+        "points": 144.5,
+        "tactics": {
+          "opportunities": 341.0,
+          "read": 341.0,
+          "gain": 0.0,
+          "switches": 0.0,
+          "last_expert_sum": 0.0,
+          "overrides": 0.0,
+          "draw": 134.0,
+          "recall": 121.0,
+          "turns": 72.0,
+          "replanned": 0.0
+        }
+      }
+    },
+    "comparisons": {
+      "switch-gain": {
+        "net": -2,
+        "pp": -0.8064516129032258,
+        "ci": [
+          -7.661290322580645,
+          5.241935483870968
+        ],
+        "better": 53,
+        "worse": 55,
+        "worst_case_ci": [
+          -8.59375,
+          4.6875
+        ],
+        "possible_net": [
+          -4.0,
+          -1.0
+        ],
+        "pair_only_n": 250,
+        "pair_only_pp": -0.8,
+        "by_rival": {
+          "buzzer": 0.0,
+          "br3": -3.0,
+          "ppo": 5.0,
+          "raid": 1.0,
+          "br2": -4.0,
+          "shadow": 0.0,
+          "mirror": 5.0,
+          "defender": -6.0
+        },
+        "by_side": [
+          -14.0,
+          12.0
+        ]
+      },
+      "react-gain": {
+        "net": 8,
+        "pp": 3.225806451612903,
+        "ci": [
+          -4.878048780487805,
+          12.396694214876034
+        ],
+        "better": 54,
+        "worse": 46,
+        "worst_case_ci": [
+          -5.46875,
+          9.765625
+        ],
+        "possible_net": [
+          5.0,
+          8.0
+        ],
+        "pair_only_n": 250,
+        "pair_only_pp": 3.2,
+        "by_rival": {
+          "buzzer": 4.0,
+          "br3": -2.0,
+          "ppo": 2.0,
+          "raid": 1.0,
+          "br2": 0.0,
+          "shadow": 0.0,
+          "mirror": 8.0,
+          "defender": -5.0
+        },
+        "by_side": [
+          1.0,
+          7.0
+        ]
+      },
+      "read-gain": {
+        "net": 10,
+        "pp": 4.032258064516129,
+        "ci": [
+          -1.6129032258064515,
+          10.082085253456219
+        ],
+        "better": 56,
+        "worse": 46,
+        "worst_case_ci": [
+          -2.1191406249999822,
+          8.59375
+        ],
+        "possible_net": [
+          8.0,
+          10.0
+        ],
+        "pair_only_n": 252,
+        "pair_only_pp": 3.5714285714285716,
+        "by_rival": {
+          "buzzer": 2.0,
+          "br3": -1.0,
+          "ppo": 2.0,
+          "raid": -1.0,
+          "br2": -1.0,
+          "shadow": 6.0,
+          "mirror": 3.0,
+          "defender": 0.0
+        },
+        "by_side": [
+          -2.0,
+          12.0
+        ]
+      },
+      "switch-read": {
+        "net": -12,
+        "pp": -4.838709677419355,
+        "ci": [
+          -11.693548387096774,
+          2.4
+        ],
+        "better": 50,
+        "worse": 62,
+        "worst_case_ci": [
+          -11.71875,
+          2.734375
+        ],
+        "possible_net": [
+          -12.0,
+          -11.0
+        ],
+        "pair_only_n": 254,
+        "pair_only_pp": -4.330708661417323,
+        "by_rival": {
+          "buzzer": -2.0,
+          "br3": -2.0,
+          "ppo": 3.0,
+          "raid": 2.0,
+          "br2": -3.0,
+          "shadow": -6.0,
+          "mirror": 2.0,
+          "defender": -6.0
+        },
+        "by_side": [
+          -12.0,
+          0.0
+        ]
+      },
+      "react-read": {
+        "net": -2,
+        "pp": -0.8064516129032258,
+        "ci": [
+          -6.640625,
+          5.416666666666667
+        ],
+        "better": 49,
+        "worse": 51,
+        "worst_case_ci": [
+          -6.25,
+          4.296875
+        ],
+        "possible_net": [
+          -3.0,
+          -2.0
+        ],
+        "pair_only_n": 254,
+        "pair_only_pp": -0.7874015748031497,
+        "by_rival": {
+          "buzzer": 2.0,
+          "br3": -1.0,
+          "ppo": 0.0,
+          "raid": 2.0,
+          "br2": 1.0,
+          "shadow": -6.0,
+          "mirror": 5.0,
+          "defender": -5.0
+        },
+        "by_side": [
+          3.0,
+          -5.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "source": "synthetic, held out",
+  "models": {
+    "center": "08cf46290c370caff35ae90adc5ceb8e75516613b3c18a3696be9ecccbcce8d6",
+    "edge": "b18b439baa5c7d0d4bf8cbc13b512d67e15f71972d5acb052e807a467c4cb0dc"
+  },
+  "data": "9347d1e7250c6fd0292a6d0507bc11dde97a87c9f18bd9af57f6c172e4421db1",
+  "samples": 800,
+  "center": {
+    "empty": [
+      107,
+      0,
+      0
+    ],
+    "out": [
+      13,
+      0,
+      0
+    ],
+    "tiny": [
+      5,
+      0,
+      0
+    ],
+    "partial": [
+      432,
+      43,
+      41
+    ],
+    "full": [
+      243,
+      164,
+      164
+    ],
+    "calls": 207,
+    "good": 205,
+    "precision": 0.99034,
+    "absent_fp": 0,
+    "threshold": 0.45
+  },
+  "edge": {
+    "empty": [
+      107,
+      0,
+      0
+    ],
+    "out": [
+      13,
+      0,
+      0
+    ],
+    "tiny": [
+      5,
+      1,
+      0
+    ],
+    "partial": [
+      432,
+      431,
+      428
+    ],
+    "full": [
+      243,
+      243,
+      243
+    ],
+    "calls": 675,
+    "good": 671,
+    "precision": 0.99407,
+    "absent_fp": 0,
+    "threshold": 0.2
+  },
+  "latency_ms": {
+    "center": [
+      18.506,
+      19.301
+    ],
+    "edge": [
+      4.853,
+      5.263
+    ]
+  },
+  "erased_calls": 9,
+  "matched_and_silent_partial": 423
+}

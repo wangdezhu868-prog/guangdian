@@ -1,0 +1,281 @@
+{
+  "source": "synthetic, single front image, no tracker",
+  "models": {
+    "baseline": {
+      "foot.onnx": "c8cb3ac02317c642f2150ace92e31e9b7be47b3bed69a2e199ff167253b904cc",
+      "fit.json": "769500de4e04c06aaacc6e77c4dab81ee0d840ff21126156e88bf502ba573371"
+    },
+    "quality": {
+      "foot.onnx": "08cf46290c370caff35ae90adc5ceb8e75516613b3c18a3696be9ecccbcce8d6",
+      "fit.json": "dbb626900a3d1e2d003b74cb5b9844eccb34be44521ba129b2833ba1b1aa3aa9"
+    }
+  },
+  "threshold": 0.45,
+  "threads": 1,
+  "provider": "CPUExecutionProvider",
+  "ort": "1.32.0",
+  "opencv": "5.0.0",
+  "warmup_per_split": 4,
+  "timing": "alternating order, detect only including preprocessing and decode, milliseconds",
+  "criterion": "full silhouette and error <=150 mm, clipped calls never count as full successes",
+  "paired": "gained means quality only, lost means baseline only",
+  "sha256": {
+    "quality_eval.py": "a7ceeffb7e4eb8a04ca59f774a561d9851fb625995f62c9cedc74a63ea70c307",
+    "quality_data.py": "c1856d4d49a8add3a4367f4a38c49f01b1cbf0fc676546fcc34bbc2f882d379c",
+    "scenes.py": "3a75a63ab9fe10c92d0afdcd9f454bbb8aa8488feb6ae90cc07081d86d7901e0",
+    "evaluate.py": "e6e8036dae52fdd27cb2d13f5f37aa208aa29cec5337038ca624f5dc5826acce",
+    "infer.py": "1540b9a991273773f0f7749a294a0aa93476fd49e914bfe9c1e30ac54f14b873"
+  },
+  "splits": {
+    "mixhold": {
+      "input": {
+        "sha256": "b7a2328857862844f4c541d8218c96eee276f00cde0d0302aaaa153707e3db4d",
+        "encoding": "npz",
+        "file": "mixhold.npz"
+      },
+      "arms": {
+        "baseline": {
+          "n": 800,
+          "called": 388,
+          "admissible": 435,
+          "in_frame_called": 355,
+          "good75": 259,
+          "good150": 321,
+          "precision": 0.8273195876288659,
+          "recall": 0.7379310344827587,
+          "error_mm": {
+            "p50": 38.3124,
+            "p95": 221.5521
+          },
+          "clipped_n": 206,
+          "clipped_called": 33,
+          "clipped_good75": 24,
+          "clipped_good150": 29,
+          "clipped_error_mm": {
+            "p50": 33.86,
+            "p95": 314.2594
+          },
+          "empty_n": 159,
+          "empty_fp": 0,
+          "latency_ms": {
+            "p50": 18.3949,
+            "p95": 18.8962
+          }
+        },
+        "quality": {
+          "n": 800,
+          "called": 392,
+          "admissible": 435,
+          "in_frame_called": 362,
+          "good75": 269,
+          "good150": 326,
+          "precision": 0.8316326530612245,
+          "recall": 0.7494252873563219,
+          "error_mm": {
+            "p50": 32.9995,
+            "p95": 201.4687
+          },
+          "clipped_n": 206,
+          "clipped_called": 30,
+          "clipped_good75": 24,
+          "clipped_good150": 29,
+          "clipped_error_mm": {
+            "p50": 25.045,
+            "p95": 128.7215
+          },
+          "empty_n": 159,
+          "empty_fp": 0,
+          "latency_ms": {
+            "p50": 18.3956,
+            "p95": 19.013
+          }
+        }
+      },
+      "paired": {
+        "good75": {
+          "gained": 39,
+          "lost": 29
+        },
+        "good150": {
+          "gained": 29,
+          "lost": 24
+        },
+        "clipped_called": {
+          "gained": 7,
+          "lost": 10
+        },
+        "empty_fp": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    },
+    "cad": {
+      "input": {
+        "sha256": "ea53d7eb0005c96f3484d3190631c855d9b3fc232529124afc4b45d4258c3376",
+        "encoding": "npz",
+        "file": "cad.npz"
+      },
+      "arms": {
+        "baseline": {
+          "n": 240,
+          "called": 168,
+          "admissible": 176,
+          "in_frame_called": 163,
+          "good75": 69,
+          "good150": 125,
+          "precision": 0.7440476190476191,
+          "recall": 0.7102272727272727,
+          "error_mm": {
+            "p50": 88.5049,
+            "p95": 267.0903
+          },
+          "clipped_n": 32,
+          "clipped_called": 4,
+          "clipped_good75": 0,
+          "clipped_good150": 2,
+          "clipped_error_mm": {
+            "p50": 145.2239,
+            "p95": 416.3772
+          },
+          "empty_n": 32,
+          "empty_fp": 1,
+          "latency_ms": {
+            "p50": 18.3605,
+            "p95": 18.8289
+          }
+        },
+        "quality": {
+          "n": 240,
+          "called": 168,
+          "admissible": 176,
+          "in_frame_called": 165,
+          "good75": 70,
+          "good150": 123,
+          "precision": 0.7321428571428571,
+          "recall": 0.6988636363636364,
+          "error_mm": {
+            "p50": 85.7672,
+            "p95": 274.6554
+          },
+          "clipped_n": 32,
+          "clipped_called": 3,
+          "clipped_good75": 1,
+          "clipped_good150": 2,
+          "clipped_error_mm": {
+            "p50": 137.3853,
+            "p95": 152.1714
+          },
+          "empty_n": 32,
+          "empty_fp": 0,
+          "latency_ms": {
+            "p50": 18.3681,
+            "p95": 18.8421
+          }
+        }
+      },
+      "paired": {
+        "good75": {
+          "gained": 10,
+          "lost": 9
+        },
+        "good150": {
+          "gained": 7,
+          "lost": 9
+        },
+        "clipped_called": {
+          "gained": 1,
+          "lost": 2
+        },
+        "empty_fp": {
+          "gained": 0,
+          "lost": 1
+        }
+      }
+    },
+    "nearhold": {
+      "input": {
+        "first_seed": 8120000,
+        "last_seed": 8120511,
+        "encoding": "ascending seeds, each HWC uint8 BGR followed by 15 little-endian float64 labels",
+        "sha256": "246704c658d592f562c27c8c7a776a51ce2ac5b3082778bfa584372d873a719c"
+      },
+      "arms": {
+        "baseline": {
+          "n": 512,
+          "called": 177,
+          "admissible": 291,
+          "in_frame_called": 142,
+          "good75": 138,
+          "good150": 141,
+          "precision": 0.7966101694915254,
+          "recall": 0.4845360824742268,
+          "error_mm": {
+            "p50": 25.4323,
+            "p95": 60.7568
+          },
+          "clipped_n": 173,
+          "clipped_called": 35,
+          "clipped_good75": 35,
+          "clipped_good150": 35,
+          "clipped_error_mm": {
+            "p50": 35.1362,
+            "p95": 66.7312
+          },
+          "empty_n": 48,
+          "empty_fp": 0,
+          "latency_ms": {
+            "p50": 18.4597,
+            "p95": 19.1677
+          }
+        },
+        "quality": {
+          "n": 512,
+          "called": 229,
+          "admissible": 291,
+          "in_frame_called": 195,
+          "good75": 194,
+          "good150": 195,
+          "precision": 0.851528384279476,
+          "recall": 0.6701030927835051,
+          "error_mm": {
+            "p50": 15.5846,
+            "p95": 51.6051
+          },
+          "clipped_n": 173,
+          "clipped_called": 34,
+          "clipped_good75": 33,
+          "clipped_good150": 33,
+          "clipped_error_mm": {
+            "p50": 18.275,
+            "p95": 61.1928
+          },
+          "empty_n": 48,
+          "empty_fp": 0,
+          "latency_ms": {
+            "p50": 18.462,
+            "p95": 19.095
+          }
+        }
+      },
+      "paired": {
+        "good75": {
+          "gained": 69,
+          "lost": 13
+        },
+        "good150": {
+          "gained": 67,
+          "lost": 13
+        },
+        "clipped_called": {
+          "gained": 10,
+          "lost": 11
+        },
+        "empty_fp": {
+          "gained": 0,
+          "lost": 0
+        }
+      }
+    }
+  }
+}

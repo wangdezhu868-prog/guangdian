@@ -1,0 +1,107 @@
+{
+  "post_selection": true,
+  "script": "ce9f4c5e72fedbaa1d4035cb106b744961035e571d005f8bef08ee5f823390a3",
+  "scope": "External full pairs: old 102 s gate stays, tree proposes an intervention. All groups identified after reviewing the data.",
+  "main": {
+    "order": [
+      "old",
+      "tree",
+      "old_replay"
+    ],
+    "risk_since": 78,
+    "probe": {
+      "n": 71,
+      "wins": [
+        43,
+        47,
+        43
+      ],
+      "warnings": [
+        0,
+        0,
+        0
+      ]
+    },
+    "direct": {
+      "n": 93,
+      "wins": [
+        72,
+        77,
+        72
+      ],
+      "warnings": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "noise": {
+    "order": [
+      "old",
+      "tree",
+      "old_replay"
+    ],
+    "risk_since": 78,
+    "probe": {
+      "n": 72,
+      "wins": [
+        42,
+        48,
+        44
+      ],
+      "warnings": [
+        0,
+        0,
+        0
+      ]
+    },
+    "direct": {
+      "n": 88,
+      "wins": [
+        63,
+        66,
+        63
+      ],
+      "warnings": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "confirm": {
+    "order": [
+      "old",
+      "tree",
+      "tree_replay"
+    ],
+    "risk_since": 102,
+    "probe": {
+      "n": 140,
+      "wins": [
+        81,
+        81,
+        79
+      ],
+      "warnings": [
+        0,
+        0,
+        0
+      ]
+    },
+    "direct": {
+      "n": 162,
+      "wins": [
+        114,
+        127,
+        127
+      ],
+      "warnings": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,504 @@
+{
+  "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "ort": "1.32.0",
+  "opencv": "5.0.0",
+  "scope": "synthetic 14 pairs, measured host delay, no actuation",
+  "order": [
+    "min",
+    "median",
+    "max"
+  ],
+  "stats": [
+    {
+      "mode": "alternate",
+      "phase": "regular",
+      "image_p95_ms": [
+        125.4569,
+        132.1496,
+        133.7217
+      ],
+      "exposure_p95_ms": [
+        254.5646,
+        254.7621,
+        256.4407
+      ],
+      "fresh": [
+        12,
+        12,
+        12
+      ],
+      "preview_ok": [
+        10,
+        10,
+        10
+      ],
+      "fixes": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "mode": "alternate",
+      "phase": "gold",
+      "image_p95_ms": [
+        113.6975,
+        116.1335,
+        125.4723
+      ],
+      "exposure_p95_ms": [
+        250.73,
+        250.8535,
+        251.0302
+      ],
+      "fresh": [
+        12,
+        12,
+        12
+      ],
+      "preview_ok": [
+        13,
+        13,
+        13
+      ],
+      "fixes": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "mode": "shift",
+      "phase": "regular",
+      "image_p95_ms": [
+        120.4135,
+        129.8828,
+        131.3489
+      ],
+      "exposure_p95_ms": [
+        134.6309,
+        135.5596,
+        284.8528
+      ],
+      "fresh": [
+        9,
+        10,
+        12
+      ],
+      "preview_ok": [
+        10,
+        12,
+        12
+      ],
+      "fixes": [
+        7,
+        8,
+        10
+      ]
+    },
+    {
+      "mode": "shift",
+      "phase": "gold",
+      "image_p95_ms": [
+        109.474,
+        111.8779,
+        114.1061
+      ],
+      "exposure_p95_ms": [
+        130.7379,
+        130.7993,
+        130.8749
+      ],
+      "fresh": [
+        13,
+        13,
+        13
+      ],
+      "preview_ok": [
+        15,
+        15,
+        15
+      ],
+      "fixes": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "mode": "shift50",
+      "phase": "regular",
+      "image_p95_ms": [
+        127.6503,
+        128.3515,
+        132.1971
+      ],
+      "exposure_p95_ms": [
+        154.2751,
+        154.827,
+        155.0294
+      ],
+      "fresh": [
+        13,
+        13,
+        13
+      ],
+      "preview_ok": [
+        11,
+        11,
+        11
+      ],
+      "fixes": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "mode": "shift50",
+      "phase": "gold",
+      "image_p95_ms": [
+        108.6082,
+        117.6153,
+        120.9702
+      ],
+      "exposure_p95_ms": [
+        150.8282,
+        150.8532,
+        150.8567
+      ],
+      "fresh": [
+        13,
+        13,
+        13
+      ],
+      "preview_ok": [
+        14,
+        14,
+        14
+      ],
+      "fixes": [
+        10,
+        10,
+        10
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "trial": 0,
+      "mode": "alternate",
+      "phase": "regular",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 12,
+      "fixes": 10,
+      "exposure_p95_ms": 256.4407,
+      "image_p95_ms": 133.7217,
+      "preview_ok": 10,
+      "stops": {
+        "camera_timeout": 4,
+        "radar_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 0,
+      "mode": "alternate",
+      "phase": "gold",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 12,
+      "fixes": 10,
+      "exposure_p95_ms": 251.0302,
+      "image_p95_ms": 116.1335,
+      "preview_ok": 13,
+      "stops": {
+        "camera_timeout": 4,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 0,
+      "mode": "shift",
+      "phase": "regular",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 9,
+      "fixes": 8,
+      "exposure_p95_ms": 134.6309,
+      "image_p95_ms": 129.8828,
+      "preview_ok": 12,
+      "stops": {
+        "camera_timeout": 3,
+        "radar_timeout": 2,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 0,
+      "mode": "shift",
+      "phase": "gold",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 13,
+      "fixes": 10,
+      "exposure_p95_ms": 130.8749,
+      "image_p95_ms": 109.474,
+      "preview_ok": 15,
+      "stops": {
+        "camera_timeout": 2,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 0,
+      "mode": "shift50",
+      "phase": "regular",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 13,
+      "fixes": 10,
+      "exposure_p95_ms": 154.2751,
+      "image_p95_ms": 127.6503,
+      "preview_ok": 11,
+      "stops": {
+        "camera_timeout": 3,
+        "radar_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 0,
+      "mode": "shift50",
+      "phase": "gold",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 13,
+      "fixes": 10,
+      "exposure_p95_ms": 150.8282,
+      "image_p95_ms": 120.9702,
+      "preview_ok": 14,
+      "stops": {
+        "camera_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 1,
+      "mode": "shift",
+      "phase": "regular",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 12,
+      "fixes": 10,
+      "exposure_p95_ms": 135.5596,
+      "image_p95_ms": 120.4135,
+      "preview_ok": 12,
+      "stops": {
+        "camera_timeout": 3,
+        "radar_timeout": 2,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 1,
+      "mode": "shift",
+      "phase": "gold",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 13,
+      "fixes": 10,
+      "exposure_p95_ms": 130.7993,
+      "image_p95_ms": 111.8779,
+      "preview_ok": 15,
+      "stops": {
+        "camera_timeout": 2,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 1,
+      "mode": "shift50",
+      "phase": "regular",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 13,
+      "fixes": 10,
+      "exposure_p95_ms": 154.827,
+      "image_p95_ms": 128.3515,
+      "preview_ok": 11,
+      "stops": {
+        "camera_timeout": 3,
+        "radar_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 1,
+      "mode": "shift50",
+      "phase": "gold",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 13,
+      "fixes": 10,
+      "exposure_p95_ms": 150.8567,
+      "image_p95_ms": 108.6082,
+      "preview_ok": 14,
+      "stops": {
+        "camera_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 1,
+      "mode": "alternate",
+      "phase": "regular",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 12,
+      "fixes": 10,
+      "exposure_p95_ms": 254.5646,
+      "image_p95_ms": 132.1496,
+      "preview_ok": 10,
+      "stops": {
+        "camera_timeout": 4,
+        "radar_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 1,
+      "mode": "alternate",
+      "phase": "gold",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 12,
+      "fixes": 10,
+      "exposure_p95_ms": 250.8535,
+      "image_p95_ms": 125.4723,
+      "preview_ok": 13,
+      "stops": {
+        "camera_timeout": 4,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 2,
+      "mode": "shift50",
+      "phase": "regular",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 13,
+      "fixes": 10,
+      "exposure_p95_ms": 155.0294,
+      "image_p95_ms": 132.1971,
+      "preview_ok": 11,
+      "stops": {
+        "camera_timeout": 3,
+        "radar_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 2,
+      "mode": "shift50",
+      "phase": "gold",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 13,
+      "fixes": 10,
+      "exposure_p95_ms": 150.8532,
+      "image_p95_ms": 117.6153,
+      "preview_ok": 14,
+      "stops": {
+        "camera_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 2,
+      "mode": "alternate",
+      "phase": "regular",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 12,
+      "fixes": 10,
+      "exposure_p95_ms": 254.7621,
+      "image_p95_ms": 125.4569,
+      "preview_ok": 10,
+      "stops": {
+        "camera_timeout": 4,
+        "radar_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 2,
+      "mode": "alternate",
+      "phase": "gold",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 12,
+      "fixes": 10,
+      "exposure_p95_ms": 250.73,
+      "image_p95_ms": 113.6975,
+      "preview_ok": 13,
+      "stops": {
+        "camera_timeout": 4,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 2,
+      "mode": "shift",
+      "phase": "regular",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 10,
+      "fixes": 7,
+      "exposure_p95_ms": 284.8528,
+      "image_p95_ms": 131.3489,
+      "preview_ok": 10,
+      "stops": {
+        "camera_timeout": 4,
+        "radar_timeout": 3,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    },
+    {
+      "trial": 2,
+      "mode": "shift",
+      "phase": "gold",
+      "saved": 14,
+      "processed": 14,
+      "fresh": 13,
+      "fixes": 10,
+      "exposure_p95_ms": 130.7379,
+      "image_p95_ms": 114.1061,
+      "preview_ok": 15,
+      "stops": {
+        "camera_timeout": 2,
+        "recording_end": 1
+      },
+      "source_hash": "4658fc50babe1f6026538fb2786f4a9ff3b73bbbf4d73584aaf4f547c3a43fe2"
+    }
+  ]
+}

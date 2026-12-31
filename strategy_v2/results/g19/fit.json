@@ -1,0 +1,525 @@
+{
+  "choice": "forest",
+  "study": "3e81bcfb9b7e982443a4855612c35ad6ae0779292abd76b13efbcf42a94cd53d",
+  "paired": "38d975817656beb1509ab85b4c382527240ee8bf5a7378ea129334e54bc14a22",
+  "weights": {
+    "joint.onnx": "abd4c1eb2edae18d995e251fee58241092a3702c0bd3f5d68172ba95646b65a4",
+    "plain.onnx": "973bf1c5a8f4686d48531b58561a44480b2177d36acfa2cdf108f2369ec7dde7",
+    "forest0.npz": "3aeb327e512ba7932e749900b8af670bfd9e5414915451f72048015b99312d40",
+    "forest1.npz": "1134665cac4778840b1f172d9343265a75b787317d2d27a83693a1766fcb345e",
+    "ridge0.npz": "0bee5a0ec60cbc39aecfcd5752c7f72343d5eb985b1f669b1716c78aaa076ae5",
+    "ridge1.npz": "b203abb7603298d51dce95e5dfb07d0a2dc09e95188cfd8f322ce680898b359e"
+  },
+  "cv": {
+    "joint": {
+      "closed": {
+        "wins": 165,
+        "flags": 36,
+        "plus": 22,
+        "minus": 42,
+        "gain": -20,
+        "warnings": -8,
+        "by_domain": [
+          -18,
+          -2
+        ],
+        "by_source": [
+          -15,
+          -5
+        ],
+        "requested": 345,
+        "plans": [
+          127,
+          36,
+          30,
+          37,
+          20,
+          4,
+          100,
+          28,
+          19
+        ]
+      },
+      "commit": {
+        "wins": 160,
+        "flags": 36,
+        "plus": 18,
+        "minus": 43,
+        "gain": -25,
+        "warnings": -8,
+        "by_domain": [
+          -23,
+          -2
+        ],
+        "by_source": [
+          -15,
+          -10
+        ],
+        "requested": 406,
+        "plans": [
+          94,
+          66,
+          33,
+          15,
+          29,
+          17,
+          94,
+          21,
+          32
+        ]
+      },
+      "rechecked": 200,
+      "order": [
+        -20.0,
+        8,
+        -345
+      ]
+    },
+    "plain": {
+      "closed": {
+        "wins": 169,
+        "flags": 35,
+        "plus": 22,
+        "minus": 38,
+        "gain": -16,
+        "warnings": -9,
+        "by_domain": [
+          -16,
+          0
+        ],
+        "by_source": [
+          -12,
+          -4
+        ],
+        "requested": 360,
+        "plans": [
+          109,
+          47,
+          18,
+          50,
+          8,
+          16,
+          109,
+          26,
+          18
+        ]
+      },
+      "commit": {
+        "wins": 167,
+        "flags": 36,
+        "plus": 20,
+        "minus": 38,
+        "gain": -18,
+        "warnings": -8,
+        "by_domain": [
+          -19,
+          1
+        ],
+        "by_source": [
+          -7,
+          -11
+        ],
+        "requested": 430,
+        "plans": [
+          90,
+          51,
+          33,
+          14,
+          39,
+          21,
+          94,
+          30,
+          29
+        ]
+      },
+      "rechecked": 166,
+      "order": [
+        -16.0,
+        9,
+        -360
+      ]
+    },
+    "forest": {
+      "closed": {
+        "wins": 188,
+        "flags": 44,
+        "plus": 16,
+        "minus": 13,
+        "gain": 3,
+        "warnings": 0,
+        "by_domain": [
+          -2,
+          5
+        ],
+        "by_source": [
+          0,
+          3
+        ],
+        "requested": 143,
+        "plans": [
+          261,
+          47,
+          7,
+          10,
+          1,
+          1,
+          73,
+          1,
+          0
+        ]
+      },
+      "commit": {
+        "wins": 188,
+        "flags": 40,
+        "plus": 18,
+        "minus": 15,
+        "gain": 3,
+        "warnings": -4,
+        "by_domain": [
+          -3,
+          6
+        ],
+        "by_source": [
+          -1,
+          4
+        ],
+        "requested": 240,
+        "plans": [
+          164,
+          151,
+          0,
+          11,
+          0,
+          1,
+          72,
+          2,
+          0
+        ]
+      },
+      "rechecked": 128,
+      "order": [
+        3.0,
+        0,
+        -143
+      ]
+    },
+    "ridge": {
+      "closed": {
+        "wins": 172,
+        "flags": 47,
+        "plus": 25,
+        "minus": 38,
+        "gain": -13,
+        "warnings": 3,
+        "by_domain": [
+          -21,
+          8
+        ],
+        "by_source": [
+          -2,
+          -11
+        ],
+        "requested": 303,
+        "plans": [
+          143,
+          47,
+          36,
+          19,
+          10,
+          9,
+          111,
+          10,
+          16
+        ]
+      },
+      "commit": {
+        "wins": 170,
+        "flags": 45,
+        "plus": 21,
+        "minus": 36,
+        "gain": -15,
+        "warnings": 1,
+        "by_domain": [
+          -21,
+          6
+        ],
+        "by_source": [
+          -8,
+          -7
+        ],
+        "requested": 373,
+        "plans": [
+          100,
+          104,
+          22,
+          10,
+          15,
+          13,
+          93,
+          25,
+          19
+        ]
+      },
+      "rechecked": 168,
+      "order": [
+        -15.25,
+        -3,
+        -303
+      ]
+    }
+  },
+  "fixed": {
+    "0": {
+      "wins": 185,
+      "flags": 44,
+      "plus": 0,
+      "minus": 0,
+      "gain": 0,
+      "warnings": 0,
+      "by_domain": [
+        0,
+        0
+      ],
+      "by_source": [
+        0,
+        0
+      ],
+      "requested": 0,
+      "plans": [
+        401,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "1": {
+      "wins": 184,
+      "flags": 39,
+      "plus": 14,
+      "minus": 15,
+      "gain": -1,
+      "warnings": -5,
+      "by_domain": [
+        -4,
+        3
+      ],
+      "by_source": [
+        -3,
+        2
+      ],
+      "requested": 401,
+      "plans": [
+        0,
+        401,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "2": {
+      "wins": 168,
+      "flags": 53,
+      "plus": 10,
+      "minus": 27,
+      "gain": -17,
+      "warnings": 9,
+      "by_domain": [
+        -21,
+        4
+      ],
+      "by_source": [
+        -14,
+        -3
+      ],
+      "requested": 401,
+      "plans": [
+        0,
+        0,
+        401,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "3": {
+      "wins": 157,
+      "flags": 19,
+      "plus": 23,
+      "minus": 51,
+      "gain": -28,
+      "warnings": -25,
+      "by_domain": [
+        -26,
+        -2
+      ],
+      "by_source": [
+        -7,
+        -21
+      ],
+      "requested": 401,
+      "plans": [
+        0,
+        0,
+        0,
+        401,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "4": {
+      "wins": 148,
+      "flags": 20,
+      "plus": 26,
+      "minus": 63,
+      "gain": -37,
+      "warnings": -24,
+      "by_domain": [
+        -33,
+        -4
+      ],
+      "by_source": [
+        -10,
+        -27
+      ],
+      "requested": 802,
+      "plans": [
+        0,
+        0,
+        0,
+        0,
+        401,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "5": {
+      "wins": 144,
+      "flags": 23,
+      "plus": 25,
+      "minus": 66,
+      "gain": -41,
+      "warnings": -21,
+      "by_domain": [
+        -41,
+        0
+      ],
+      "by_source": [
+        -24,
+        -17
+      ],
+      "requested": 802,
+      "plans": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        401,
+        0,
+        0,
+        0
+      ]
+    },
+    "6": {
+      "wins": 176,
+      "flags": 22,
+      "plus": 35,
+      "minus": 44,
+      "gain": -9,
+      "warnings": -22,
+      "by_domain": [
+        -16,
+        7
+      ],
+      "by_source": [
+        -5,
+        -4
+      ],
+      "requested": 401,
+      "plans": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        401,
+        0,
+        0
+      ]
+    },
+    "7": {
+      "wins": 158,
+      "flags": 24,
+      "plus": 32,
+      "minus": 59,
+      "gain": -27,
+      "warnings": -20,
+      "by_domain": [
+        -27,
+        0
+      ],
+      "by_source": [
+        -11,
+        -16
+      ],
+      "requested": 802,
+      "plans": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        401,
+        0
+      ]
+    },
+    "8": {
+      "wins": 148,
+      "flags": 30,
+      "plus": 26,
+      "minus": 63,
+      "gain": -37,
+      "warnings": -14,
+      "by_domain": [
+        -41,
+        4
+      ],
+      "by_source": [
+        -23,
+        -14
+      ],
+      "requested": 802,
+      "plans": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        401
+      ]
+    }
+  }
+}

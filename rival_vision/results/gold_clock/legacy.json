@@ -1,0 +1,1606 @@
+[
+  {
+    "source": "synthetic",
+    "session_sha256": "06d2f2dc30c31ab03bb6f8ee23621b0ad2fb91c3b85a9436561cd68585253415",
+    "heartbeat": {
+      "gates": {
+        "no_valid_decision": 23,
+        "ok": 36,
+        "old_feedback": 9
+      },
+      "slots": 68,
+      "max_ok_age_ms": 110.0,
+      "disabled_latched": false,
+      "transmitted": 0
+    },
+    "team": "red",
+    "golden": false,
+    "timed_gold": false,
+    "alternate_chess": true,
+    "offline_only": true,
+    "sent_frames": 0,
+    "assumed_latency_ms": 75.0,
+    "phase_ms": 0.0,
+    "local_image_through_tracker_ms": {
+      "p50": 101.9387,
+      "p95": 141.1197,
+      "p99": 155.2771,
+      "max": 158.8165
+    },
+    "fresh_exposure_to_preview_ms": {
+      "p50": 120.0,
+      "p95": 120.0,
+      "p99": 120.0,
+      "max": 120.0
+    },
+    "jobs": [
+      {
+        "camera_ns": {
+          "front": 1030000000,
+          "rear": 1050000000
+        },
+        "begin_ns": 1060000000,
+        "ready_ns": 1135000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 1150000000,
+        "measured_ns": 158816500,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1180000000,
+          "rear": 1200000000
+        },
+        "begin_ns": 1210000000,
+        "ready_ns": 1285000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 1300000000,
+        "measured_ns": 101612301,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1330000000,
+          "rear": 1350000000
+        },
+        "begin_ns": 1360000000,
+        "ready_ns": 1435000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 1450000000,
+        "measured_ns": 98481901,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1480000000,
+          "rear": 1500000000
+        },
+        "begin_ns": 1510000000,
+        "ready_ns": 1585000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 1600000000,
+        "measured_ns": 93603101,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1630000000,
+          "rear": 1650000000
+        },
+        "begin_ns": 1660000000,
+        "ready_ns": 1735000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 1750000000,
+        "measured_ns": 95558001,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1780000000,
+          "rear": 1800000000
+        },
+        "begin_ns": 1810000000,
+        "ready_ns": 1885000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 1900000000,
+        "measured_ns": 102265001,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 2530000000,
+          "rear": 2550000000
+        },
+        "begin_ns": 2560000000,
+        "ready_ns": 2635000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 2650000000,
+        "measured_ns": 100703301,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 2680000000,
+          "rear": 2700000000
+        },
+        "begin_ns": 2710000000,
+        "ready_ns": 2785000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 2800000000,
+        "measured_ns": 131590700,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 2830000000,
+          "rear": 2850000000
+        },
+        "begin_ns": 2860000000,
+        "ready_ns": 2935000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 2950000000,
+        "measured_ns": 119720900,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 2980000000,
+          "rear": 3000000000
+        },
+        "begin_ns": 3010000000,
+        "ready_ns": 3085000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 3100000000,
+        "measured_ns": 110632900,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 3130000000,
+          "rear": 3150000000
+        },
+        "begin_ns": 3160000000,
+        "ready_ns": 3235000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 3250000000,
+        "measured_ns": 123402401,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 3280000000,
+          "rear": 3300000000
+        },
+        "begin_ns": 3310000000,
+        "ready_ns": 3385000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 3400000000,
+        "measured_ns": 117029900,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 3430000000,
+          "rear": 3450000000
+        },
+        "begin_ns": 3460000000,
+        "ready_ns": 3535000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 3550000000,
+        "measured_ns": 95942101,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 3580000000,
+          "rear": 3600000000
+        },
+        "begin_ns": 3610000000,
+        "ready_ns": 3685000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 3700000000,
+        "measured_ns": 95413700,
+        "pieces": 0
+      }
+    ],
+    "local_policy_ms": {
+      "p50": 2.1021,
+      "p95": 6.3112,
+      "p99": 7.8703,
+      "max": 8.2601
+    },
+    "local_over_budget": 14,
+    "decisions": 19,
+    "pairs": 14,
+    "processed": 14,
+    "dropped": {
+      "superseded": 0
+    },
+    "fixes": 10,
+    "rejected": {
+      "skew": 0
+    },
+    "policy_stops": {
+      "camera_timeout": 2,
+      "radar_timeout": 3,
+      "recording_end": 1
+    },
+    "preview_gates": {
+      "stationary": 5,
+      "ok": 12,
+      "stale": 1,
+      "ended": 1
+    },
+    "windows": [],
+    "rows": [
+      {
+        "decision_ns": 1000000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 1000000000,
+        "pieces": null,
+        "pose_ns": 1000000000,
+        "feedback_ns": 1000000000,
+        "fix": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "request_m_s": [
+          0.0,
+          0.0
+        ],
+        "preview_gate": "stationary",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      },
+      {
+        "decision_ns": 1150000000,
+        "camera_ns": {
+          "front": 1030000000,
+          "rear": 1050000000
+        },
+        "ready_ns": 1135000000,
+        "preview_ns": 1150000000,
+        "pieces": 0,
+        "pose_ns": 1150000000,
+        "feedback_ns": 1150000000,
+        "fix": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null,
+        "request_m_s": [
+          0.0,
+          0.0
+        ],
+        "preview_gate": "stationary",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      },
+      {
+        "decision_ns": 1300000000,
+        "camera_ns": {
+          "front": 1180000000,
+          "rear": 1200000000
+        },
+        "ready_ns": 1285000000,
+        "preview_ns": 1300000000,
+        "pieces": 0,
+        "pose_ns": 1300000000,
+        "feedback_ns": 1300000000,
+        "fix": {
+          "time_s": 0.18,
+          "xy": [
+            1288.9532343355636,
+            871.3939532112432
+          ],
+          "velocity": [
+            -26.48840789958516,
+            48.09175514296982
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            38.518266846465174,
+            31.09064030250001
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 1450000000,
+        "camera_ns": {
+          "front": 1330000000,
+          "rear": 1350000000
+        },
+        "ready_ns": 1435000000,
+        "preview_ns": 1450000000,
+        "pieces": 0,
+        "pose_ns": 1450000000,
+        "feedback_ns": 1450000000,
+        "fix": {
+          "time_s": 0.33,
+          "xy": [
+            1257.4952536162386,
+            888.6490835576036
+          ],
+          "velocity": [
+            -203.18922529193938,
+            115.51566506889519
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            35.77439407765175,
+            30.20616694768013
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 1600000000,
+        "camera_ns": {
+          "front": 1480000000,
+          "rear": 1500000000
+        },
+        "ready_ns": 1585000000,
+        "preview_ns": 1600000000,
+        "pieces": 0,
+        "pose_ns": 1600000000,
+        "feedback_ns": 1600000000,
+        "fix": {
+          "time_s": 0.48,
+          "xy": [
+            1251.4408258277979,
+            897.663486128585
+          ],
+          "velocity": [
+            -40.362958355793666,
+            58.112687807398316
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            35.241627094688674,
+            30.038215975491344
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 1750000000,
+        "camera_ns": {
+          "front": 1630000000,
+          "rear": 1650000000
+        },
+        "ready_ns": 1735000000,
+        "preview_ns": 1750000000,
+        "pieces": 0,
+        "pose_ns": 1750000000,
+        "feedback_ns": 1750000000,
+        "fix": {
+          "time_s": 0.63,
+          "xy": [
+            1249.850339260746,
+            905.198315606948
+          ],
+          "velocity": [
+            -10.485027568097273,
+            49.99250563336282
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            34.861674337132285,
+            29.89478890530766
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 1900000000,
+        "camera_ns": {
+          "front": 1780000000,
+          "rear": 1800000000
+        },
+        "ready_ns": 1885000000,
+        "preview_ns": 1900000000,
+        "pieces": 0,
+        "pose_ns": 1900000000,
+        "feedback_ns": 1900000000,
+        "fix": {
+          "time_s": 0.78,
+          "xy": [
+            1243.3502639963413,
+            912.3309888350084
+          ],
+          "velocity": [
+            -43.726647123751576,
+            47.05895727848133
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            37.86636561836986,
+            30.41239659622828
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2050000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 2050000000,
+        "pieces": null,
+        "pose_ns": 2050000000,
+        "feedback_ns": 2050000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.25,
+          "radar": 0.27
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2200000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 2200000000,
+        "pieces": null,
+        "pose_ns": 2200000000,
+        "feedback_ns": 2200000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.4,
+          "radar": 0.42
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2350000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 2350000000,
+        "pieces": null,
+        "pose_ns": 2350000000,
+        "feedback_ns": 2350000000,
+        "fix": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null,
+        "request_m_s": [
+          0.0,
+          0.0
+        ],
+        "preview_gate": "stationary",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      },
+      {
+        "decision_ns": 2500000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 2500000000,
+        "pieces": null,
+        "pose_ns": 2500000000,
+        "feedback_ns": 2500000000,
+        "fix": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "request_m_s": [
+          0.0,
+          0.0
+        ],
+        "preview_gate": "stationary",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      },
+      {
+        "decision_ns": 2650000000,
+        "camera_ns": {
+          "front": 2530000000,
+          "rear": 2550000000
+        },
+        "ready_ns": 2635000000,
+        "preview_ns": 2650000000,
+        "pieces": 0,
+        "pose_ns": 2650000000,
+        "feedback_ns": 2650000000,
+        "fix": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null,
+        "request_m_s": [
+          0.0,
+          0.0
+        ],
+        "preview_gate": "stationary",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      },
+      {
+        "decision_ns": 2800000000,
+        "camera_ns": {
+          "front": 2680000000,
+          "rear": 2700000000
+        },
+        "ready_ns": 2785000000,
+        "preview_ns": 2800000000,
+        "pieces": 0,
+        "pose_ns": 2800000000,
+        "feedback_ns": 2800000000,
+        "fix": {
+          "time_s": 1.68,
+          "xy": [
+            1200.3979601865599,
+            966.9996339723294
+          ],
+          "velocity": [
+            -55.247361285778425,
+            36.20602500218995
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            32.990017094428985,
+            28.841633589492602
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2950000000,
+        "camera_ns": {
+          "front": 2830000000,
+          "rear": 2850000000
+        },
+        "ready_ns": 2935000000,
+        "preview_ns": 2950000000,
+        "pieces": 0,
+        "pose_ns": 2950000000,
+        "feedback_ns": 2950000000,
+        "fix": {
+          "time_s": 1.83,
+          "xy": [
+            1199.5268039243122,
+            977.0994131840091
+          ],
+          "velocity": [
+            -4.564674915402591,
+            69.8983507291592
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            34.75561437005185,
+            29.223926548230608
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 3100000000,
+        "camera_ns": {
+          "front": 2980000000,
+          "rear": 3000000000
+        },
+        "ready_ns": 3085000000,
+        "preview_ns": 3100000000,
+        "pieces": 0,
+        "pose_ns": 3100000000,
+        "feedback_ns": 2950000000,
+        "fix": {
+          "time_s": 1.98,
+          "xy": [
+            1201.4244346816936,
+            999.7015340686482
+          ],
+          "velocity": [
+            13.055720197405414,
+            157.37838293614521
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            42.46710844422745,
+            31.019799829346017
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "stale",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      },
+      {
+        "decision_ns": 3250000000,
+        "camera_ns": {
+          "front": 3130000000,
+          "rear": 3150000000
+        },
+        "ready_ns": 3235000000,
+        "preview_ns": 3250000000,
+        "pieces": 0,
+        "pose_ns": 3250000000,
+        "feedback_ns": 3250000000,
+        "fix": {
+          "time_s": 2.13,
+          "xy": [
+            1193.0247610308277,
+            1006.0291651503455
+          ],
+          "velocity": [
+            -50.54288614827991,
+            35.81483843631605
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            30.876149890283035,
+            28.367974841101912
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 3400000000,
+        "camera_ns": {
+          "front": 3280000000,
+          "rear": 3300000000
+        },
+        "ready_ns": 3385000000,
+        "preview_ns": 3400000000,
+        "pieces": 0,
+        "pose_ns": 3400000000,
+        "feedback_ns": 3400000000,
+        "fix": {
+          "time_s": 2.28,
+          "xy": [
+            1180.8046581418623,
+            1011.155845364772
+          ],
+          "velocity": [
+            -83.64618119922005,
+            34.027399604670286
+          ],
+          "cameras": [
+            "front"
+          ],
+          "sigma_mm": [
+            35.09432337956095,
+            29.12200948530989
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.12
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 3550000000,
+        "camera_ns": {
+          "front": 3430000000,
+          "rear": 3450000000
+        },
+        "ready_ns": 3535000000,
+        "preview_ns": 3550000000,
+        "pieces": 0,
+        "pose_ns": 3550000000,
+        "feedback_ns": 3550000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1,
+          "radar": 0.27
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 3700000000,
+        "camera_ns": {
+          "front": 3580000000,
+          "rear": 3600000000
+        },
+        "ready_ns": 3685000000,
+        "preview_ns": 3700000000,
+        "pieces": 0,
+        "pose_ns": 3700000000,
+        "feedback_ns": 3700000000,
+        "fix": null,
+        "action": "stop",
+        "reason": "recording_end",
+        "ages_s": null,
+        "request_m_s": [
+          0.0,
+          0.0
+        ],
+        "preview_gate": "ended",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      }
+    ]
+  },
+  {
+    "source": "synthetic",
+    "session_sha256": "06d2f2dc30c31ab03bb6f8ee23621b0ad2fb91c3b85a9436561cd68585253415",
+    "heartbeat": {
+      "gates": {
+        "no_valid_decision": 12,
+        "ok": 45,
+        "old_feedback": 11
+      },
+      "slots": 68,
+      "max_ok_age_ms": 110.0,
+      "disabled_latched": false,
+      "transmitted": 0
+    },
+    "team": "red",
+    "golden": true,
+    "timed_gold": false,
+    "alternate_chess": true,
+    "offline_only": true,
+    "sent_frames": 0,
+    "assumed_latency_ms": 75.0,
+    "phase_ms": 0.0,
+    "local_image_through_tracker_ms": {
+      "p50": 89.4186,
+      "p95": 98.5051,
+      "p99": 98.7773,
+      "max": 98.8454
+    },
+    "fresh_exposure_to_preview_ms": {
+      "p50": 120.0,
+      "p95": 120.0,
+      "p99": 120.0,
+      "max": 120.0
+    },
+    "jobs": [
+      {
+        "camera_ns": {
+          "front": 1030000000,
+          "rear": 1050000000
+        },
+        "begin_ns": 1060000000,
+        "ready_ns": 1135000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 1150000000,
+        "measured_ns": 95122000,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1180000000,
+          "rear": 1200000000
+        },
+        "begin_ns": 1210000000,
+        "ready_ns": 1285000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 1300000000,
+        "measured_ns": 96347901,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1330000000,
+          "rear": 1350000000
+        },
+        "begin_ns": 1360000000,
+        "ready_ns": 1435000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 1450000000,
+        "measured_ns": 89240901,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1480000000,
+          "rear": 1500000000
+        },
+        "begin_ns": 1510000000,
+        "ready_ns": 1585000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 1600000000,
+        "measured_ns": 89215301,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1630000000,
+          "rear": 1650000000
+        },
+        "begin_ns": 1660000000,
+        "ready_ns": 1735000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 1750000000,
+        "measured_ns": 93134001,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 1780000000,
+          "rear": 1800000000
+        },
+        "begin_ns": 1810000000,
+        "ready_ns": 1885000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 1900000000,
+        "measured_ns": 98321901,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 2530000000,
+          "rear": 2550000000
+        },
+        "begin_ns": 2560000000,
+        "ready_ns": 2635000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 2650000000,
+        "measured_ns": 86715200,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 2680000000,
+          "rear": 2700000000
+        },
+        "begin_ns": 2710000000,
+        "ready_ns": 2785000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 2800000000,
+        "measured_ns": 98845401,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 2830000000,
+          "rear": 2850000000
+        },
+        "begin_ns": 2860000000,
+        "ready_ns": 2935000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 2950000000,
+        "measured_ns": 89596300,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 2980000000,
+          "rear": 3000000000
+        },
+        "begin_ns": 3010000000,
+        "ready_ns": 3085000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 3100000000,
+        "measured_ns": 91624000,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 3130000000,
+          "rear": 3150000000
+        },
+        "begin_ns": 3160000000,
+        "ready_ns": 3235000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 3250000000,
+        "measured_ns": 84625601,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 3280000000,
+          "rear": 3300000000
+        },
+        "begin_ns": 3310000000,
+        "ready_ns": 3385000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 3400000000,
+        "measured_ns": 84297801,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 3430000000,
+          "rear": 3450000000
+        },
+        "begin_ns": 3460000000,
+        "ready_ns": 3535000000,
+        "chess_views": [
+          "front"
+        ],
+        "published_ns": 3550000000,
+        "measured_ns": 85937701,
+        "pieces": 0
+      },
+      {
+        "camera_ns": {
+          "front": 3580000000,
+          "rear": 3600000000
+        },
+        "begin_ns": 3610000000,
+        "ready_ns": 3685000000,
+        "chess_views": [
+          "rear"
+        ],
+        "published_ns": 3700000000,
+        "measured_ns": 87038000,
+        "pieces": 0
+      }
+    ],
+    "local_policy_ms": {
+      "p50": 0.3621,
+      "p95": 0.6718,
+      "p99": 0.7558,
+      "max": 0.7768
+    },
+    "local_over_budget": 14,
+    "decisions": 19,
+    "pairs": 14,
+    "processed": 14,
+    "dropped": {
+      "superseded": 0
+    },
+    "fixes": 0,
+    "rejected": {
+      "skew": 0,
+      "gold_unsynced": 10
+    },
+    "policy_stops": {
+      "camera_timeout": 2,
+      "recording_end": 1
+    },
+    "preview_gates": {
+      "stationary": 2,
+      "ok": 15,
+      "stale": 1,
+      "ended": 1
+    },
+    "windows": [],
+    "rows": [
+      {
+        "decision_ns": 1000000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 1000000000,
+        "pieces": null,
+        "pose_ns": 1000000000,
+        "feedback_ns": 1000000000,
+        "fix": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "request_m_s": [
+          0.0,
+          0.0
+        ],
+        "preview_gate": "stationary",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      },
+      {
+        "decision_ns": 1150000000,
+        "camera_ns": {
+          "front": 1030000000,
+          "rear": 1050000000
+        },
+        "ready_ns": 1135000000,
+        "preview_ns": 1150000000,
+        "pieces": 0,
+        "pose_ns": 1150000000,
+        "feedback_ns": 1150000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 1300000000,
+        "camera_ns": {
+          "front": 1180000000,
+          "rear": 1200000000
+        },
+        "ready_ns": 1285000000,
+        "preview_ns": 1300000000,
+        "pieces": 0,
+        "pose_ns": 1300000000,
+        "feedback_ns": 1300000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 1450000000,
+        "camera_ns": {
+          "front": 1330000000,
+          "rear": 1350000000
+        },
+        "ready_ns": 1435000000,
+        "preview_ns": 1450000000,
+        "pieces": 0,
+        "pose_ns": 1450000000,
+        "feedback_ns": 1450000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 1600000000,
+        "camera_ns": {
+          "front": 1480000000,
+          "rear": 1500000000
+        },
+        "ready_ns": 1585000000,
+        "preview_ns": 1600000000,
+        "pieces": 0,
+        "pose_ns": 1600000000,
+        "feedback_ns": 1600000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 1750000000,
+        "camera_ns": {
+          "front": 1630000000,
+          "rear": 1650000000
+        },
+        "ready_ns": 1735000000,
+        "preview_ns": 1750000000,
+        "pieces": 0,
+        "pose_ns": 1750000000,
+        "feedback_ns": 1750000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 1900000000,
+        "camera_ns": {
+          "front": 1780000000,
+          "rear": 1800000000
+        },
+        "ready_ns": 1885000000,
+        "preview_ns": 1900000000,
+        "pieces": 0,
+        "pose_ns": 1900000000,
+        "feedback_ns": 1900000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2050000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 2050000000,
+        "pieces": null,
+        "pose_ns": 2050000000,
+        "feedback_ns": 2050000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.25
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2200000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 2200000000,
+        "pieces": null,
+        "pose_ns": 2200000000,
+        "feedback_ns": 2200000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.4
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2350000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 2350000000,
+        "pieces": null,
+        "pose_ns": 2350000000,
+        "feedback_ns": 2350000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.55
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2500000000,
+        "camera_ns": null,
+        "ready_ns": null,
+        "preview_ns": 2500000000,
+        "pieces": null,
+        "pose_ns": 2500000000,
+        "feedback_ns": 2500000000,
+        "fix": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "request_m_s": [
+          0.0,
+          0.0
+        ],
+        "preview_gate": "stationary",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      },
+      {
+        "decision_ns": 2650000000,
+        "camera_ns": {
+          "front": 2530000000,
+          "rear": 2550000000
+        },
+        "ready_ns": 2635000000,
+        "preview_ns": 2650000000,
+        "pieces": 0,
+        "pose_ns": 2650000000,
+        "feedback_ns": 2650000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2800000000,
+        "camera_ns": {
+          "front": 2680000000,
+          "rear": 2700000000
+        },
+        "ready_ns": 2785000000,
+        "preview_ns": 2800000000,
+        "pieces": 0,
+        "pose_ns": 2800000000,
+        "feedback_ns": 2800000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 2950000000,
+        "camera_ns": {
+          "front": 2830000000,
+          "rear": 2850000000
+        },
+        "ready_ns": 2935000000,
+        "preview_ns": 2950000000,
+        "pieces": 0,
+        "pose_ns": 2950000000,
+        "feedback_ns": 2950000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 3100000000,
+        "camera_ns": {
+          "front": 2980000000,
+          "rear": 3000000000
+        },
+        "ready_ns": 3085000000,
+        "preview_ns": 3100000000,
+        "pieces": 0,
+        "pose_ns": 3100000000,
+        "feedback_ns": 2950000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "stale",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      },
+      {
+        "decision_ns": 3250000000,
+        "camera_ns": {
+          "front": 3130000000,
+          "rear": 3150000000
+        },
+        "ready_ns": 3235000000,
+        "preview_ns": 3250000000,
+        "pieces": 0,
+        "pose_ns": 3250000000,
+        "feedback_ns": 3250000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 3400000000,
+        "camera_ns": {
+          "front": 3280000000,
+          "rear": 3300000000
+        },
+        "ready_ns": 3385000000,
+        "preview_ns": 3400000000,
+        "pieces": 0,
+        "pose_ns": 3400000000,
+        "feedback_ns": 3400000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 3550000000,
+        "camera_ns": {
+          "front": 3430000000,
+          "rear": 3450000000
+        },
+        "ready_ns": 3535000000,
+        "preview_ns": 3550000000,
+        "pieces": 0,
+        "pose_ns": 3550000000,
+        "feedback_ns": 3550000000,
+        "fix": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.1
+        },
+        "request_m_s": [
+          0.65,
+          0.0
+        ],
+        "preview_gate": "ok",
+        "preview_frame_hex": "7b0000012a00000000507d"
+      },
+      {
+        "decision_ns": 3700000000,
+        "camera_ns": {
+          "front": 3580000000,
+          "rear": 3600000000
+        },
+        "ready_ns": 3685000000,
+        "preview_ns": 3700000000,
+        "pieces": 0,
+        "pose_ns": 3700000000,
+        "feedback_ns": 3700000000,
+        "fix": null,
+        "action": "stop",
+        "reason": "recording_end",
+        "ages_s": null,
+        "request_m_s": [
+          0.0,
+          0.0
+        ],
+        "preview_gate": "ended",
+        "preview_frame_hex": "7b00000000000000007b7d"
+      }
+    ]
+  }
+]

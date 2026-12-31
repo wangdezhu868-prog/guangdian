@@ -1,0 +1,361 @@
+{
+  "version": 2,
+  "portfolio_names": [
+    "v2_hysteresis",
+    "ppo_generalist",
+    "psro_br_1",
+    "psro_br_2",
+    "psro_br_3"
+  ],
+  "portfolio_entries": [
+    {
+      "name": "v2_hysteresis",
+      "kind": "v2_mode",
+      "mode": "v2_hysteresis",
+      "nash_weight": 0.0,
+      "nash_score": 0.4166666666666667
+    },
+    {
+      "name": "ppo_generalist",
+      "kind": "nn",
+      "path": "E:\\guangdian\\strategy_v2\\results\\ppo_generalist\\policy_best.pt",
+      "onnx_path": "E:\\guangdian\\strategy_v2\\results\\ppo_generalist\\policy_best.onnx",
+      "nash_weight": 0.0,
+      "nash_score": 0.4375
+    },
+    {
+      "name": "psro_br_1",
+      "kind": "nn",
+      "path": "E:\\guangdian\\strategy_v2\\results\\psro_league\\br_round_1\\policy_best.pt",
+      "onnx_path": "E:\\guangdian\\strategy_v2\\results\\psro_league\\br_round_1\\policy_best.onnx",
+      "nash_weight": 0.2500000000000002,
+      "nash_score": 0.49999999999999994
+    },
+    {
+      "name": "psro_br_2",
+      "kind": "nn",
+      "path": "E:\\guangdian\\strategy_v2\\results\\psro_league\\br_round_2\\policy_best.pt",
+      "onnx_path": "E:\\guangdian\\strategy_v2\\results\\psro_league\\br_round_2\\policy_best.onnx",
+      "nash_weight": 0.0,
+      "nash_score": 0.45833333333333337
+    },
+    {
+      "name": "psro_br_3",
+      "kind": "nn",
+      "path": "E:\\guangdian\\strategy_v2\\results\\psro_league\\br_round_3\\policy_best.pt",
+      "onnx_path": "E:\\guangdian\\strategy_v2\\results\\psro_league\\br_round_3\\policy_best.onnx",
+      "nash_weight": 0.0,
+      "nash_score": 0.5
+    }
+  ],
+  "nash_weights": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+  ],
+  "robust_member_idx": 3,
+  "robust_member_name": "psro_br_2",
+  "archetypes": [
+    "rusher",
+    "raider_poacher",
+    "exile_sweeper",
+    "interceptor",
+    "guard_camper",
+    "adaptive_switcher"
+  ],
+  "archetype_best_member": [
+    0,
+    2,
+    1,
+    4,
+    3,
+    2
+  ],
+  "archetype_counter_detail": {
+    "rusher": {
+      "member": "v2_hysteresis",
+      "expected_rate": 1.0
+    },
+    "raider_poacher": {
+      "member": "psro_br_1",
+      "expected_rate": 0.8611
+    },
+    "exile_sweeper": {
+      "member": "ppo_generalist",
+      "expected_rate": 1.0
+    },
+    "interceptor": {
+      "member": "psro_br_3",
+      "expected_rate": 0.7765
+    },
+    "guard_camper": {
+      "member": "psro_br_2",
+      "expected_rate": 0.45833333333333337
+    },
+    "adaptive_switcher": {
+      "member": "psro_br_1",
+      "expected_rate": 0.7917
+    }
+  },
+  "exploit_threshold": 0.5,
+  "full_league_names": [
+    "legacy_switch_gate_race",
+    "legacy_raid",
+    "legacy_poach",
+    "legacy_intercept",
+    "legacy_sweep",
+    "legacy_direct",
+    "v2_hysteresis",
+    "v2_exile_raider",
+    "v2_stage_buzzer",
+    "v2_tempo_disruptor",
+    "ppo_generalist",
+    "psro_br_1",
+    "psro_br_2",
+    "psro_br_3"
+  ],
+  "full_nash_weights": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.5,
+    0.25,
+    0.0,
+    0.0,
+    0.25,
+    0.0,
+    0.0
+  ],
+  "full_payoff_matrix": [
+    [
+      0.5,
+      0.4167,
+      0.375,
+      0.25,
+      0.5833,
+      0.5833,
+      0.1667,
+      0.0,
+      0.1667,
+      0.0,
+      0.0,
+      0.0,
+      0.0833,
+      0.0
+    ],
+    [
+      0.5833,
+      0.5,
+      0.3636,
+      0.5833,
+      0.3333,
+      0.8333,
+      0.25,
+      0.1667,
+      0.25,
+      0.0833,
+      0.1667,
+      0.0,
+      0.0833,
+      0.1667
+    ],
+    [
+      0.625,
+      0.6364,
+      0.5,
+      0.6667,
+      0.3333,
+      0.9167,
+      0.0833,
+      0.0833,
+      0.25,
+      0.25,
+      0.0833,
+      0.0,
+      0.0833,
+      0.25
+    ],
+    [
+      0.75,
+      0.4167,
+      0.3333,
+      0.5,
+      0.6667,
+      0.75,
+      0.0909,
+      0.1667,
+      0.0,
+      0.0833,
+      0.0833,
+      0.0,
+      0.0,
+      0.0833
+    ],
+    [
+      0.4167,
+      0.6667,
+      0.6667,
+      0.3333,
+      0.5,
+      0.3333,
+      0.0833,
+      0.0833,
+      0.0833,
+      0.0833,
+      0.0,
+      0.0,
+      0.0833,
+      0.0
+    ],
+    [
+      0.4167,
+      0.1667,
+      0.0833,
+      0.25,
+      0.6667,
+      0.5,
+      0.0,
+      0.0833,
+      0.0,
+      0.0,
+      0.0833,
+      0.0,
+      0.1667,
+      0.0
+    ],
+    [
+      0.8333,
+      0.75,
+      0.9167,
+      0.9091,
+      0.9167,
+      1.0,
+      0.5,
+      0.4167,
+      0.4167,
+      0.5,
+      0.6667,
+      0.4167,
+      0.4167,
+      0.5833
+    ],
+    [
+      1.0,
+      0.8333,
+      0.9167,
+      0.8333,
+      0.9167,
+      0.9167,
+      0.5833,
+      0.5,
+      0.5833,
+      0.5833,
+      0.5833,
+      0.4167,
+      0.5833,
+      0.5833
+    ],
+    [
+      0.8333,
+      0.75,
+      0.75,
+      1.0,
+      0.9167,
+      1.0,
+      0.5833,
+      0.4167,
+      0.5,
+      0.5455,
+      0.5,
+      0.6667,
+      0.5,
+      0.4167
+    ],
+    [
+      1.0,
+      0.9167,
+      0.75,
+      0.9167,
+      0.9167,
+      1.0,
+      0.5,
+      0.4167,
+      0.4545,
+      0.5,
+      0.5833,
+      0.5,
+      0.5,
+      0.3636
+    ],
+    [
+      1.0,
+      0.8333,
+      0.9167,
+      0.9167,
+      1.0,
+      0.9167,
+      0.3333,
+      0.4167,
+      0.5,
+      0.4167,
+      0.5,
+      0.4167,
+      0.4167,
+      0.5
+    ],
+    [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      0.5833,
+      0.5833,
+      0.3333,
+      0.5,
+      0.5833,
+      0.5,
+      0.5,
+      0.4167
+    ],
+    [
+      0.9167,
+      0.9167,
+      0.9167,
+      1.0,
+      0.9167,
+      0.8333,
+      0.5833,
+      0.4167,
+      0.5,
+      0.5,
+      0.5833,
+      0.5,
+      0.5,
+      0.6667
+    ],
+    [
+      1.0,
+      0.8333,
+      0.75,
+      0.9167,
+      1.0,
+      1.0,
+      0.4167,
+      0.4167,
+      0.5833,
+      0.6364,
+      0.5,
+      0.5833,
+      0.3333,
+      0.5
+    ]
+  ]
+}

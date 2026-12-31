@@ -1,0 +1,53 @@
+{
+  "parent": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+  "inputs": {
+    "results/g18/fixed_g18.npz": "cedffbe830be6967e68451532a54f08bd311d8cc10efed6090f753936514cdf2",
+    "results/g18/noise_g18.npz": "d790ba63ac29a1fcd0e74e279b47daa43a91c6fc7f3af2c6296e20b7d70ed7da",
+    "results/fuse294_gold/fixed_g18.npz": "f3845dd73770499bde979a7ef9f854d0b105f114e575928adedd866f3bfedabb",
+    "results/fuse294_gold/noise_g18.npz": "e89618a036f605cb4db3981961c5ca622bf0fa91cec29fc61795aa4a482ec3b6"
+  },
+  "files": {
+    "g19_run": "e55daf60fd48c253f93c3e9141c8e9ef0db7ef5d1e667b5e1b7f9a1e4505c798",
+    "g19_gpu": "66c23cad407d1fa47d1c2dbd5b8bd6a0e4789e964fd993ad9271ffd173376d29",
+    "g7_options": "be3fa62f38a2db4ca462e1585d1be9fac9fb9f89da31d829713873df9c89d8f0",
+    "g18_gpu": "5a245bcc72d1911afbcd1ff9ba5a4cfc31238f45bc085a78d2b36b249fa2ad47",
+    "g18_live": "094b85e6c6e335dcaa023edb309e4462620b5b17d1a54f80e490f388f3de52db",
+    "skills": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+    "mini_kernels": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89"
+  },
+  "actions": [
+    "continue",
+    "cap 325 mm/s, at most four ticks, preserve 380 mm/s or slower",
+    "G7 escape away with original 380 mm/s lateral primitive for two ticks; keep native avoidance and pose bounds"
+  ],
+  "times": [
+    24,
+    32
+  ],
+  "train": [
+    "00",
+    "01",
+    "02",
+    "10",
+    "11",
+    "12",
+    "20",
+    "21",
+    "22",
+    "again"
+  ],
+  "seed": [
+    51210000,
+    51220000
+  ],
+  "layouts": 96,
+  "roles": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid"
+  ],
+  "selection": "Previously observed G18 early changes, only four distinct controllers and both colors; re-simulate full match from initial state. Require same reset, trajectory, score and warnings before using any source results together. Training archive scoped to actual new branches, no graft.",
+  "outcome": "Paired full gold from first move. Use only a recorded early G18 change. No t24 fallback if early change was vetoed. At t24 and t32 separately, choose one of three options. Activity, fresh readings and motion executor limiting mandatory. A no-op counts. Per-tick sensors before command; never rival command, contact, future or terminal data as input.",
+  "replay": "A fourth schedule label again repeats one of nine paths cycling across boards. Full states, commands, input, actions, scores and warning counts compared. Duplicate is not another observation. Include all 9 from each complete healthy board/role/side tuple."
+}

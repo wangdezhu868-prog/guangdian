@@ -1,0 +1,287 @@
+{
+  "g17": {
+    "roles": [
+      "ppo",
+      "br2",
+      "br3",
+      "raid"
+    ],
+    "n": 1536,
+    "wins": [
+      807,
+      818
+    ],
+    "flags": [
+      143,
+      160
+    ],
+    "delta": 11,
+    "pp": 0.71615,
+    "ci": [
+      -1.04167,
+      2.53906
+    ]
+  },
+  "g17_verified": "3f769c7cc6372fc20c8af6d711c9a9fed42619fa46598941975991399b63b921",
+  "g17_differences": {
+    "main_A": {
+      "raid/buzzer": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "cmd": 0,
+        "skills": 0,
+        "qpos": 0,
+        "settled_q": 0,
+        "later_q": 0,
+        "later_cmd": 0,
+        "later_skill": 0
+      }
+    },
+    "main_B": {
+      "raid/buzzer": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "cmd": 0,
+        "skills": 0,
+        "qpos": 0,
+        "settled_q": 0,
+        "later_q": 0,
+        "later_cmd": 0,
+        "later_skill": 0
+      }
+    },
+    "random_A": {
+      "raid/buzzer": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "cmd": 0,
+        "skills": 0,
+        "qpos": 0,
+        "settled_q": 0,
+        "later_q": 0,
+        "later_cmd": 0,
+        "later_skill": 0
+      }
+    },
+    "random_B": {
+      "raid/buzzer": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "cmd": 0,
+        "skills": 0,
+        "qpos": 0,
+        "settled_q": 0,
+        "later_q": 0,
+        "later_cmd": 0,
+        "later_skill": 0
+      }
+    }
+  },
+  "prior_differences": {
+    "fixed": {
+      "buzzer/raid/shadow": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0
+      },
+      "br2/mirror/defender": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0
+      }
+    },
+    "noise": {
+      "buzzer/raid/shadow": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0
+      },
+      "br2/mirror/defender": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0
+      }
+    }
+  },
+  "exploratory": true,
+  "logic": "46f689a1b69732b3721f18aef5d0b5b60196e03acfcdf3a0b12a19e7a52ce6ee",
+  "source": "2eefa35ee3a9cd32d8bd64500f50df166c36e763f1fdb402925b533767e6f59b",
+  "stable": {
+    "roles": [
+      "buzzer",
+      "br3",
+      "ppo",
+      "br2"
+    ],
+    "n": 1536,
+    "wins": [
+      834,
+      858
+    ],
+    "flags": [
+      126,
+      128
+    ],
+    "delta": 24,
+    "pp": 1.5625,
+    "ci": [
+      -1.5625,
+      4.6224
+    ]
+  },
+  "stable_differences": {
+    "fixed_ppo": {
+      "buzzer/raid/shadow": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0,
+        "settled_q": 0,
+        "cmd": 0,
+        "skill": 0,
+        "route": 0,
+        "qpos": 0
+      },
+      "br2/mirror/defender": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0,
+        "settled_q": 0,
+        "cmd": 0,
+        "skill": 0,
+        "route": 0,
+        "qpos": 0
+      }
+    },
+    "fixed_vision": {
+      "buzzer/raid/shadow": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0,
+        "settled_q": 0,
+        "cmd": 0,
+        "skill": 0,
+        "route": 0,
+        "qpos": 0
+      },
+      "br2/mirror/defender": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0,
+        "settled_q": 0,
+        "cmd": 0,
+        "skill": 0,
+        "route": 0,
+        "qpos": 0
+      }
+    },
+    "noise_ppo": {
+      "buzzer/raid/shadow": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0,
+        "settled_q": 0,
+        "cmd": 0,
+        "skill": 0,
+        "route": 0,
+        "qpos": 0
+      },
+      "br2/mirror/defender": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0,
+        "settled_q": 0,
+        "cmd": 0,
+        "skill": 0,
+        "route": 0,
+        "qpos": 0
+      }
+    },
+    "noise_vision": {
+      "buzzer/raid/shadow": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0,
+        "settled_q": 0,
+        "cmd": 0,
+        "skill": 0,
+        "route": 0,
+        "qpos": 0
+      },
+      "br2/mirror/defender": {
+        "score": 0,
+        "winner": 0,
+        "valid": 0,
+        "health": 0,
+        "foul_counts": 0,
+        "gold_time": 0,
+        "skill_usage": 0,
+        "settled_q": 0,
+        "cmd": 0,
+        "skill": 0,
+        "route": 0,
+        "qpos": 0
+      }
+    }
+  },
+  "differing_case_fields": 0
+}

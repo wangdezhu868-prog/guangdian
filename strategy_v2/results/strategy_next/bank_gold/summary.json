@@ -1,0 +1,110 @@
+{
+  "baseline": "ppo",
+  "gold_folder": null,
+  "gold_model": null,
+  "arms": {
+    "ppo": {
+      "valid": 72,
+      "wins": 40,
+      "losses": 32,
+      "ties": 0,
+      "pct": 55.56,
+      "contact_games": 4,
+      "contact_counts": [
+        9,
+        2,
+        0
+      ],
+      "own_score_sum": 178,
+      "own_scored": 40,
+      "win_median_s": 5.185,
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 14,
+            "losses": 10,
+            "ties": 0,
+            "pct": 58.33
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 14,
+            "losses": 10,
+            "ties": 0,
+            "pct": 58.33
+          }
+        },
+        "ppo": {
+          "period": {
+            "valid": 24,
+            "wins": 12,
+            "losses": 12,
+            "ties": 0,
+            "pct": 50.0
+          }
+        }
+      }
+    },
+    "fine": {
+      "valid": 72,
+      "wins": 40,
+      "losses": 32,
+      "ties": 0,
+      "pct": 55.56,
+      "contact_games": 2,
+      "contact_counts": [
+        4,
+        0,
+        0
+      ],
+      "own_score_sum": 173,
+      "own_scored": 40,
+      "win_median_s": 5.185,
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 14,
+            "losses": 10,
+            "ties": 0,
+            "pct": 58.33
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 15,
+            "losses": 9,
+            "ties": 0,
+            "pct": 62.5
+          }
+        },
+        "ppo": {
+          "period": {
+            "valid": 24,
+            "wins": 11,
+            "losses": 13,
+            "ties": 0,
+            "pct": 45.83
+          }
+        }
+      }
+    }
+  },
+  "paired_vs_baseline": {
+    "fine": {
+      "period": {
+        "common_games": 72,
+        "common_layouts": 12,
+        "diff_pp": 0.0,
+        "ci95": [
+          -5.56,
+          6.94
+        ]
+      }
+    }
+  }
+}

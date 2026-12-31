@@ -1,0 +1,87 @@
+{
+  "source": "d38d9f673a9c3b00adab5678b9bdeaed411f5bcae196f2acadd8501737b71554",
+  "files": {
+    "rematch294_trial": "ceb7badcc7744cad073b0d2b1b7205f06268ab3c176c846728e7d803251179fb",
+    "rematch294_score": "d752cea060dd43fe5dcb2f62599863c578c15f5573ef25b2002672308859a4f1",
+    "finish294_trial": "00cfb2deed68b75b909b975bc503abd2d3ca9dbd4e6a5d7511f18a7fcd14bcea",
+    "finish294_eval": "d5e85cd06e326584084fe260aa623d68b8d47108a148361e9638324f9382bdbf",
+    "finish294_preflight": "e2b89dfb66eb617692c8435e6c414317b6ad74d3f9f1b58b59edf025ad715fb4",
+    "shift294_trial": "0bd7a94bf537efb26660378ffaebe099a57f9729ab473d182510a78aed7b8cee",
+    "shift294_eval": "13c6bbc7784df950e6053e33241140f1f3c288f22cecb94baaf21f9a66ea8502"
+  },
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender",
+    "read",
+    "press",
+    "chase",
+    "returner"
+  ],
+  "arms": [
+    "whole",
+    "cart36",
+    "blind36",
+    "replay"
+  ],
+  "fields": [
+    "rival_x",
+    "rival_y",
+    "own_goal",
+    "other_goal",
+    "ram",
+    "pin",
+    "restart",
+    "x",
+    "y",
+    "rival_cmd_x",
+    "rival_cmd_y",
+    "cmd_x",
+    "cmd_y",
+    "stage",
+    "intent",
+    "draw_hits",
+    "recall_hits",
+    "switches",
+    "flank",
+    "avoidance"
+  ],
+  "decision": "At 36 s choose the frozen CART's whole/early_tree/anticipate identity once. Use that controller's live local decision on every one of 36/60/90 s. Blind36 is eligible at 60/90 s only after a nonzero blind request at 36 s. Eligibility tests the first request, not the resulting physical mode. If the first request is zero, continue whole permanently. Otherwise reevaluate blind at both later times even after a zero follow-up. All arms return to the frozen whole policy at 102,105,111 s with their own live prefixes. Positive requests trigger the shared 64-tick motion guard.",
+  "operation": "Per-world random rewind order with a common 36s initial state. Replay target rotates by board, same across all sides and rivals. Full per-tick qpos, qvel and command checks. Additional equal-history checks between active policies. Replay is never a sample.",
+  "ticks": [
+    240,
+    400,
+    600,
+    680,
+    700,
+    740
+  ],
+  "dt": 0.15,
+  "sets": {
+    "fixed": [
+      61010000,
+      false,
+      24
+    ],
+    "noise": [
+      61020000,
+      true,
+      24
+    ]
+  },
+  "tiebreak_offsets": [
+    800000,
+    1600000
+  ],
+  "bootstrap": {
+    "draws": 16384,
+    "seed": 610294
+  },
+  "primary": "Frozen cart36 vs whole on jointly valid external games across fixed and noise. No changes to regular policy, opponent pool, guarded arena, camera PPO golden policy, controller memory, motion safety or replay. Shared extra boards at regular seed +800000 and +1600000 with the same sides and opponents. On a regulation draw average their two win indicators and two whole-match alert indicators equally within that start; a golden draw does not win. A tie requires both valid tiebreaks. Sum denominators over starts only. Use 16384 paired resamples of whole board clusters separately within each domain. Keep prior conservative 97.5 percent two-sided interval per candidate vs whole. Require lower > 0, no net extra expected alert games, and full valid replay agreement. Report the 95 percent sensitivity interval too. No fitting or threshold selection.",
+  "secondary": "Blind36 vs whole, each individual golden board using same eligible starts, regular only external, fixed and noise individually, candidate-specific healthy pairs, and regulation only for four internal self-play rivals. Do not pool with earlier studies."
+}

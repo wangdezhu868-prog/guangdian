@@ -1,0 +1,134 @@
+<!doctype html><html lang="zh-CN"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G18 · 金球对手反应</title>
+<style>
+*{box-sizing:border-box}
+body{font:15px/1.6 "Microsoft YaHei",sans-serif;background:#f3f5f6;color:#172f42;margin:0}
+main{max-width:1110px;padding:20px;margin:auto}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,38px);letter-spacing:-.035em}h2{font-size:17px}
+.note,small{font-size:13px;color:#4a6876}
+header,.controls,.pick,.seek,.head{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header small{color:#087c75;font:bold 12px/2 Consolas;letter-spacing:.18em}
+.controls,.pick,.seek{margin:15px 0}
+label{display:flex;flex-direction:column;font-size:12px;font-weight:600;min-width:0;flex:1}
+button,select{background:white;border:1px solid #b6c9d2;border-radius:7px;padding:8px;font:14px "Microsoft YaHei";color:#17364a;min-width:0;cursor:pointer}
+button:disabled{opacity:.5}button.active,button:hover{background:#00675f;border-color:#00675f;color:white}
+.cards{background:#122f45;color:#fff;border-radius:13px;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:14px 18px}
+.cards span{display:block;font-size:12px;color:#c8dce5}.cards b{font:600 clamp(18px,2.8vw,28px)/1.55 Consolas}
+.cards div:last-child b{color:#75d7c8}
+#note{margin-top:8px}.pick label:last-child{flex:2}
+.seek{background:#e4edf0;padding:10px;border-radius:10px}
+.seek input{flex:1;min-width:100px;accent-color:#00675f}
+#explain{font-size:14px;font-weight:600;margin:10px 0}
+.duel{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+article{background:#fff;border:1px solid #d8e3e9;border-top:4px solid #356690;border-radius:10px;min-width:0;padding:15px}
+article+article{border-top-color:#008372}
+svg{display:block;width:100%;margin:10px auto}
+.controls label{min-width:104px}
+.axis{display:flex;justify-content:space-between;font-size:12px;gap:4px}.axis span{flex:1;text-align:center;word-break:break-all}
+.axis .mark{font-weight:700;color:#01605f}
+.probs{height:68px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.probs i{width:64%;display:block;background:#96afc2;border-radius:3px 3px 0 0}
+.mark i{background:#008372}
+.pill{font-size:13px;border-radius:6px;padding:3px 7px;background:#eaf3ef}
+.predict{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:14px 0}
+#prob{font-size:14px}
+#test{background:#fbe3a4;color:#6c4614}
+details{margin:16px 0;border-top:1px solid #d1dce2;padding:10px 0}
+summary{cursor:pointer}#error{color:#8d2800}
+@media(max-width:680px){main{padding:12px}.duel{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.seek input{order:2;flex-basis:100%}.pick label:last-child{flex-basis:100%}.seek{gap:6px}button{padding:7px}}
+</style>
+<main>
+<div id="test"></div>
+<header><div><small>G18　/　GOLD · M294</small><h1>对手本来会往哪边走？</h1></div><button id="reset">重置筛选</button></header>
+<p class="note">对齐同一金球起点，比较保持原路和视觉换线时对手的预期指令与真实指令。</p>
+<div class="controls"><label>物理条件<select id="domain"><option value="">标准与扰动</option><option value="fixed">标准</option><option value="noise">扰动</option></select></label><label>本车执色<select id="side"><option value="">红白双方</option><option value="0">执红</option><option value="1">执白</option></select></label><label>对手<select id="role"><option value="">四个控制器</option></select></label></div>
+<div class="cards"><div><span>有效 / 排定</span><b id="n"></b></div><div><span>换线机会 / 介入</span><b id="used"></b></div><div><span>纯胜 · PPO → G18</span><b id="wins"></b></div><div><span>净胜差 / 胜率差</span><b id="diff"></b></div></div>
+<p id="note" class="note"></p>
+<div class="pick"><label>回放类型<select id="effect"><option value="all">全部配对</option><option value="plus">换线救回</option><option value="minus">换线失胜</option><option value="20">3.00 秒换线</option><option value="24">3.60 秒换线</option><option value="reject">否决换线</option><option value="none">未出现机会</option></select></label>
+<label>起点<select id="row"></select></label></div>
+<div id="explain"></div>
+<div class="predict"><b>提前预测</b><button data-h="0">+0.6 秒</button><button data-h="1">+1.2 秒</button><button data-h="2">+2.4 秒</button><span id="prob"></span></div>
+<div class="seek"><button id="prev">←</button><button id="next">→</button><b id="time"></b><input id="frame" aria-label="运动时间" min="0" type="range"><button id="point">决策时刻</button><button id="end">终局</button></div>
+<div id="error"></div>
+<section class="duel"><article id="a"></article><article id="b"></article></section>
+<details class="note"><summary>怎么读这张图</summary>黄框标本车。原 PPO 和 G18 在相同场地各自真实运行，显示下发命令前位置与终局，位置按毫米取整。相邻时刻不等距，未作补帧。横向朝我方或对方指相对球门的方向，上为场地负 Y，下为正 Y。速度不足 0.10 m/s 计停。指令方向来自对手的仿真控制器，只用于事后判断，不是模型输入。柱状条为决策时预测的未来分布，深色标记当时刻的实测类别，终局类表示比赛已经结束。没有真正换线时，无法核对换线后的反应。方向变化也可能来自碰撞或受阻，不能证明有意诱骗。风险局数来自仿真标记。区间与验收标准见同目录报告。</details>
+</main>
+<script>
+'use strict';
+const db=__REPLAY__, el=k=>document.getElementById(k),v=k=>el(k).value,set=(k,x)=>el(k).textContent=x;
+const self=['停','朝我方','朝对方','向上','向下','终局'],outcome=['我方胜','对手胜','同时进球','未得分','无效'],delay=[4,8,16],last=db.ticks.length;
+const sign=x=>(x>0?'+':'')+x,diff=r=>(r.g18[0]===0)-(r.ppo[0]===0),pc=x=>(100*x).toFixed(1)+'%';
+let subset=[],picked=[],all,frames,h=1;
+if(db.test)set('test','临时样例，仅检验交互，不能引用为实验结果');
+db.rows.forEach((r,i)=>r.id=i);for(const r of db.roles)el('role').add(new Option(r,r));el('frame').max=last;
+function update(){
+ const rows=db.rows.filter(r=>(!v('domain')||v('domain')===r.domain)&&(!v('side')||+v('side')===r.side)&&(!v('role')||v('role')===r.role));
+ subset=rows.filter(r=>r.ppo[0]!==4&&r.g18[0]!==4);
+ const n=subset.length,count=f=>subset.filter(f).length;
+ const a=count(r=>!r.ppo[0]),b=count(r=>!r.g18[0]);
+ set('n',n+' / '+rows.length);set('used',count(r=>r.offer)+' / '+count(r=>r.action));
+ set('wins',a+' → '+b);set('diff',n?sign(b-a)+' / '+sign((100*(b-a)/n).toFixed(2))+'pp':'—');
+ set('note','救回 '+count(r=>diff(r)>0)+' 局，失胜 '+count(r=>diff(r)<0)+' 局。风险局 '+count(r=>r.ppo[2])+' → '+count(r=>r.g18[2])+'。下方回放类型不会改变以上分母。');
+ choose();
+}
+function choose(){
+ const f=v('effect');
+ picked=subset.filter(r=>f==='all'||(f==='plus'&&diff(r)>0)||(f==='minus'&&diff(r)<0)||(f==='reject'&&r.offer&&!r.action)||(f==='none'&&!r.offer)||String(r.action)===f);
+ picked.sort((a,b)=>diff(b)-diff(a)||b.action-a.action);
+ el('row').replaceChildren();
+ picked.forEach((r,i)=>el('row').add(new Option((i+1)+' / '+picked.length+'　'+r.board+' · '+r.role+' · '+(r.side?'白':'红')+' · '+(diff(r)>0?'救回':diff(r)<0?'失胜':r.action?'换线':r.offer?'否决':'原路'),i)));
+ if(!picked.length)el('row').add(new Option('没有匹配的起点',''));
+ jump();
+}
+function jump(){el('frame').value=db.ticks.indexOf(delay[h]);render()}
+function field(x,r){
+ let s='<svg aria-label="棋阵" role="img" viewBox="-8 -8 3016 2016"><rect width="3000" height="2000" fill="#ecf2f4" stroke="#6688a0" stroke-width="14"/><path d="M1500 0V2000" stroke="#9eb8bb" stroke-width="8" stroke-dasharray="32 28"/>';
+ const c=['#be4733','white'];
+ for(let j=0;j<2;j++){
+  s+='<rect x="'+(2600*j)+'" y="700" width="400" height="600" fill="'+(j?'#fff':'#efc7bf')+'" stroke="#7a99a4" stroke-width="9"/>';
+  s+='<rect x="'+(x[1+j*2]-147)+'" y="'+(x[2+j*2]-147)+'" width="294" height="294" stroke="'+(r.side===j?'#ec9e0b':'#344d5d')+'" stroke-width="'+(r.side===j?28:12)+'" fill="'+c[j]+'"/>';
+ }
+ r.colors.forEach((k,i)=>s+='<circle cx="'+x[5+2*i]+'" cy="'+x[6+2*i]+'" r="33.5" fill="'+c[k-1]+'" stroke="#253d4d" stroke-width="7"/>');
+ return s+'</svg>';
+}
+function render(){
+ const r=picked[+v('row')],f=+v('frame'),t=db.ticks[f],goal=db.ticks.indexOf(delay[h]);
+ for(let k of ['prev','next','point','frame','end','row'])el(k).disabled=!r;
+ document.querySelectorAll('[data-h]').forEach((b,i)=>{b.classList.toggle('active',i===h);b.disabled=!r||!r.offer});
+ if(!r){for(let k of ['a','b','time','prob','explain'])set(k,'');return}
+ el('prev').disabled=f===0;el('next').disabled=f===last;
+ const anchor=r.offer||20;
+ set('time',f===last?'终局':((anchor+t)*.15).toFixed(2)+' 秒');
+ set('explain',r.offer?((r.offer*.15).toFixed(2)+' 秒'+(r.action?'改用技能 '+r.fast:'否决技能 '+r.fast+'，继续 PPO')+'。模型预计换线后胜率差 '+sign((r.effect[0]*100).toFixed(1))+'，风险率差 '+sign((r.effect[1]*100).toFixed(1))+' 个百分点。'):'没有出现原视觉换线机会，保持 PPO。由 3.00 秒开始对照。');
+ const block=(j,k)=>{let a=((r.id*2+j)*(last+1)+k)*73;return frames.subarray(a,a+73)};
+ const a=block(0,goal)[0],b=block(1,goal)[0];
+ const status=a===5||b===5?'已有终局':a!==b?'方向改变':'方向相同';
+ set('prob',!r.offer?'不外推':('两条路径仍有效且方向变化的概率 '+pc(r.forecast[h*14+13])+' · '+(r.action?'实测'+status:'未实际换线')));
+ for(let j=0;j<2;j++){
+  const x=block(j,f),y=r[j?'g18':'ppo'],actual=j?b:a;
+  let html='<div class="head"><h2>'+(j?'G18 · 筛选后':'原 PPO')+'</h2><span class="pill">'+outcome[y[0]]+' · '+(y[1]||60).toFixed(2)+' 秒</span></div>'+field(x,r);
+  html+='<div>'+(x[0]===5?'终局位置':'当前对手指令　'+self[x[0]]+' ('+x[71]+', '+x[72]+') mm/s')+'</div>';
+  if(r.offer){
+   html+='<small>决策后 '+(.15*delay[h]).toFixed(1)+' 秒 · '+(j?'预测换线':'预测原路')+' · '+(j&&!r.action?'没有换线观测':'实测'+self[actual])+'</small><div class="axis">';
+   self.forEach((q,k)=>{const p=r.forecast[h*14+j*6+k];html+='<span class="'+(k===actual&&(!j||r.action)?'mark':'')+'"><div class="probs">'+Math.round(p*100)+'%<i style="height:'+Math.round(p*46)+'px"></i></div>'+q+'</span>'});
+   html+='</div>';
+  }
+  el(j?'b':'a').innerHTML=html;
+ }
+ el('a').dataset.ready='1';
+}
+async function init(){
+ const zipped=Uint8Array.from(atob(db.motion),c=>c.charCodeAt(0));
+ frames=new Int16Array(await new Response(new Blob([zipped]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer());
+ for(let k of ['domain','side','role'])el(k).onchange=update;
+ el('effect').onchange=choose;el('row').onchange=jump;
+ el('reset').onclick=()=>{for(let k of ['domain','side','role','effect'])el(k).selectedIndex=0;h=1;update()};
+ document.querySelectorAll('[data-h]').forEach((b,i)=>b.onclick=()=>{h=i;jump()});
+ el('point').onclick=()=>{el('frame').value=db.ticks.indexOf(0);render()};
+ el('end').onclick=()=>{el('frame').value=last;render()};
+ el('prev').onclick=()=>{el('frame').stepDown();render()};el('next').onclick=()=>{el('frame').stepUp();render()};
+ el('frame').oninput=render;
+ update();
+}
+init().catch(e=>set('error','轨迹展开失败，需支持 gzip 解压的新版浏览器。'+e.message));
+</script></html>

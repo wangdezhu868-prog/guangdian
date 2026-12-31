@@ -1,0 +1,103 @@
+{
+  "sources": {
+    "hold": {
+      "font": "simfang.ttf",
+      "sha256": "5d70d6a140ecda418fb89830a3bf3440dca1cff1ed54c47dfb2ae2835309ccbd"
+    },
+    "fresh": {
+      "font": "SIMYOU.TTF",
+      "sha256": "df9f964270e9e56ee80e58de363a1164cfcc5b7fdee8642d6e3e8260de45e335"
+    },
+    "unseen": {
+      "font": "STXIHEI.TTF",
+      "sha256": "ada5c4324aaedc36d61513654ea4583a1f7eb3b8df5d64362ec40158b289599b"
+    }
+  },
+  "scope": "Synthetic held-out fonts only. Resample paired frames within font. No real calibration.",
+  "all": {
+    "near": {
+      "n": 3045,
+      "correct": 2440,
+      "wrong": 463,
+      "unknown": 141,
+      "missed": 1,
+      "false_king": 41,
+      "miss_king": 97
+    },
+    "glyph": {
+      "n": 3045,
+      "correct": 2786,
+      "wrong": 172,
+      "unknown": 86,
+      "missed": 1,
+      "false_king": 5,
+      "miss_king": 29
+    },
+    "dual": {
+      "n": 3045,
+      "correct": 2344,
+      "wrong": 373,
+      "unknown": 328,
+      "missed": 0,
+      "false_king": 33,
+      "miss_king": 115
+    },
+    "plus": {
+      "n": 3045,
+      "correct": 2563,
+      "wrong": 147,
+      "unknown": 335,
+      "missed": 0,
+      "false_king": 5,
+      "miss_king": 68
+    }
+  },
+  "contact": {
+    "near": {
+      "n": 375,
+      "correct": 252,
+      "wrong": 97,
+      "unknown": 26,
+      "missed": 0,
+      "false_king": 2,
+      "miss_king": 19
+    },
+    "glyph": {
+      "n": 375,
+      "correct": 291,
+      "wrong": 61,
+      "unknown": 23,
+      "missed": 0,
+      "false_king": 1,
+      "miss_king": 13
+    },
+    "dual": {
+      "n": 375,
+      "correct": 252,
+      "wrong": 97,
+      "unknown": 26,
+      "missed": 0,
+      "false_king": 2,
+      "miss_king": 19
+    },
+    "plus": {
+      "n": 375,
+      "correct": 291,
+      "wrong": 61,
+      "unknown": 23,
+      "missed": 0,
+      "false_king": 1,
+      "miss_king": 13
+    }
+  },
+  "paired_dual_correct_wrong_delta_pp_ci": [
+    [
+      6.254041197454041,
+      8.150779252829064
+    ],
+    [
+      -8.433808836231902,
+      -6.399920566909449
+    ]
+  ]
+}

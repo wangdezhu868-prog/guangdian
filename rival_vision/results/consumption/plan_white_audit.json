@@ -1,0 +1,1720 @@
+{
+  "input_sha256": "8434d4c1f246bca64907c6833dccf62bdf819756dfb0e74c81f05b4398a87743",
+  "runs": [
+    {
+      "source": "synthetic",
+      "team": "white",
+      "scope": "hypothetical_gates",
+      "session_sha256": "3af6f2c1d047d399bcb9243aeb39b03490ebfcb569a61e3e846b8bfe8e09fee3",
+      "run_id": null,
+      "sent_frames": 0,
+      "counts": {
+        "opponent_valid_for_search": 14,
+        "previous_blitz_deadline_passed": 0,
+        "carried_blitz": 0,
+        "carried_past_deadline": 0,
+        "carried_without_current_candidate": 0,
+        "carried_with_blocked_segment": 0,
+        "waypoint_differs": 0,
+        "push_segment_differs": 0,
+        "local_detour": 0,
+        "late": 0,
+        "calls": 16,
+        "feasible": 2,
+        "feasible_without": 16,
+        "difference": {
+          "same_route_and_score": 2,
+          "only_without_opponent": 14
+        }
+      },
+      "calls": [
+        {
+          "now_s": 0.15,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": false,
+          "recorded_best": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              0.3220495581626892,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              0.3220495581626892,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "same_route_and_score",
+          "blocked_segments": null,
+          "score_delta_without_minus_with": 0.0,
+          "proposed_skill": 0,
+          "active_skill": 0,
+          "route": "committed",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 9.358980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": [
+            1500.0,
+            1354.9000244140625
+          ],
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 1150000000,
+          "epoch": 3,
+          "call": 0,
+          "late": false,
+          "visual_evidence": "unconfirmed",
+          "fix_age_ms": null,
+          "model_age_ms": null,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "forward": true,
+          "selected_skill": 0,
+          "local_detour": false
+        },
+        {
+          "now_s": 0.3,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              0.7045495510101318,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 0,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 9.358980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 1300000000,
+          "epoch": 3,
+          "call": 1,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2338.953125,
+            871.3939819335938
+          ],
+          "forward": false,
+          "selected_skill": 0,
+          "local_detour": false
+        },
+        {
+          "now_s": 0.45,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              1.0842475891113281,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 9.358980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 1450000000,
+          "epoch": 3,
+          "call": 2,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2318.505615234375,
+            882.6098022460938
+          ],
+          "forward": true,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 0.6,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              1.4611645936965942,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 9.358980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 1600000000,
+          "epoch": 3,
+          "call": 3,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2307.41357421875,
+            892.3947143554688
+          ],
+          "forward": false,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 0.75,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              1.835321307182312,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 9.358980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 1750000000,
+          "epoch": 3,
+          "call": 4,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2302.49755859375,
+            900.717041015625
+          ],
+          "forward": true,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 0.9,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              1.8595495223999023,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 9.358980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 1900000000,
+          "epoch": 3,
+          "call": 5,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2296.5517578125,
+            908.26611328125
+          ],
+          "forward": false,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 1.05,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.798453330993652,
+              0.0,
+              1.8719149827957153,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 9.358980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 2050000000,
+          "epoch": 3,
+          "call": 6,
+          "late": false,
+          "visual_evidence": "no_new_pair",
+          "fix_age_ms": 250.0,
+          "model_age_ms": 250.0,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2296.5517578125,
+            908.26611328125
+          ],
+          "forward": true,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 1.2,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.67902946472168,
+              0.0,
+              1.884214162826538,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 9.358980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 2200000000,
+          "epoch": 3,
+          "call": 7,
+          "late": false,
+          "visual_evidence": "no_new_pair",
+          "fix_age_ms": 400.0,
+          "model_age_ms": 400.0000059604645,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2296.5517578125,
+            908.26611328125
+          ],
+          "forward": false,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 1.35,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.560718536376953,
+              0.0,
+              1.896447777748108,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 9.358980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 2350000000,
+          "epoch": 3,
+          "call": 8,
+          "late": false,
+          "visual_evidence": "no_new_pair",
+          "fix_age_ms": 550.0,
+          "model_age_ms": 550.000011920929,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2296.5517578125,
+            908.26611328125
+          ],
+          "forward": true,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 1.65,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": false,
+          "recorded_best": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              0.3220495581626892,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              0.3220495581626892,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "same_route_and_score",
+          "blocked_segments": null,
+          "score_delta_without_minus_with": 0.0,
+          "proposed_skill": 0,
+          "active_skill": 0,
+          "route": "committed",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 10.858980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": [
+            1500.0,
+            1354.9000244140625
+          ],
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 2650000000,
+          "epoch": 4,
+          "call": 0,
+          "late": false,
+          "visual_evidence": "unconfirmed",
+          "fix_age_ms": null,
+          "model_age_ms": null,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "forward": true,
+          "selected_skill": 0,
+          "local_detour": false
+        },
+        {
+          "now_s": 1.8,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              0.7045495510101318,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 0,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 10.858980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 2800000000,
+          "epoch": 4,
+          "call": 1,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2250.39794921875,
+            966.9996337890625
+          ],
+          "forward": false,
+          "selected_skill": 0,
+          "local_detour": false
+        },
+        {
+          "now_s": 1.95,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              1.0842475891113281,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 10.858980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 2950000000,
+          "epoch": 4,
+          "call": 2,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2249.831787109375,
+            973.5645141601562
+          ],
+          "forward": true,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 2.1,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              1.4611645936965942,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 10.858980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 3100000000,
+          "epoch": 4,
+          "call": 3,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2250.866943359375,
+            990.5535888671875
+          ],
+          "forward": false,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 2.25,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              1.835321307182312,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 10.858980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 3250000000,
+          "epoch": 4,
+          "call": 4,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2245.76953125,
+            1000.6127319335938
+          ],
+          "forward": true,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 2.4,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              1.8595495223999023,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 10.858980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 3400000000,
+          "epoch": 4,
+          "call": 5,
+          "late": false,
+          "visual_evidence": "confirmed",
+          "fix_age_ms": 100.0,
+          "model_age_ms": 100.00000149011612,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2236.04248046875,
+            1007.4657592773438
+          ],
+          "forward": false,
+          "selected_skill": 9,
+          "local_detour": false
+        },
+        {
+          "now_s": 2.55,
+          "active_belief_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "opponent_valid_for_search": true,
+          "recorded_best": null,
+          "without_opponent": {
+            "score": 3.117129325866699,
+            "aff": [
+              1.0,
+              12.9190034866333,
+              0.0,
+              1.8558416366577148,
+              5.401307582855225,
+              0.0
+            ],
+            "route_mm": [
+              [
+                1500.0,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                1354.9000244140625
+              ],
+              [
+                923.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ],
+              [
+                2586.5,
+                999.9000244140625
+              ]
+            ],
+            "push_phase": 3
+          },
+          "difference": "only_without_opponent",
+          "blocked_segments": [
+            3
+          ],
+          "score_delta_without_minus_with": null,
+          "proposed_skill": 9,
+          "active_skill": 0,
+          "route": "continued",
+          "phase": 0,
+          "waypoint_mm": [
+            1500.0,
+            1345.0
+          ],
+          "previous_blitz_deadline_passed": false,
+          "active_deadline_s": 10.858980178833008,
+          "remaining_blitz_blocked_segments": null,
+          "carried_blitz": false,
+          "carried_past_deadline": false,
+          "carried_with_blocked_segment": false,
+          "carried_without_current_candidate": false,
+          "fresh_blitz_waypoint_mm": null,
+          "waypoint_differs": null,
+          "push_segment_differs": null,
+          "tick_ns": 3550000000,
+          "epoch": 4,
+          "call": 6,
+          "late": false,
+          "visual_evidence": "unconfirmed",
+          "fix_age_ms": 250.0,
+          "model_age_ms": 250.0,
+          "cached_seen": false,
+          "own_mm": [
+            1500.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            2236.04248046875,
+            1007.4657592773438
+          ],
+          "forward": true,
+          "selected_skill": 9,
+          "local_detour": false
+        }
+      ]
+    }
+  ]
+}

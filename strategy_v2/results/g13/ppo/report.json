@@ -1,0 +1,6310 @@
+{
+  "base": "ppo",
+  "comparisons": {
+    "vs_first": {
+      "all": {
+        "n": 1920,
+        "changed": 28,
+        "wins": [
+          1012,
+          1001
+        ],
+        "risk": [
+          215,
+          215
+        ],
+        "outcomes": [
+          1001,
+          897,
+          0,
+          22
+        ],
+        "gain": 0,
+        "loss": 11,
+        "early_gain": 0,
+        "early_loss": 9,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -11.0,
+          "pp": -0.5729,
+          "ci": [
+            -1.3021,
+            -0.0521
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 4,
+          "zero_layouts": 44,
+          "layouts": 48
+        },
+        "risk_difference": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        },
+        "late_loss_fate": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "at": {
+          "5": [
+            188,
+            75,
+            0,
+            1657
+          ],
+          "6": [
+            419,
+            232,
+            0,
+            1269
+          ],
+          "8": [
+            716,
+            511,
+            0,
+            693
+          ],
+          "12": [
+            829,
+            633,
+            0,
+            458
+          ],
+          "20": [
+            917,
+            771,
+            0,
+            232
+          ],
+          "60": [
+            1001,
+            897,
+            0,
+            22
+          ]
+        }
+      },
+      "main": {
+        "n": 960,
+        "changed": 16,
+        "wins": [
+          545,
+          540
+        ],
+        "risk": [
+          97,
+          97
+        ],
+        "outcomes": [
+          540,
+          416,
+          0,
+          4
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.5625,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "random": {
+        "n": 960,
+        "changed": 12,
+        "wins": [
+          467,
+          461
+        ],
+        "risk": [
+          118,
+          118
+        ],
+        "outcomes": [
+          461,
+          481,
+          0,
+          18
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -0.625,
+          "ci": [
+            -1.6667,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 3,
+          "zero_layouts": 45,
+          "layouts": 48
+        }
+      },
+      "A": {
+        "n": 960,
+        "changed": 16,
+        "wins": [
+          510,
+          504
+        ],
+        "risk": [
+          124,
+          124
+        ],
+        "outcomes": [
+          504,
+          443,
+          0,
+          13
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -0.625,
+          "ci": [
+            -1.7708,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "B": {
+        "n": 960,
+        "changed": 12,
+        "wins": [
+          502,
+          497
+        ],
+        "risk": [
+          91,
+          91
+        ],
+        "outcomes": [
+          497,
+          454,
+          0,
+          9
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.4583,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "red": {
+        "n": 960,
+        "changed": 22,
+        "wins": [
+          538,
+          532
+        ],
+        "risk": [
+          98,
+          98
+        ],
+        "outcomes": [
+          532,
+          416,
+          0,
+          12
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -0.625,
+          "ci": [
+            -1.7708,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "white": {
+        "n": 960,
+        "changed": 6,
+        "wins": [
+          474,
+          469
+        ],
+        "risk": [
+          117,
+          117
+        ],
+        "outcomes": [
+          469,
+          481,
+          0,
+          10
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.4583,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "op_ppo": {
+        "n": 384,
+        "changed": 5,
+        "wins": [
+          190,
+          189
+        ],
+        "risk": [
+          35,
+          35
+        ],
+        "outcomes": [
+          189,
+          192,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 1,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -1.0,
+          "pp": -0.2604,
+          "ci": [
+            -0.7812,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "op_br2": {
+        "n": 384,
+        "changed": 7,
+        "wins": [
+          208,
+          205
+        ],
+        "risk": [
+          41,
+          41
+        ],
+        "outcomes": [
+          205,
+          172,
+          0,
+          7
+        ],
+        "gain": 0,
+        "loss": 3,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -3.0,
+          "pp": -0.7812,
+          "ci": [
+            -1.8229,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 3,
+          "zero_layouts": 45,
+          "layouts": 48
+        }
+      },
+      "op_br3": {
+        "n": 384,
+        "changed": 7,
+        "wins": [
+          221,
+          218
+        ],
+        "risk": [
+          38,
+          38
+        ],
+        "outcomes": [
+          218,
+          161,
+          0,
+          5
+        ],
+        "gain": 0,
+        "loss": 3,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -3.0,
+          "pp": -0.7812,
+          "ci": [
+            -1.8229,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 3,
+          "zero_layouts": 45,
+          "layouts": 48
+        }
+      },
+      "op_raid": {
+        "n": 384,
+        "changed": 5,
+        "wins": [
+          200,
+          198
+        ],
+        "risk": [
+          47,
+          47
+        ],
+        "outcomes": [
+          198,
+          182,
+          0,
+          4
+        ],
+        "gain": 0,
+        "loss": 2,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -2.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.3021,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "op_buzzer": {
+        "n": 384,
+        "changed": 4,
+        "wins": [
+          193,
+          191
+        ],
+        "risk": [
+          54,
+          54
+        ],
+        "outcomes": [
+          191,
+          190,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 2,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -2.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.3021,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "main_A_red": {
+        "n": 240,
+        "changed": 10,
+        "wins": [
+          160,
+          155
+        ],
+        "risk": [
+          26,
+          26
+        ],
+        "outcomes": [
+          155,
+          84,
+          0,
+          1
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -2.0833,
+          "ci": [
+            -6.25,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "main_A_white": {
+        "n": 240,
+        "changed": 0,
+        "wins": [
+          122,
+          122
+        ],
+        "risk": [
+          28,
+          28
+        ],
+        "outcomes": [
+          122,
+          118,
+          0,
+          0
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "main_A": {
+        "n": 480,
+        "changed": 10,
+        "wins": [
+          282,
+          277
+        ],
+        "risk": [
+          54,
+          54
+        ],
+        "outcomes": [
+          277,
+          202,
+          0,
+          1
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.0417,
+          "ci": [
+            -3.125,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "main_B_red": {
+        "n": 240,
+        "changed": 6,
+        "wins": [
+          134,
+          134
+        ],
+        "risk": [
+          19,
+          19
+        ],
+        "outcomes": [
+          134,
+          105,
+          0,
+          1
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "main_B_white": {
+        "n": 240,
+        "changed": 0,
+        "wins": [
+          129,
+          129
+        ],
+        "risk": [
+          24,
+          24
+        ],
+        "outcomes": [
+          129,
+          109,
+          0,
+          2
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "main_B": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          263,
+          263
+        ],
+        "risk": [
+          43,
+          43
+        ],
+        "outcomes": [
+          263,
+          214,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "main_red": {
+        "n": 480,
+        "changed": 16,
+        "wins": [
+          294,
+          289
+        ],
+        "risk": [
+          45,
+          45
+        ],
+        "outcomes": [
+          289,
+          189,
+          0,
+          2
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.0417,
+          "ci": [
+            -3.125,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "main_white": {
+        "n": 480,
+        "changed": 0,
+        "wins": [
+          251,
+          251
+        ],
+        "risk": [
+          52,
+          52
+        ],
+        "outcomes": [
+          251,
+          227,
+          0,
+          2
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "random_A_red": {
+        "n": 240,
+        "changed": 6,
+        "wins": [
+          129,
+          128
+        ],
+        "risk": [
+          31,
+          31
+        ],
+        "outcomes": [
+          128,
+          105,
+          0,
+          7
+        ],
+        "gain": 0,
+        "loss": 1,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -1.0,
+          "pp": -0.4167,
+          "ci": [
+            -1.25,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "random_A_white": {
+        "n": 240,
+        "changed": 0,
+        "wins": [
+          99,
+          99
+        ],
+        "risk": [
+          39,
+          39
+        ],
+        "outcomes": [
+          99,
+          136,
+          0,
+          5
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "random_A": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          228,
+          227
+        ],
+        "risk": [
+          70,
+          70
+        ],
+        "outcomes": [
+          227,
+          241,
+          0,
+          12
+        ],
+        "gain": 0,
+        "loss": 1,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -1.0,
+          "pp": -0.2083,
+          "ci": [
+            -0.625,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "random_B_red": {
+        "n": 240,
+        "changed": 0,
+        "wins": [
+          115,
+          115
+        ],
+        "risk": [
+          22,
+          22
+        ],
+        "outcomes": [
+          115,
+          122,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "random_B_white": {
+        "n": 240,
+        "changed": 6,
+        "wins": [
+          124,
+          119
+        ],
+        "risk": [
+          26,
+          26
+        ],
+        "outcomes": [
+          119,
+          118,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -2.0833,
+          "ci": [
+            -5.8333,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "random_B": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          239,
+          234
+        ],
+        "risk": [
+          48,
+          48
+        ],
+        "outcomes": [
+          234,
+          240,
+          0,
+          6
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.0417,
+          "ci": [
+            -2.9167,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "random_red": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          244,
+          243
+        ],
+        "risk": [
+          53,
+          53
+        ],
+        "outcomes": [
+          243,
+          227,
+          0,
+          10
+        ],
+        "gain": 0,
+        "loss": 1,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -1.0,
+          "pp": -0.2083,
+          "ci": [
+            -0.625,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "random_white": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          223,
+          218
+        ],
+        "risk": [
+          65,
+          65
+        ],
+        "outcomes": [
+          218,
+          254,
+          0,
+          8
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.0417,
+          "ci": [
+            -2.9167,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "A_red": {
+        "n": 480,
+        "changed": 16,
+        "wins": [
+          289,
+          283
+        ],
+        "risk": [
+          57,
+          57
+        ],
+        "outcomes": [
+          283,
+          189,
+          0,
+          8
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.25,
+          "ci": [
+            -3.5417,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "A_white": {
+        "n": 480,
+        "changed": 0,
+        "wins": [
+          221,
+          221
+        ],
+        "risk": [
+          67,
+          67
+        ],
+        "outcomes": [
+          221,
+          254,
+          0,
+          5
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "B_red": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          249,
+          249
+        ],
+        "risk": [
+          41,
+          41
+        ],
+        "outcomes": [
+          249,
+          227,
+          0,
+          4
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "B_white": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          253,
+          248
+        ],
+        "risk": [
+          50,
+          50
+        ],
+        "outcomes": [
+          248,
+          227,
+          0,
+          5
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.0417,
+          "ci": [
+            -2.9167,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "random_delay": {
+        "n": 420,
+        "changed": 1,
+        "wins": [
+          188,
+          188
+        ],
+        "risk": [
+          55,
+          55
+        ],
+        "outcomes": [
+          188,
+          221,
+          0,
+          11
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 21,
+          "layouts": 21
+        }
+      },
+      "random_immediate": {
+        "n": 540,
+        "changed": 11,
+        "wins": [
+          279,
+          273
+        ],
+        "risk": [
+          63,
+          63
+        ],
+        "outcomes": [
+          273,
+          260,
+          0,
+          7
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.1111,
+          "ci": [
+            -2.9167,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 3,
+          "zero_layouts": 24,
+          "layouts": 27
+        }
+      }
+    },
+    "vs_repeat_requested": {
+      "all": {
+        "n": 1920,
+        "changed": 28,
+        "wins": [
+          1012,
+          1001
+        ],
+        "risk": [
+          215,
+          215
+        ],
+        "outcomes": [
+          1001,
+          897,
+          0,
+          22
+        ],
+        "gain": 0,
+        "loss": 11,
+        "early_gain": 0,
+        "early_loss": 9,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -11.0,
+          "pp": -0.5729,
+          "ci": [
+            -1.3542,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 3,
+          "zero_layouts": 45,
+          "layouts": 48
+        },
+        "risk_difference": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        },
+        "late_loss_fate": [
+          2,
+          0,
+          0,
+          0
+        ],
+        "at": {
+          "5": [
+            188,
+            75,
+            0,
+            1657
+          ],
+          "6": [
+            419,
+            232,
+            0,
+            1269
+          ],
+          "8": [
+            716,
+            511,
+            0,
+            693
+          ],
+          "12": [
+            829,
+            633,
+            0,
+            458
+          ],
+          "20": [
+            917,
+            771,
+            0,
+            232
+          ],
+          "60": [
+            1001,
+            897,
+            0,
+            22
+          ]
+        }
+      },
+      "main": {
+        "n": 960,
+        "changed": 16,
+        "wins": [
+          545,
+          540
+        ],
+        "risk": [
+          97,
+          97
+        ],
+        "outcomes": [
+          540,
+          416,
+          0,
+          4
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.5625,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "random": {
+        "n": 960,
+        "changed": 12,
+        "wins": [
+          467,
+          461
+        ],
+        "risk": [
+          118,
+          118
+        ],
+        "outcomes": [
+          461,
+          481,
+          0,
+          18
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -0.625,
+          "ci": [
+            -1.6667,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "A": {
+        "n": 960,
+        "changed": 16,
+        "wins": [
+          509,
+          504
+        ],
+        "risk": [
+          124,
+          124
+        ],
+        "outcomes": [
+          504,
+          443,
+          0,
+          13
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.5625,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "B": {
+        "n": 960,
+        "changed": 12,
+        "wins": [
+          503,
+          497
+        ],
+        "risk": [
+          91,
+          91
+        ],
+        "outcomes": [
+          497,
+          454,
+          0,
+          9
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -0.625,
+          "ci": [
+            -1.6667,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "red": {
+        "n": 960,
+        "changed": 22,
+        "wins": [
+          537,
+          532
+        ],
+        "risk": [
+          98,
+          98
+        ],
+        "outcomes": [
+          532,
+          416,
+          0,
+          12
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.5625,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "white": {
+        "n": 960,
+        "changed": 6,
+        "wins": [
+          475,
+          469
+        ],
+        "risk": [
+          117,
+          117
+        ],
+        "outcomes": [
+          469,
+          481,
+          0,
+          10
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -0.625,
+          "ci": [
+            -1.6667,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "op_ppo": {
+        "n": 384,
+        "changed": 5,
+        "wins": [
+          190,
+          189
+        ],
+        "risk": [
+          35,
+          35
+        ],
+        "outcomes": [
+          189,
+          192,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 1,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -1.0,
+          "pp": -0.2604,
+          "ci": [
+            -0.7812,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "op_br2": {
+        "n": 384,
+        "changed": 7,
+        "wins": [
+          208,
+          205
+        ],
+        "risk": [
+          41,
+          41
+        ],
+        "outcomes": [
+          205,
+          172,
+          0,
+          7
+        ],
+        "gain": 0,
+        "loss": 3,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -3.0,
+          "pp": -0.7812,
+          "ci": [
+            -1.8229,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 3,
+          "zero_layouts": 45,
+          "layouts": 48
+        }
+      },
+      "op_br3": {
+        "n": 384,
+        "changed": 7,
+        "wins": [
+          221,
+          218
+        ],
+        "risk": [
+          38,
+          38
+        ],
+        "outcomes": [
+          218,
+          161,
+          0,
+          5
+        ],
+        "gain": 0,
+        "loss": 3,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 0,
+        "late_loss": 1,
+        "estimate": {
+          "delta": -3.0,
+          "pp": -0.7812,
+          "ci": [
+            -1.8229,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 3,
+          "zero_layouts": 45,
+          "layouts": 48
+        }
+      },
+      "op_raid": {
+        "n": 384,
+        "changed": 5,
+        "wins": [
+          200,
+          198
+        ],
+        "risk": [
+          47,
+          47
+        ],
+        "outcomes": [
+          198,
+          182,
+          0,
+          4
+        ],
+        "gain": 0,
+        "loss": 2,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -2.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.3021,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "op_buzzer": {
+        "n": 384,
+        "changed": 4,
+        "wins": [
+          193,
+          191
+        ],
+        "risk": [
+          54,
+          54
+        ],
+        "outcomes": [
+          191,
+          190,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 2,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -2.0,
+          "pp": -0.5208,
+          "ci": [
+            -1.3021,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "main_A_red": {
+        "n": 240,
+        "changed": 10,
+        "wins": [
+          160,
+          155
+        ],
+        "risk": [
+          26,
+          26
+        ],
+        "outcomes": [
+          155,
+          84,
+          0,
+          1
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -2.0833,
+          "ci": [
+            -6.25,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "main_A_white": {
+        "n": 240,
+        "changed": 0,
+        "wins": [
+          122,
+          122
+        ],
+        "risk": [
+          28,
+          28
+        ],
+        "outcomes": [
+          122,
+          118,
+          0,
+          0
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "main_A": {
+        "n": 480,
+        "changed": 10,
+        "wins": [
+          282,
+          277
+        ],
+        "risk": [
+          54,
+          54
+        ],
+        "outcomes": [
+          277,
+          202,
+          0,
+          1
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.0417,
+          "ci": [
+            -3.125,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "main_B_red": {
+        "n": 240,
+        "changed": 6,
+        "wins": [
+          134,
+          134
+        ],
+        "risk": [
+          19,
+          19
+        ],
+        "outcomes": [
+          134,
+          105,
+          0,
+          1
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "main_B_white": {
+        "n": 240,
+        "changed": 0,
+        "wins": [
+          129,
+          129
+        ],
+        "risk": [
+          24,
+          24
+        ],
+        "outcomes": [
+          129,
+          109,
+          0,
+          2
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "main_B": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          263,
+          263
+        ],
+        "risk": [
+          43,
+          43
+        ],
+        "outcomes": [
+          263,
+          214,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "main_red": {
+        "n": 480,
+        "changed": 16,
+        "wins": [
+          294,
+          289
+        ],
+        "risk": [
+          45,
+          45
+        ],
+        "outcomes": [
+          289,
+          189,
+          0,
+          2
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.0417,
+          "ci": [
+            -3.125,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "main_white": {
+        "n": 480,
+        "changed": 0,
+        "wins": [
+          251,
+          251
+        ],
+        "risk": [
+          52,
+          52
+        ],
+        "outcomes": [
+          251,
+          227,
+          0,
+          2
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "random_A_red": {
+        "n": 240,
+        "changed": 6,
+        "wins": [
+          128,
+          128
+        ],
+        "risk": [
+          31,
+          31
+        ],
+        "outcomes": [
+          128,
+          105,
+          0,
+          7
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "random_A_white": {
+        "n": 240,
+        "changed": 0,
+        "wins": [
+          99,
+          99
+        ],
+        "risk": [
+          39,
+          39
+        ],
+        "outcomes": [
+          99,
+          136,
+          0,
+          5
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "random_A": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          227,
+          227
+        ],
+        "risk": [
+          70,
+          70
+        ],
+        "outcomes": [
+          227,
+          241,
+          0,
+          12
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "random_B_red": {
+        "n": 240,
+        "changed": 0,
+        "wins": [
+          115,
+          115
+        ],
+        "risk": [
+          22,
+          22
+        ],
+        "outcomes": [
+          115,
+          122,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "random_B_white": {
+        "n": 240,
+        "changed": 6,
+        "wins": [
+          125,
+          119
+        ],
+        "risk": [
+          26,
+          26
+        ],
+        "outcomes": [
+          119,
+          118,
+          0,
+          3
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -2.5,
+          "ci": [
+            -6.6667,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "random_B": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          240,
+          234
+        ],
+        "risk": [
+          48,
+          48
+        ],
+        "outcomes": [
+          234,
+          240,
+          0,
+          6
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.25,
+          "ci": [
+            -3.3333,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "random_red": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          243,
+          243
+        ],
+        "risk": [
+          53,
+          53
+        ],
+        "outcomes": [
+          243,
+          227,
+          0,
+          10
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "random_white": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          224,
+          218
+        ],
+        "risk": [
+          65,
+          65
+        ],
+        "outcomes": [
+          218,
+          254,
+          0,
+          8
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.25,
+          "ci": [
+            -3.3333,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "A_red": {
+        "n": 480,
+        "changed": 16,
+        "wins": [
+          288,
+          283
+        ],
+        "risk": [
+          57,
+          57
+        ],
+        "outcomes": [
+          283,
+          189,
+          0,
+          8
+        ],
+        "gain": 0,
+        "loss": 5,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.0417,
+          "ci": [
+            -3.125,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 1,
+          "zero_layouts": 47,
+          "layouts": 48
+        }
+      },
+      "A_white": {
+        "n": 480,
+        "changed": 0,
+        "wins": [
+          221,
+          221
+        ],
+        "risk": [
+          67,
+          67
+        ],
+        "outcomes": [
+          221,
+          254,
+          0,
+          5
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "B_red": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          249,
+          249
+        ],
+        "risk": [
+          41,
+          41
+        ],
+        "outcomes": [
+          249,
+          227,
+          0,
+          4
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 48,
+          "layouts": 48
+        }
+      },
+      "B_white": {
+        "n": 480,
+        "changed": 6,
+        "wins": [
+          254,
+          248
+        ],
+        "risk": [
+          50,
+          50
+        ],
+        "outcomes": [
+          248,
+          227,
+          0,
+          5
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.25,
+          "ci": [
+            -3.3333,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 46,
+          "layouts": 48
+        }
+      },
+      "random_delay": {
+        "n": 420,
+        "changed": 1,
+        "wins": [
+          188,
+          188
+        ],
+        "risk": [
+          55,
+          55
+        ],
+        "outcomes": [
+          188,
+          221,
+          0,
+          11
+        ],
+        "gain": 0,
+        "loss": 0,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 0,
+        "late_loss": 0,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 0,
+          "zero_layouts": 21,
+          "layouts": 21
+        }
+      },
+      "random_immediate": {
+        "n": 540,
+        "changed": 11,
+        "wins": [
+          279,
+          273
+        ],
+        "risk": [
+          63,
+          63
+        ],
+        "outcomes": [
+          273,
+          260,
+          0,
+          7
+        ],
+        "gain": 0,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 0,
+        "late_loss": 2,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.1111,
+          "ci": [
+            -3.0,
+            0.0
+          ],
+          "positive_layouts": 0,
+          "negative_layouts": 2,
+          "zero_layouts": 25,
+          "layouts": 27
+        }
+      }
+    },
+    "raw_repeat": {
+      "all": {
+        "n": 1920,
+        "changed": 1920,
+        "wins": [
+          1012,
+          1015
+        ],
+        "risk": [
+          215,
+          218
+        ],
+        "outcomes": [
+          1015,
+          885,
+          0,
+          20
+        ],
+        "gain": 94,
+        "loss": 91,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 94,
+        "late_loss": 89,
+        "estimate": {
+          "delta": 3.0,
+          "pp": 0.1562,
+          "ci": [
+            -1.6146,
+            1.9271
+          ],
+          "positive_layouts": 20,
+          "negative_layouts": 17,
+          "zero_layouts": 11,
+          "layouts": 48
+        },
+        "risk_difference": {
+          "delta": 3.0,
+          "pp": 0.1562,
+          "ci": [
+            -0.9375,
+            1.25
+          ],
+          "positive_layouts": 17,
+          "negative_layouts": 13,
+          "zero_layouts": 18,
+          "layouts": 48
+        },
+        "late_loss_fate": [
+          0,
+          86,
+          0,
+          3
+        ],
+        "at": {
+          "5": [
+            188,
+            75,
+            0,
+            1657
+          ],
+          "6": [
+            419,
+            232,
+            0,
+            1269
+          ],
+          "8": [
+            721,
+            508,
+            0,
+            691
+          ],
+          "12": [
+            839,
+            632,
+            0,
+            449
+          ],
+          "20": [
+            929,
+            765,
+            0,
+            226
+          ],
+          "60": [
+            1015,
+            885,
+            0,
+            20
+          ]
+        }
+      },
+      "main": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          545,
+          541
+        ],
+        "risk": [
+          97,
+          108
+        ],
+        "outcomes": [
+          541,
+          415,
+          0,
+          4
+        ],
+        "gain": 33,
+        "loss": 37,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 33,
+        "late_loss": 36,
+        "estimate": {
+          "delta": -4.0,
+          "pp": -0.4167,
+          "ci": [
+            -2.2917,
+            1.4583
+          ],
+          "positive_layouts": 9,
+          "negative_layouts": 15,
+          "zero_layouts": 24,
+          "layouts": 48
+        }
+      },
+      "random": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          467,
+          474
+        ],
+        "risk": [
+          118,
+          110
+        ],
+        "outcomes": [
+          474,
+          470,
+          0,
+          16
+        ],
+        "gain": 61,
+        "loss": 54,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 61,
+        "late_loss": 53,
+        "estimate": {
+          "delta": 7.0,
+          "pp": 0.7292,
+          "ci": [
+            -2.0833,
+            3.6458
+          ],
+          "positive_layouts": 18,
+          "negative_layouts": 16,
+          "zero_layouts": 14,
+          "layouts": 48
+        }
+      },
+      "A": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          510,
+          498
+        ],
+        "risk": [
+          124,
+          121
+        ],
+        "outcomes": [
+          498,
+          447,
+          0,
+          15
+        ],
+        "gain": 45,
+        "loss": 57,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 45,
+        "late_loss": 57,
+        "estimate": {
+          "delta": -12.0,
+          "pp": -1.25,
+          "ci": [
+            -3.5417,
+            0.9375
+          ],
+          "positive_layouts": 11,
+          "negative_layouts": 15,
+          "zero_layouts": 22,
+          "layouts": 48
+        }
+      },
+      "B": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          502,
+          517
+        ],
+        "risk": [
+          91,
+          97
+        ],
+        "outcomes": [
+          517,
+          438,
+          0,
+          5
+        ],
+        "gain": 49,
+        "loss": 34,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 49,
+        "late_loss": 32,
+        "estimate": {
+          "delta": 15.0,
+          "pp": 1.5625,
+          "ci": [
+            -0.5208,
+            3.8542
+          ],
+          "positive_layouts": 19,
+          "negative_layouts": 11,
+          "zero_layouts": 18,
+          "layouts": 48
+        }
+      },
+      "red": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          538,
+          544
+        ],
+        "risk": [
+          98,
+          107
+        ],
+        "outcomes": [
+          544,
+          407,
+          0,
+          9
+        ],
+        "gain": 50,
+        "loss": 44,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 50,
+        "late_loss": 42,
+        "estimate": {
+          "delta": 6.0,
+          "pp": 0.625,
+          "ci": [
+            -1.7708,
+            3.125
+          ],
+          "positive_layouts": 19,
+          "negative_layouts": 17,
+          "zero_layouts": 12,
+          "layouts": 48
+        }
+      },
+      "white": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          474,
+          471
+        ],
+        "risk": [
+          117,
+          111
+        ],
+        "outcomes": [
+          471,
+          478,
+          0,
+          11
+        ],
+        "gain": 44,
+        "loss": 47,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 44,
+        "late_loss": 47,
+        "estimate": {
+          "delta": -3.0,
+          "pp": -0.3125,
+          "ci": [
+            -2.3958,
+            1.5625
+          ],
+          "positive_layouts": 15,
+          "negative_layouts": 13,
+          "zero_layouts": 20,
+          "layouts": 48
+        }
+      },
+      "op_ppo": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          190,
+          192
+        ],
+        "risk": [
+          35,
+          32
+        ],
+        "outcomes": [
+          192,
+          186,
+          0,
+          6
+        ],
+        "gain": 15,
+        "loss": 13,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 15,
+        "late_loss": 12,
+        "estimate": {
+          "delta": 2.0,
+          "pp": 0.5208,
+          "ci": [
+            -2.6042,
+            3.6458
+          ],
+          "positive_layouts": 9,
+          "negative_layouts": 8,
+          "zero_layouts": 31,
+          "layouts": 48
+        }
+      },
+      "op_br2": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          208,
+          209
+        ],
+        "risk": [
+          41,
+          37
+        ],
+        "outcomes": [
+          209,
+          169,
+          0,
+          6
+        ],
+        "gain": 18,
+        "loss": 17,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 18,
+        "late_loss": 16,
+        "estimate": {
+          "delta": 1.0,
+          "pp": 0.2604,
+          "ci": [
+            -3.3854,
+            3.9062
+          ],
+          "positive_layouts": 11,
+          "negative_layouts": 12,
+          "zero_layouts": 25,
+          "layouts": 48
+        }
+      },
+      "op_br3": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          221,
+          222
+        ],
+        "risk": [
+          38,
+          38
+        ],
+        "outcomes": [
+          222,
+          158,
+          0,
+          4
+        ],
+        "gain": 14,
+        "loss": 13,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 14,
+        "late_loss": 13,
+        "estimate": {
+          "delta": 1.0,
+          "pp": 0.2604,
+          "ci": [
+            -2.6042,
+            2.8646
+          ],
+          "positive_layouts": 13,
+          "negative_layouts": 10,
+          "zero_layouts": 25,
+          "layouts": 48
+        }
+      },
+      "op_raid": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          200,
+          202
+        ],
+        "risk": [
+          47,
+          52
+        ],
+        "outcomes": [
+          202,
+          180,
+          0,
+          2
+        ],
+        "gain": 23,
+        "loss": 21,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 23,
+        "late_loss": 21,
+        "estimate": {
+          "delta": 2.0,
+          "pp": 0.5208,
+          "ci": [
+            -2.6042,
+            3.6458
+          ],
+          "positive_layouts": 12,
+          "negative_layouts": 12,
+          "zero_layouts": 24,
+          "layouts": 48
+        }
+      },
+      "op_buzzer": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          193,
+          190
+        ],
+        "risk": [
+          54,
+          59
+        ],
+        "outcomes": [
+          190,
+          192,
+          0,
+          2
+        ],
+        "gain": 24,
+        "loss": 27,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 24,
+        "late_loss": 27,
+        "estimate": {
+          "delta": -3.0,
+          "pp": -0.7812,
+          "ci": [
+            -4.4271,
+            2.8646
+          ],
+          "positive_layouts": 13,
+          "negative_layouts": 14,
+          "zero_layouts": 21,
+          "layouts": 48
+        }
+      },
+      "main_A_red": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          160,
+          161
+        ],
+        "risk": [
+          26,
+          30
+        ],
+        "outcomes": [
+          161,
+          79,
+          0,
+          0
+        ],
+        "gain": 9,
+        "loss": 8,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 9,
+        "late_loss": 8,
+        "estimate": {
+          "delta": 1.0,
+          "pp": 0.4167,
+          "ci": [
+            -2.5,
+            3.75
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 6,
+          "zero_layouts": 36,
+          "layouts": 48
+        }
+      },
+      "main_A_white": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          122,
+          113
+        ],
+        "risk": [
+          28,
+          26
+        ],
+        "outcomes": [
+          113,
+          126,
+          0,
+          1
+        ],
+        "gain": 4,
+        "loss": 13,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 4,
+        "late_loss": 13,
+        "estimate": {
+          "delta": -9.0,
+          "pp": -3.75,
+          "ci": [
+            -7.5,
+            -0.8333
+          ],
+          "positive_layouts": 2,
+          "negative_layouts": 9,
+          "zero_layouts": 37,
+          "layouts": 48
+        }
+      },
+      "main_A": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          282,
+          274
+        ],
+        "risk": [
+          54,
+          56
+        ],
+        "outcomes": [
+          274,
+          205,
+          0,
+          1
+        ],
+        "gain": 13,
+        "loss": 21,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 13,
+        "late_loss": 21,
+        "estimate": {
+          "delta": -8.0,
+          "pp": -1.6667,
+          "ci": [
+            -4.375,
+            1.0417
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 13,
+          "zero_layouts": 29,
+          "layouts": 48
+        }
+      },
+      "main_B_red": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          134,
+          139
+        ],
+        "risk": [
+          19,
+          21
+        ],
+        "outcomes": [
+          139,
+          100,
+          0,
+          1
+        ],
+        "gain": 12,
+        "loss": 7,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 12,
+        "late_loss": 6,
+        "estimate": {
+          "delta": 5.0,
+          "pp": 2.0833,
+          "ci": [
+            -1.6667,
+            6.25
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 5,
+          "zero_layouts": 37,
+          "layouts": 48
+        }
+      },
+      "main_B_white": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          129,
+          128
+        ],
+        "risk": [
+          24,
+          31
+        ],
+        "outcomes": [
+          128,
+          110,
+          0,
+          2
+        ],
+        "gain": 8,
+        "loss": 9,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 8,
+        "late_loss": 9,
+        "estimate": {
+          "delta": -1.0,
+          "pp": -0.4167,
+          "ci": [
+            -4.1667,
+            2.9167
+          ],
+          "positive_layouts": 4,
+          "negative_layouts": 4,
+          "zero_layouts": 40,
+          "layouts": 48
+        }
+      },
+      "main_B": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          263,
+          267
+        ],
+        "risk": [
+          43,
+          52
+        ],
+        "outcomes": [
+          267,
+          210,
+          0,
+          3
+        ],
+        "gain": 20,
+        "loss": 16,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 20,
+        "late_loss": 15,
+        "estimate": {
+          "delta": 4.0,
+          "pp": 0.8333,
+          "ci": [
+            -1.875,
+            3.75
+          ],
+          "positive_layouts": 9,
+          "negative_layouts": 8,
+          "zero_layouts": 31,
+          "layouts": 48
+        }
+      },
+      "main_red": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          294,
+          300
+        ],
+        "risk": [
+          45,
+          51
+        ],
+        "outcomes": [
+          300,
+          179,
+          0,
+          1
+        ],
+        "gain": 21,
+        "loss": 15,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 21,
+        "late_loss": 14,
+        "estimate": {
+          "delta": 6.0,
+          "pp": 1.25,
+          "ci": [
+            -1.25,
+            3.9583
+          ],
+          "positive_layouts": 9,
+          "negative_layouts": 8,
+          "zero_layouts": 31,
+          "layouts": 48
+        }
+      },
+      "main_white": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          251,
+          241
+        ],
+        "risk": [
+          52,
+          57
+        ],
+        "outcomes": [
+          241,
+          236,
+          0,
+          3
+        ],
+        "gain": 12,
+        "loss": 22,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 12,
+        "late_loss": 22,
+        "estimate": {
+          "delta": -10.0,
+          "pp": -2.0833,
+          "ci": [
+            -4.7917,
+            0.2083
+          ],
+          "positive_layouts": 3,
+          "negative_layouts": 9,
+          "zero_layouts": 36,
+          "layouts": 48
+        }
+      },
+      "random_A_red": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          129,
+          122
+        ],
+        "risk": [
+          31,
+          30
+        ],
+        "outcomes": [
+          122,
+          111,
+          0,
+          7
+        ],
+        "gain": 16,
+        "loss": 23,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 16,
+        "late_loss": 23,
+        "estimate": {
+          "delta": -7.0,
+          "pp": -2.9167,
+          "ci": [
+            -8.3333,
+            2.5
+          ],
+          "positive_layouts": 9,
+          "negative_layouts": 13,
+          "zero_layouts": 26,
+          "layouts": 48
+        }
+      },
+      "random_A_white": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          99,
+          102
+        ],
+        "risk": [
+          39,
+          35
+        ],
+        "outcomes": [
+          102,
+          131,
+          0,
+          7
+        ],
+        "gain": 16,
+        "loss": 13,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 16,
+        "late_loss": 13,
+        "estimate": {
+          "delta": 3.0,
+          "pp": 1.25,
+          "ci": [
+            -2.9167,
+            5.4167
+          ],
+          "positive_layouts": 11,
+          "negative_layouts": 7,
+          "zero_layouts": 30,
+          "layouts": 48
+        }
+      },
+      "random_A": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          228,
+          224
+        ],
+        "risk": [
+          70,
+          65
+        ],
+        "outcomes": [
+          224,
+          242,
+          0,
+          14
+        ],
+        "gain": 32,
+        "loss": 36,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 32,
+        "late_loss": 36,
+        "estimate": {
+          "delta": -4.0,
+          "pp": -0.8333,
+          "ci": [
+            -4.5833,
+            2.5
+          ],
+          "positive_layouts": 12,
+          "negative_layouts": 12,
+          "zero_layouts": 24,
+          "layouts": 48
+        }
+      },
+      "random_B_red": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          115,
+          122
+        ],
+        "risk": [
+          22,
+          26
+        ],
+        "outcomes": [
+          122,
+          117,
+          0,
+          1
+        ],
+        "gain": 13,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 13,
+        "late_loss": 5,
+        "estimate": {
+          "delta": 7.0,
+          "pp": 2.9167,
+          "ci": [
+            -0.8333,
+            7.0833
+          ],
+          "positive_layouts": 8,
+          "negative_layouts": 5,
+          "zero_layouts": 35,
+          "layouts": 48
+        }
+      },
+      "random_B_white": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          124,
+          128
+        ],
+        "risk": [
+          26,
+          19
+        ],
+        "outcomes": [
+          128,
+          111,
+          0,
+          1
+        ],
+        "gain": 16,
+        "loss": 12,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 16,
+        "late_loss": 12,
+        "estimate": {
+          "delta": 4.0,
+          "pp": 1.6667,
+          "ci": [
+            -2.9167,
+            6.6667
+          ],
+          "positive_layouts": 7,
+          "negative_layouts": 5,
+          "zero_layouts": 36,
+          "layouts": 48
+        }
+      },
+      "random_B": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          239,
+          250
+        ],
+        "risk": [
+          48,
+          45
+        ],
+        "outcomes": [
+          250,
+          228,
+          0,
+          2
+        ],
+        "gain": 29,
+        "loss": 18,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 29,
+        "late_loss": 17,
+        "estimate": {
+          "delta": 11.0,
+          "pp": 2.2917,
+          "ci": [
+            -0.8333,
+            6.0417
+          ],
+          "positive_layouts": 13,
+          "negative_layouts": 8,
+          "zero_layouts": 27,
+          "layouts": 48
+        }
+      },
+      "random_red": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          244,
+          244
+        ],
+        "risk": [
+          53,
+          56
+        ],
+        "outcomes": [
+          244,
+          228,
+          0,
+          8
+        ],
+        "gain": 29,
+        "loss": 29,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 29,
+        "late_loss": 28,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -3.75,
+            4.1667
+          ],
+          "positive_layouts": 13,
+          "negative_layouts": 15,
+          "zero_layouts": 20,
+          "layouts": 48
+        }
+      },
+      "random_white": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          223,
+          230
+        ],
+        "risk": [
+          65,
+          54
+        ],
+        "outcomes": [
+          230,
+          242,
+          0,
+          8
+        ],
+        "gain": 32,
+        "loss": 25,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 32,
+        "late_loss": 25,
+        "estimate": {
+          "delta": 7.0,
+          "pp": 1.4583,
+          "ci": [
+            -1.4583,
+            4.375
+          ],
+          "positive_layouts": 15,
+          "negative_layouts": 9,
+          "zero_layouts": 24,
+          "layouts": 48
+        }
+      },
+      "A_red": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          289,
+          283
+        ],
+        "risk": [
+          57,
+          60
+        ],
+        "outcomes": [
+          283,
+          190,
+          0,
+          7
+        ],
+        "gain": 25,
+        "loss": 31,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 25,
+        "late_loss": 31,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.25,
+          "ci": [
+            -4.5833,
+            2.0833
+          ],
+          "positive_layouts": 11,
+          "negative_layouts": 15,
+          "zero_layouts": 22,
+          "layouts": 48
+        }
+      },
+      "A_white": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          221,
+          215
+        ],
+        "risk": [
+          67,
+          61
+        ],
+        "outcomes": [
+          215,
+          257,
+          0,
+          8
+        ],
+        "gain": 20,
+        "loss": 26,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 20,
+        "late_loss": 26,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.25,
+          "ci": [
+            -3.9583,
+            1.25
+          ],
+          "positive_layouts": 10,
+          "negative_layouts": 12,
+          "zero_layouts": 26,
+          "layouts": 48
+        }
+      },
+      "B_red": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          249,
+          261
+        ],
+        "risk": [
+          41,
+          47
+        ],
+        "outcomes": [
+          261,
+          217,
+          0,
+          2
+        ],
+        "gain": 25,
+        "loss": 13,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 25,
+        "late_loss": 11,
+        "estimate": {
+          "delta": 12.0,
+          "pp": 2.5,
+          "ci": [
+            -0.2083,
+            5.625
+          ],
+          "positive_layouts": 12,
+          "negative_layouts": 9,
+          "zero_layouts": 27,
+          "layouts": 48
+        }
+      },
+      "B_white": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          253,
+          256
+        ],
+        "risk": [
+          50,
+          50
+        ],
+        "outcomes": [
+          256,
+          221,
+          0,
+          3
+        ],
+        "gain": 24,
+        "loss": 21,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 24,
+        "late_loss": 21,
+        "estimate": {
+          "delta": 3.0,
+          "pp": 0.625,
+          "ci": [
+            -2.0833,
+            3.3333
+          ],
+          "positive_layouts": 10,
+          "negative_layouts": 7,
+          "zero_layouts": 31,
+          "layouts": 48
+        }
+      },
+      "random_delay": {
+        "n": 420,
+        "changed": 420,
+        "wins": [
+          188,
+          203
+        ],
+        "risk": [
+          55,
+          49
+        ],
+        "outcomes": [
+          203,
+          208,
+          0,
+          9
+        ],
+        "gain": 52,
+        "loss": 37,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 52,
+        "late_loss": 36,
+        "estimate": {
+          "delta": 15.0,
+          "pp": 3.5714,
+          "ci": [
+            -2.25,
+            9.5833
+          ],
+          "positive_layouts": 12,
+          "negative_layouts": 6,
+          "zero_layouts": 3,
+          "layouts": 21
+        }
+      },
+      "random_immediate": {
+        "n": 540,
+        "changed": 540,
+        "wins": [
+          279,
+          271
+        ],
+        "risk": [
+          63,
+          61
+        ],
+        "outcomes": [
+          271,
+          262,
+          0,
+          7
+        ],
+        "gain": 9,
+        "loss": 17,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 9,
+        "late_loss": 17,
+        "estimate": {
+          "delta": -8.0,
+          "pp": -1.4815,
+          "ci": [
+            -3.4615,
+            0.3846
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 10,
+          "zero_layouts": 11,
+          "layouts": 27
+        }
+      }
+    },
+    "raw_spoil": {
+      "all": {
+        "n": 1920,
+        "changed": 1920,
+        "wins": [
+          1012,
+          1005
+        ],
+        "risk": [
+          215,
+          238
+        ],
+        "outcomes": [
+          1005,
+          892,
+          2,
+          21
+        ],
+        "gain": 89,
+        "loss": 96,
+        "early_gain": 0,
+        "early_loss": 12,
+        "late_gain": 89,
+        "late_loss": 84,
+        "estimate": {
+          "delta": -7.0,
+          "pp": -0.3646,
+          "ci": [
+            -1.7708,
+            0.9375
+          ],
+          "positive_layouts": 16,
+          "negative_layouts": 19,
+          "zero_layouts": 13,
+          "layouts": 48
+        },
+        "risk_difference": {
+          "delta": 23.0,
+          "pp": 1.1979,
+          "ci": [
+            0.2604,
+            2.1875
+          ],
+          "positive_layouts": 21,
+          "negative_layouts": 9,
+          "zero_layouts": 18,
+          "layouts": 48
+        },
+        "late_loss_fate": [
+          2,
+          74,
+          1,
+          7
+        ],
+        "at": {
+          "5": [
+            188,
+            75,
+            0,
+            1657
+          ],
+          "6": [
+            419,
+            232,
+            0,
+            1269
+          ],
+          "8": [
+            710,
+            513,
+            1,
+            696
+          ],
+          "12": [
+            823,
+            640,
+            1,
+            456
+          ],
+          "20": [
+            922,
+            774,
+            1,
+            223
+          ],
+          "60": [
+            1005,
+            892,
+            2,
+            21
+          ]
+        }
+      },
+      "main": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          545,
+          530
+        ],
+        "risk": [
+          97,
+          118
+        ],
+        "outcomes": [
+          530,
+          423,
+          2,
+          5
+        ],
+        "gain": 26,
+        "loss": 41,
+        "early_gain": 0,
+        "early_loss": 7,
+        "late_gain": 26,
+        "late_loss": 34,
+        "estimate": {
+          "delta": -15.0,
+          "pp": -1.5625,
+          "ci": [
+            -3.5417,
+            0.2083
+          ],
+          "positive_layouts": 10,
+          "negative_layouts": 17,
+          "zero_layouts": 21,
+          "layouts": 48
+        }
+      },
+      "random": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          467,
+          475
+        ],
+        "risk": [
+          118,
+          120
+        ],
+        "outcomes": [
+          475,
+          469,
+          0,
+          16
+        ],
+        "gain": 63,
+        "loss": 55,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 63,
+        "late_loss": 50,
+        "estimate": {
+          "delta": 8.0,
+          "pp": 0.8333,
+          "ci": [
+            -1.3542,
+            2.9167
+          ],
+          "positive_layouts": 16,
+          "negative_layouts": 14,
+          "zero_layouts": 18,
+          "layouts": 48
+        }
+      },
+      "A": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          510,
+          512
+        ],
+        "risk": [
+          124,
+          130
+        ],
+        "outcomes": [
+          512,
+          436,
+          0,
+          12
+        ],
+        "gain": 52,
+        "loss": 50,
+        "early_gain": 0,
+        "early_loss": 6,
+        "late_gain": 52,
+        "late_loss": 44,
+        "estimate": {
+          "delta": 2.0,
+          "pp": 0.2083,
+          "ci": [
+            -2.0833,
+            2.3958
+          ],
+          "positive_layouts": 15,
+          "negative_layouts": 13,
+          "zero_layouts": 20,
+          "layouts": 48
+        }
+      },
+      "B": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          502,
+          493
+        ],
+        "risk": [
+          91,
+          108
+        ],
+        "outcomes": [
+          493,
+          456,
+          2,
+          9
+        ],
+        "gain": 37,
+        "loss": 46,
+        "early_gain": 0,
+        "early_loss": 6,
+        "late_gain": 37,
+        "late_loss": 40,
+        "estimate": {
+          "delta": -9.0,
+          "pp": -0.9375,
+          "ci": [
+            -2.9167,
+            0.9375
+          ],
+          "positive_layouts": 14,
+          "negative_layouts": 16,
+          "zero_layouts": 18,
+          "layouts": 48
+        }
+      },
+      "red": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          538,
+          538
+        ],
+        "risk": [
+          98,
+          120
+        ],
+        "outcomes": [
+          538,
+          409,
+          1,
+          12
+        ],
+        "gain": 44,
+        "loss": 44,
+        "early_gain": 0,
+        "early_loss": 7,
+        "late_gain": 44,
+        "late_loss": 37,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -1.7708,
+            1.7708
+          ],
+          "positive_layouts": 12,
+          "negative_layouts": 15,
+          "zero_layouts": 21,
+          "layouts": 48
+        }
+      },
+      "white": {
+        "n": 960,
+        "changed": 960,
+        "wins": [
+          474,
+          467
+        ],
+        "risk": [
+          117,
+          118
+        ],
+        "outcomes": [
+          467,
+          483,
+          1,
+          9
+        ],
+        "gain": 45,
+        "loss": 52,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 45,
+        "late_loss": 47,
+        "estimate": {
+          "delta": -7.0,
+          "pp": -0.7292,
+          "ci": [
+            -3.0208,
+            1.3542
+          ],
+          "positive_layouts": 14,
+          "negative_layouts": 16,
+          "zero_layouts": 18,
+          "layouts": 48
+        }
+      },
+      "op_ppo": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          190,
+          195
+        ],
+        "risk": [
+          35,
+          34
+        ],
+        "outcomes": [
+          195,
+          183,
+          0,
+          6
+        ],
+        "gain": 17,
+        "loss": 12,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 17,
+        "late_loss": 11,
+        "estimate": {
+          "delta": 5.0,
+          "pp": 1.3021,
+          "ci": [
+            -1.0417,
+            3.6458
+          ],
+          "positive_layouts": 10,
+          "negative_layouts": 7,
+          "zero_layouts": 31,
+          "layouts": 48
+        }
+      },
+      "op_br2": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          208,
+          203
+        ],
+        "risk": [
+          41,
+          40
+        ],
+        "outcomes": [
+          203,
+          176,
+          0,
+          5
+        ],
+        "gain": 12,
+        "loss": 17,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 12,
+        "late_loss": 13,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.3021,
+          "ci": [
+            -3.9062,
+            1.3021
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 10,
+          "zero_layouts": 32,
+          "layouts": 48
+        }
+      },
+      "op_br3": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          221,
+          217
+        ],
+        "risk": [
+          38,
+          45
+        ],
+        "outcomes": [
+          217,
+          162,
+          1,
+          4
+        ],
+        "gain": 13,
+        "loss": 17,
+        "early_gain": 0,
+        "early_loss": 3,
+        "late_gain": 13,
+        "late_loss": 14,
+        "estimate": {
+          "delta": -4.0,
+          "pp": -1.0417,
+          "ci": [
+            -3.9062,
+            2.0833
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 13,
+          "zero_layouts": 29,
+          "layouts": 48
+        }
+      },
+      "op_raid": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          200,
+          204
+        ],
+        "risk": [
+          47,
+          60
+        ],
+        "outcomes": [
+          204,
+          175,
+          1,
+          4
+        ],
+        "gain": 30,
+        "loss": 26,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 30,
+        "late_loss": 24,
+        "estimate": {
+          "delta": 4.0,
+          "pp": 1.0417,
+          "ci": [
+            -2.8646,
+            4.9479
+          ],
+          "positive_layouts": 15,
+          "negative_layouts": 11,
+          "zero_layouts": 22,
+          "layouts": 48
+        }
+      },
+      "op_buzzer": {
+        "n": 384,
+        "changed": 384,
+        "wins": [
+          193,
+          186
+        ],
+        "risk": [
+          54,
+          59
+        ],
+        "outcomes": [
+          186,
+          196,
+          0,
+          2
+        ],
+        "gain": 17,
+        "loss": 24,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 17,
+        "late_loss": 22,
+        "estimate": {
+          "delta": -7.0,
+          "pp": -1.8229,
+          "ci": [
+            -5.0586,
+            1.3021
+          ],
+          "positive_layouts": 11,
+          "negative_layouts": 15,
+          "zero_layouts": 22,
+          "layouts": 48
+        }
+      },
+      "main_A_red": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          160,
+          154
+        ],
+        "risk": [
+          26,
+          31
+        ],
+        "outcomes": [
+          154,
+          86,
+          0,
+          0
+        ],
+        "gain": 8,
+        "loss": 14,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 8,
+        "late_loss": 9,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -2.5,
+          "ci": [
+            -8.3333,
+            2.0833
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 6,
+          "zero_layouts": 36,
+          "layouts": 48
+        }
+      },
+      "main_A_white": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          122,
+          118
+        ],
+        "risk": [
+          28,
+          30
+        ],
+        "outcomes": [
+          118,
+          122,
+          0,
+          0
+        ],
+        "gain": 7,
+        "loss": 11,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 7,
+        "late_loss": 10,
+        "estimate": {
+          "delta": -4.0,
+          "pp": -1.6667,
+          "ci": [
+            -5.0,
+            1.6667
+          ],
+          "positive_layouts": 5,
+          "negative_layouts": 8,
+          "zero_layouts": 35,
+          "layouts": 48
+        }
+      },
+      "main_A": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          282,
+          272
+        ],
+        "risk": [
+          54,
+          61
+        ],
+        "outcomes": [
+          272,
+          208,
+          0,
+          0
+        ],
+        "gain": 15,
+        "loss": 25,
+        "early_gain": 0,
+        "early_loss": 6,
+        "late_gain": 15,
+        "late_loss": 19,
+        "estimate": {
+          "delta": -10.0,
+          "pp": -2.0833,
+          "ci": [
+            -5.625,
+            0.8333
+          ],
+          "positive_layouts": 10,
+          "negative_layouts": 13,
+          "zero_layouts": 25,
+          "layouts": 48
+        }
+      },
+      "main_B_red": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          134,
+          134
+        ],
+        "risk": [
+          19,
+          26
+        ],
+        "outcomes": [
+          134,
+          103,
+          1,
+          2
+        ],
+        "gain": 6,
+        "loss": 6,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 6,
+        "late_loss": 5,
+        "estimate": {
+          "delta": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -2.5,
+            2.5
+          ],
+          "positive_layouts": 5,
+          "negative_layouts": 5,
+          "zero_layouts": 38,
+          "layouts": 48
+        }
+      },
+      "main_B_white": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          129,
+          124
+        ],
+        "risk": [
+          24,
+          31
+        ],
+        "outcomes": [
+          124,
+          112,
+          1,
+          3
+        ],
+        "gain": 5,
+        "loss": 10,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 5,
+        "late_loss": 10,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -2.0833,
+          "ci": [
+            -5.4167,
+            0.8333
+          ],
+          "positive_layouts": 3,
+          "negative_layouts": 6,
+          "zero_layouts": 39,
+          "layouts": 48
+        }
+      },
+      "main_B": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          263,
+          258
+        ],
+        "risk": [
+          43,
+          57
+        ],
+        "outcomes": [
+          258,
+          215,
+          2,
+          5
+        ],
+        "gain": 11,
+        "loss": 16,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 11,
+        "late_loss": 15,
+        "estimate": {
+          "delta": -5.0,
+          "pp": -1.0417,
+          "ci": [
+            -3.125,
+            1.0417
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 9,
+          "zero_layouts": 33,
+          "layouts": 48
+        }
+      },
+      "main_red": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          294,
+          288
+        ],
+        "risk": [
+          45,
+          57
+        ],
+        "outcomes": [
+          288,
+          189,
+          1,
+          2
+        ],
+        "gain": 14,
+        "loss": 20,
+        "early_gain": 0,
+        "early_loss": 6,
+        "late_gain": 14,
+        "late_loss": 14,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.25,
+          "ci": [
+            -4.1667,
+            1.25
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 8,
+          "zero_layouts": 34,
+          "layouts": 48
+        }
+      },
+      "main_white": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          251,
+          242
+        ],
+        "risk": [
+          52,
+          61
+        ],
+        "outcomes": [
+          242,
+          234,
+          1,
+          3
+        ],
+        "gain": 12,
+        "loss": 21,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 12,
+        "late_loss": 20,
+        "estimate": {
+          "delta": -9.0,
+          "pp": -1.875,
+          "ci": [
+            -4.375,
+            0.4167
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 10,
+          "zero_layouts": 32,
+          "layouts": 48
+        }
+      },
+      "random_A_red": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          129,
+          133
+        ],
+        "risk": [
+          31,
+          35
+        ],
+        "outcomes": [
+          133,
+          101,
+          0,
+          6
+        ],
+        "gain": 18,
+        "loss": 14,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 18,
+        "late_loss": 14,
+        "estimate": {
+          "delta": 4.0,
+          "pp": 1.6667,
+          "ci": [
+            -2.5,
+            5.8333
+          ],
+          "positive_layouts": 8,
+          "negative_layouts": 7,
+          "zero_layouts": 33,
+          "layouts": 48
+        }
+      },
+      "random_A_white": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          99,
+          107
+        ],
+        "risk": [
+          39,
+          34
+        ],
+        "outcomes": [
+          107,
+          127,
+          0,
+          6
+        ],
+        "gain": 19,
+        "loss": 11,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 19,
+        "late_loss": 11,
+        "estimate": {
+          "delta": 8.0,
+          "pp": 3.3333,
+          "ci": [
+            -1.25,
+            7.9167
+          ],
+          "positive_layouts": 11,
+          "negative_layouts": 6,
+          "zero_layouts": 31,
+          "layouts": 48
+        }
+      },
+      "random_A": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          228,
+          240
+        ],
+        "risk": [
+          70,
+          69
+        ],
+        "outcomes": [
+          240,
+          228,
+          0,
+          12
+        ],
+        "gain": 37,
+        "loss": 25,
+        "early_gain": 0,
+        "early_loss": 0,
+        "late_gain": 37,
+        "late_loss": 25,
+        "estimate": {
+          "delta": 12.0,
+          "pp": 2.5,
+          "ci": [
+            -0.2083,
+            5.4167
+          ],
+          "positive_layouts": 14,
+          "negative_layouts": 8,
+          "zero_layouts": 26,
+          "layouts": 48
+        }
+      },
+      "random_B_red": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          115,
+          117
+        ],
+        "risk": [
+          22,
+          28
+        ],
+        "outcomes": [
+          117,
+          119,
+          0,
+          4
+        ],
+        "gain": 12,
+        "loss": 10,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 12,
+        "late_loss": 9,
+        "estimate": {
+          "delta": 2.0,
+          "pp": 0.8333,
+          "ci": [
+            -2.9167,
+            5.4167
+          ],
+          "positive_layouts": 6,
+          "negative_layouts": 6,
+          "zero_layouts": 36,
+          "layouts": 48
+        }
+      },
+      "random_B_white": {
+        "n": 240,
+        "changed": 240,
+        "wins": [
+          124,
+          118
+        ],
+        "risk": [
+          26,
+          23
+        ],
+        "outcomes": [
+          118,
+          122,
+          0,
+          0
+        ],
+        "gain": 14,
+        "loss": 20,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 14,
+        "late_loss": 16,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -2.5,
+          "ci": [
+            -7.9167,
+            2.0833
+          ],
+          "positive_layouts": 7,
+          "negative_layouts": 10,
+          "zero_layouts": 31,
+          "layouts": 48
+        }
+      },
+      "random_B": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          239,
+          235
+        ],
+        "risk": [
+          48,
+          51
+        ],
+        "outcomes": [
+          235,
+          241,
+          0,
+          4
+        ],
+        "gain": 26,
+        "loss": 30,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 26,
+        "late_loss": 25,
+        "estimate": {
+          "delta": -4.0,
+          "pp": -0.8333,
+          "ci": [
+            -4.1667,
+            2.2917
+          ],
+          "positive_layouts": 10,
+          "negative_layouts": 11,
+          "zero_layouts": 27,
+          "layouts": 48
+        }
+      },
+      "random_red": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          244,
+          250
+        ],
+        "risk": [
+          53,
+          63
+        ],
+        "outcomes": [
+          250,
+          220,
+          0,
+          10
+        ],
+        "gain": 30,
+        "loss": 24,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 30,
+        "late_loss": 23,
+        "estimate": {
+          "delta": 6.0,
+          "pp": 1.25,
+          "ci": [
+            -1.4583,
+            4.1667
+          ],
+          "positive_layouts": 10,
+          "negative_layouts": 11,
+          "zero_layouts": 27,
+          "layouts": 48
+        }
+      },
+      "random_white": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          223,
+          225
+        ],
+        "risk": [
+          65,
+          57
+        ],
+        "outcomes": [
+          225,
+          249,
+          0,
+          6
+        ],
+        "gain": 33,
+        "loss": 31,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 33,
+        "late_loss": 27,
+        "estimate": {
+          "delta": 2.0,
+          "pp": 0.4167,
+          "ci": [
+            -3.125,
+            3.75
+          ],
+          "positive_layouts": 13,
+          "negative_layouts": 10,
+          "zero_layouts": 25,
+          "layouts": 48
+        }
+      },
+      "A_red": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          289,
+          287
+        ],
+        "risk": [
+          57,
+          66
+        ],
+        "outcomes": [
+          287,
+          187,
+          0,
+          6
+        ],
+        "gain": 26,
+        "loss": 28,
+        "early_gain": 0,
+        "early_loss": 5,
+        "late_gain": 26,
+        "late_loss": 23,
+        "estimate": {
+          "delta": -2.0,
+          "pp": -0.4167,
+          "ci": [
+            -3.75,
+            2.7083
+          ],
+          "positive_layouts": 11,
+          "negative_layouts": 9,
+          "zero_layouts": 28,
+          "layouts": 48
+        }
+      },
+      "A_white": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          221,
+          225
+        ],
+        "risk": [
+          67,
+          64
+        ],
+        "outcomes": [
+          225,
+          249,
+          0,
+          6
+        ],
+        "gain": 26,
+        "loss": 22,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 26,
+        "late_loss": 21,
+        "estimate": {
+          "delta": 4.0,
+          "pp": 0.8333,
+          "ci": [
+            -1.875,
+            3.75
+          ],
+          "positive_layouts": 11,
+          "negative_layouts": 11,
+          "zero_layouts": 26,
+          "layouts": 48
+        }
+      },
+      "B_red": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          249,
+          251
+        ],
+        "risk": [
+          41,
+          54
+        ],
+        "outcomes": [
+          251,
+          222,
+          1,
+          6
+        ],
+        "gain": 18,
+        "loss": 16,
+        "early_gain": 0,
+        "early_loss": 2,
+        "late_gain": 18,
+        "late_loss": 14,
+        "estimate": {
+          "delta": 2.0,
+          "pp": 0.4167,
+          "ci": [
+            -1.875,
+            2.9167
+          ],
+          "positive_layouts": 9,
+          "negative_layouts": 10,
+          "zero_layouts": 29,
+          "layouts": 48
+        }
+      },
+      "B_white": {
+        "n": 480,
+        "changed": 480,
+        "wins": [
+          253,
+          242
+        ],
+        "risk": [
+          50,
+          54
+        ],
+        "outcomes": [
+          242,
+          234,
+          1,
+          3
+        ],
+        "gain": 19,
+        "loss": 30,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 19,
+        "late_loss": 26,
+        "estimate": {
+          "delta": -11.0,
+          "pp": -2.2917,
+          "ci": [
+            -5.4167,
+            0.4167
+          ],
+          "positive_layouts": 7,
+          "negative_layouts": 12,
+          "zero_layouts": 29,
+          "layouts": 48
+        }
+      },
+      "random_delay": {
+        "n": 420,
+        "changed": 420,
+        "wins": [
+          188,
+          202
+        ],
+        "risk": [
+          55,
+          59
+        ],
+        "outcomes": [
+          202,
+          210,
+          0,
+          8
+        ],
+        "gain": 51,
+        "loss": 37,
+        "early_gain": 0,
+        "early_loss": 1,
+        "late_gain": 51,
+        "late_loss": 36,
+        "estimate": {
+          "delta": 14.0,
+          "pp": 3.3333,
+          "ci": [
+            -0.2174,
+            7.0
+          ],
+          "positive_layouts": 9,
+          "negative_layouts": 6,
+          "zero_layouts": 6,
+          "layouts": 21
+        }
+      },
+      "random_immediate": {
+        "n": 540,
+        "changed": 540,
+        "wins": [
+          279,
+          273
+        ],
+        "risk": [
+          63,
+          61
+        ],
+        "outcomes": [
+          273,
+          259,
+          0,
+          8
+        ],
+        "gain": 12,
+        "loss": 18,
+        "early_gain": 0,
+        "early_loss": 4,
+        "late_gain": 12,
+        "late_loss": 14,
+        "estimate": {
+          "delta": -6.0,
+          "pp": -1.1111,
+          "ci": [
+            -3.5964,
+            1.1111
+          ],
+          "positive_layouts": 7,
+          "negative_layouts": 8,
+          "zero_layouts": 12,
+          "layouts": 27
+        }
+      }
+    }
+  },
+  "funnel": {
+    "all": {
+      "n": 1920,
+      "live": 1920,
+      "prefix": 0,
+      "known": 1920,
+      "warn": 195,
+      "geometry": 1004,
+      "both": 106,
+      "feasible": 304,
+      "fresh": 1919,
+      "request": 28,
+      "both_and_feasible": 28,
+      "before_already_11": 0,
+      "boards_intervened": 8,
+      "speed_changed": 23,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        11,
+        11,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 11,
+      "base_wins_when_alerting": 36,
+      "raw_unrequested_gain": 4
+    },
+    "main": {
+      "n": 960,
+      "live": 960,
+      "prefix": 0,
+      "known": 960,
+      "warn": 96,
+      "geometry": 537,
+      "both": 48,
+      "feasible": 159,
+      "fresh": 959,
+      "request": 16,
+      "both_and_feasible": 16,
+      "before_already_11": 0,
+      "boards_intervened": 4,
+      "speed_changed": 16,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        5,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 17,
+      "raw_unrequested_gain": -10
+    },
+    "random": {
+      "n": 960,
+      "live": 960,
+      "prefix": 0,
+      "known": 960,
+      "warn": 99,
+      "geometry": 467,
+      "both": 58,
+      "feasible": 145,
+      "fresh": 960,
+      "request": 12,
+      "both_and_feasible": 12,
+      "before_already_11": 0,
+      "boards_intervened": 4,
+      "speed_changed": 7,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        6,
+        6,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 6,
+      "base_wins_when_alerting": 19,
+      "raw_unrequested_gain": 14
+    },
+    "A": {
+      "n": 960,
+      "live": 960,
+      "prefix": 0,
+      "known": 960,
+      "warn": 64,
+      "geometry": 499,
+      "both": 41,
+      "feasible": 151,
+      "fresh": 960,
+      "request": 16,
+      "both_and_feasible": 16,
+      "before_already_11": 0,
+      "boards_intervened": 4,
+      "speed_changed": 11,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        6,
+        5,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 6,
+      "base_wins_when_alerting": 13,
+      "raw_unrequested_gain": 8
+    },
+    "B": {
+      "n": 960,
+      "live": 960,
+      "prefix": 0,
+      "known": 960,
+      "warn": 131,
+      "geometry": 505,
+      "both": 65,
+      "feasible": 153,
+      "fresh": 959,
+      "request": 12,
+      "both_and_feasible": 12,
+      "before_already_11": 0,
+      "boards_intervened": 4,
+      "speed_changed": 12,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        6,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 23,
+      "raw_unrequested_gain": -4
+    },
+    "red": {
+      "n": 960,
+      "live": 960,
+      "prefix": 0,
+      "known": 960,
+      "warn": 100,
+      "geometry": 487,
+      "both": 57,
+      "feasible": 168,
+      "fresh": 959,
+      "request": 22,
+      "both_and_feasible": 22,
+      "before_already_11": 0,
+      "boards_intervened": 6,
+      "speed_changed": 17,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        6,
+        5,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 6,
+      "base_wins_when_alerting": 19,
+      "raw_unrequested_gain": 6
+    },
+    "white": {
+      "n": 960,
+      "live": 960,
+      "prefix": 0,
+      "known": 960,
+      "warn": 95,
+      "geometry": 517,
+      "both": 49,
+      "feasible": 136,
+      "fresh": 960,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        6,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 17,
+      "raw_unrequested_gain": -2
+    },
+    "op_ppo": {
+      "n": 384,
+      "live": 384,
+      "prefix": 0,
+      "known": 384,
+      "warn": 52,
+      "geometry": 229,
+      "both": 30,
+      "feasible": 54,
+      "fresh": 384,
+      "request": 5,
+      "both_and_feasible": 5,
+      "before_already_11": 0,
+      "boards_intervened": 5,
+      "speed_changed": 4,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        1,
+        1,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 1,
+      "base_wins_when_alerting": 10,
+      "raw_unrequested_gain": 6
+    },
+    "op_br2": {
+      "n": 384,
+      "live": 384,
+      "prefix": 0,
+      "known": 384,
+      "warn": 46,
+      "geometry": 243,
+      "both": 29,
+      "feasible": 65,
+      "fresh": 384,
+      "request": 7,
+      "both_and_feasible": 7,
+      "before_already_11": 0,
+      "boards_intervened": 7,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        3,
+        3,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 3,
+      "base_wins_when_alerting": 11,
+      "raw_unrequested_gain": -2
+    },
+    "op_br3": {
+      "n": 384,
+      "live": 384,
+      "prefix": 0,
+      "known": 384,
+      "warn": 38,
+      "geometry": 241,
+      "both": 25,
+      "feasible": 73,
+      "fresh": 384,
+      "request": 7,
+      "both_and_feasible": 7,
+      "before_already_11": 0,
+      "boards_intervened": 7,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        3,
+        3,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 3,
+      "base_wins_when_alerting": 9,
+      "raw_unrequested_gain": -1
+    },
+    "op_raid": {
+      "n": 384,
+      "live": 384,
+      "prefix": 0,
+      "known": 384,
+      "warn": 30,
+      "geometry": 146,
+      "both": 12,
+      "feasible": 57,
+      "fresh": 383,
+      "request": 5,
+      "both_and_feasible": 5,
+      "before_already_11": 0,
+      "boards_intervened": 5,
+      "speed_changed": 4,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        2,
+        2,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 2,
+      "base_wins_when_alerting": 3,
+      "raw_unrequested_gain": 6
+    },
+    "op_buzzer": {
+      "n": 384,
+      "live": 384,
+      "prefix": 0,
+      "known": 384,
+      "warn": 29,
+      "geometry": 145,
+      "both": 10,
+      "feasible": 55,
+      "fresh": 384,
+      "request": 4,
+      "both_and_feasible": 4,
+      "before_already_11": 0,
+      "boards_intervened": 4,
+      "speed_changed": 3,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        2,
+        2,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 2,
+      "base_wins_when_alerting": 3,
+      "raw_unrequested_gain": -5
+    },
+    "main_A_red": {
+      "n": 240,
+      "live": 240,
+      "prefix": 0,
+      "known": 240,
+      "warn": 18,
+      "geometry": 115,
+      "both": 13,
+      "feasible": 41,
+      "fresh": 240,
+      "request": 10,
+      "both_and_feasible": 10,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 10,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        5,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 8,
+      "raw_unrequested_gain": -1
+    },
+    "main_A_white": {
+      "n": 240,
+      "live": 240,
+      "prefix": 0,
+      "known": 240,
+      "warn": 14,
+      "geometry": 149,
+      "both": 6,
+      "feasible": 31,
+      "fresh": 240,
+      "request": 0,
+      "both_and_feasible": 0,
+      "before_already_11": 0,
+      "boards_intervened": 0,
+      "speed_changed": 0,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 0,
+      "raw_unrequested_gain": -4
+    },
+    "main_A": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 32,
+      "geometry": 264,
+      "both": 19,
+      "feasible": 72,
+      "fresh": 480,
+      "request": 10,
+      "both_and_feasible": 10,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 10,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        5,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 8,
+      "raw_unrequested_gain": -5
+    },
+    "main_B_red": {
+      "n": 240,
+      "live": 240,
+      "prefix": 0,
+      "known": 240,
+      "warn": 39,
+      "geometry": 142,
+      "both": 22,
+      "feasible": 39,
+      "fresh": 239,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 6,
+      "raw_unrequested_gain": 0
+    },
+    "main_B_white": {
+      "n": 240,
+      "live": 240,
+      "prefix": 0,
+      "known": 240,
+      "warn": 25,
+      "geometry": 131,
+      "both": 7,
+      "feasible": 48,
+      "fresh": 240,
+      "request": 0,
+      "both_and_feasible": 0,
+      "before_already_11": 0,
+      "boards_intervened": 0,
+      "speed_changed": 0,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 3,
+      "raw_unrequested_gain": -5
+    },
+    "main_B": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 64,
+      "geometry": 273,
+      "both": 29,
+      "feasible": 87,
+      "fresh": 479,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 9,
+      "raw_unrequested_gain": -5
+    },
+    "main_red": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 57,
+      "geometry": 257,
+      "both": 35,
+      "feasible": 80,
+      "fresh": 479,
+      "request": 16,
+      "both_and_feasible": 16,
+      "before_already_11": 0,
+      "boards_intervened": 4,
+      "speed_changed": 16,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        5,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 14,
+      "raw_unrequested_gain": -1
+    },
+    "main_white": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 39,
+      "geometry": 280,
+      "both": 13,
+      "feasible": 79,
+      "fresh": 480,
+      "request": 0,
+      "both_and_feasible": 0,
+      "before_already_11": 0,
+      "boards_intervened": 0,
+      "speed_changed": 0,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 3,
+      "raw_unrequested_gain": -9
+    },
+    "random_A_red": {
+      "n": 240,
+      "live": 240,
+      "prefix": 0,
+      "known": 240,
+      "warn": 17,
+      "geometry": 118,
+      "both": 11,
+      "feasible": 53,
+      "fresh": 240,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 1,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        1,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 1,
+      "base_wins_when_alerting": 3,
+      "raw_unrequested_gain": 5
+    },
+    "random_A_white": {
+      "n": 240,
+      "live": 240,
+      "prefix": 0,
+      "known": 240,
+      "warn": 15,
+      "geometry": 117,
+      "both": 11,
+      "feasible": 26,
+      "fresh": 240,
+      "request": 0,
+      "both_and_feasible": 0,
+      "before_already_11": 0,
+      "boards_intervened": 0,
+      "speed_changed": 0,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 2,
+      "raw_unrequested_gain": 8
+    },
+    "random_A": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 32,
+      "geometry": 235,
+      "both": 22,
+      "feasible": 79,
+      "fresh": 480,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 1,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        1,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 1,
+      "base_wins_when_alerting": 5,
+      "raw_unrequested_gain": 13
+    },
+    "random_B_red": {
+      "n": 240,
+      "live": 240,
+      "prefix": 0,
+      "known": 240,
+      "warn": 26,
+      "geometry": 112,
+      "both": 11,
+      "feasible": 35,
+      "fresh": 240,
+      "request": 0,
+      "both_and_feasible": 0,
+      "before_already_11": 0,
+      "boards_intervened": 0,
+      "speed_changed": 0,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 2,
+      "raw_unrequested_gain": 2
+    },
+    "random_B_white": {
+      "n": 240,
+      "live": 240,
+      "prefix": 0,
+      "known": 240,
+      "warn": 41,
+      "geometry": 120,
+      "both": 25,
+      "feasible": 31,
+      "fresh": 240,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        6,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 12,
+      "raw_unrequested_gain": -1
+    },
+    "random_B": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 67,
+      "geometry": 232,
+      "both": 36,
+      "feasible": 66,
+      "fresh": 480,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        6,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 14,
+      "raw_unrequested_gain": 1
+    },
+    "random_red": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 43,
+      "geometry": 230,
+      "both": 22,
+      "feasible": 88,
+      "fresh": 480,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 1,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        1,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 1,
+      "base_wins_when_alerting": 5,
+      "raw_unrequested_gain": 7
+    },
+    "random_white": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 56,
+      "geometry": 237,
+      "both": 36,
+      "feasible": 57,
+      "fresh": 480,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        6,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 14,
+      "raw_unrequested_gain": 7
+    },
+    "A_red": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 35,
+      "geometry": 233,
+      "both": 24,
+      "feasible": 94,
+      "fresh": 480,
+      "request": 16,
+      "both_and_feasible": 16,
+      "before_already_11": 0,
+      "boards_intervened": 4,
+      "speed_changed": 11,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        6,
+        5,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 6,
+      "base_wins_when_alerting": 11,
+      "raw_unrequested_gain": 4
+    },
+    "A_white": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 29,
+      "geometry": 266,
+      "both": 17,
+      "feasible": 57,
+      "fresh": 480,
+      "request": 0,
+      "both_and_feasible": 0,
+      "before_already_11": 0,
+      "boards_intervened": 0,
+      "speed_changed": 0,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 2,
+      "raw_unrequested_gain": 4
+    },
+    "B_red": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 65,
+      "geometry": 254,
+      "both": 33,
+      "feasible": 74,
+      "fresh": 479,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 8,
+      "raw_unrequested_gain": 2
+    },
+    "B_white": {
+      "n": 480,
+      "live": 480,
+      "prefix": 0,
+      "known": 480,
+      "warn": 66,
+      "geometry": 251,
+      "both": 32,
+      "feasible": 79,
+      "fresh": 480,
+      "request": 6,
+      "both_and_feasible": 6,
+      "before_already_11": 0,
+      "boards_intervened": 2,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        5,
+        6,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 5,
+      "base_wins_when_alerting": 15,
+      "raw_unrequested_gain": -6
+    },
+    "random_delay": {
+      "n": 420,
+      "live": 420,
+      "prefix": 0,
+      "known": 420,
+      "warn": 21,
+      "geometry": 169,
+      "both": 10,
+      "feasible": 51,
+      "fresh": 420,
+      "request": 1,
+      "both_and_feasible": 1,
+      "before_already_11": 0,
+      "boards_intervened": 1,
+      "speed_changed": 1,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 0,
+      "base_wins_when_alerting": 8,
+      "raw_unrequested_gain": 14
+    },
+    "random_immediate": {
+      "n": 540,
+      "live": 540,
+      "prefix": 0,
+      "known": 540,
+      "warn": 78,
+      "geometry": 298,
+      "both": 48,
+      "feasible": 94,
+      "fresh": 540,
+      "request": 11,
+      "both_and_feasible": 11,
+      "before_already_11": 0,
+      "boards_intervened": 3,
+      "speed_changed": 6,
+      "raw_command_changes_on_pass": 0,
+      "wins_on_requests": [
+        6,
+        6,
+        0
+      ],
+      "flags_on_requests": [
+        0,
+        0,
+        0
+      ],
+      "rescued": 0,
+      "sacrificed": 6,
+      "base_wins_when_alerting": 11,
+      "raw_unrequested_gain": 0
+    }
+  },
+  "symmetry": {
+    "A_red_minus_B_white": {
+      "delta": -1.0,
+      "pp": -0.2083,
+      "ci": [
+        -3.125,
+        2.5
+      ],
+      "positive_layouts": 2,
+      "negative_layouts": 2,
+      "zero_layouts": 44,
+      "layouts": 48
+    },
+    "B_red_minus_A_white": {
+      "delta": 0.0,
+      "pp": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "positive_layouts": 0,
+      "negative_layouts": 0,
+      "zero_layouts": 48,
+      "layouts": 48
+    },
+    "red_minus_white": {
+      "delta": -1.0,
+      "pp": -0.1042,
+      "ci": [
+        -1.5625,
+        1.25
+      ],
+      "positive_layouts": 2,
+      "negative_layouts": 2,
+      "zero_layouts": 44,
+      "layouts": 48
+    },
+    "A_minus_B": {
+      "delta": -1.0,
+      "pp": -0.1042,
+      "ci": [
+        -1.5625,
+        1.25
+      ],
+      "positive_layouts": 2,
+      "negative_layouts": 2,
+      "zero_layouts": 44,
+      "layouts": 48
+    },
+    "main_minus_random": {
+      "delta": 1.0,
+      "pp": 0.1042,
+      "ci": [
+        -1.3542,
+        1.4583
+      ],
+      "positive_layouts": 3,
+      "negative_layouts": 1,
+      "zero_layouts": 44,
+      "layouts": 48
+    }
+  },
+  "checks": {
+    "primary": true,
+    "complete": true,
+    "positive_interval": false,
+    "directions": false,
+    "no_risk_increase": true,
+    "repeat_nonnegative": false
+  },
+  "eligible_for_review": false,
+  "protocol": "14f7ed3f15c4bdbd1c7faa6e1ecd927694f679a1b6051842f5b10b2128703c7b",
+  "proof": {
+    "main_A": {
+      "manifest": "0931d2758d9211820a4c2e086144e1ce08dcac0e00b24103adc8e122897219c9",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "valid_by_arm": [
+        480,
+        480,
+        480
+      ],
+      "n": 480,
+      "wall_time_s": 66.67
+    },
+    "main_B": {
+      "manifest": "d1916727fab0b3977b8437624da135cb7c1f2cbb489e316ad565a4b6c37700a9",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "valid_by_arm": [
+        480,
+        480,
+        480
+      ],
+      "n": 480,
+      "wall_time_s": 67.42
+    },
+    "random_A": {
+      "manifest": "347b5057b33bbdda4afd5cb12778248d26596dfba527278d780286bac2552027",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "valid_by_arm": [
+        480,
+        480,
+        480
+      ],
+      "n": 480,
+      "wall_time_s": 75.58
+    },
+    "random_B": {
+      "manifest": "993fa624c3740308f271011a976bd51ee2928ed297b16eda3975d9b0a5241268",
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "valid_by_arm": [
+        480,
+        480,
+        480
+      ],
+      "n": 480,
+      "wall_time_s": 73.3
+    },
+    "kept_layouts": 48,
+    "invalid_layouts": []
+  },
+  "csv": "b04bf18fcdf7cff1558fddd9926549d371a47d3f58b76ff6c39b87aca037ced8"
+}

@@ -1,0 +1,20 @@
+{
+  "parent": "6baaa85d6ede147c22499e9a4a816b66b90d66d4e15dee29dd705b735cc12406",
+  "code": "6b9af093c8c1f3498ff3be65696d677b213770eba098f46d8d69ff66c5611fb1",
+  "weights": "4703281bfbea7baba3024dbeb0434e537dcb81d116d3548c2a42945abd33964c",
+  "trees": "21c1181196eb4beb6eef13749cde6eb018d9124b1e334427e55f926c94e6307a",
+  "seal": "4bd84b557ff5f42df97980eb165455225e989d51831c5594e24f86730e5b07ce",
+  "actions": [
+    "continue",
+    "clear",
+    "deliver"
+  ],
+  "times": [
+    105,
+    111
+  ],
+  "control": "Raw read vs prior selective plus prior 105+111 greedy trees. See parent. Same sequence => same branch.",
+  "secondary": "Compare new neural event-mixture response vs direct head using same inputs and backbone on external pairs. Each keeps the original 102 selective. Also compare the equal average with extra trees, updated trees alone, baseline end-stage tree without first, 111 only from read, and baseline first move alone.",
+  "score": "For each alternate control estimate regular utility minus continue minus .15 times the warning difference. Require >.025 and fresh location. Replan only on reached state. Report secondary differences with descriptive 95% clustered intervals. All new options are research-only.",
+  "prediction": "External healthy 10 leaves at selected root. Compare 3s direction and flip, opponent centre displacement >=150mm from continuing in the paired world, relative displacement MAE. For 111 take only the parent reached by the original greedy decision."
+}

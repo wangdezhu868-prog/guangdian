@@ -1,0 +1,30 @@
+{
+  "locked": "850a8486531f905c5b78ed8bc81955f3f8922bba70704dd0480a0449ef330e09",
+  "source": "14ed2c5808416e09aa64cbb06bc6e3a7f0eaa06f2d93088dccb9acb2620c5c85",
+  "projection": "fb450cd631706be5cc51d220c582b39c5cb9f35fb1ac015969654c1315788d17",
+  "worlds_per_arm": 768,
+  "boards_per_domain": 48,
+  "settings": {
+    "standard": [
+      16900000,
+      false
+    ],
+    "dr": [
+      16910000,
+      true
+    ]
+  },
+  "prefix": 134,
+  "actions": [
+    "base",
+    "direct",
+    "draw",
+    "recall",
+    "deliver",
+    "cross",
+    "repeat_base",
+    "read"
+  ],
+  "primary": "At t=20.1s, for actual read starts in stage 1 or 3, compare 3s leave (or return) versus suppressing new tactics. Use regular read outcomes, not the forced branch. Paired board bootstrap, split domains. No win inference.",
+  "secondary": "Direction accuracy, paired event probability errors and control differences. Projection is diagnostic only."
+}

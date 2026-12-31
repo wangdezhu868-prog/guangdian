@@ -1,0 +1,20 @@
+{
+  "code": "56e46d882435a4b2369eb89734bdec57d5c0d9e4d8111ccd5ab84fc53d2b423e",
+  "decision": "874c28434a3446015a2db9692ea042b90d80d01e8ae2fea918adf6cbbc74561c",
+  "encoder": "a7d102de84b748fc28e99bb26126470498d69d6f6930f3f0b17166cfbb80345d",
+  "source": "3e856b78a5ebf658f1855152bbf7acd68fd38559dfffb17c99a56638861c7eaa",
+  "labels": "23f47448790ba8f64795a7364d1bdfecbce2512f2a6873dea8e004852479e0f5",
+  "fit_cohorts": [
+    2300,
+    2301,
+    2302,
+    2410,
+    2411,
+    2520,
+    2521
+  ],
+  "seed": 7251,
+  "epochs": 16,
+  "where": "105 s only. 7 original cohorts. Hold board mod 5 == 0.",
+  "aim": "Exploratory re-use. Local-history and last-frame ablation. Two ordinal distributions; compare median and 4-point errors on eligible home decisions. Train same downstream trees on reply294 + stable294; report on fuse294; this is not a new holdout."
+}

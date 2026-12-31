@@ -1,0 +1,1154 @@
+{
+  "scope": "complete",
+  "local_model": null,
+  "completed": 13,
+  "expected": 13,
+  "missing_or_invalid": {},
+  "branch_batches": 64,
+  "terminal_worlds": 74112,
+  "health8": 0,
+  "health_bits": {
+    "1": 0,
+    "2": 0,
+    "4": 0,
+    "8": 0,
+    "16": 76
+  },
+  "other_health": 76,
+  "capacity_clear": true,
+  "unsettled": {
+    "play/fixed": {
+      "leaves": 45,
+      "starts": 29,
+      "layouts": 22,
+      "max_disc_speed_mm_s_min_median_max": [
+        0.5248441696166992,
+        0.9007169008255005,
+        1.940750241279602
+      ]
+    },
+    "play/noise": {
+      "leaves": 29,
+      "starts": 21,
+      "layouts": 16,
+      "max_disc_speed_mm_s_min_median_max": [
+        0.6461803913116455,
+        1.0038697719573975,
+        10.101298332214355
+      ]
+    },
+    "swap/match": {
+      "leaves": 2,
+      "starts": 2,
+      "layouts": 1
+    }
+  },
+  "interpretation": "Counts are terminal worlds including repeated branches. Ceilings follow from health bit 8 and are not measured peaks. No proof of iteration convergence or of safe behavior for arbitrary models.",
+  "sha256": {
+    "g16/main_A": "13b516c35ac47bd7535f78ec15d9982a226f2f335d3c4aa56cae8e0442e89b13",
+    "g16/main_B": "503a954c80e867c4895306f227cb1ce6a93ba7fa9c6006e18d20e1477682af92",
+    "g16/random_A": "a11ae9793200a3807634fae63aad9c70717b47ebc42d5c69f6720793217d8839",
+    "g16/random_B": "ef7115e00a34518b63cb9bb539b291c05281c01d1e9b35bb86d46b2133217b55",
+    "g17/main_A": "3d80f367d858b729b2a1dfd44436ad39772deac1ec671b1f1f58632a9cce3ad3",
+    "g17/main_B": "8562ccc3aa3137f01f2abb2c426c5e552f524f1a6b007b6c2edd4ddf9c35c5a8",
+    "g17/random_A": "4f255a323d3799484ca1238b38dd36690dc1d980c5e8cf233d121c3df0eb3f30",
+    "g17/random_B": "18580f68eef1328f6690044053ec1f4f8f34a51accbd4192d90e01c1cfc7efd4",
+    "gold/fixed": "bb22d6f5e0238844bbabf65a57bc1838189eb1d5800a64c9de97ad94d545714e",
+    "gold/noise": "add26a639fc63cafa22b678842870a3be00a3ddbfee64e90d8de70da5d3c6c78",
+    "play/fixed": "c9250e9092ac27d99b985abb7db9b05c6f0af0b159d17a8b91cb943295ef6c49",
+    "play/noise": "8fc0065b9567f5360b28d0f277a2e00722a60b170d6ea72272cb34ec1e89065b",
+    "swap/match": "11f740e5e2332438625a0b5d65536703c401709acda450d96681295d263a7030"
+  },
+  "batches": [
+    {
+      "batch": "g16/main_A/ppo",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/main_A/repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/main_A/race",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/main_A/late",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/main_B/ppo",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/main_B/repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/main_B/race",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/main_B/late",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/random_A/ppo",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/random_A/repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/random_A/race",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/random_A/late",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/random_B/ppo",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/random_B/repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/random_B/race",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g16/random_B/late",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/main_A/ppo",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/main_A/ppo_repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/main_A/vision",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/main_A/vision_repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/main_B/ppo",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/main_B/ppo_repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/main_B/vision",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/main_B/vision_repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/random_A/ppo",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/random_A/ppo_repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/random_A/vision",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/random_A/vision_repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/random_B/ppo",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/random_B/ppo_repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/random_B/vision",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "g17/random_B/vision_repeat",
+      "n": 480,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 480,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 92159,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "gold/fixed",
+      "n": 1536,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 1536,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 294911,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root0/child0",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 5,
+      "valid": 2299,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 5
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root0/child1",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 8,
+      "valid": 2296,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 8
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root0/child2",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 4,
+      "valid": 2300,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 4
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root0/child3",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 4,
+      "valid": 2300,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 4
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root1/child0",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 4,
+      "valid": 2300,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 4
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root1/child1",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 3,
+      "valid": 2301,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 3
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root1/child2",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 6,
+      "valid": 2298,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 6
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root2/child0",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 3,
+      "valid": 2301,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 3
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root2/child1",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 2,
+      "valid": 2302,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 2
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/fixed/root2/child2",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 6,
+      "valid": 2298,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 6
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "gold/noise",
+      "n": 1536,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 1536,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 294911,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root0/child0",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 7,
+      "valid": 2297,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 7
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root0/child1",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 2,
+      "valid": 2302,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 2
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root0/child2",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 6,
+      "valid": 2298,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 6
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root0/child3",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 5,
+      "valid": 2299,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 5
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root1/child0",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 2304,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root1/child1",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 3,
+      "valid": 2301,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 3
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root1/child2",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 3,
+      "valid": 2301,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 3
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root2/child0",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 2304,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root2/child1",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 2304,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "play/noise/root2/child2",
+      "n": 2304,
+      "health8": 0,
+      "other_health": 3,
+      "valid": 2301,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 3
+      },
+      "nacon_ceiling": 442367,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass0",
+      "n": 960,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 960,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass1",
+      "n": 960,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 960,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass2",
+      "n": 960,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 960,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass3",
+      "n": 960,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 960,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass4",
+      "n": 960,
+      "health8": 0,
+      "other_health": 1,
+      "valid": 959,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 1
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass5",
+      "n": 960,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 960,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass6",
+      "n": 960,
+      "health8": 0,
+      "other_health": 1,
+      "valid": 959,
+      "health_or": 16,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 1
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass7",
+      "n": 960,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 960,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass8",
+      "n": 960,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 960,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    },
+    {
+      "batch": "swap/match/pass9",
+      "n": 960,
+      "health8": 0,
+      "other_health": 0,
+      "valid": 960,
+      "health_or": 0,
+      "health_bits": {
+        "1": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      },
+      "nacon_ceiling": 184319,
+      "nefc_ceiling": 764
+    }
+  ],
+  "pack_sha256": "0a1ac2ffb2ea1f881f9060a6d4decfc591b451dbd5ba6a400d0dbf56f3a62e75",
+  "original_model_check_recorded": true
+}

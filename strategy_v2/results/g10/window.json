@@ -1,0 +1,62 @@
+{
+  "code": {
+    "g10_forest.py": "eacfad5cb6696b73aa9bd509ef024c4788fd9a755fa98ffaafe2c913fb46d359",
+    "g10_window.py": "1307ab576720ff57823342babc3962eacf45c74aca94dc400e8fa2260b91b9be",
+    "g10_data.py": "184b5eca1764d9b2a139360226602ea70f9f6bf7c3087168e0cc182c76bf6af0",
+    "g10_inputs.py": "3a68e6628d74c3e774f30f414b290fa9db1ea490b571a675510b6e6608bd2b34"
+  },
+  "sources": {
+    "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+    "plan.json": "c062d48e3ea763a0ddff2ceec723f9860186ecc9aa409336a359c368c1d7b792",
+    "train_main.npz": "efe336d0173d050ce4e80114334bb95ecc05dba571d3783ec8fe14897ae5c03a",
+    "train_main.json": "f2e0069cc5a3b30b6f86493d4fc2448cf04e80c4a464221393ca4fada161819b",
+    "train_dr.npz": "169a1f7d0d7772430aa6020865a2cd6b9b729ff18ce04ea007ec15f59388a088",
+    "train_dr.json": "60736c748b0aa3f3e24544684d15668ac459c623fefc1ca3dbfa699b5e392ddf"
+  },
+  "note": "ExtraTrees, five local frames. Secondary after GRU development. First six contact labels only.",
+  "n": 21079,
+  "fit": {
+    "window_fused": "6b6c71335134ed5ac33f64dccc1b6f70b3d7228c55ae3eb5ce897fd6864aacac",
+    "standard_only_window_fused": "cc733bd576065d8e7711c12661dfd82a9a0ac5aa1becdd0dffa5ffd8dfa078fa",
+    "random_only_window_fused": "61fe775f48d0feccf1a8f43a69409b21f28119b2028ea5b4503fabbd5e29dd1d",
+    "window_vision": "c2287c1047196dccee1ecf71615e7572a15e319ffe047e56aa666ce33746f6b0",
+    "standard_only_window_vision": "75d8b88323531c1fae6698ef855a66a60708f40769876c8e876ecdb730184f57",
+    "random_only_window_vision": "e5b8638a30a1a37881442412f05fcc721e5ee714eee8a344d8fddd815149542c"
+  },
+  "limits": {
+    "fused": {
+      "own_now": 0.49,
+      "own_advanced": 0.56,
+      "same_but_slow": 0.3,
+      "advance_next": 0.2,
+      "continuous": 0.5,
+      "continuous_next": 0.23
+    },
+    "vision": {
+      "own_now": 0.48,
+      "own_advanced": 0.39,
+      "same_but_slow": 0.11,
+      "advance_next": 0.36,
+      "continuous": 0.64,
+      "continuous_next": 0.28
+    }
+  },
+  "scores": {
+    "fused": {
+      "own_now": 0.8165784832451499,
+      "own_advanced": 0.8837209302325582,
+      "same_but_slow": 0.5217391304347826,
+      "advance_next": 0.7403314917127072,
+      "continuous": 0.8825622775800712,
+      "continuous_next": 0.7522388059701492
+    },
+    "vision": {
+      "own_now": 0.7809187279151943,
+      "own_advanced": 0.8542372881355932,
+      "same_but_slow": 0.3346303501945525,
+      "advance_next": 0.7477744807121661,
+      "continuous": 0.8661417322834646,
+      "continuous_next": 0.7696969696969697
+    }
+  }
+}

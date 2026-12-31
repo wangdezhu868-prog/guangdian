@@ -1,0 +1,532 @@
+{
+  "baseline": "base",
+  "gold_folder": "E:\\guangdian\\strategy_v2\\results\\strategy_next\\latecheck_gold_dr",
+  "gold_model": "ppo",
+  "arms": {
+    "base": {
+      "valid": 192,
+      "wins": 16,
+      "losses": 38,
+      "ties": 138,
+      "pct": 44.27,
+      "contact_games": 73,
+      "contact_counts": [
+        122,
+        8,
+        0
+      ],
+      "own_score_sum": 109,
+      "own_scored": 21,
+      "held": 0,
+      "held_scored": 0,
+      "peak_then_zero": 158,
+      "margin5": {
+        "valid": 192,
+        "wins": 7,
+        "losses": 24,
+        "ties": 161,
+        "pct": 45.57
+      },
+      "margin10": {
+        "valid": 192,
+        "wins": 7,
+        "losses": 23,
+        "ties": 162,
+        "pct": 45.83
+      },
+      "match": {
+        "valid": 192,
+        "wins": 94,
+        "losses": 98,
+        "ties": 0,
+        "pct": 48.96,
+        "gold_wins": 78,
+        "gold_contact_games": 16
+      },
+      "match_margin5": {
+        "valid": 192,
+        "wins": 97,
+        "losses": 94,
+        "ties": 1,
+        "pct": 50.78
+      },
+      "match_margin10": {
+        "valid": 192,
+        "wins": 98,
+        "losses": 93,
+        "ties": 1,
+        "pct": 51.3
+      },
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 48,
+            "wins": 9,
+            "losses": 8,
+            "ties": 31,
+            "pct": 51.04
+          },
+          "margin5": {
+            "valid": 48,
+            "wins": 3,
+            "losses": 3,
+            "ties": 42,
+            "pct": 50.0
+          },
+          "margin10": {
+            "valid": 48,
+            "wins": 3,
+            "losses": 3,
+            "ties": 42,
+            "pct": 50.0
+          },
+          "match": {
+            "valid": 48,
+            "wins": 26,
+            "losses": 22,
+            "ties": 0,
+            "pct": 54.17
+          },
+          "match_margin5": {
+            "valid": 48,
+            "wins": 25,
+            "losses": 22,
+            "ties": 1,
+            "pct": 53.12
+          },
+          "match_margin10": {
+            "valid": 48,
+            "wins": 25,
+            "losses": 22,
+            "ties": 1,
+            "pct": 53.12
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 48,
+            "wins": 3,
+            "losses": 13,
+            "ties": 32,
+            "pct": 39.58
+          },
+          "margin5": {
+            "valid": 48,
+            "wins": 2,
+            "losses": 9,
+            "ties": 37,
+            "pct": 42.71
+          },
+          "margin10": {
+            "valid": 48,
+            "wins": 2,
+            "losses": 8,
+            "ties": 38,
+            "pct": 43.75
+          },
+          "match": {
+            "valid": 48,
+            "wins": 20,
+            "losses": 28,
+            "ties": 0,
+            "pct": 41.67
+          },
+          "match_margin5": {
+            "valid": 48,
+            "wins": 23,
+            "losses": 25,
+            "ties": 0,
+            "pct": 47.92
+          },
+          "match_margin10": {
+            "valid": 48,
+            "wins": 24,
+            "losses": 24,
+            "ties": 0,
+            "pct": 50.0
+          }
+        },
+        "ppo": {
+          "period": {
+            "valid": 48,
+            "wins": 3,
+            "losses": 9,
+            "ties": 36,
+            "pct": 43.75
+          },
+          "margin5": {
+            "valid": 48,
+            "wins": 2,
+            "losses": 8,
+            "ties": 38,
+            "pct": 43.75
+          },
+          "margin10": {
+            "valid": 48,
+            "wins": 2,
+            "losses": 8,
+            "ties": 38,
+            "pct": 43.75
+          },
+          "match": {
+            "valid": 48,
+            "wins": 22,
+            "losses": 26,
+            "ties": 0,
+            "pct": 45.83
+          },
+          "match_margin5": {
+            "valid": 48,
+            "wins": 22,
+            "losses": 26,
+            "ties": 0,
+            "pct": 45.83
+          },
+          "match_margin10": {
+            "valid": 48,
+            "wins": 22,
+            "losses": 26,
+            "ties": 0,
+            "pct": 45.83
+          }
+        },
+        "raid": {
+          "period": {
+            "valid": 48,
+            "wins": 1,
+            "losses": 8,
+            "ties": 39,
+            "pct": 42.71
+          },
+          "margin5": {
+            "valid": 48,
+            "wins": 0,
+            "losses": 4,
+            "ties": 44,
+            "pct": 45.83
+          },
+          "margin10": {
+            "valid": 48,
+            "wins": 0,
+            "losses": 4,
+            "ties": 44,
+            "pct": 45.83
+          },
+          "match": {
+            "valid": 48,
+            "wins": 26,
+            "losses": 22,
+            "ties": 0,
+            "pct": 54.17
+          },
+          "match_margin5": {
+            "valid": 48,
+            "wins": 27,
+            "losses": 21,
+            "ties": 0,
+            "pct": 56.25
+          },
+          "match_margin10": {
+            "valid": 48,
+            "wins": 27,
+            "losses": 21,
+            "ties": 0,
+            "pct": 56.25
+          }
+        }
+      }
+    },
+    "after20_bank4": {
+      "valid": 192,
+      "wins": 71,
+      "losses": 49,
+      "ties": 72,
+      "pct": 55.73,
+      "contact_games": 58,
+      "contact_counts": [
+        92,
+        3,
+        0
+      ],
+      "own_score_sum": 1036,
+      "own_scored": 106,
+      "held": 108,
+      "held_scored": 96,
+      "peak_then_zero": 73,
+      "hold_start_median_s": 35.7,
+      "margin5": {
+        "valid": 192,
+        "wins": 65,
+        "losses": 45,
+        "ties": 82,
+        "pct": 55.21
+      },
+      "margin10": {
+        "valid": 192,
+        "wins": 67,
+        "losses": 42,
+        "ties": 83,
+        "pct": 56.51
+      },
+      "match": {
+        "valid": 192,
+        "wins": 113,
+        "losses": 79,
+        "ties": 0,
+        "pct": 58.85,
+        "gold_wins": 42,
+        "gold_contact_games": 8
+      },
+      "match_margin5": {
+        "valid": 192,
+        "wins": 110,
+        "losses": 82,
+        "ties": 0,
+        "pct": 57.29
+      },
+      "match_margin10": {
+        "valid": 192,
+        "wins": 112,
+        "losses": 80,
+        "ties": 0,
+        "pct": 58.33
+      },
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 48,
+            "wins": 16,
+            "losses": 16,
+            "ties": 16,
+            "pct": 50.0
+          },
+          "margin5": {
+            "valid": 48,
+            "wins": 13,
+            "losses": 16,
+            "ties": 19,
+            "pct": 46.88
+          },
+          "margin10": {
+            "valid": 48,
+            "wins": 14,
+            "losses": 15,
+            "ties": 19,
+            "pct": 48.96
+          },
+          "match": {
+            "valid": 48,
+            "wins": 24,
+            "losses": 24,
+            "ties": 0,
+            "pct": 50.0
+          },
+          "match_margin5": {
+            "valid": 48,
+            "wins": 21,
+            "losses": 27,
+            "ties": 0,
+            "pct": 43.75
+          },
+          "match_margin10": {
+            "valid": 48,
+            "wins": 22,
+            "losses": 26,
+            "ties": 0,
+            "pct": 45.83
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 48,
+            "wins": 24,
+            "losses": 9,
+            "ties": 15,
+            "pct": 65.62
+          },
+          "margin5": {
+            "valid": 48,
+            "wins": 20,
+            "losses": 9,
+            "ties": 19,
+            "pct": 61.46
+          },
+          "margin10": {
+            "valid": 48,
+            "wins": 20,
+            "losses": 9,
+            "ties": 19,
+            "pct": 61.46
+          },
+          "match": {
+            "valid": 48,
+            "wins": 33,
+            "losses": 15,
+            "ties": 0,
+            "pct": 68.75
+          },
+          "match_margin5": {
+            "valid": 48,
+            "wins": 31,
+            "losses": 17,
+            "ties": 0,
+            "pct": 64.58
+          },
+          "match_margin10": {
+            "valid": 48,
+            "wins": 31,
+            "losses": 17,
+            "ties": 0,
+            "pct": 64.58
+          }
+        },
+        "ppo": {
+          "period": {
+            "valid": 48,
+            "wins": 18,
+            "losses": 13,
+            "ties": 17,
+            "pct": 55.21
+          },
+          "margin5": {
+            "valid": 48,
+            "wins": 19,
+            "losses": 11,
+            "ties": 18,
+            "pct": 58.33
+          },
+          "margin10": {
+            "valid": 48,
+            "wins": 21,
+            "losses": 10,
+            "ties": 17,
+            "pct": 61.46
+          },
+          "match": {
+            "valid": 48,
+            "wins": 27,
+            "losses": 21,
+            "ties": 0,
+            "pct": 56.25
+          },
+          "match_margin5": {
+            "valid": 48,
+            "wins": 29,
+            "losses": 19,
+            "ties": 0,
+            "pct": 60.42
+          },
+          "match_margin10": {
+            "valid": 48,
+            "wins": 30,
+            "losses": 18,
+            "ties": 0,
+            "pct": 62.5
+          }
+        },
+        "raid": {
+          "period": {
+            "valid": 48,
+            "wins": 13,
+            "losses": 11,
+            "ties": 24,
+            "pct": 52.08
+          },
+          "margin5": {
+            "valid": 48,
+            "wins": 13,
+            "losses": 9,
+            "ties": 26,
+            "pct": 54.17
+          },
+          "margin10": {
+            "valid": 48,
+            "wins": 12,
+            "losses": 8,
+            "ties": 28,
+            "pct": 54.17
+          },
+          "match": {
+            "valid": 48,
+            "wins": 29,
+            "losses": 19,
+            "ties": 0,
+            "pct": 60.42
+          },
+          "match_margin5": {
+            "valid": 48,
+            "wins": 29,
+            "losses": 19,
+            "ties": 0,
+            "pct": 60.42
+          },
+          "match_margin10": {
+            "valid": 48,
+            "wins": 29,
+            "losses": 19,
+            "ties": 0,
+            "pct": 60.42
+          }
+        }
+      }
+    }
+  },
+  "paired_vs_baseline": {
+    "after20_bank4": {
+      "period": {
+        "common_games": 192,
+        "common_layouts": 24,
+        "diff_pp": 11.46,
+        "ci95": [
+          4.17,
+          18.75
+        ]
+      },
+      "margin5": {
+        "common_games": 192,
+        "common_layouts": 24,
+        "diff_pp": 9.64,
+        "ci95": [
+          3.91,
+          15.62
+        ]
+      },
+      "margin10": {
+        "common_games": 192,
+        "common_layouts": 24,
+        "diff_pp": 10.68,
+        "ci95": [
+          5.47,
+          16.15
+        ]
+      },
+      "match": {
+        "common_games": 192,
+        "common_layouts": 24,
+        "diff_pp": 9.9,
+        "ci95": [
+          0.0,
+          19.27
+        ]
+      },
+      "match_margin5": {
+        "common_games": 192,
+        "common_layouts": 24,
+        "diff_pp": 6.51,
+        "ci95": [
+          -2.86,
+          15.62
+        ]
+      },
+      "match_margin10": {
+        "common_games": 192,
+        "common_layouts": 24,
+        "diff_pp": 7.03,
+        "ci95": [
+          -1.26,
+          15.32
+        ]
+      }
+    }
+  }
+}

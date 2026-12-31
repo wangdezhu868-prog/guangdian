@@ -1,0 +1,2288 @@
+[
+  {
+    "clock": "synthetic_ns",
+    "boot": "synthetic",
+    "run_id": "shadow-red-126760352490800",
+    "source": "synthetic",
+    "team": "red",
+    "golden": false,
+    "timed_gold": false,
+    "start_ns": 126760352490800,
+    "deadline_ns": 126880352490800,
+    "phase_ms": 50.0,
+    "alternate_chess": true,
+    "shadow_only": true,
+    "sent_frames": 0,
+    "first_use_ms": {
+      "p50": 158.7554,
+      "p95": 175.0022,
+      "p99": 184.4958,
+      "max": 186.8692
+    },
+    "fresh": 13,
+    "policy_trace_version": 1,
+    "policy_usage": {
+      "status": "recorded",
+      "calls": 12,
+      "late_calls": 0,
+      "delayed": {
+        "camera": 0,
+        "fix": 0
+      },
+      "cameras": 11,
+      "fixes": 10,
+      "ready_wait_ge150": 0,
+      "age_ge150": 11,
+      "stages_ms": {
+        "ready_to_policy": {
+          "p50": 55.2028,
+          "p95": 59.9308,
+          "p99": 60.0047,
+          "max": 60.0232
+        },
+        "exposure_to_policy": {
+          "p50": 156.7704,
+          "p95": 163.1612,
+          "p99": 163.6047,
+          "max": 163.7156
+        },
+        "policy_to_done": {
+          "p50": 2.5672,
+          "p95": 12.7745,
+          "p99": 21.9649,
+          "max": 24.2625
+        },
+        "exposure_to_done": {
+          "p50": 160.0028,
+          "p95": 176.98,
+          "p99": 184.8914,
+          "max": 186.8692
+        },
+        "exposure_to_timely_done": {
+          "p50": 160.0028,
+          "p95": 176.98,
+          "p99": 184.8914,
+          "max": 186.8692
+        },
+        "fix_ready_to_policy": {
+          "p50": 55.0698,
+          "p95": 59.0392,
+          "p99": 59.6786,
+          "max": 59.8384
+        }
+      }
+    },
+    "policy_execution_version": 1,
+    "fixes": 10,
+    "counters": {
+      "skipped_ticks": 0,
+      "processed": 14
+    },
+    "rejected": {
+      "skew": 0
+    },
+    "windows": [],
+    "rows": [
+      {
+        "tick_ns": 126760406105600,
+        "done_ns": 126760406182400,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 126760561137500,
+        "done_ns": 126760561246200,
+        "observation": {
+          "exposure_ns": {
+            "front": 126760402490800,
+            "rear": 126760402490800
+          },
+          "begin_ns": 126760421301000,
+          "ready_ns": 126760511147200,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 126760715097500,
+        "done_ns": 126760739360000,
+        "observation": {
+          "exposure_ns": {
+            "front": 126760552490800,
+            "rear": 126760552490800
+          },
+          "begin_ns": 126760577393000,
+          "ready_ns": 126760665711100,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.2,
+            "xy": [
+              1288.9532343355636,
+              871.3939532112432
+            ],
+            "velocity": [
+              -26.488407899585166,
+              48.091755142969824
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              38.518266846465174,
+              31.090640302500013
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126760665711100,
+            "delivered_ns": 126760715097500,
+            "exposure_ns": {
+              "front": 126760552490800,
+              "rear": 126760552490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126760665711100,
+            "delivered_ns": 126760715097500,
+            "exposure_ns": 126760552490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.01261,
+          "camera": 0.16261,
+          "radar": 0.16261
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 0,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126760715360500,
+          "forward": {
+            "start_ns": 126760715798000,
+            "done_ns": 126760716046500,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": -1,
+            "active_skill": 8,
+            "route": "committed",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126760739343200,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": null
+        }
+      },
+      {
+        "tick_ns": 126760853694000,
+        "done_ns": 126760855656300,
+        "observation": {
+          "exposure_ns": {
+            "front": 126760702490800,
+            "rear": 126760702490800
+          },
+          "begin_ns": 126760716837800,
+          "ready_ns": 126760802342500,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.35,
+            "xy": [
+              1257.4952536162386,
+              888.6490835576036
+            ],
+            "velocity": [
+              -203.18922529193938,
+              115.5156650688952
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.77439407765175,
+              30.20616694768013
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126760802342500,
+            "delivered_ns": 126760853694000,
+            "exposure_ns": {
+              "front": 126760702490800,
+              "rear": 126760702490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126760802342500,
+            "delivered_ns": 126760853694000,
+            "exposure_ns": 126760702490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0012,
+          "camera": 0.1512,
+          "radar": 0.1512
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 1,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126760853841000,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126760855644700,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126761009261200,
+        "done_ns": 126761012493600,
+        "observation": {
+          "exposure_ns": {
+            "front": 126760852490800,
+            "rear": 126760852490800
+          },
+          "begin_ns": 126760869958000,
+          "ready_ns": 126760952409000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.5,
+            "xy": [
+              1251.4408258277979,
+              897.663486128585
+            ],
+            "velocity": [
+              -40.362958355793666,
+              58.11268780739833
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.241627094688674,
+              30.038215975491344
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126760952409000,
+            "delivered_ns": 126761009261200,
+            "exposure_ns": {
+              "front": 126760852490800,
+              "rear": 126760852490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126760952409000,
+            "delivered_ns": 126761009261200,
+            "exposure_ns": 126760852490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00677,
+          "camera": 0.15677,
+          "radar": 0.15677
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 2,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126761009370400,
+          "forward": {
+            "start_ns": 126761009805400,
+            "done_ns": 126761010002300,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126761012481000,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126761163073900,
+        "done_ns": 126761165068800,
+        "observation": {
+          "exposure_ns": {
+            "front": 126761002490800,
+            "rear": 126761002490800
+          },
+          "begin_ns": 126761024454200,
+          "ready_ns": 126761107871100,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.65,
+            "xy": [
+              1249.850339260746,
+              905.198315606948
+            ],
+            "velocity": [
+              -10.485027568097276,
+              49.99250563336283
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.861674337132285,
+              29.89478890530766
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126761107871100,
+            "delivered_ns": 126761163073900,
+            "exposure_ns": {
+              "front": 126761002490800,
+              "rear": 126761002490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126761107871100,
+            "delivered_ns": 126761163073900,
+            "exposure_ns": 126761002490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.01058,
+          "camera": 0.16058,
+          "radar": 0.16058
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 3,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126761163184000,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126761165047100,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126761316206400,
+        "done_ns": 126761319581600,
+        "observation": {
+          "exposure_ns": {
+            "front": 126761152490800,
+            "rear": 126761152490800
+          },
+          "begin_ns": 126761178475800,
+          "ready_ns": 126761261269600,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.8,
+            "xy": [
+              1243.3502639963413,
+              912.3309888350084
+            ],
+            "velocity": [
+              -43.726647123751576,
+              47.058957278481344
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              37.866365618369855,
+              30.41239659622828
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126761261269600,
+            "delivered_ns": 126761316206400,
+            "exposure_ns": {
+              "front": 126761152490800,
+              "rear": 126761152490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126761261269600,
+            "delivered_ns": 126761316206400,
+            "exposure_ns": 126761152490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.01372,
+          "camera": 0.16372,
+          "radar": 0.16372
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 4,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126761316338900,
+          "forward": {
+            "start_ns": 126761316851800,
+            "done_ns": 126761317050900,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126761319568900,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126761459521400,
+        "done_ns": 126761461004300,
+        "observation": null,
+        "policy_use": {
+          "camera": null,
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00703,
+          "camera": 0.30703,
+          "radar": 0.30703
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 5,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126761459565700,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126761460992200,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126761609175200,
+        "done_ns": 126761609231300,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 126761763031400,
+        "done_ns": 126761763107300,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 126761931339900,
+        "done_ns": 126761931377100,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 126762056798600,
+        "done_ns": 126762056896700,
+        "observation": {
+          "exposure_ns": {
+            "front": 126761902490800,
+            "rear": 126761902490800
+          },
+          "begin_ns": 126761917646500,
+          "ready_ns": 126762000405800,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 126762213006300,
+        "done_ns": 126762216196800,
+        "observation": {
+          "exposure_ns": {
+            "front": 126762052490800,
+            "rear": 126762052490800
+          },
+          "begin_ns": 126762072274900,
+          "ready_ns": 126762153167900,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.7,
+            "xy": [
+              1200.3979601865599,
+              966.9996339723294
+            ],
+            "velocity": [
+              -55.247361285778425,
+              36.20602500218995
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              32.990017094428985,
+              28.841633589492602
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126762153167900,
+            "delivered_ns": 126762213006300,
+            "exposure_ns": {
+              "front": 126762052490800,
+              "rear": 126762052490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126762153167900,
+            "delivered_ns": 126762213006300,
+            "exposure_ns": 126762052490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.01052,
+          "camera": 0.16052,
+          "radar": 0.16052
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 0,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126762213334900,
+          "forward": {
+            "start_ns": 126762213758000,
+            "done_ns": 126762213929800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": -1,
+            "active_skill": 8,
+            "route": "committed",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126762216188000,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": null
+        }
+      },
+      {
+        "tick_ns": 126762352801300,
+        "done_ns": 126762354623800,
+        "observation": {
+          "exposure_ns": {
+            "front": 126762202490800,
+            "rear": 126762202490800
+          },
+          "begin_ns": 126762228860000,
+          "ready_ns": 126762311427200,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.85,
+            "xy": [
+              1199.5268039243122,
+              977.0994131840091
+            ],
+            "velocity": [
+              -4.564674915402591,
+              69.8983507291592
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.75561437005185,
+              29.223926548230608
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126762311427200,
+            "delivered_ns": 126762352801300,
+            "exposure_ns": {
+              "front": 126762202490800,
+              "rear": 126762202490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126762311427200,
+            "delivered_ns": 126762352801300,
+            "exposure_ns": 126762202490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.05031,
+          "camera": 0.15031,
+          "radar": 0.15031
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 1,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126762352961600,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126762354613200,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126762507519100,
+        "done_ns": 126762510797900,
+        "observation": {
+          "exposure_ns": {
+            "front": 126762352490800,
+            "rear": 126762352490800
+          },
+          "begin_ns": 126762368377300,
+          "ready_ns": 126762450547500,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.0,
+            "xy": [
+              1201.4244346816936,
+              999.7015340686482
+            ],
+            "velocity": [
+              13.055720197405414,
+              157.37838293614521
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              42.46710844422745,
+              31.019799829346017
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126762450547500,
+            "delivered_ns": 126762507519100,
+            "exposure_ns": {
+              "front": 126762352490800,
+              "rear": 126762352490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126762450547500,
+            "delivered_ns": 126762507519100,
+            "exposure_ns": 126762352490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00503,
+          "camera": 0.15503,
+          "radar": 0.15503
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 2,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126762507654100,
+          "forward": {
+            "start_ns": 126762508130200,
+            "done_ns": 126762508328100,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126762510781000,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126762661882400,
+        "done_ns": 126762663842500,
+        "observation": {
+          "exposure_ns": {
+            "front": 126762502490800,
+            "rear": 126762502490800
+          },
+          "begin_ns": 126762522762100,
+          "ready_ns": 126762603820100,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.15,
+            "xy": [
+              1193.0247610308277,
+              1006.0291651503455
+            ],
+            "velocity": [
+              -50.54288614827991,
+              35.81483843631605
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              30.876149890283035,
+              28.367974841101912
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126762603820100,
+            "delivered_ns": 126762661882400,
+            "exposure_ns": {
+              "front": 126762502490800,
+              "rear": 126762502490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126762603820100,
+            "delivered_ns": 126762661882400,
+            "exposure_ns": 126762502490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.00939,
+          "camera": 0.15939,
+          "radar": 0.15939
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 3,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126762662008600,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126762663831000,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126762803079200,
+        "done_ns": 126762806218600,
+        "observation": {
+          "exposure_ns": {
+            "front": 126762652490800,
+            "rear": 126762652490800
+          },
+          "begin_ns": 126762677242400,
+          "ready_ns": 126762757426400,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.3,
+            "xy": [
+              1180.8046581418623,
+              1011.155845364772
+            ],
+            "velocity": [
+              -83.64618119922005,
+              34.027399604670286
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.09432337956095,
+              29.12200948530989
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126762757426400,
+            "delivered_ns": 126762803079200,
+            "exposure_ns": {
+              "front": 126762652490800,
+              "rear": 126762652490800
+            }
+          },
+          "fix": {
+            "ready_ns": 126762757426400,
+            "delivered_ns": 126762803079200,
+            "exposure_ns": 126762652490800
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.05059,
+          "camera": 0.15059,
+          "radar": 0.15059
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 4,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126762803223000,
+          "forward": {
+            "start_ns": 126762803695700,
+            "done_ns": 126762803879300,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126762806206800,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126762958794700,
+        "done_ns": 126762960615000,
+        "observation": {
+          "exposure_ns": {
+            "front": 126762802490800,
+            "rear": 126762802490800
+          },
+          "begin_ns": 126762818864900,
+          "ready_ns": 126762898771500,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126762898771500,
+            "delivered_ns": 126762958794700,
+            "exposure_ns": {
+              "front": 126762802490800,
+              "rear": 126762802490800
+            }
+          },
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0063,
+          "camera": 0.1563,
+          "radar": 0.3063
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 5,
+          "model": "psro_br_2",
+          "clock": "observer_ns",
+          "enter_ns": 126762958910000,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126762960606400,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126763056329000,
+        "done_ns": 126763056329000,
+        "observation": null,
+        "action": "stop",
+        "reason": "end",
+        "ages_s": null,
+        "policy_use": null,
+        "policy_execution": null
+      }
+    ]
+  },
+  {
+    "clock": "synthetic_ns",
+    "boot": "synthetic",
+    "run_id": "shadow-red-126763420105200",
+    "source": "synthetic",
+    "team": "red",
+    "golden": true,
+    "timed_gold": true,
+    "start_ns": 126763420105200,
+    "deadline_ns": 126823420105200,
+    "phase_ms": 50.0,
+    "alternate_chess": true,
+    "shadow_only": true,
+    "sent_frames": 0,
+    "first_use_ms": {
+      "p50": 157.7199,
+      "p95": 177.4352,
+      "p99": 190.8229,
+      "max": 194.1698
+    },
+    "fresh": 13,
+    "policy_trace_version": 1,
+    "policy_usage": {
+      "status": "recorded",
+      "calls": 15,
+      "late_calls": 0,
+      "delayed": {
+        "camera": 0,
+        "fix": 0
+      },
+      "cameras": 13,
+      "fixes": 10,
+      "ready_wait_ge150": 0,
+      "age_ge150": 13,
+      "stages_ms": {
+        "ready_to_policy": {
+          "p50": 57.6111,
+          "p95": 72.7175,
+          "p99": 88.6635,
+          "max": 92.65
+        },
+        "exposure_to_policy": {
+          "p50": 156.8692,
+          "p95": 176.8437,
+          "p99": 190.318,
+          "max": 193.6866
+        },
+        "policy_to_done": {
+          "p50": 0.7491,
+          "p95": 1.0664,
+          "p99": 1.0714,
+          "max": 1.0726
+        },
+        "exposure_to_done": {
+          "p50": 157.7199,
+          "p95": 177.4352,
+          "p99": 190.8229,
+          "max": 194.1698
+        },
+        "exposure_to_timely_done": {
+          "p50": 157.7199,
+          "p95": 177.4352,
+          "p99": 190.8229,
+          "max": 194.1698
+        },
+        "fix_ready_to_policy": {
+          "p50": 57.4783,
+          "p95": 77.7006,
+          "p99": 89.6601,
+          "max": 92.65
+        }
+      }
+    },
+    "policy_execution_version": 1,
+    "fixes": 10,
+    "counters": {
+      "skipped_ticks": 0,
+      "processed": 14
+    },
+    "rejected": {
+      "skew": 0
+    },
+    "windows": [],
+    "rows": [
+      {
+        "tick_ns": 126763486925600,
+        "done_ns": 126763486948900,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "gold_clock": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 126763625966000,
+        "done_ns": 126763627029700,
+        "observation": {
+          "exposure_ns": {
+            "front": 126763470105200,
+            "rear": 126763470105200
+          },
+          "begin_ns": 126763485346700,
+          "ready_ns": 126763582698500,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126763582698500,
+            "delivered_ns": 126763625966000,
+            "exposure_ns": {
+              "front": 126763470105200,
+              "rear": 126763470105200
+            }
+          },
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00586,
+          "camera": 0.15586
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": null
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 0,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126763626216400,
+          "forward": {
+            "start_ns": 126763626649600,
+            "done_ns": 126763626908700,
+            "opponent_memory_valid": false,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": -1,
+            "active_skill": 8,
+            "route": "committed",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126763627019800,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": null
+        }
+      },
+      {
+        "tick_ns": 126763780505000,
+        "done_ns": 126763781093700,
+        "observation": {
+          "exposure_ns": {
+            "front": 126763620105200,
+            "rear": 126763620105200
+          },
+          "begin_ns": 126763641527400,
+          "ready_ns": 126763729921200,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.2,
+            "xy": [
+              1288.9532343355636,
+              871.3939532112432
+            ],
+            "velocity": [
+              -26.488407899585166,
+              48.091755142969824
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              38.518266846465174,
+              31.090640302500013
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126763729921200,
+            "delivered_ns": 126763780505000,
+            "exposure_ns": {
+              "front": 126763620105200,
+              "rear": 126763620105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126763729921200,
+            "delivered_ns": 126763780505000,
+            "exposure_ns": 126763620105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0104,
+          "camera": 0.1604
+        },
+        "gold_clock": {
+          "used_s": 0.2,
+          "last_age_ms": 160.3998
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 1,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126763780663700,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126763781081000,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126763920409100,
+        "done_ns": 126763921481700,
+        "observation": {
+          "exposure_ns": {
+            "front": 126763770105200,
+            "rear": 126763770105200
+          },
+          "begin_ns": 126763796597900,
+          "ready_ns": 126763880809300,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.35,
+            "xy": [
+              1257.4952536162386,
+              888.6490835576036
+            ],
+            "velocity": [
+              -203.18922529193938,
+              115.5156650688952
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.77439407765175,
+              30.20616694768013
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126763880809300,
+            "delivered_ns": 126763920409100,
+            "exposure_ns": {
+              "front": 126763770105200,
+              "rear": 126763770105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126763880809300,
+            "delivered_ns": 126763920409100,
+            "exposure_ns": 126763770105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0503,
+          "camera": 0.1503
+        },
+        "gold_clock": {
+          "used_s": 0.35,
+          "last_age_ms": 150.3039
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 2,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126763920662200,
+          "forward": {
+            "start_ns": 126763921192300,
+            "done_ns": 126763921385100,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126763921472000,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126764074821500,
+        "done_ns": 126764075440800,
+        "observation": {
+          "exposure_ns": {
+            "front": 126763920105200,
+            "rear": 126763920105200
+          },
+          "begin_ns": 126763935857400,
+          "ready_ns": 126764017143800,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.5,
+            "xy": [
+              1251.4408258277979,
+              897.663486128585
+            ],
+            "velocity": [
+              -40.362958355793666,
+              58.11268780739833
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.241627094688674,
+              30.038215975491344
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126764017143800,
+            "delivered_ns": 126764074821500,
+            "exposure_ns": {
+              "front": 126763920105200,
+              "rear": 126763920105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126764017143800,
+            "delivered_ns": 126764074821500,
+            "exposure_ns": 126763920105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00472,
+          "camera": 0.15472
+        },
+        "gold_clock": {
+          "used_s": 0.5,
+          "last_age_ms": 154.7163
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 3,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126764074978900,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126764075431200,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126764229455200,
+        "done_ns": 126764230380800,
+        "observation": {
+          "exposure_ns": {
+            "front": 126764070105200,
+            "rear": 126764070105200
+          },
+          "begin_ns": 126764090246500,
+          "ready_ns": 126764170026000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.65,
+            "xy": [
+              1249.850339260746,
+              905.198315606948
+            ],
+            "velocity": [
+              -10.485027568097276,
+              49.99250563336283
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.861674337132285,
+              29.89478890530766
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126764170026000,
+            "delivered_ns": 126764229455200,
+            "exposure_ns": {
+              "front": 126764070105200,
+              "rear": 126764070105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126764170026000,
+            "delivered_ns": 126764229455200,
+            "exposure_ns": 126764070105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00935,
+          "camera": 0.15935
+        },
+        "gold_clock": {
+          "used_s": 0.65,
+          "last_age_ms": 159.35
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 4,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126764229616200,
+          "forward": {
+            "start_ns": 126764230082100,
+            "done_ns": 126764230277800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126764230371300,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126764381523400,
+        "done_ns": 126764382186600,
+        "observation": {
+          "exposure_ns": {
+            "front": 126764220105200,
+            "rear": 126764220105200
+          },
+          "begin_ns": 126764244133200,
+          "ready_ns": 126764324423100,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.8,
+            "xy": [
+              1243.3502639963413,
+              912.3309888350084
+            ],
+            "velocity": [
+              -43.726647123751576,
+              47.058957278481344
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              37.866365618369855,
+              30.41239659622828
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126764324423100,
+            "delivered_ns": 126764381523400,
+            "exposure_ns": {
+              "front": 126764220105200,
+              "rear": 126764220105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126764324423100,
+            "delivered_ns": 126764381523400,
+            "exposure_ns": 126764220105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.01142,
+          "camera": 0.16142
+        },
+        "gold_clock": {
+          "used_s": 0.8,
+          "last_age_ms": 161.4182
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 5,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126764381693500,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126764382167900,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126764521816700,
+        "done_ns": 126764522565800,
+        "observation": null,
+        "policy_use": {
+          "camera": null,
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00171,
+          "camera": 0.30171
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": 301.7115
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 6,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126764521878600,
+          "forward": {
+            "start_ns": 126764522295400,
+            "done_ns": 126764522481800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126764522557600,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126764677578000,
+        "done_ns": 126764678114600,
+        "observation": null,
+        "policy_use": {
+          "camera": null,
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00747,
+          "camera": 0.45747
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": 457.4728
+        },
+        "policy_execution": {
+          "epoch": 3,
+          "call": 7,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126764677655900,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126764678103500,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126764831918800,
+        "done_ns": 126764831971400,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "gold_clock": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 126764970858100,
+        "done_ns": 126764970895200,
+        "observation": null,
+        "policy_use": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "gold_clock": null,
+        "policy_execution": null
+      },
+      {
+        "tick_ns": 126765125489300,
+        "done_ns": 126765126328500,
+        "observation": {
+          "exposure_ns": {
+            "front": 126764970105200,
+            "rear": 126764970105200
+          },
+          "begin_ns": 126764986633900,
+          "ready_ns": 126765067163800,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126765067163800,
+            "delivered_ns": 126765125489300,
+            "exposure_ns": {
+              "front": 126764970105200,
+              "rear": 126764970105200
+            }
+          },
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00538,
+          "camera": 0.15538
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": null
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 0,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126765125706200,
+          "forward": {
+            "start_ns": 126765126073000,
+            "done_ns": 126765126243700,
+            "opponent_memory_valid": false,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": -1,
+            "active_skill": 8,
+            "route": "committed",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126765126321600,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": null
+        }
+      },
+      {
+        "tick_ns": 126765313791800,
+        "done_ns": 126765314275000,
+        "observation": {
+          "exposure_ns": {
+            "front": 126765120105200,
+            "rear": 126765120105200
+          },
+          "begin_ns": 126765140665500,
+          "ready_ns": 126765221141800,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.7,
+            "xy": [
+              1200.3979601865599,
+              966.9996339723294
+            ],
+            "velocity": [
+              -55.247361285778425,
+              36.20602500218995
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              32.990017094428985,
+              28.841633589492602
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126765221141800,
+            "delivered_ns": 126765313791800,
+            "exposure_ns": {
+              "front": 126765120105200,
+              "rear": 126765120105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126765221141800,
+            "delivered_ns": 126765313791800,
+            "exposure_ns": 126765120105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.04369,
+          "camera": 0.19369
+        },
+        "gold_clock": {
+          "used_s": 1.7,
+          "last_age_ms": 193.6866
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 1,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126765313916000,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126765314268300,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126765422399300,
+        "done_ns": 126765423439600,
+        "observation": {
+          "exposure_ns": {
+            "front": 126765270105200,
+            "rear": 126765270105200
+          },
+          "begin_ns": 126765282088600,
+          "ready_ns": 126765363679300,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.85,
+            "xy": [
+              1199.5268039243122,
+              977.0994131840091
+            ],
+            "velocity": [
+              -4.564674915402591,
+              69.8983507291592
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.75561437005185,
+              29.223926548230608
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126765363679300,
+            "delivered_ns": 126765422399300,
+            "exposure_ns": {
+              "front": 126765270105200,
+              "rear": 126765270105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126765363679300,
+            "delivered_ns": 126765422399300,
+            "exposure_ns": 126765270105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00229,
+          "camera": 0.15229
+        },
+        "gold_clock": {
+          "used_s": 1.85,
+          "last_age_ms": 152.2941
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 2,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126765422568200,
+          "forward": {
+            "start_ns": 126765423086400,
+            "done_ns": 126765423325000,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126765423428700,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126765576974400,
+        "done_ns": 126765577825100,
+        "observation": {
+          "exposure_ns": {
+            "front": 126765420105200,
+            "rear": 126765420105200
+          },
+          "begin_ns": 126765437617800,
+          "ready_ns": 126765519363300,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.0,
+            "xy": [
+              1201.4244346816936,
+              999.7015340686482
+            ],
+            "velocity": [
+              13.055720197405414,
+              157.37838293614521
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              42.46710844422745,
+              31.019799829346017
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126765519363300,
+            "delivered_ns": 126765576974400,
+            "exposure_ns": {
+              "front": 126765420105200,
+              "rear": 126765420105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126765519363300,
+            "delivered_ns": 126765576974400,
+            "exposure_ns": 126765420105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00687,
+          "camera": 0.15687
+        },
+        "gold_clock": {
+          "used_s": 2.0,
+          "last_age_ms": 156.8692
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 3,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126765577182600,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126765577814000,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126765729618700,
+        "done_ns": 126765730606000,
+        "observation": {
+          "exposure_ns": {
+            "front": 126765570105200,
+            "rear": 126765570105200
+          },
+          "begin_ns": 126765591604600,
+          "ready_ns": 126765672273200,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.15,
+            "xy": [
+              1193.0247610308277,
+              1006.0291651503455
+            ],
+            "velocity": [
+              -50.54288614827991,
+              35.81483843631605
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              30.876149890283035,
+              28.367974841101912
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126765672273200,
+            "delivered_ns": 126765729618700,
+            "exposure_ns": {
+              "front": 126765570105200,
+              "rear": 126765570105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126765672273200,
+            "delivered_ns": 126765729618700,
+            "exposure_ns": 126765570105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00951,
+          "camera": 0.15951
+        },
+        "gold_clock": {
+          "used_s": 2.15,
+          "last_age_ms": 159.5135
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 4,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126765729800500,
+          "forward": {
+            "start_ns": 126765730260700,
+            "done_ns": 126765730482800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126765730593500,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126765885720300,
+        "done_ns": 126765886384000,
+        "observation": {
+          "exposure_ns": {
+            "front": 126765720105200,
+            "rear": 126765720105200
+          },
+          "begin_ns": 126765745526600,
+          "ready_ns": 126765828433900,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.3,
+            "xy": [
+              1180.8046581418623,
+              1011.155845364772
+            ],
+            "velocity": [
+              -83.64618119922005,
+              34.027399604670286
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.09432337956095,
+              29.12200948530989
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126765828433900,
+            "delivered_ns": 126765885720300,
+            "exposure_ns": {
+              "front": 126765720105200,
+              "rear": 126765720105200
+            }
+          },
+          "fix": {
+            "ready_ns": 126765828433900,
+            "delivered_ns": 126765885720300,
+            "exposure_ns": 126765720105200
+          }
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.01562,
+          "camera": 0.16562
+        },
+        "gold_clock": {
+          "used_s": 2.3,
+          "last_age_ms": 165.6151
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 5,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126765885897400,
+          "forward": null,
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126765886372800,
+          "selected_skill": 8,
+          "reused_selection": true,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126766026081600,
+        "done_ns": 126766026811300,
+        "observation": {
+          "exposure_ns": {
+            "front": 126765870105200,
+            "rear": 126765870105200
+          },
+          "begin_ns": 126765886424700,
+          "ready_ns": 126765968214400,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "policy_use": {
+          "camera": {
+            "ready_ns": 126765968214400,
+            "delivered_ns": 126766026081600,
+            "exposure_ns": {
+              "front": 126765870105200,
+              "rear": 126765870105200
+            }
+          },
+          "fix": null
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.00598,
+          "camera": 0.15598
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": 305.9764
+        },
+        "policy_execution": {
+          "epoch": 4,
+          "call": 6,
+          "model": "ppo_generalist",
+          "clock": "observer_ns",
+          "enter_ns": 126766026179100,
+          "forward": {
+            "start_ns": 126766026545300,
+            "done_ns": 126766026724600,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "execute": {
+            "proposed_skill": 8,
+            "switch": false,
+            "prior_skill": 8,
+            "active_skill": 8,
+            "route": "continued",
+            "gold_blitz_feasible": false
+          },
+          "exit_ns": 126766026802600,
+          "selected_skill": 8,
+          "reused_selection": false,
+          "request_changed": false
+        }
+      },
+      {
+        "tick_ns": 126766124263300,
+        "done_ns": 126766124263300,
+        "observation": null,
+        "action": "stop",
+        "reason": "end",
+        "ages_s": null,
+        "policy_use": null,
+        "policy_execution": null
+      }
+    ]
+  }
+]

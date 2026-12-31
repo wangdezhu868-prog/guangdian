@@ -1,0 +1,48 @@
+{
+  "device": "cpu",
+  "pieces": 32,
+  "first_image_ms": 60.47,
+  "command": {
+    "action": "return_x",
+    "skill": "return_x",
+    "vx_m_s": 0.0,
+    "vy_m_s": 0.65,
+    "opp_archetype_top": "guard_camper",
+    "opp_conf": 0.237,
+    "belief_margin": -0.23,
+    "voi_peak": 0.272,
+    "latency_ms": 7.443,
+    "phase": "regulation",
+    "opponent_source": "tracker",
+    "decision_reason": "same_intent",
+    "prediction_time_s": 0.15,
+    "score_estimate": [
+      1.0692304372787476,
+      1.1012786626815796
+    ],
+    "lead_probability": 0.1525622308254242,
+    "behind_probability": 0.09606954455375671,
+    "rival_prediction_mm": [
+      1887.7798318862915,
+      885.1082995533943
+    ],
+    "utilities": {
+      "free": 0.15572827029973269,
+      "hold": -999.0,
+      "return": -999.0,
+      "scan": -999.0,
+      "raid": -999.0,
+      "deliver": -0.007828345522284508
+    },
+    "intent": "free",
+    "intent_id": 0,
+    "previous_intent": "free",
+    "intent_changed": false,
+    "active_look_used": false,
+    "sample_age_s": {
+      "pose": 0.05,
+      "camera": 0.15,
+      "radar": 0.05
+    }
+  }
+}

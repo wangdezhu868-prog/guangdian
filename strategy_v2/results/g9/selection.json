@@ -1,0 +1,30 @@
+{
+  "design": "c062d48e3ea763a0ddff2ceec723f9860186ecc9aa409336a359c368c1d7b792",
+  "code": {
+    "g9_fit.py": "8ab064952e269e3f02cd83bcfaa6be43091c38aedfc1387881a75ec2870def49",
+    "g9_live.py": "93c91639c1c446d9cbe7d3d7dba70db83e70e8c0d1c828f5fff518d6aacd9d28",
+    "g9_inputs.py": "856e7f8ad305bb0eaee989d378b0180557991d689f6d37f01a8c9e7659bbf743",
+    "g9_data.py": "9b12b0f107a6ca58265a0258366d713f482ea6c74c7472264ccfd8e4c640fbdc",
+    "g9_targets.py": "f9806c5938a08c1092211a0dd1113799f43fa0c3a022ca959d5f204d2def0c8e",
+    "g8_fit.py": "8fc54b21276e39da55bcd58eb47d46a88edf713307be110b9a75c738ee0e2ab9",
+    "g7_fit.py": "2aab8fa7bd2251f67ba582c1e95e309407ca05987f125ba273e6d933a2aa9ce1",
+    "g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8"
+  },
+  "thresholds": [
+    0.04,
+    0.08,
+    0.12,
+    0.16
+  ],
+  "methods": [
+    "forest",
+    "ridge"
+  ],
+  "sensor": "total face normal strength, hysteresis .06/.03 N, 150ms delay",
+  "primary": "First fused policy vs original PPO. No full-state inputs, nonrequests use same baseline.",
+  "comparator": "Identical training protocol without switches. Also frozen G8, unconditional options and repeat.",
+  "selection": "Same threshold at t20 and t24. Earliest legal positive action above threshold, at t24 take the higher estimated gain. Maximize 4-fold OOF net gain minus one layout standard error, min 32 triggers.",
+  "target": "Conditional gains estimated on eligible states vs mean of both PPO results. Stage2 is trained on the original PPO prefix only.",
+  "diagnostic": "PPO only. Current physical disc and same-ID motion, plus 600ms-ahead outcome. Main time 4.20s. Observe velocity directions at each candidate +600ms."
+}

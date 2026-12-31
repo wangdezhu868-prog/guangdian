@@ -1,0 +1,1823 @@
+{
+  "train": {
+    "vs_ppo": {
+      "n": 960,
+      "requests": 183,
+      "wins": 519,
+      "losses": 437,
+      "pending": 4,
+      "win_pct": 54.0625,
+      "risk": 118,
+      "selected_before_after": [
+        87,
+        72
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 27,
+        "worse": 42,
+        "gain": -15.0,
+        "delta_pp": -1.56,
+        "ci_pp": [
+          -4.29,
+          1.15
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 23,
+        "worse": 13,
+        "gain": 10.0,
+        "delta_pp": 1.04,
+        "ci_pp": [
+          -1.04,
+          3.33
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 15,
+          "worse": 21,
+          "gain": -6.0,
+          "delta_pp": -1.25,
+          "ci_pp": [
+            -4.58,
+            2.34
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 12,
+          "worse": 21,
+          "gain": -9.0,
+          "delta_pp": -1.88,
+          "ci_pp": [
+            -6.25,
+            2.29
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 4,
+          "worse": 9,
+          "gain": -5.0,
+          "delta_pp": -2.6,
+          "ci_pp": [
+            -6.25,
+            1.04
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 4,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -1.56,
+            4.69
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 6,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -2.6,
+            4.69
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 3,
+          "worse": 10,
+          "gain": -7.0,
+          "delta_pp": -3.65,
+          "ci_pp": [
+            -7.29,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 5,
+          "worse": 13,
+          "gain": -8.0,
+          "delta_pp": -4.17,
+          "ci_pp": [
+            -8.85,
+            0.0
+          ]
+        }
+      },
+      "arms": [
+        777,
+        0,
+        183,
+        0,
+        0
+      ]
+    },
+    "vs_repeat_requested": {
+      "n": 960,
+      "requests": 183,
+      "wins": 528,
+      "losses": 430,
+      "pending": 2,
+      "win_pct": 55.0,
+      "risk": 106,
+      "selected_before_after": [
+        80,
+        72
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 29,
+        "worse": 37,
+        "gain": -8.0,
+        "delta_pp": -0.83,
+        "ci_pp": [
+          -3.33,
+          1.67
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 24,
+        "worse": 16,
+        "gain": 8.0,
+        "delta_pp": 0.83,
+        "ci_pp": [
+          -1.35,
+          3.23
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 17,
+          "worse": 20,
+          "gain": -3.0,
+          "delta_pp": -0.62,
+          "ci_pp": [
+            -3.54,
+            2.5
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 12,
+          "worse": 17,
+          "gain": -5.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -5.0,
+            2.71
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 5,
+          "worse": 6,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -3.65,
+            2.6
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 6,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -3.12,
+            3.65
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 9,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -4.69,
+            2.6
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 6,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -3.12,
+            4.17
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 3,
+          "worse": 10,
+          "gain": -7.0,
+          "delta_pp": -3.65,
+          "ci_pp": [
+            -7.81,
+            0.0
+          ]
+        }
+      },
+      "arms": [
+        777,
+        0,
+        183,
+        0,
+        0
+      ]
+    },
+    "baseline": {
+      "n": 960,
+      "requests": 0,
+      "wins": 534,
+      "losses": 421,
+      "pending": 5,
+      "win_pct": 55.625,
+      "risk": 108,
+      "selected_before_after": [
+        0,
+        0
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "arms": [
+        960,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "vs_g8": {
+      "n": 960,
+      "requests": 960,
+      "wins": 519,
+      "losses": 437,
+      "pending": 4,
+      "win_pct": 54.0625,
+      "risk": 118,
+      "selected_before_after": [
+        519,
+        519
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "arms": [
+        777,
+        0,
+        183,
+        0,
+        0
+      ]
+    },
+    "groups": {
+      "all": {
+        "n": 960,
+        "requested": 183,
+        "own": 322,
+        "ppo_repeat_race": [
+          534,
+          536,
+          422
+        ],
+        "selected": 519,
+        "better": 27,
+        "worse": 42,
+        "delta": {
+          "mean": -0.015625,
+          "ci": [
+            -0.04375,
+            0.011458
+          ]
+        }
+      },
+      "no_signal": {
+        "n": 584,
+        "requested": 183,
+        "own": 45,
+        "ppo_repeat_race": [
+          279,
+          274,
+          234
+        ],
+        "selected": 264,
+        "better": 27,
+        "worse": 42,
+        "delta": {
+          "mean": -0.025685,
+          "ci": [
+            -0.070618,
+            0.019486
+          ]
+        }
+      },
+      "signal": {
+        "n": 376,
+        "requested": 0,
+        "own": 277,
+        "ppo_repeat_race": [
+          255,
+          262,
+          188
+        ],
+        "selected": 255,
+        "better": 0,
+        "worse": 0,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_signal_own": {
+        "n": 45,
+        "requested": 0,
+        "own": 45,
+        "ppo_repeat_race": [
+          24,
+          23,
+          18
+        ],
+        "selected": 24,
+        "better": 0,
+        "worse": 0,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "signal_own": {
+        "n": 277,
+        "requested": 0,
+        "own": 277,
+        "ppo_repeat_race": [
+          198,
+          201,
+          163
+        ],
+        "selected": 198,
+        "better": 0,
+        "worse": 0,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_signal_gate": {
+        "n": 183,
+        "requested": 183,
+        "own": 0,
+        "ppo_repeat_race": [
+          87,
+          80,
+          72
+        ],
+        "selected": 72,
+        "better": 27,
+        "worse": 42,
+        "delta": {
+          "mean": -0.081967,
+          "ci": [
+            -0.230377,
+            0.065975
+          ]
+        }
+      },
+      "no_signal_gate_own": {
+        "n": 0,
+        "requested": 0,
+        "own": 0,
+        "ppo_repeat_race": [
+          0,
+          0,
+          0
+        ],
+        "selected": 0,
+        "better": 0,
+        "worse": 0,
+        "delta": null
+      },
+      "signal_gate": {
+        "n": 0,
+        "requested": 0,
+        "own": 0,
+        "ppo_repeat_race": [
+          0,
+          0,
+          0
+        ],
+        "selected": 0,
+        "better": 0,
+        "worse": 0,
+        "delta": null
+      },
+      "no_signal_below_gate": {
+        "n": 401,
+        "requested": 0,
+        "own": 45,
+        "ppo_repeat_race": [
+          192,
+          194,
+          162
+        ],
+        "selected": 192,
+        "better": 0,
+        "worse": 0,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "standard": {
+        "n": 480,
+        "requested": 99,
+        "own": 191,
+        "ppo_repeat_race": [
+          273,
+          280,
+          231
+        ],
+        "selected": 267,
+        "better": 15,
+        "worse": 21,
+        "delta": {
+          "mean": -0.0125,
+          "ci": [
+            -0.047917,
+            0.022917
+          ]
+        }
+      },
+      "random": {
+        "n": 480,
+        "requested": 84,
+        "own": 131,
+        "ppo_repeat_race": [
+          261,
+          256,
+          191
+        ],
+        "selected": 252,
+        "better": 12,
+        "worse": 21,
+        "delta": {
+          "mean": -0.01875,
+          "ci": [
+            -0.060417,
+            0.022917
+          ]
+        }
+      },
+      "ppo": {
+        "n": 192,
+        "requested": 36,
+        "own": 61,
+        "ppo_repeat_race": [
+          100,
+          97,
+          73
+        ],
+        "selected": 95,
+        "better": 4,
+        "worse": 9,
+        "delta": {
+          "mean": -0.026042,
+          "ci": [
+            -0.0625,
+            0.010417
+          ]
+        }
+      },
+      "br2": {
+        "n": 192,
+        "requested": 36,
+        "own": 63,
+        "ppo_repeat_race": [
+          107,
+          108,
+          87
+        ],
+        "selected": 110,
+        "better": 7,
+        "worse": 4,
+        "delta": {
+          "mean": 0.015625,
+          "ci": [
+            -0.015625,
+            0.052083
+          ]
+        }
+      },
+      "br3": {
+        "n": 192,
+        "requested": 37,
+        "own": 64,
+        "ppo_repeat_race": [
+          111,
+          118,
+          97
+        ],
+        "selected": 113,
+        "better": 8,
+        "worse": 6,
+        "delta": {
+          "mean": 0.010417,
+          "ci": [
+            -0.026042,
+            0.046875
+          ]
+        }
+      },
+      "raid": {
+        "n": 192,
+        "requested": 37,
+        "own": 67,
+        "ppo_repeat_race": [
+          109,
+          103,
+          86
+        ],
+        "selected": 102,
+        "better": 3,
+        "worse": 10,
+        "delta": {
+          "mean": -0.036458,
+          "ci": [
+            -0.072917,
+            0.0
+          ]
+        }
+      },
+      "buzzer": {
+        "n": 192,
+        "requested": 37,
+        "own": 67,
+        "ppo_repeat_race": [
+          107,
+          110,
+          79
+        ],
+        "selected": 99,
+        "better": 5,
+        "worse": 13,
+        "delta": {
+          "mean": -0.041667,
+          "ci": [
+            -0.088542,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "test": {
+    "vs_ppo": {
+      "n": 960,
+      "requests": 198,
+      "wins": 489,
+      "losses": 467,
+      "pending": 4,
+      "win_pct": 50.9375,
+      "risk": 100,
+      "selected_before_after": [
+        78,
+        97
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 44,
+        "worse": 25,
+        "gain": 19.0,
+        "delta_pp": 1.98,
+        "ci_pp": [
+          -0.73,
+          4.9
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 19,
+        "worse": 15,
+        "gain": 4.0,
+        "delta_pp": 0.42,
+        "ci_pp": [
+          -1.77,
+          2.71
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 31,
+          "worse": 12,
+          "gain": 19.0,
+          "delta_pp": 3.96,
+          "ci_pp": [
+            0.0,
+            8.33
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 13,
+          "worse": 13,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -3.33,
+            3.96
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 4,
+          "worse": 6,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -4.17,
+            2.08
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 10,
+          "worse": 3,
+          "gain": 7.0,
+          "delta_pp": 3.65,
+          "ci_pp": [
+            0.0,
+            7.29
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 10,
+          "worse": 3,
+          "gain": 7.0,
+          "delta_pp": 3.65,
+          "ci_pp": [
+            0.0,
+            7.29
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 6,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -3.12,
+            5.21
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 12,
+          "worse": 7,
+          "gain": 5.0,
+          "delta_pp": 2.6,
+          "ci_pp": [
+            -2.08,
+            7.29
+          ]
+        }
+      },
+      "arms": [
+        762,
+        0,
+        198,
+        0,
+        0
+      ]
+    },
+    "vs_repeat_requested": {
+      "n": 960,
+      "requests": 198,
+      "wins": 493,
+      "losses": 455,
+      "pending": 12,
+      "win_pct": 51.3542,
+      "risk": 95,
+      "selected_before_after": [
+        72,
+        97
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 48,
+        "worse": 23,
+        "gain": 25.0,
+        "delta_pp": 2.6,
+        "ci_pp": [
+          -0.31,
+          5.73
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 17,
+        "worse": 16,
+        "gain": 1.0,
+        "delta_pp": 0.1,
+        "ci_pp": [
+          -2.08,
+          2.4
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 31,
+          "worse": 12,
+          "gain": 19.0,
+          "delta_pp": 3.96,
+          "ci_pp": [
+            -0.62,
+            8.96
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 17,
+          "worse": 11,
+          "gain": 6.0,
+          "delta_pp": 1.25,
+          "ci_pp": [
+            -2.08,
+            5.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 5,
+          "worse": 6,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -4.17,
+            3.12
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 3,
+          "gain": 8.0,
+          "delta_pp": 4.17,
+          "ci_pp": [
+            0.52,
+            7.93
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 3,
+          "gain": 8.0,
+          "delta_pp": 4.17,
+          "ci_pp": [
+            0.52,
+            7.81
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 5,
+          "gain": 4.0,
+          "delta_pp": 2.08,
+          "ci_pp": [
+            -1.56,
+            5.73
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 12,
+          "worse": 6,
+          "gain": 6.0,
+          "delta_pp": 3.12,
+          "ci_pp": [
+            -1.56,
+            7.81
+          ]
+        }
+      },
+      "arms": [
+        762,
+        0,
+        198,
+        0,
+        0
+      ]
+    },
+    "baseline": {
+      "n": 960,
+      "requests": 0,
+      "wins": 470,
+      "losses": 486,
+      "pending": 4,
+      "win_pct": 48.9583,
+      "risk": 96,
+      "selected_before_after": [
+        0,
+        0
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "arms": [
+        960,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "vs_g8": {
+      "n": 960,
+      "requests": 960,
+      "wins": 489,
+      "losses": 467,
+      "pending": 4,
+      "win_pct": 50.9375,
+      "risk": 100,
+      "selected_before_after": [
+        489,
+        489
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "arms": [
+        762,
+        0,
+        198,
+        0,
+        0
+      ]
+    },
+    "groups": {
+      "all": {
+        "n": 960,
+        "requested": 198,
+        "own": 302,
+        "ppo_repeat_race": [
+          470,
+          468,
+          414
+        ],
+        "selected": 489,
+        "better": 44,
+        "worse": 25,
+        "delta": {
+          "mean": 0.019792,
+          "ci": [
+            -0.007292,
+            0.048958
+          ]
+        }
+      },
+      "no_signal": {
+        "n": 610,
+        "requested": 198,
+        "own": 43,
+        "ppo_repeat_race": [
+          243,
+          237,
+          220
+        ],
+        "selected": 262,
+        "better": 44,
+        "worse": 25,
+        "delta": {
+          "mean": 0.031148,
+          "ci": [
+            -0.011043,
+            0.076271
+          ]
+        }
+      },
+      "signal": {
+        "n": 350,
+        "requested": 0,
+        "own": 259,
+        "ppo_repeat_race": [
+          227,
+          231,
+          194
+        ],
+        "selected": 227,
+        "better": 0,
+        "worse": 0,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_signal_own": {
+        "n": 43,
+        "requested": 1,
+        "own": 43,
+        "ppo_repeat_race": [
+          27,
+          25,
+          8
+        ],
+        "selected": 27,
+        "better": 0,
+        "worse": 0,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "signal_own": {
+        "n": 259,
+        "requested": 0,
+        "own": 259,
+        "ppo_repeat_race": [
+          184,
+          187,
+          142
+        ],
+        "selected": 184,
+        "better": 0,
+        "worse": 0,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "no_signal_gate": {
+        "n": 198,
+        "requested": 198,
+        "own": 1,
+        "ppo_repeat_race": [
+          78,
+          72,
+          97
+        ],
+        "selected": 97,
+        "better": 44,
+        "worse": 25,
+        "delta": {
+          "mean": 0.09596,
+          "ci": [
+            -0.035714,
+            0.224361
+          ]
+        }
+      },
+      "no_signal_gate_own": {
+        "n": 1,
+        "requested": 1,
+        "own": 1,
+        "ppo_repeat_race": [
+          0,
+          0,
+          0
+        ],
+        "selected": 0,
+        "better": 0,
+        "worse": 0,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "signal_gate": {
+        "n": 0,
+        "requested": 0,
+        "own": 0,
+        "ppo_repeat_race": [
+          0,
+          0,
+          0
+        ],
+        "selected": 0,
+        "better": 0,
+        "worse": 0,
+        "delta": null
+      },
+      "no_signal_below_gate": {
+        "n": 412,
+        "requested": 0,
+        "own": 42,
+        "ppo_repeat_race": [
+          165,
+          165,
+          123
+        ],
+        "selected": 165,
+        "better": 0,
+        "worse": 0,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "standard": {
+        "n": 480,
+        "requested": 119,
+        "own": 168,
+        "ppo_repeat_race": [
+          245,
+          251,
+          245
+        ],
+        "selected": 264,
+        "better": 31,
+        "worse": 12,
+        "delta": {
+          "mean": 0.039583,
+          "ci": [
+            -0.002083,
+            0.083333
+          ]
+        }
+      },
+      "random": {
+        "n": 480,
+        "requested": 79,
+        "own": 134,
+        "ppo_repeat_race": [
+          225,
+          217,
+          169
+        ],
+        "selected": 225,
+        "better": 13,
+        "worse": 13,
+        "delta": {
+          "mean": 0.0,
+          "ci": [
+            -0.033333,
+            0.039583
+          ]
+        }
+      },
+      "ppo": {
+        "n": 192,
+        "requested": 41,
+        "own": 59,
+        "ppo_repeat_race": [
+          95,
+          95,
+          80
+        ],
+        "selected": 93,
+        "better": 4,
+        "worse": 6,
+        "delta": {
+          "mean": -0.010417,
+          "ci": [
+            -0.041667,
+            0.020833
+          ]
+        }
+      },
+      "br2": {
+        "n": 192,
+        "requested": 40,
+        "own": 60,
+        "ppo_repeat_race": [
+          99,
+          101,
+          90
+        ],
+        "selected": 106,
+        "better": 10,
+        "worse": 3,
+        "delta": {
+          "mean": 0.036458,
+          "ci": [
+            0.0,
+            0.072917
+          ]
+        }
+      },
+      "br3": {
+        "n": 192,
+        "requested": 39,
+        "own": 61,
+        "ppo_repeat_race": [
+          97,
+          93,
+          94
+        ],
+        "selected": 104,
+        "better": 10,
+        "worse": 3,
+        "delta": {
+          "mean": 0.036458,
+          "ci": [
+            0.0,
+            0.072917
+          ]
+        }
+      },
+      "raid": {
+        "n": 192,
+        "requested": 39,
+        "own": 61,
+        "ppo_repeat_race": [
+          85,
+          85,
+          73
+        ],
+        "selected": 87,
+        "better": 8,
+        "worse": 6,
+        "delta": {
+          "mean": 0.010417,
+          "ci": [
+            -0.03125,
+            0.052083
+          ]
+        }
+      },
+      "buzzer": {
+        "n": 192,
+        "requested": 39,
+        "own": 61,
+        "ppo_repeat_race": [
+          94,
+          94,
+          77
+        ],
+        "selected": 99,
+        "better": 12,
+        "worse": 7,
+        "delta": {
+          "mean": 0.026042,
+          "ci": [
+            -0.020833,
+            0.072917
+          ]
+        }
+      }
+    }
+  },
+  "pooled": {
+    "n": 1920,
+    "requests": 381,
+    "wins": 1008,
+    "losses": 904,
+    "pending": 8,
+    "win_pct": 52.5,
+    "risk": 218,
+    "selected_before_after": [
+      165,
+      169
+    ],
+    "primary": {
+      "metric": "pure_win",
+      "n": 1920,
+      "better": 71,
+      "worse": 67,
+      "gain": 4.0,
+      "delta_pp": 0.21,
+      "ci_pp": [
+        -1.72,
+        2.19
+      ]
+    },
+    "risky": {
+      "metric": "risk",
+      "n": 1920,
+      "better": 42,
+      "worse": 28,
+      "gain": 14.0,
+      "delta_pp": 0.73,
+      "ci_pp": [
+        -0.78,
+        2.34
+      ]
+    },
+    "domains": {
+      "main": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 46,
+        "worse": 33,
+        "gain": 13.0,
+        "delta_pp": 1.35,
+        "ci_pp": [
+          -1.25,
+          4.27
+        ]
+      },
+      "dr": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 25,
+        "worse": 34,
+        "gain": -9.0,
+        "delta_pp": -0.94,
+        "ci_pp": [
+          -3.75,
+          1.88
+        ]
+      }
+    },
+    "rivals": {
+      "ppo": {
+        "metric": "pure_win",
+        "n": 384,
+        "better": 8,
+        "worse": 15,
+        "gain": -7.0,
+        "delta_pp": -1.82,
+        "ci_pp": [
+          -4.17,
+          0.52
+        ]
+      },
+      "br2": {
+        "metric": "pure_win",
+        "n": 384,
+        "better": 17,
+        "worse": 7,
+        "gain": 10.0,
+        "delta_pp": 2.6,
+        "ci_pp": [
+          0.26,
+          4.95
+        ]
+      },
+      "br3": {
+        "metric": "pure_win",
+        "n": 384,
+        "better": 18,
+        "worse": 9,
+        "gain": 9.0,
+        "delta_pp": 2.34,
+        "ci_pp": [
+          -0.26,
+          4.95
+        ]
+      },
+      "raid": {
+        "metric": "pure_win",
+        "n": 384,
+        "better": 11,
+        "worse": 16,
+        "gain": -5.0,
+        "delta_pp": -1.3,
+        "ci_pp": [
+          -3.91,
+          1.3
+        ]
+      },
+      "buzzer": {
+        "metric": "pure_win",
+        "n": 384,
+        "better": 17,
+        "worse": 20,
+        "gain": -3.0,
+        "delta_pp": -0.78,
+        "ci_pp": [
+          -4.17,
+          2.6
+        ]
+      }
+    },
+    "arms": [
+      1539,
+      0,
+      381,
+      0,
+      0
+    ]
+  },
+  "vetoes": 0,
+  "protocol": "8ed2170089e51a1c6a2f70f08073be3d9e185a9e8b0cb816e41c61c6e171fda4",
+  "claim": "Post-hoc analysis only. G8 is external to G9 train and test."
+}

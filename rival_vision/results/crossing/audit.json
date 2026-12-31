@@ -1,0 +1,2082 @@
+{
+  "input_sha256": "ad931020e2cdd8b007e0ac948785411d6a0dde5d9f61db061a12471e8ff48275",
+  "source": "synthetic",
+  "sent_frames": 0,
+  "dx": 475,
+  "seed": 726161,
+  "weights": {
+    "actor": "c07fb35777ed15c435d027f604c431baaef09ba3bef575c594038e71333dc95b",
+    "chess": "09eeb56b5416068dada392eb3fecc4d19ca9daacf0c388b03ff20a2117ad751a",
+    "rival": "c8cb3ac02317c642f2150ace92e31e9b7be47b3bed69a2e199ff167253b904cc"
+  },
+  "common_exposure_through_ms": 500,
+  "common_decision_through_ms": 600,
+  "first_changed_exposure_ms": 650,
+  "arms": {
+    "continue": {
+      "detours_ms": [
+        450,
+        600,
+        750
+      ],
+      "historical_detours_ms": [
+        600,
+        750
+      ],
+      "stale_planner_rejections_ms": [
+        600,
+        750,
+        900,
+        1050,
+        1200,
+        1350,
+        1500,
+        1650,
+        1800
+      ],
+      "committed_rejections_ms": [
+        900
+      ],
+      "original_route_risk_ms": [],
+      "fixed_328_after_ms": [],
+      "fixed_294_after_ms": [],
+      "unavoided_actual_route_ms": [
+        150,
+        300
+      ],
+      "reconfirmed_ms": null,
+      "calls": [
+        {
+          "ms": 150,
+          "skill": 8,
+          "new": false,
+          "age": null,
+          "truth": [
+            925.0,
+            1057.5
+          ],
+          "estimate": null,
+          "status": "committed",
+          "observed": null,
+          "forward": true,
+          "historical": false,
+          "proposal": 8,
+          "speed_y": 650.0,
+          "local_pad_margin_mm": -270.5,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": false,
+            "blocked_by_estimate": null,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": true
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.65,
+              0.0
+            ],
+            "local_detour": false,
+            "hypothetical_release": null,
+            "blocked_now": true,
+            "within_328": true,
+            "within_294": true
+          },
+          "prior_deadline_s": 0.0,
+          "deadline_s": 2.716730833053589,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": false,
+          "reference": true,
+          "matches": true,
+          "velocity": [
+            0.65,
+            0.0
+          ]
+        },
+        {
+          "ms": 300,
+          "skill": 8,
+          "new": false,
+          "age": null,
+          "truth": [
+            925.0,
+            1155.0
+          ],
+          "estimate": null,
+          "status": "continued",
+          "observed": null,
+          "forward": false,
+          "historical": false,
+          "proposal": 8,
+          "speed_y": 650.0,
+          "local_pad_margin_mm": -173.0,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": false,
+            "blocked_by_estimate": null,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": true
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.65,
+              0.0
+            ],
+            "local_detour": false,
+            "hypothetical_release": null,
+            "blocked_now": true,
+            "within_328": true,
+            "within_294": false
+          },
+          "prior_deadline_s": 2.716730833053589,
+          "deadline_s": 2.716730833053589,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": false,
+          "reference": true,
+          "matches": true,
+          "velocity": [
+            0.65,
+            0.0
+          ]
+        },
+        {
+          "ms": 450,
+          "skill": 8,
+          "new": true,
+          "age": 100.0,
+          "truth": [
+            925.0,
+            1252.5
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": true,
+          "historical": false,
+          "proposal": 8,
+          "speed_y": 650.0,
+          "local_pad_margin_mm": -75.5,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": false,
+              "latest": false,
+              "predict": false,
+              "relative": true,
+              "guard": false
+            },
+            "blocked_now": true,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 2.716730833053589,
+          "deadline_s": 0.8999999761581421,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": true,
+          "reference": true,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.38
+          ]
+        },
+        {
+          "ms": 600,
+          "skill": 8,
+          "new": false,
+          "age": 250.0,
+          "truth": [
+            925.0,
+            1350.0
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 650.0,
+          "local_pad_margin_mm": 22.0,
+          "historical_detour": true,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": false,
+              "latest": false,
+              "predict": true,
+              "relative": true,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 0.8999999761581421,
+          "deadline_s": 0.8999999761581421,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": true,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.38
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 750,
+          "skill": 8,
+          "new": false,
+          "age": 400.0,
+          "truth": [
+            925.0,
+            1447.5
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": true,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 650.0,
+          "local_pad_margin_mm": 119.5,
+          "historical_detour": true,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": false,
+              "latest": false,
+              "predict": true,
+              "relative": true,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 0.8999999761581421,
+          "deadline_s": 0.8999999761581421,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": true,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.38
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 900,
+          "skill": 8,
+          "new": false,
+          "age": 550.0,
+          "truth": [
+            925.0,
+            1545.0
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "committed",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 650.0,
+          "local_pad_margin_mm": 217.0,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 0.8999999761581421,
+          "deadline_s": 6.210577011108398,
+          "target": [
+            450.0,
+            520.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 1050,
+          "skill": 8,
+          "new": false,
+          "age": 700.0,
+          "truth": [
+            925.0,
+            1640.25
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": true,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 559.9999999999999,
+          "local_pad_margin_mm": 312.25,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 6.210577011108398,
+          "deadline_s": 6.210577011108398,
+          "target": [
+            450.0,
+            520.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 1200,
+          "skill": 8,
+          "new": false,
+          "age": 850.0,
+          "truth": [
+            925.0,
+            1704.0
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 290.00000000000006,
+          "local_pad_margin_mm": 376.0,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 6.210577011108398,
+          "deadline_s": 6.210577011108398,
+          "target": [
+            450.0,
+            520.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 1350,
+          "skill": 8,
+          "new": false,
+          "age": 1000.0,
+          "truth": [
+            925.0,
+            1727.25
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": true,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 19.999999999999886,
+          "local_pad_margin_mm": 399.25,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 6.210577011108398,
+          "deadline_s": 6.210577011108398,
+          "target": [
+            450.0,
+            520.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 1500,
+          "skill": 8,
+          "new": false,
+          "age": 1150.0,
+          "truth": [
+            925.0,
+            1727.361111111111
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 0.0,
+          "local_pad_margin_mm": 399.3611111111111,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 6.210577011108398,
+          "deadline_s": 6.210577011108398,
+          "target": [
+            450.0,
+            520.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 1650,
+          "skill": 8,
+          "new": false,
+          "age": 1300.0,
+          "truth": [
+            925.0,
+            1727.3611111111113
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": true,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 0.0,
+          "local_pad_margin_mm": 399.3611111111113,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 6.210577011108398,
+          "deadline_s": 6.210577011108398,
+          "target": [
+            450.0,
+            520.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 1800,
+          "skill": 8,
+          "new": false,
+          "age": 1450.0,
+          "truth": [
+            925.0,
+            1727.361111111111
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 0.0,
+          "local_pad_margin_mm": 399.3611111111111,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": null,
+            "within_294": null
+          },
+          "prior_deadline_s": 6.210577011108398,
+          "deadline_s": 6.210577011108398,
+          "target": [
+            450.0,
+            520.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": false
+        }
+      ]
+    },
+    "return": {
+      "detours_ms": [
+        450,
+        600,
+        750
+      ],
+      "historical_detours_ms": [
+        600,
+        750
+      ],
+      "stale_planner_rejections_ms": [
+        600,
+        750,
+        900
+      ],
+      "committed_rejections_ms": [
+        900
+      ],
+      "original_route_risk_ms": [
+        1200,
+        1350,
+        1500,
+        1650,
+        1800
+      ],
+      "fixed_328_after_ms": [
+        900,
+        1050,
+        1200,
+        1350,
+        1500,
+        1650
+      ],
+      "fixed_294_after_ms": [
+        1050,
+        1200,
+        1350,
+        1500,
+        1650
+      ],
+      "unavoided_actual_route_ms": [
+        150,
+        300
+      ],
+      "reconfirmed_ms": 1650,
+      "calls": [
+        {
+          "ms": 150,
+          "skill": 8,
+          "new": false,
+          "age": null,
+          "truth": [
+            925.0,
+            1057.5
+          ],
+          "estimate": null,
+          "status": "committed",
+          "observed": null,
+          "forward": true,
+          "historical": false,
+          "proposal": 8,
+          "speed_y": 650.0,
+          "local_pad_margin_mm": -270.5,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": false,
+            "blocked_by_estimate": null,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": true
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.65,
+              0.0
+            ],
+            "local_detour": false,
+            "hypothetical_release": null,
+            "blocked_now": true,
+            "within_328": true,
+            "within_294": true
+          },
+          "prior_deadline_s": 0.0,
+          "deadline_s": 2.716730833053589,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": false,
+          "reference": true,
+          "matches": true,
+          "velocity": [
+            0.65,
+            0.0
+          ]
+        },
+        {
+          "ms": 300,
+          "skill": 8,
+          "new": false,
+          "age": null,
+          "truth": [
+            925.0,
+            1155.0
+          ],
+          "estimate": null,
+          "status": "continued",
+          "observed": null,
+          "forward": false,
+          "historical": false,
+          "proposal": 8,
+          "speed_y": 650.0,
+          "local_pad_margin_mm": -173.0,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": false,
+            "blocked_by_estimate": null,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": true
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.65,
+              0.0
+            ],
+            "local_detour": false,
+            "hypothetical_release": null,
+            "blocked_now": true,
+            "within_328": true,
+            "within_294": false
+          },
+          "prior_deadline_s": 2.716730833053589,
+          "deadline_s": 2.716730833053589,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": false,
+          "reference": true,
+          "matches": true,
+          "velocity": [
+            0.65,
+            0.0
+          ]
+        },
+        {
+          "ms": 450,
+          "skill": 8,
+          "new": true,
+          "age": 100.0,
+          "truth": [
+            925.0,
+            1252.5
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": true,
+          "historical": false,
+          "proposal": 8,
+          "speed_y": 650.0,
+          "local_pad_margin_mm": -75.5,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": false,
+              "latest": false,
+              "predict": false,
+              "relative": true,
+              "guard": false
+            },
+            "blocked_now": true,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 2.716730833053589,
+          "deadline_s": 0.8999999761581421,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": true,
+          "reference": true,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.38
+          ]
+        },
+        {
+          "ms": 600,
+          "skill": 8,
+          "new": false,
+          "age": 250.0,
+          "truth": [
+            925.0,
+            1341.0
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 470.0,
+          "local_pad_margin_mm": 13.0,
+          "historical_detour": true,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": false,
+              "latest": false,
+              "predict": true,
+              "relative": true,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 0.8999999761581421,
+          "deadline_s": 0.8999999761581421,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": true,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.38
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 750,
+          "skill": 8,
+          "new": false,
+          "age": 400.0,
+          "truth": [
+            925.0,
+            1391.25
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": true,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": 200.0,
+          "local_pad_margin_mm": 63.25,
+          "historical_detour": true,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": false,
+              "latest": false,
+              "predict": true,
+              "relative": true,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": false,
+            "within_294": false
+          },
+          "prior_deadline_s": 0.8999999761581421,
+          "deadline_s": 0.8999999761581421,
+          "target": [
+            750.0,
+            1000.0
+          ],
+          "actual": true,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.38
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 900,
+          "skill": 8,
+          "new": false,
+          "age": 550.0,
+          "truth": [
+            925.0,
+            1401.0
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "committed",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": -70.0,
+          "local_pad_margin_mm": 73.0,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                560.0
+              ],
+              [
+                2550.0,
+                560.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                1500.0,
+                1000.0
+              ],
+              [
+                1500.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": false,
+            "rejects_clear_alternative": true,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": true,
+            "within_294": false
+          },
+          "prior_deadline_s": 0.8999999761581421,
+          "deadline_s": 8.463653564453125,
+          "target": [
+            450.0,
+            560.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 1050,
+          "skill": 8,
+          "new": false,
+          "age": 700.0,
+          "truth": [
+            925.0,
+            1370.25
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": true,
+          "historical": true,
+          "proposal": 5,
+          "speed_y": -340.0000000000001,
+          "local_pad_margin_mm": 42.25,
+          "historical_detour": false,
+          "search": null,
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": false,
+            "within_328": true,
+            "within_294": true
+          },
+          "prior_deadline_s": 8.463653564453125,
+          "deadline_s": 8.463653564453125,
+          "target": [
+            450.0,
+            560.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": false
+        },
+        {
+          "ms": 1200,
+          "skill": 8,
+          "new": false,
+          "age": 850.0,
+          "truth": [
+            925.0,
+            1299.0
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 5,
+          "speed_y": -610.0,
+          "local_pad_margin_mm": -29.0,
+          "historical_detour": false,
+          "search": null,
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": true,
+            "within_328": true,
+            "within_294": true
+          },
+          "prior_deadline_s": 8.463653564453125,
+          "deadline_s": 8.463653564453125,
+          "target": [
+            450.0,
+            560.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": true
+        },
+        {
+          "ms": 1350,
+          "skill": 8,
+          "new": false,
+          "age": 1000.0,
+          "truth": [
+            925.0,
+            1201.9444444444443
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": true,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": -650.0,
+          "local_pad_margin_mm": -126.05555555555566,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": true,
+            "within_328": true,
+            "within_294": true
+          },
+          "prior_deadline_s": 8.463653564453125,
+          "deadline_s": 8.463653564453125,
+          "target": [
+            450.0,
+            560.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": true
+        },
+        {
+          "ms": 1500,
+          "skill": 8,
+          "new": false,
+          "age": 1150.0,
+          "truth": [
+            925.0,
+            1104.4444444444443
+          ],
+          "estimate": [
+            937.1015625,
+            1175.878662109375
+          ],
+          "status": "continued",
+          "observed": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": -650.0,
+          "local_pad_margin_mm": -223.55555555555566,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": true,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": true,
+            "within_328": true,
+            "within_294": true
+          },
+          "prior_deadline_s": 8.463653564453125,
+          "deadline_s": 8.463653564453125,
+          "target": [
+            450.0,
+            560.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": true
+        },
+        {
+          "ms": 1650,
+          "skill": 8,
+          "new": true,
+          "age": 100.0,
+          "truth": [
+            925.0,
+            1006.9444444444446
+          ],
+          "estimate": [
+            934.7871704101562,
+            1079.8626708984375
+          ],
+          "status": "continued",
+          "observed": [
+            934.7871828647924,
+            1079.8627041121354
+          ],
+          "forward": true,
+          "historical": false,
+          "proposal": 8,
+          "speed_y": -650.0,
+          "local_pad_margin_mm": -321.05555555555543,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": false,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": true,
+            "within_328": true,
+            "within_294": true
+          },
+          "prior_deadline_s": 8.463653564453125,
+          "deadline_s": 8.463653564453125,
+          "target": [
+            450.0,
+            560.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": true
+        },
+        {
+          "ms": 1800,
+          "skill": 8,
+          "new": false,
+          "age": 250.0,
+          "truth": [
+            925.0,
+            909.4444444444443
+          ],
+          "estimate": [
+            934.7871704101562,
+            1079.8626708984375
+          ],
+          "status": "continued",
+          "observed": [
+            934.7871828647924,
+            1079.8627041121354
+          ],
+          "forward": false,
+          "historical": true,
+          "proposal": 8,
+          "speed_y": -650.0,
+          "local_pad_margin_mm": -237.44444444444434,
+          "historical_detour": false,
+          "search": {
+            "current_route": [
+              [
+                450.0,
+                520.0
+              ],
+              [
+                1500.0,
+                520.0
+              ]
+            ],
+            "unoccupied_route": [
+              [
+                750.0,
+                1000.0
+              ],
+              [
+                750.0,
+                1000.0
+              ]
+            ],
+            "changed": true,
+            "blocked_by_estimate": true,
+            "blocked_by_reference": true,
+            "rejects_clear_alternative": false,
+            "accepted_blocked_alternative": false
+          },
+          "fixed_plus_x": {
+            "direct_m_s": [
+              0.65,
+              0.0
+            ],
+            "estimate_m_s": [
+              0.0,
+              -0.38
+            ],
+            "local_detour": true,
+            "hypothetical_release": {
+              "expire": false,
+              "latest": false,
+              "predict": false,
+              "relative": false,
+              "guard": false
+            },
+            "blocked_now": true,
+            "within_328": null,
+            "within_294": null
+          },
+          "prior_deadline_s": 8.463653564453125,
+          "deadline_s": 8.463653564453125,
+          "target": [
+            450.0,
+            560.0
+          ],
+          "actual": false,
+          "reference": false,
+          "matches": true,
+          "velocity": [
+            0.0,
+            -0.65
+          ],
+          "original_route_risk": true
+        }
+      ]
+    }
+  }
+}

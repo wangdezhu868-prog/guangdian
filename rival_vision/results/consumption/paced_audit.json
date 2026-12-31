@@ -1,0 +1,1981 @@
+{
+  "input_sha256": "c346c84a0ba7715ee3eadba58d3fa9c1ae5c508d0397301e62f4ad7127bdaee0",
+  "runs": [
+    {
+      "source": "synthetic",
+      "golden": false,
+      "start_ns": 126760352490800,
+      "end_ns": 126763056329000,
+      "session_sha256": null,
+      "run_id": "shadow-red-126760352490800",
+      "scope": "shadow_no_gates",
+      "transmitted": 0,
+      "network_forward": "observed_policy_head",
+      "execution_summary": {
+        "forwards": 6,
+        "reused_selections": 6,
+        "routes": {
+          "committed": 2,
+          "continued": 10
+        },
+        "fixes_by_forward": {
+          "same_call": 6,
+          "later_with_new_fix": 4
+        }
+      },
+      "causal_effect": "unknown",
+      "measured_policy_time": true,
+      "delivered": 10,
+      "used": 10,
+      "not_used": 0,
+      "late": 0,
+      "first_delivered_exposure_ns": 126760552490800,
+      "first_used_exposure_ns": 126760552490800,
+      "call_count": 12,
+      "call_ms": {
+        "n": 12,
+        "p50": 2.56715,
+        "p95": 12.774484999999984,
+        "maximum": 24.2625,
+        "rmse": 7.4263111814233405
+      },
+      "schedules": {},
+      "events": [
+        {
+          "exposure_ns": 126760552490800,
+          "ready_ns": 126760665711100,
+          "delivered_ns": 126760715097500,
+          "used_ns": 126760715097500,
+          "done_ns": 126760739360000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 162.6067,
+          "ready_to_use_ms": 49.3864,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126760715798000,
+          "request_changed": null,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 0,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126760715360500,
+            "forward": {
+              "start_ns": 126760715798000,
+              "done_ns": 126760716046500,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126760739343200,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          },
+          "next_forward": {
+            "decision_ns": 126760715097500,
+            "clock": "observer_ns",
+            "start_ns": 126760715798000,
+            "done_ns": 126760716046500,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 126760702490800,
+          "ready_ns": 126760802342500,
+          "delivered_ns": 126760853694000,
+          "used_ns": 126760853694000,
+          "done_ns": 126760855656300,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 151.2032,
+          "ready_to_use_ms": 51.3515,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 1,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126760853841000,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126760855644700,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126761009261200,
+            "clock": "observer_ns",
+            "start_ns": 126761009805400,
+            "done_ns": 126761010002300,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 126760852490800,
+          "ready_ns": 126760952409000,
+          "delivered_ns": 126761009261200,
+          "used_ns": 126761009261200,
+          "done_ns": 126761012493600,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 156.7704,
+          "ready_to_use_ms": 56.8522,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126761009805400,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 2,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126761009370400,
+            "forward": {
+              "start_ns": 126761009805400,
+              "done_ns": 126761010002300,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126761012481000,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126761009261200,
+            "clock": "observer_ns",
+            "start_ns": 126761009805400,
+            "done_ns": 126761010002300,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 126761002490800,
+          "ready_ns": 126761107871100,
+          "delivered_ns": 126761163073900,
+          "used_ns": 126761163073900,
+          "done_ns": 126761165068800,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 160.5831,
+          "ready_to_use_ms": 55.2028,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 3,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126761163184000,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126761165047100,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126761316206400,
+            "clock": "observer_ns",
+            "start_ns": 126761316851800,
+            "done_ns": 126761317050900,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 126761152490800,
+          "ready_ns": 126761261269600,
+          "delivered_ns": 126761316206400,
+          "used_ns": 126761316206400,
+          "done_ns": 126761319581600,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 163.7156,
+          "ready_to_use_ms": 54.9368,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126761316851800,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 4,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126761316338900,
+            "forward": {
+              "start_ns": 126761316851800,
+              "done_ns": 126761317050900,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126761319568900,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126761316206400,
+            "clock": "observer_ns",
+            "start_ns": 126761316851800,
+            "done_ns": 126761317050900,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 126762052490800,
+          "ready_ns": 126762153167900,
+          "delivered_ns": 126762213006300,
+          "used_ns": 126762213006300,
+          "done_ns": 126762216196800,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 160.5155,
+          "ready_to_use_ms": 59.8384,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126762213758000,
+          "request_changed": null,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 0,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762213334900,
+            "forward": {
+              "start_ns": 126762213758000,
+              "done_ns": 126762213929800,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762216188000,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          },
+          "next_forward": {
+            "decision_ns": 126762213006300,
+            "clock": "observer_ns",
+            "start_ns": 126762213758000,
+            "done_ns": 126762213929800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 126762202490800,
+          "ready_ns": 126762311427200,
+          "delivered_ns": 126762352801300,
+          "used_ns": 126762352801300,
+          "done_ns": 126762354623800,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 150.3105,
+          "ready_to_use_ms": 41.3741,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 1,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762352961600,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762354613200,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126762507519100,
+            "clock": "observer_ns",
+            "start_ns": 126762508130200,
+            "done_ns": 126762508328100,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 126762352490800,
+          "ready_ns": 126762450547500,
+          "delivered_ns": 126762507519100,
+          "used_ns": 126762507519100,
+          "done_ns": 126762510797900,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 155.0283,
+          "ready_to_use_ms": 56.9716,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126762508130200,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 2,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762507654100,
+            "forward": {
+              "start_ns": 126762508130200,
+              "done_ns": 126762508328100,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762510781000,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126762507519100,
+            "clock": "observer_ns",
+            "start_ns": 126762508130200,
+            "done_ns": 126762508328100,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 126762502490800,
+          "ready_ns": 126762603820100,
+          "delivered_ns": 126762661882400,
+          "used_ns": 126762661882400,
+          "done_ns": 126762663842500,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 159.3916,
+          "ready_to_use_ms": 58.0623,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 3,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762662008600,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762663831000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126762803079200,
+            "clock": "observer_ns",
+            "start_ns": 126762803695700,
+            "done_ns": 126762803879300,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 126762652490800,
+          "ready_ns": 126762757426400,
+          "delivered_ns": 126762803079200,
+          "used_ns": 126762803079200,
+          "done_ns": 126762806218600,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 150.5884,
+          "ready_to_use_ms": 45.6528,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126762803695700,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 4,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762803223000,
+            "forward": {
+              "start_ns": 126762803695700,
+              "done_ns": 126762803879300,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762806206800,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126762803079200,
+            "clock": "observer_ns",
+            "start_ns": 126762803695700,
+            "done_ns": 126762803879300,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        }
+      ],
+      "calls": [
+        {
+          "tick_ns": 126760715097500,
+          "done_ns": 126760739360000,
+          "duration_ms": 24.2625,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 0,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126760715360500,
+            "forward": {
+              "start_ns": 126760715798000,
+              "done_ns": 126760716046500,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126760739343200,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          }
+        },
+        {
+          "tick_ns": 126760853694000,
+          "done_ns": 126760855656300,
+          "duration_ms": 1.9623,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 1,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126760853841000,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126760855644700,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126761009261200,
+          "done_ns": 126761012493600,
+          "duration_ms": 3.2324,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 2,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126761009370400,
+            "forward": {
+              "start_ns": 126761009805400,
+              "done_ns": 126761010002300,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126761012481000,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126761163073900,
+          "done_ns": 126761165068800,
+          "duration_ms": 1.9949,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 3,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126761163184000,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126761165047100,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126761316206400,
+          "done_ns": 126761319581600,
+          "duration_ms": 3.3752,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 4,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126761316338900,
+            "forward": {
+              "start_ns": 126761316851800,
+              "done_ns": 126761317050900,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126761319568900,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126761459521400,
+          "done_ns": 126761461004300,
+          "duration_ms": 1.4829,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 5,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126761459565700,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126761460992200,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126762213006300,
+          "done_ns": 126762216196800,
+          "duration_ms": 3.1905,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 0,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762213334900,
+            "forward": {
+              "start_ns": 126762213758000,
+              "done_ns": 126762213929800,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762216188000,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          }
+        },
+        {
+          "tick_ns": 126762352801300,
+          "done_ns": 126762354623800,
+          "duration_ms": 1.8225,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 1,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762352961600,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762354613200,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126762507519100,
+          "done_ns": 126762510797900,
+          "duration_ms": 3.2788,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 2,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762507654100,
+            "forward": {
+              "start_ns": 126762508130200,
+              "done_ns": 126762508328100,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762510781000,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126762661882400,
+          "done_ns": 126762663842500,
+          "duration_ms": 1.9601,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 3,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762662008600,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762663831000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126762803079200,
+          "done_ns": 126762806218600,
+          "duration_ms": 3.1394,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 4,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762803223000,
+            "forward": {
+              "start_ns": 126762803695700,
+              "done_ns": 126762803879300,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762806206800,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126762958794700,
+          "done_ns": 126762960615000,
+          "duration_ms": 1.8203,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 5,
+            "model": "psro_br_2",
+            "clock": "observer_ns",
+            "enter_ns": 126762958910000,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126762960606400,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        }
+      ]
+    },
+    {
+      "source": "synthetic",
+      "golden": true,
+      "start_ns": 126763420105200,
+      "end_ns": 126766124263300,
+      "session_sha256": null,
+      "run_id": "shadow-red-126763420105200",
+      "scope": "shadow_no_gates",
+      "transmitted": 0,
+      "network_forward": "observed_policy_head",
+      "execution_summary": {
+        "forwards": 8,
+        "reused_selections": 7,
+        "routes": {
+          "committed": 2,
+          "continued": 13
+        },
+        "fixes_by_forward": {
+          "later_with_new_fix": 4,
+          "same_call": 4,
+          "later_call": 2
+        }
+      },
+      "causal_effect": "unknown",
+      "measured_policy_time": true,
+      "delivered": 10,
+      "used": 10,
+      "not_used": 0,
+      "late": 0,
+      "first_delivered_exposure_ns": 126763620105200,
+      "first_used_exposure_ns": 126763620105200,
+      "call_count": 15,
+      "call_ms": {
+        "n": 15,
+        "p50": 0.7491,
+        "p95": 1.06637,
+        "maximum": 1.0726,
+        "rmse": 0.8103111801441879
+      },
+      "schedules": {},
+      "events": [
+        {
+          "exposure_ns": 126763620105200,
+          "ready_ns": 126763729921200,
+          "delivered_ns": 126763780505000,
+          "used_ns": 126763780505000,
+          "done_ns": 126763781093700,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 160.3998,
+          "ready_to_use_ms": 50.5838,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 1,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126763780663700,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126763781081000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126763920409100,
+            "clock": "observer_ns",
+            "start_ns": 126763921192300,
+            "done_ns": 126763921385100,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 126763770105200,
+          "ready_ns": 126763880809300,
+          "delivered_ns": 126763920409100,
+          "used_ns": 126763920409100,
+          "done_ns": 126763921481700,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 150.3039,
+          "ready_to_use_ms": 39.5998,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126763921192300,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 2,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126763920662200,
+            "forward": {
+              "start_ns": 126763921192300,
+              "done_ns": 126763921385100,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126763921472000,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126763920409100,
+            "clock": "observer_ns",
+            "start_ns": 126763921192300,
+            "done_ns": 126763921385100,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 126763920105200,
+          "ready_ns": 126764017143800,
+          "delivered_ns": 126764074821500,
+          "used_ns": 126764074821500,
+          "done_ns": 126764075440800,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 154.7163,
+          "ready_to_use_ms": 57.6777,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 3,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126764074978900,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126764075431200,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126764229455200,
+            "clock": "observer_ns",
+            "start_ns": 126764230082100,
+            "done_ns": 126764230277800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 126764070105200,
+          "ready_ns": 126764170026000,
+          "delivered_ns": 126764229455200,
+          "used_ns": 126764229455200,
+          "done_ns": 126764230380800,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 159.35,
+          "ready_to_use_ms": 59.4292,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126764230082100,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 4,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126764229616200,
+            "forward": {
+              "start_ns": 126764230082100,
+              "done_ns": 126764230277800,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126764230371300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126764229455200,
+            "clock": "observer_ns",
+            "start_ns": 126764230082100,
+            "done_ns": 126764230277800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 126764220105200,
+          "ready_ns": 126764324423100,
+          "delivered_ns": 126764381523400,
+          "used_ns": 126764381523400,
+          "done_ns": 126764382186600,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 161.4182,
+          "ready_to_use_ms": 57.1003,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 3,
+            "call": 5,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126764381693500,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126764382167900,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126764521816700,
+            "clock": "observer_ns",
+            "start_ns": 126764522295400,
+            "done_ns": 126764522481800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_call"
+        },
+        {
+          "exposure_ns": 126765120105200,
+          "ready_ns": 126765221141800,
+          "delivered_ns": 126765313791800,
+          "used_ns": 126765313791800,
+          "done_ns": 126765314275000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 193.6866,
+          "ready_to_use_ms": 92.65,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 1,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765313916000,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765314268300,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126765422399300,
+            "clock": "observer_ns",
+            "start_ns": 126765423086400,
+            "done_ns": 126765423325000,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 126765270105200,
+          "ready_ns": 126765363679300,
+          "delivered_ns": 126765422399300,
+          "used_ns": 126765422399300,
+          "done_ns": 126765423439600,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 152.2941,
+          "ready_to_use_ms": 58.72,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126765423086400,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 2,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765422568200,
+            "forward": {
+              "start_ns": 126765423086400,
+              "done_ns": 126765423325000,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765423428700,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126765422399300,
+            "clock": "observer_ns",
+            "start_ns": 126765423086400,
+            "done_ns": 126765423325000,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 126765420105200,
+          "ready_ns": 126765519363300,
+          "delivered_ns": 126765576974400,
+          "used_ns": 126765576974400,
+          "done_ns": 126765577825100,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 156.8692,
+          "ready_to_use_ms": 57.6111,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 3,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765577182600,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765577814000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126765729618700,
+            "clock": "observer_ns",
+            "start_ns": 126765730260700,
+            "done_ns": 126765730482800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 126765570105200,
+          "ready_ns": 126765672273200,
+          "delivered_ns": 126765729618700,
+          "used_ns": 126765729618700,
+          "done_ns": 126765730606000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 159.5135,
+          "ready_to_use_ms": 57.3455,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": 126765730260700,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 4,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765729800500,
+            "forward": {
+              "start_ns": 126765730260700,
+              "done_ns": 126765730482800,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765730593500,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126765729618700,
+            "clock": "observer_ns",
+            "start_ns": 126765730260700,
+            "done_ns": 126765730482800,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 126765720105200,
+          "ready_ns": 126765828433900,
+          "delivered_ns": 126765885720300,
+          "used_ns": 126765885720300,
+          "done_ns": 126765886384000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 165.6151,
+          "ready_to_use_ms": 57.2864,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": null,
+          "execution": {
+            "epoch": 4,
+            "call": 5,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765885897400,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765886372800,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 126766026081600,
+            "clock": "observer_ns",
+            "start_ns": 126766026545300,
+            "done_ns": 126766026724600,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_call"
+        }
+      ],
+      "calls": [
+        {
+          "tick_ns": 126763625966000,
+          "done_ns": 126763627029700,
+          "duration_ms": 1.0637,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 0,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126763626216400,
+            "forward": {
+              "start_ns": 126763626649600,
+              "done_ns": 126763626908700,
+              "opponent_memory_valid": false,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126763627019800,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          }
+        },
+        {
+          "tick_ns": 126763780505000,
+          "done_ns": 126763781093700,
+          "duration_ms": 0.5887,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 1,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126763780663700,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126763781081000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126763920409100,
+          "done_ns": 126763921481700,
+          "duration_ms": 1.0726,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 2,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126763920662200,
+            "forward": {
+              "start_ns": 126763921192300,
+              "done_ns": 126763921385100,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126763921472000,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126764074821500,
+          "done_ns": 126764075440800,
+          "duration_ms": 0.6193,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 3,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126764074978900,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126764075431200,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126764229455200,
+          "done_ns": 126764230380800,
+          "duration_ms": 0.9256,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 4,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126764229616200,
+            "forward": {
+              "start_ns": 126764230082100,
+              "done_ns": 126764230277800,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126764230371300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126764381523400,
+          "done_ns": 126764382186600,
+          "duration_ms": 0.6632,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 5,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126764381693500,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126764382167900,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126764521816700,
+          "done_ns": 126764522565800,
+          "duration_ms": 0.7491,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 6,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126764521878600,
+            "forward": {
+              "start_ns": 126764522295400,
+              "done_ns": 126764522481800,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126764522557600,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126764677578000,
+          "done_ns": 126764678114600,
+          "duration_ms": 0.5366,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 7,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126764677655900,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126764678103500,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126765125489300,
+          "done_ns": 126765126328500,
+          "duration_ms": 0.8392,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 0,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765125706200,
+            "forward": {
+              "start_ns": 126765126073000,
+              "done_ns": 126765126243700,
+              "opponent_memory_valid": false,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765126321600,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          }
+        },
+        {
+          "tick_ns": 126765313791800,
+          "done_ns": 126765314275000,
+          "duration_ms": 0.4832,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 1,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765313916000,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765314268300,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126765422399300,
+          "done_ns": 126765423439600,
+          "duration_ms": 1.0403,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 2,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765422568200,
+            "forward": {
+              "start_ns": 126765423086400,
+              "done_ns": 126765423325000,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765423428700,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126765576974400,
+          "done_ns": 126765577825100,
+          "duration_ms": 0.8507,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 3,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765577182600,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765577814000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126765729618700,
+          "done_ns": 126765730606000,
+          "duration_ms": 0.9873,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 4,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765729800500,
+            "forward": {
+              "start_ns": 126765730260700,
+              "done_ns": 126765730482800,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765730593500,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126765885720300,
+          "done_ns": 126765886384000,
+          "duration_ms": 0.6637,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 5,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126765885897400,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126765886372800,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 126766026081600,
+          "done_ns": 126766026811300,
+          "duration_ms": 0.7297,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 6,
+            "model": "ppo_generalist",
+            "clock": "observer_ns",
+            "enter_ns": 126766026179100,
+            "forward": {
+              "start_ns": 126766026545300,
+              "done_ns": 126766026724600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 126766026802600,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        }
+      ]
+    }
+  ]
+}

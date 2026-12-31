@@ -1,0 +1,43 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "protocol": {
+    "decisions": [
+      680,
+      740
+    ],
+    "trunks": 3,
+    "epochs": 18,
+    "cut": 0.015,
+    "sha": "470e779a9162c94752e2d8b430fe03f50fd5457072951efe56f0a213b8a4b0c4",
+    "prior": "89725d0e5995f9fb276d4fb63a5a9fd6f1cf451065305c6d6efff45867a28ee4",
+    "sim": {
+      "end_actions.py": "db8088cb270a0c1e578de1d085c21c4360e90cc1d70e144903de65a8b01cc247",
+      "end_collect.py": "f4c274fd0f5f02dab6214bc4721224850a52a81cf321194667f159dc4597e971",
+      "mind_arena.py": "9e5cdabb3c5e1c52611ae7a74ad58156f7521bf89ec8b6451bc64981952d5570",
+      "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+      "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae"
+    },
+    "method": "Same 9 leaves per starting history. Second decision trained with observed final wins. First uses 3-fold cross-fitted second-stage actions. Advantage contrasts, direction and change supervision. Same board never crosses partitions.",
+    "split": "layout index mod 10 = 0..6 train; 7 validation; 8..9 holdout. Complete trees only.",
+    "primary": "Both decisions, fixed margin 0.015 and 0.5 ensemble std vs read/read. Final wins, stratified paired board bootstrap. No test-time label/role. Reconfirm on fresh closed-loop starts before promoting."
+  },
+  "files": {
+    "first": {
+      "sha": "f2d4275980878f082d2bf55f9599361e824199a107f3afb570cd7a6e75f3a3f4",
+      "max_error": 5.960464477539063e-08,
+      "params": 45174,
+      "weights": "35f92b3991ec5542f42652a1fb87f7e541a4da62b8dff128ccbe9d849b205666"
+    },
+    "second": {
+      "sha": "781f8b2ff570863d4d22d8295664da55796e6df2cedef5e4d805f935227fbbef",
+      "max_error": 5.960464477539063e-08,
+      "params": 45174,
+      "weights": "47eb51471d3ef4434cbebccbf376768cd81f9e8c6cd58067f2b698706daa4586"
+    }
+  },
+  "roots": 16,
+  "complete": 16,
+  "train": 16,
+  "smoke": true,
+  "decisions": "8bb9271523d3689515552a621ea03b23eea3fd3c28107921c2cff01d0315bfd1"
+}

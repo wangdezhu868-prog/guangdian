@@ -1,0 +1,74 @@
+{
+  "plan": "1f790f1fd3d16fa90183ceb168b4c5c823e6cfb361c8928fa14269f2e930f156",
+  "n": 960,
+  "train_rows": 720,
+  "validation_rows": 240,
+  "active": 22039,
+  "models": {
+    "vision": {
+      "n": 960,
+      "seconds": 6.219,
+      "export_error": 3.8743019104003906e-07,
+      "sha256": "7f393ed956ac8e9533ef438b8cf1caf7ea214a4cd7adeae85dfecce16973eaa6"
+    },
+    "fused": {
+      "n": 960,
+      "seconds": 6.078,
+      "export_error": 3.8743019104003906e-07,
+      "sha256": "1c3afb6a9dc29c17d96e4dd2583e6e3f62d4d4815d06229f531b1fbdcd492ddf"
+    },
+    "standard_only_vision": {
+      "n": 480,
+      "seconds": 1.563,
+      "export_error": 3.5762786865234375e-07,
+      "sha256": "983f0e7a2998cbea01051a337fa57cdee7c77f3564e50c4e692324800190748e"
+    },
+    "standard_only_fused": {
+      "n": 480,
+      "seconds": 1.61,
+      "export_error": 3.5762786865234375e-07,
+      "sha256": "4f1bc216a62b968b25728ec99cf03d038ae1c8ef9ef7db3d23fef97998d71d26"
+    },
+    "random_only_vision": {
+      "n": 480,
+      "seconds": 1.61,
+      "export_error": 3.5762786865234375e-07,
+      "sha256": "5173d4e4259d69f9a12dfcfbece597280dd6d9fe21a03f9ed7a7d885a33c6fa3"
+    },
+    "random_only_fused": {
+      "n": 480,
+      "seconds": 1.656,
+      "export_error": 2.980232238769531e-07,
+      "sha256": "e9906cc3f90d5ab5951a181b9a9b40ee35b545e0e7eab77f687594fb0869f2f5"
+    }
+  },
+  "calibration": {
+    "vision": {
+      "n": 720,
+      "seconds": 8.375,
+      "export_error": 2.980232238769531e-07,
+      "scores": {
+        "own_now": 0.756513926325247,
+        "own_advanced": 0.7983870967741935,
+        "same_but_slow": 0.32340425531914896,
+        "advance_next": 0.7051282051282052,
+        "continuous": 0.8270042194092827,
+        "continuous_next": 0.7218543046357616
+      }
+    },
+    "fused": {
+      "n": 720,
+      "seconds": 4.75,
+      "export_error": 2.384185791015625e-07,
+      "scores": {
+        "own_now": 0.7922192749778957,
+        "own_advanced": 0.82,
+        "same_but_slow": 0.2962962962962963,
+        "advance_next": 0.7161290322580646,
+        "continuous": 0.8040540540540541,
+        "continuous_next": 0.7328767123287672
+      }
+    }
+  },
+  "limits": "7eafb142ccd2dbd4ae79f59a492a1cc82c9bc9c4815744e302bbc518f7e3fb85"
+}

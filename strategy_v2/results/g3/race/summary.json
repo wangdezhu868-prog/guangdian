@@ -1,0 +1,720 @@
+{
+  "arms": [
+    "ppo",
+    "u2",
+    "lane"
+  ],
+  "sensors": {
+    "camera": {
+      "standard": {
+        "valid_common": 96,
+        "arms": {
+          "ppo": {
+            "wins": 54,
+            "losses": 42,
+            "pending": 0,
+            "win_pct": 56.25,
+            "points_pct": 56.25,
+            "risky_games": 12,
+            "risk": [
+              29,
+              66,
+              0
+            ],
+            "median_time_if_win": 5.262
+          },
+          "u2": {
+            "wins": 58,
+            "losses": 38,
+            "pending": 0,
+            "win_pct": 60.42,
+            "points_pct": 60.42,
+            "risky_games": 14,
+            "risk": [
+              29,
+              71,
+              0
+            ],
+            "median_time_if_win": 5.46
+          },
+          "lane": {
+            "wins": 44,
+            "losses": 52,
+            "pending": 0,
+            "win_pct": 45.83,
+            "points_pct": 45.83,
+            "risky_games": 10,
+            "risk": [
+              8,
+              23,
+              0
+            ],
+            "median_time_if_win": 5.035
+          }
+        },
+        "comparisons": {
+          "ppo": {
+            "points": {
+              "metric": "points",
+              "n": 96,
+              "better": 17,
+              "worse": 27,
+              "gain": -10.0,
+              "delta_pp": -10.42,
+              "ci_pp": [
+                -30.21,
+                11.46
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 96,
+              "better": 17,
+              "worse": 27,
+              "gain": -10.0,
+              "delta_pp": -10.42,
+              "ci_pp": [
+                -30.21,
+                11.46
+              ]
+            }
+          },
+          "u2": {
+            "points": {
+              "metric": "points",
+              "n": 96,
+              "better": 14,
+              "worse": 28,
+              "gain": -14.0,
+              "delta_pp": -14.58,
+              "ci_pp": [
+                -33.33,
+                6.25
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 96,
+              "better": 14,
+              "worse": 28,
+              "gain": -14.0,
+              "delta_pp": -14.58,
+              "ci_pp": [
+                -33.33,
+                6.25
+              ]
+            }
+          }
+        }
+      },
+      "dr": {
+        "valid_common": 96,
+        "arms": {
+          "ppo": {
+            "wins": 50,
+            "losses": 44,
+            "pending": 2,
+            "win_pct": 52.08,
+            "points_pct": 53.12,
+            "risky_games": 8,
+            "risk": [
+              11,
+              10,
+              0
+            ],
+            "median_time_if_win": 6.622
+          },
+          "u2": {
+            "wins": 45,
+            "losses": 49,
+            "pending": 2,
+            "win_pct": 46.88,
+            "points_pct": 47.92,
+            "risky_games": 8,
+            "risk": [
+              8,
+              17,
+              0
+            ],
+            "median_time_if_win": 6.19
+          },
+          "lane": {
+            "wins": 59,
+            "losses": 37,
+            "pending": 0,
+            "win_pct": 61.46,
+            "points_pct": 61.46,
+            "risky_games": 13,
+            "risk": [
+              13,
+              33,
+              0
+            ],
+            "median_time_if_win": 5.84
+          }
+        },
+        "comparisons": {
+          "ppo": {
+            "points": {
+              "metric": "points",
+              "n": 96,
+              "better": 27,
+              "worse": 20,
+              "gain": 8.0,
+              "delta_pp": 8.33,
+              "ci_pp": [
+                -11.46,
+                27.08
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 96,
+              "better": 27,
+              "worse": 18,
+              "gain": 9.0,
+              "delta_pp": 9.38,
+              "ci_pp": [
+                -10.42,
+                28.12
+              ]
+            }
+          },
+          "u2": {
+            "points": {
+              "metric": "points",
+              "n": 96,
+              "better": 30,
+              "worse": 16,
+              "gain": 13.0,
+              "delta_pp": 13.54,
+              "ci_pp": [
+                -5.21,
+                31.25
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 96,
+              "better": 30,
+              "worse": 16,
+              "gain": 14.0,
+              "delta_pp": 14.58,
+              "ci_pp": [
+                -5.21,
+                32.29
+              ]
+            }
+          }
+        }
+      },
+      "pooled": {
+        "valid_common": 192,
+        "arms": {
+          "ppo": {
+            "wins": 104,
+            "losses": 86,
+            "pending": 2,
+            "win_pct": 54.17,
+            "points_pct": 54.69,
+            "risky_games": 20,
+            "risk": [
+              40,
+              76,
+              0
+            ],
+            "median_time_if_win": 5.937
+          },
+          "u2": {
+            "wins": 103,
+            "losses": 87,
+            "pending": 2,
+            "win_pct": 53.65,
+            "points_pct": 54.17,
+            "risky_games": 22,
+            "risk": [
+              37,
+              88,
+              0
+            ],
+            "median_time_if_win": 5.71
+          },
+          "lane": {
+            "wins": 103,
+            "losses": 89,
+            "pending": 0,
+            "win_pct": 53.65,
+            "points_pct": 53.65,
+            "risky_games": 23,
+            "risk": [
+              21,
+              56,
+              0
+            ],
+            "median_time_if_win": 5.735
+          }
+        },
+        "comparisons": {
+          "ppo": {
+            "points": {
+              "metric": "points",
+              "n": 192,
+              "better": 44,
+              "worse": 47,
+              "gain": -2.0,
+              "delta_pp": -1.04,
+              "ci_pp": [
+                -15.1,
+                13.54
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 192,
+              "better": 44,
+              "worse": 45,
+              "gain": -1.0,
+              "delta_pp": -0.52,
+              "ci_pp": [
+                -14.58,
+                14.06
+              ]
+            }
+          },
+          "u2": {
+            "points": {
+              "metric": "points",
+              "n": 192,
+              "better": 44,
+              "worse": 44,
+              "gain": -1.0,
+              "delta_pp": -0.52,
+              "ci_pp": [
+                -14.06,
+                13.28
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 192,
+              "better": 44,
+              "worse": 44,
+              "gain": 0.0,
+              "delta_pp": 0.0,
+              "ci_pp": [
+                -13.54,
+                14.06
+              ]
+            }
+          }
+        },
+        "by_opponent": {
+          "ppo": {
+            "metric": "points",
+            "n": 48,
+            "better": 10,
+            "worse": 11,
+            "gain": -0.5,
+            "delta_pp": -1.04,
+            "ci_pp": [
+              -18.75,
+              16.67
+            ]
+          },
+          "br3": {
+            "metric": "points",
+            "n": 48,
+            "better": 12,
+            "worse": 10,
+            "gain": 2.0,
+            "delta_pp": 4.17,
+            "ci_pp": [
+              -14.58,
+              22.92
+            ]
+          },
+          "raid": {
+            "metric": "points",
+            "n": 48,
+            "better": 9,
+            "worse": 14,
+            "gain": -4.5,
+            "delta_pp": -9.38,
+            "ci_pp": [
+              -27.08,
+              8.33
+            ]
+          },
+          "buzzer": {
+            "metric": "points",
+            "n": 48,
+            "better": 13,
+            "worse": 12,
+            "gain": 1.0,
+            "delta_pp": 2.08,
+            "ci_pp": [
+              -18.75,
+              22.92
+            ]
+          }
+        }
+      }
+    },
+    "tracker": {
+      "standard": {
+        "valid_common": 96,
+        "arms": {
+          "ppo": {
+            "wins": 51,
+            "losses": 45,
+            "pending": 0,
+            "win_pct": 53.12,
+            "points_pct": 53.12,
+            "risky_games": 11,
+            "risk": [
+              41,
+              6,
+              0
+            ],
+            "median_time_if_win": 4.955
+          },
+          "u2": {
+            "wins": 51,
+            "losses": 45,
+            "pending": 0,
+            "win_pct": 53.12,
+            "points_pct": 53.12,
+            "risky_games": 13,
+            "risk": [
+              34,
+              3,
+              0
+            ],
+            "median_time_if_win": 4.955
+          },
+          "lane": {
+            "wins": 60,
+            "losses": 36,
+            "pending": 0,
+            "win_pct": 62.5,
+            "points_pct": 62.5,
+            "risky_games": 10,
+            "risk": [
+              29,
+              8,
+              0
+            ],
+            "median_time_if_win": 5.37
+          }
+        },
+        "comparisons": {
+          "ppo": {
+            "points": {
+              "metric": "points",
+              "n": 96,
+              "better": 22,
+              "worse": 13,
+              "gain": 9.0,
+              "delta_pp": 9.38,
+              "ci_pp": [
+                -4.17,
+                23.96
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 96,
+              "better": 22,
+              "worse": 13,
+              "gain": 9.0,
+              "delta_pp": 9.38,
+              "ci_pp": [
+                -4.17,
+                23.96
+              ]
+            }
+          },
+          "u2": {
+            "points": {
+              "metric": "points",
+              "n": 96,
+              "better": 23,
+              "worse": 14,
+              "gain": 9.0,
+              "delta_pp": 9.38,
+              "ci_pp": [
+                -4.17,
+                26.04
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 96,
+              "better": 23,
+              "worse": 14,
+              "gain": 9.0,
+              "delta_pp": 9.38,
+              "ci_pp": [
+                -4.17,
+                26.04
+              ]
+            }
+          }
+        }
+      },
+      "dr": {
+        "valid_common": 96,
+        "arms": {
+          "ppo": {
+            "wins": 62,
+            "losses": 34,
+            "pending": 0,
+            "win_pct": 64.58,
+            "points_pct": 64.58,
+            "risky_games": 13,
+            "risk": [
+              58,
+              16,
+              0
+            ],
+            "median_time_if_win": 6.527
+          },
+          "u2": {
+            "wins": 62,
+            "losses": 34,
+            "pending": 0,
+            "win_pct": 64.58,
+            "points_pct": 64.58,
+            "risky_games": 13,
+            "risk": [
+              65,
+              16,
+              0
+            ],
+            "median_time_if_win": 6.53
+          },
+          "lane": {
+            "wins": 66,
+            "losses": 30,
+            "pending": 0,
+            "win_pct": 68.75,
+            "points_pct": 68.75,
+            "risky_games": 8,
+            "risk": [
+              16,
+              7,
+              0
+            ],
+            "median_time_if_win": 7.482
+          }
+        },
+        "comparisons": {
+          "ppo": {
+            "points": {
+              "metric": "points",
+              "n": 96,
+              "better": 23,
+              "worse": 19,
+              "gain": 4.0,
+              "delta_pp": 4.17,
+              "ci_pp": [
+                -16.67,
+                25.23
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 96,
+              "better": 23,
+              "worse": 19,
+              "gain": 4.0,
+              "delta_pp": 4.17,
+              "ci_pp": [
+                -16.67,
+                25.23
+              ]
+            }
+          },
+          "u2": {
+            "points": {
+              "metric": "points",
+              "n": 96,
+              "better": 22,
+              "worse": 18,
+              "gain": 4.0,
+              "delta_pp": 4.17,
+              "ci_pp": [
+                -17.71,
+                26.04
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 96,
+              "better": 22,
+              "worse": 18,
+              "gain": 4.0,
+              "delta_pp": 4.17,
+              "ci_pp": [
+                -17.71,
+                26.04
+              ]
+            }
+          }
+        }
+      },
+      "pooled": {
+        "valid_common": 192,
+        "arms": {
+          "ppo": {
+            "wins": 113,
+            "losses": 79,
+            "pending": 0,
+            "win_pct": 58.85,
+            "points_pct": 58.85,
+            "risky_games": 24,
+            "risk": [
+              99,
+              22,
+              0
+            ],
+            "median_time_if_win": 5.915
+          },
+          "u2": {
+            "wins": 113,
+            "losses": 79,
+            "pending": 0,
+            "win_pct": 58.85,
+            "points_pct": 58.85,
+            "risky_games": 26,
+            "risk": [
+              99,
+              19,
+              0
+            ],
+            "median_time_if_win": 5.915
+          },
+          "lane": {
+            "wins": 126,
+            "losses": 66,
+            "pending": 0,
+            "win_pct": 65.62,
+            "points_pct": 65.62,
+            "risky_games": 18,
+            "risk": [
+              45,
+              15,
+              0
+            ],
+            "median_time_if_win": 6.142
+          }
+        },
+        "comparisons": {
+          "ppo": {
+            "points": {
+              "metric": "points",
+              "n": 192,
+              "better": 45,
+              "worse": 32,
+              "gain": 13.0,
+              "delta_pp": 6.77,
+              "ci_pp": [
+                -5.73,
+                19.79
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 192,
+              "better": 45,
+              "worse": 32,
+              "gain": 13.0,
+              "delta_pp": 6.77,
+              "ci_pp": [
+                -5.73,
+                19.79
+              ]
+            }
+          },
+          "u2": {
+            "points": {
+              "metric": "points",
+              "n": 192,
+              "better": 45,
+              "worse": 32,
+              "gain": 13.0,
+              "delta_pp": 6.77,
+              "ci_pp": [
+                -6.25,
+                20.31
+              ]
+            },
+            "wins": {
+              "metric": "wins",
+              "n": 192,
+              "better": 45,
+              "worse": 32,
+              "gain": 13.0,
+              "delta_pp": 6.77,
+              "ci_pp": [
+                -6.25,
+                20.31
+              ]
+            }
+          }
+        },
+        "by_opponent": {
+          "ppo": {
+            "metric": "points",
+            "n": 48,
+            "better": 14,
+            "worse": 8,
+            "gain": 6.0,
+            "delta_pp": 12.5,
+            "ci_pp": [
+              -6.25,
+              31.25
+            ]
+          },
+          "br3": {
+            "metric": "points",
+            "n": 48,
+            "better": 11,
+            "worse": 7,
+            "gain": 4.0,
+            "delta_pp": 8.33,
+            "ci_pp": [
+              -2.08,
+              18.75
+            ]
+          },
+          "raid": {
+            "metric": "points",
+            "n": 48,
+            "better": 9,
+            "worse": 7,
+            "gain": 2.0,
+            "delta_pp": 4.17,
+            "ci_pp": [
+              -12.5,
+              20.83
+            ]
+          },
+          "buzzer": {
+            "metric": "points",
+            "n": 48,
+            "better": 11,
+            "worse": 10,
+            "gain": 1.0,
+            "delta_pp": 2.08,
+            "ci_pp": [
+              -14.58,
+              20.83
+            ]
+          }
+        }
+      }
+    }
+  },
+  "nworld": 1152
+}

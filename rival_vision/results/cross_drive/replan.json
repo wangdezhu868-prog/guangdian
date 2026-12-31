@@ -1,0 +1,7164 @@
+{
+  "schema": "cross_replan_1",
+  "source": "synthetic",
+  "sent_frames": 0,
+  "input_sha256": "b23f2ea46c5326712a5268ad76c519bdac2ac378d20f30bd1307ee7b89b38fa7",
+  "start_ms": 900,
+  "end_ms": 1950,
+  "min_front_separation_mm": 281.0,
+  "cohorts": {
+    "replanned": {
+      "replan": {
+        "n": 16,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 16,
+        "mean_extra_old_mm": 0.0,
+        "mean_extra_new_mm": 0.0
+      },
+      "stop": {
+        "n": 16,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 16,
+        "mean_extra_old_mm": 98.703,
+        "mean_extra_new_mm": -243.533
+      },
+      "gated": {
+        "n": 16,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 16,
+        "mean_extra_old_mm": 86.073,
+        "mean_extra_new_mm": -191.779
+      },
+      "resume": {
+        "n": 16,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 16,
+        "mean_extra_old_mm": 47.017,
+        "mean_extra_new_mm": -67.036
+      },
+      "old_1": {
+        "n": 16,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 16,
+        "mean_extra_old_mm": 118.7,
+        "mean_extra_new_mm": -244.539
+      },
+      "old_2": {
+        "n": 16,
+        "guard": 1,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 15,
+        "mean_extra_old_mm": 161.656,
+        "mean_extra_new_mm": -251.613
+      },
+      "old_3": {
+        "n": 16,
+        "guard": 2,
+        "overlap": 2,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 2,
+        "comparable": 13,
+        "mean_extra_old_mm": 202.481,
+        "mean_extra_new_mm": -263.731
+      },
+      "old_4": {
+        "n": 16,
+        "guard": 5,
+        "overlap": 2,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 4,
+        "comparable": 9,
+        "mean_extra_old_mm": 241.04,
+        "mean_extra_new_mm": -275.858
+      },
+      "old_5": {
+        "n": 16,
+        "guard": 7,
+        "overlap": 6,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 10,
+        "comparable": 4,
+        "mean_extra_old_mm": 263.056,
+        "mean_extra_new_mm": -269.629
+      },
+      "old_6": {
+        "n": 16,
+        "guard": 8,
+        "overlap": 7,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 14,
+        "comparable": 1,
+        "mean_extra_old_mm": 166.971,
+        "mean_extra_new_mm": -98.881
+      },
+      "old_7": {
+        "n": 16,
+        "guard": 8,
+        "overlap": 8,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 14,
+        "comparable": 1,
+        "mean_extra_old_mm": 184.58,
+        "mean_extra_new_mm": -96.131
+      }
+    },
+    "no_fix": {
+      "replan": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "stop": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 4,
+        "guard_after_rest": 4,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "gated": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "resume": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "old_1": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "old_2": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "old_3": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "old_4": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "old_5": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "old_6": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "old_7": {
+        "n": 8,
+        "guard": 4,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 8,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      }
+    },
+    "continue": {
+      "replan": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 0.0,
+        "mean_extra_new_mm": 0.0
+      },
+      "stop": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 83.702,
+        "mean_extra_new_mm": -234.809
+      },
+      "gated": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 71.983,
+        "mean_extra_new_mm": -182.477
+      },
+      "resume": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 40.992,
+        "mean_extra_new_mm": -57.475
+      },
+      "old_1": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 103.7,
+        "mean_extra_new_mm": -235.087
+      },
+      "old_2": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 147.631,
+        "mean_extra_new_mm": -237.36
+      },
+      "old_3": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 1,
+        "comparable": 7,
+        "mean_extra_old_mm": 186.708,
+        "mean_extra_new_mm": -244.122
+      },
+      "old_4": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 2,
+        "comparable": 6,
+        "mean_extra_old_mm": 224.705,
+        "mean_extra_new_mm": -255.181
+      },
+      "old_5": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 5,
+        "comparable": 3,
+        "mean_extra_old_mm": 242.617,
+        "mean_extra_new_mm": -240.796
+      },
+      "old_6": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 7,
+        "comparable": 1,
+        "mean_extra_old_mm": 166.971,
+        "mean_extra_new_mm": -98.881
+      },
+      "old_7": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 7,
+        "comparable": 1,
+        "mean_extra_old_mm": 184.58,
+        "mean_extra_new_mm": -96.131
+      }
+    },
+    "return": {
+      "replan": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 0.0,
+        "mean_extra_new_mm": 0.0
+      },
+      "stop": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 113.703,
+        "mean_extra_new_mm": -252.258
+      },
+      "gated": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 100.163,
+        "mean_extra_new_mm": -201.081
+      },
+      "resume": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 53.042,
+        "mean_extra_new_mm": -76.598
+      },
+      "old_1": {
+        "n": 8,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 8,
+        "mean_extra_old_mm": 133.7,
+        "mean_extra_new_mm": -253.991
+      },
+      "old_2": {
+        "n": 8,
+        "guard": 1,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 7,
+        "mean_extra_old_mm": 177.684,
+        "mean_extra_new_mm": -267.902
+      },
+      "old_3": {
+        "n": 8,
+        "guard": 2,
+        "overlap": 2,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 1,
+        "comparable": 6,
+        "mean_extra_old_mm": 220.882,
+        "mean_extra_new_mm": -286.609
+      },
+      "old_4": {
+        "n": 8,
+        "guard": 5,
+        "overlap": 2,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 2,
+        "comparable": 3,
+        "mean_extra_old_mm": 273.71,
+        "mean_extra_new_mm": -317.211
+      },
+      "old_5": {
+        "n": 8,
+        "guard": 7,
+        "overlap": 6,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 5,
+        "comparable": 1,
+        "mean_extra_old_mm": 324.374,
+        "mean_extra_new_mm": -356.127
+      },
+      "old_6": {
+        "n": 8,
+        "guard": 8,
+        "overlap": 7,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 7,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      },
+      "old_7": {
+        "n": 8,
+        "guard": 8,
+        "overlap": 8,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 7,
+        "comparable": 0,
+        "mean_extra_old_mm": null,
+        "mean_extra_new_mm": null
+      }
+    },
+    "admitted": {
+      "replan": {
+        "n": 12,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 12,
+        "mean_extra_old_mm": 0.0,
+        "mean_extra_new_mm": 0.0
+      },
+      "stop": {
+        "n": 12,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 12,
+        "mean_extra_old_mm": 103.615,
+        "mean_extra_new_mm": -255.708
+      },
+      "gated": {
+        "n": 12,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 12,
+        "mean_extra_old_mm": 114.764,
+        "mean_extra_new_mm": -255.705
+      },
+      "resume": {
+        "n": 12,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 12,
+        "mean_extra_old_mm": 62.689,
+        "mean_extra_new_mm": -89.382
+      },
+      "old_1": {
+        "n": 12,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 12,
+        "mean_extra_old_mm": 114.764,
+        "mean_extra_new_mm": -255.705
+      },
+      "old_2": {
+        "n": 12,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 12,
+        "mean_extra_old_mm": 158.723,
+        "mean_extra_new_mm": -259.997
+      },
+      "old_3": {
+        "n": 12,
+        "guard": 0,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 12,
+        "mean_extra_old_mm": 202.095,
+        "mean_extra_new_mm": -267.592
+      },
+      "old_4": {
+        "n": 12,
+        "guard": 3,
+        "overlap": 0,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 0,
+        "comparable": 9,
+        "mean_extra_old_mm": 241.04,
+        "mean_extra_new_mm": -275.858
+      },
+      "old_5": {
+        "n": 12,
+        "guard": 5,
+        "overlap": 4,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 6,
+        "comparable": 4,
+        "mean_extra_old_mm": 263.056,
+        "mean_extra_new_mm": -269.629
+      },
+      "old_6": {
+        "n": 12,
+        "guard": 6,
+        "overlap": 5,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 10,
+        "comparable": 1,
+        "mean_extra_old_mm": 166.971,
+        "mean_extra_new_mm": -98.881
+      },
+      "old_7": {
+        "n": 12,
+        "guard": 6,
+        "overlap": 6,
+        "after_rest": 0,
+        "guard_after_rest": 0,
+        "outside_depth": 10,
+        "comparable": 1,
+        "mean_extra_old_mm": 184.58,
+        "mean_extra_new_mm": -96.131
+      }
+    }
+  },
+  "cases": {
+    "stand_continue_native": {
+      "sha256": "d41f146d303bc1cf5a59e297d5f39a41d12b6a1b78f1c29b79bad478abf19813",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 151.7556,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 125.9186,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.28999999165534973
+      ],
+      "last_wire_mm_s": [
+        0,
+        298,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.0,
+          "vy_m_s": -0.65
+        },
+        "gate": "native",
+        "odom": [
+          450.0,
+          964.3693377246382
+        ],
+        "initial": [
+          0.0,
+          -0.26231133937835693
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          450.0,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 5,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            -0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -156.943,
+          "old_gain_1050_mm": -8.188,
+          "old_gain_mm": -156.943,
+          "new_gain_mm": 311.829,
+          "free_end_mm": [
+            450.0,
+            652.54
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1110,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -3.66,
+          "old_gain_1050_mm": -3.487,
+          "old_gain_mm": -3.66,
+          "new_gain_mm": 23.483,
+          "free_end_mm": [
+            450.0,
+            940.886
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1165,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 4.054,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 4.054,
+          "new_gain_mm": 24.204,
+          "free_end_mm": [
+            458.029,
+            940.089
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1395,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 46.806,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 46.806,
+          "new_gain_mm": 12.513,
+          "free_end_mm": [
+            499.85,
+            948.969
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1550,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 85.337,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 85.337,
+          "new_gain_mm": -0.953,
+          "free_end_mm": [
+            537.614,
+            956.618
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1700,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 123.291,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 123.291,
+          "new_gain_mm": -16.957,
+          "free_end_mm": [
+            574.819,
+            964.12
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1850,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 161.032,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 161.032,
+          "new_gain_mm": -35.518,
+          "free_end_mm": [
+            611.77,
+            971.799
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1890,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1880,
+          "gain_before_cutoff_mm": 193.814,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            648.194,
+            979.32
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1870,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1860,
+          "gain_before_cutoff_mm": 193.515,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            665.903,
+            982.843
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 252.631,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -70.33,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": -70.33,
+          "new_gain_mm": 190.803,
+          "free_end_mm": [
+            454.329,
+            773.529
+          ]
+        }
+      }
+    },
+    "stand_continue_wait": {
+      "sha256": "029ccb312cdf2da034a885a929b3b2d9ad37ff8d041f782207e1db11772477c1",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 145.1117,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 119.2747,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        0,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.0,
+          "vy_m_s": -0.65
+        },
+        "gate": "native",
+        "odom": [
+          450.0,
+          1000.0
+        ],
+        "initial": [
+          0.0,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          450.0,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 4,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            -0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -95.721,
+          "old_gain_1050_mm": -0.084,
+          "old_gain_mm": -95.721,
+          "new_gain_mm": 258.06,
+          "free_end_mm": [
+            450.0,
+            741.94
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 910,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 0.0,
+          "old_gain_1050_mm": 0.0,
+          "old_gain_mm": 0.0,
+          "new_gain_mm": 0.0,
+          "free_end_mm": [
+            450.0,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1180,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 13.14,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": 13.14,
+          "new_gain_mm": -0.18,
+          "free_end_mm": [
+            463.14,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1410,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 59.114,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": 59.114,
+          "new_gain_mm": -3.626,
+          "free_end_mm": [
+            509.114,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1575,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 107.075,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": 107.075,
+          "new_gain_mm": -11.798,
+          "free_end_mm": [
+            557.075,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1725,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 151.81,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": 151.81,
+          "new_gain_mm": -23.434,
+          "free_end_mm": [
+            601.81,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1790,
+          "rest_ms": 1875,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1780,
+          "gain_before_cutoff_mm": 193.9,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.496,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1740,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1730,
+          "gain_before_cutoff_mm": 192.5,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            689.796,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1740,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1730,
+          "gain_before_cutoff_mm": 192.5,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            708.06,
+            1000.0
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -35.856,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": -35.856,
+          "new_gain_mm": 165.611,
+          "free_end_mm": [
+            457.87,
+            834.29
+          ]
+        }
+      }
+    },
+    "stand_continue_tap": {
+      "sha256": "231a72993218f5bfac758152b197fb1b1226980f3b2b4a907f5dcf863a8e5282",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 131.9705,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 106.1335,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        0,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.0,
+          "vy_m_s": -0.65
+        },
+        "gate": "native",
+        "odom": [
+          463.0700739781605,
+          1000.0
+        ],
+        "initial": [
+          0.002339983591809869,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          463.070068359375,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 4,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            -0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -98.924,
+          "old_gain_1050_mm": -0.019,
+          "old_gain_mm": -98.924,
+          "new_gain_mm": 258.06,
+          "free_end_mm": [
+            463.14,
+            741.94
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 910,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 0.07,
+          "old_gain_1050_mm": 0.07,
+          "old_gain_mm": 0.07,
+          "new_gain_mm": -0.0,
+          "free_end_mm": [
+            463.14,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1180,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 13.211,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": 13.211,
+          "new_gain_mm": -0.182,
+          "free_end_mm": [
+            476.281,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1410,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 59.184,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": 59.184,
+          "new_gain_mm": -3.635,
+          "free_end_mm": [
+            522.254,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1575,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 107.145,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": 107.145,
+          "new_gain_mm": -11.813,
+          "free_end_mm": [
+            570.216,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1725,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 151.88,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": 151.88,
+          "new_gain_mm": -23.456,
+          "free_end_mm": [
+            614.95,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1700,
+          "rest_ms": 1875,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1690,
+          "gain_before_cutoff_mm": 179.705,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            659.636,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1700,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1690,
+          "gain_before_cutoff_mm": 180.65,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            702.936,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1700,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1690,
+          "gain_before_cutoff_mm": 180.65,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            721.2,
+            1000.0
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -37.561,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": -37.561,
+          "new_gain_mm": 165.61,
+          "free_end_mm": [
+            471.011,
+            834.29
+          ]
+        }
+      }
+    },
+    "stand_continue_renew": {
+      "sha256": "12b86aa26e1a32fa7c444f9a7a62b407e000430105dbe514eba9f07fc4230974",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 46.0566,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 20.2196,
+        "pending_clear": true,
+        "admit": false,
+        "reason": "prior_clear"
+      },
+      "body_m_s": [
+        0.28999999165534973,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "stop",
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.0
+        },
+        "gate": "clear",
+        "odom": [
+          485.63066227536183,
+          1000.0
+        ],
+        "initial": [
+          0.26231133937835693,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          485.63067626953125,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 2,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -61.08,
+          "old_gain_1050_mm": 22.58,
+          "old_gain_mm": -61.08,
+          "new_gain_mm": 205.623,
+          "free_end_mm": [
+            497.964,
+            794.1
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1110,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 23.483,
+          "old_gain_1050_mm": 22.58,
+          "old_gain_mm": 23.483,
+          "new_gain_mm": -0.574,
+          "free_end_mm": [
+            509.114,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 71.445,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": 71.445,
+          "new_gain_mm": -5.288,
+          "free_end_mm": [
+            557.075,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 116.179,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": 116.179,
+          "new_gain_mm": -13.86,
+          "free_end_mm": [
+            601.81,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1490,
+          "rest_ms": 1575,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1480,
+          "gain_before_cutoff_mm": 158.269,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1440,
+          "rest_ms": 1725,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1430,
+          "gain_before_cutoff_mm": 156.869,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1440,
+          "rest_ms": 1875,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1430,
+          "gain_before_cutoff_mm": 156.869,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.896,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1440,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1430,
+          "gain_before_cutoff_mm": 156.869,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            774.585,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1440,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1430,
+          "gain_before_cutoff_mm": 156.869,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            774.585,
+            1000.0
+          ]
+        }
+      }
+    },
+    "stand_return_native": {
+      "sha256": "b225440797393597aae808993b3666ff1d76ede16ecdc4ba399fa0c6d6e7f2dd",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 151.7556,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 125.9186,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.28999999165534973
+      ],
+      "last_wire_mm_s": [
+        0,
+        298,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.0,
+          "vy_m_s": -0.65
+        },
+        "gate": "native",
+        "odom": [
+          450.0,
+          964.3693377246382
+        ],
+        "initial": [
+          0.0,
+          -0.26231133937835693
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          450.0,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 4,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            -0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 147.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -156.943,
+          "old_gain_1050_mm": -8.188,
+          "old_gain_mm": -156.943,
+          "new_gain_mm": 311.829,
+          "free_end_mm": [
+            450.0,
+            652.54
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1110,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 147.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -3.66,
+          "old_gain_1050_mm": -3.487,
+          "old_gain_mm": -3.66,
+          "new_gain_mm": 23.483,
+          "free_end_mm": [
+            450.0,
+            940.886
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1165,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 138.971,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 4.054,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 4.054,
+          "new_gain_mm": 24.204,
+          "free_end_mm": [
+            458.029,
+            940.089
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1395,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 97.15,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 46.806,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 46.806,
+          "new_gain_mm": 12.513,
+          "free_end_mm": [
+            499.85,
+            948.969
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1550,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 59.386,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 85.337,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 85.337,
+          "new_gain_mm": -0.953,
+          "free_end_mm": [
+            537.614,
+            956.618
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1700,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 22.181,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 123.291,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 123.291,
+          "new_gain_mm": -16.957,
+          "free_end_mm": [
+            574.819,
+            964.12
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": 1675,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1850,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -14.77,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 161.032,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": 161.032,
+          "new_gain_mm": -35.518,
+          "free_end_mm": [
+            611.77,
+            971.799
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": 1675,
+          "entry294_ms": 1810,
+          "depth_limit_ms": 1890,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -51.194,
+          "last_supported_ms": 1805,
+          "gain_before_cutoff_mm": 179.623,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            648.194,
+            979.32
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": 1675,
+          "entry294_ms": 1810,
+          "depth_limit_ms": 1870,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -68.903,
+          "last_supported_ms": 1805,
+          "gain_before_cutoff_mm": 179.623,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            665.903,
+            982.843
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.64546,
+            0.07666
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 139.003,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -70.33,
+          "old_gain_1050_mm": 0.287,
+          "old_gain_mm": -70.33,
+          "new_gain_mm": 190.803,
+          "free_end_mm": [
+            454.329,
+            773.529
+          ]
+        }
+      }
+    },
+    "stand_return_wait": {
+      "sha256": "e1294defae144cd60411f9f32cf778a50979d6b1dc2d2a288cac7ae13384ede0",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 145.1117,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 119.2747,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        0,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.0,
+          "vy_m_s": -0.65
+        },
+        "gate": "native",
+        "odom": [
+          450.0,
+          1000.0
+        ],
+        "initial": [
+          0.0,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          450.0,
+          560.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 3,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            -0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 147.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -95.721,
+          "old_gain_1050_mm": -0.084,
+          "old_gain_mm": -95.721,
+          "new_gain_mm": 258.06,
+          "free_end_mm": [
+            450.0,
+            741.94
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 910,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 147.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 0.0,
+          "old_gain_1050_mm": 0.0,
+          "old_gain_mm": 0.0,
+          "new_gain_mm": 0.0,
+          "free_end_mm": [
+            450.0,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1180,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 133.86,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 13.14,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": 13.14,
+          "new_gain_mm": -0.196,
+          "free_end_mm": [
+            463.14,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1410,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 87.886,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 59.114,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": 59.114,
+          "new_gain_mm": -3.953,
+          "free_end_mm": [
+            509.114,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1575,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 39.925,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 107.075,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": 107.075,
+          "new_gain_mm": -12.841,
+          "free_end_mm": [
+            557.075,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1610,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1725,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -4.81,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 151.81,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": 151.81,
+          "new_gain_mm": -25.453,
+          "free_end_mm": [
+            601.81,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1580,
+          "entry294_ms": 1700,
+          "depth_limit_ms": 1790,
+          "rest_ms": 1875,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -49.496,
+          "last_supported_ms": 1695,
+          "gain_before_cutoff_mm": 180.81,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.496,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1580,
+          "entry294_ms": 1695,
+          "depth_limit_ms": 1740,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -92.796,
+          "last_supported_ms": 1690,
+          "gain_before_cutoff_mm": 180.58,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            689.796,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1580,
+          "entry294_ms": 1695,
+          "depth_limit_ms": 1740,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -111.06,
+          "last_supported_ms": 1690,
+          "gain_before_cutoff_mm": 180.58,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            708.06,
+            1000.0
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 133.91,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -36.142,
+          "old_gain_1050_mm": 7.12,
+          "old_gain_mm": -36.142,
+          "new_gain_mm": 165.203,
+          "free_end_mm": [
+            457.31,
+            834.7
+          ]
+        }
+      }
+    },
+    "stand_return_tap": {
+      "sha256": "ced3fcb77c0b3d4657f112ddd170f62f8fb954d67185e0362bed801b34948017",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 131.9705,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 106.1335,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        0,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.0,
+          "vy_m_s": -0.65
+        },
+        "gate": "native",
+        "odom": [
+          463.0700739781605,
+          1000.0
+        ],
+        "initial": [
+          0.002339983591809869,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          463.070068359375,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 3,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            -0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 133.86,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -98.924,
+          "old_gain_1050_mm": -0.019,
+          "old_gain_mm": -98.924,
+          "new_gain_mm": 258.06,
+          "free_end_mm": [
+            463.14,
+            741.94
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 910,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 133.86,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 0.07,
+          "old_gain_1050_mm": 0.07,
+          "old_gain_mm": 0.07,
+          "new_gain_mm": -0.0,
+          "free_end_mm": [
+            463.14,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1180,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 120.719,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 13.211,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": 13.211,
+          "new_gain_mm": -0.182,
+          "free_end_mm": [
+            476.281,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1410,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 74.746,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 59.184,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": 59.184,
+          "new_gain_mm": -3.635,
+          "free_end_mm": [
+            522.254,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1575,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 26.784,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 107.145,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": 107.145,
+          "new_gain_mm": -11.813,
+          "free_end_mm": [
+            570.216,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1540,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1725,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -17.95,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 151.88,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": 151.88,
+          "new_gain_mm": -23.456,
+          "free_end_mm": [
+            614.95,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1535,
+          "entry294_ms": 1650,
+          "depth_limit_ms": 1700,
+          "rest_ms": 1875,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -62.636,
+          "last_supported_ms": 1645,
+          "gain_before_cutoff_mm": 167.24,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            659.636,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1535,
+          "entry294_ms": 1650,
+          "depth_limit_ms": 1700,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -105.936,
+          "last_supported_ms": 1645,
+          "gain_before_cutoff_mm": 167.24,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            702.936,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1535,
+          "entry294_ms": 1650,
+          "depth_limit_ms": 1700,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -124.2,
+          "last_supported_ms": 1645,
+          "gain_before_cutoff_mm": 167.24,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            721.2,
+            1000.0
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 120.769,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -37.561,
+          "old_gain_1050_mm": 7.189,
+          "old_gain_mm": -37.561,
+          "new_gain_mm": 165.61,
+          "free_end_mm": [
+            471.011,
+            834.29
+          ]
+        }
+      }
+    },
+    "stand_return_renew": {
+      "sha256": "3867dcb76ea090e94480f03c1f5ecd3220d08a78493ac73e0c997b763a0bbbd9",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 46.0566,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 20.2196,
+        "pending_clear": true,
+        "admit": false,
+        "reason": "prior_clear"
+      },
+      "body_m_s": [
+        0.28999999165534973,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "stop",
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.0
+        },
+        "gate": "clear",
+        "odom": [
+          485.63066227536183,
+          1000.0
+        ],
+        "initial": [
+          0.26231133937835693,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          485.63067626953125,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 1,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 88.287,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -61.08,
+          "old_gain_1050_mm": 22.58,
+          "old_gain_mm": -61.08,
+          "new_gain_mm": 205.623,
+          "free_end_mm": [
+            497.964,
+            794.1
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1110,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 87.886,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 23.483,
+          "old_gain_1050_mm": 22.58,
+          "old_gain_mm": 23.483,
+          "new_gain_mm": -0.574,
+          "free_end_mm": [
+            509.114,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 39.925,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 71.445,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": 71.445,
+          "new_gain_mm": -5.288,
+          "free_end_mm": [
+            557.075,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1310,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -4.81,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 116.179,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": 116.179,
+          "new_gain_mm": -13.86,
+          "free_end_mm": [
+            601.81,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1280,
+          "entry294_ms": 1400,
+          "depth_limit_ms": 1490,
+          "rest_ms": 1575,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -49.51,
+          "last_supported_ms": 1395,
+          "gain_before_cutoff_mm": 145.179,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1280,
+          "entry294_ms": 1395,
+          "depth_limit_ms": 1440,
+          "rest_ms": 1725,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -94.21,
+          "last_supported_ms": 1390,
+          "gain_before_cutoff_mm": 144.949,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1280,
+          "entry294_ms": 1395,
+          "depth_limit_ms": 1440,
+          "rest_ms": 1875,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -138.896,
+          "last_supported_ms": 1390,
+          "gain_before_cutoff_mm": 144.949,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.896,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1280,
+          "entry294_ms": 1395,
+          "depth_limit_ms": 1440,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -173.505,
+          "last_supported_ms": 1390,
+          "gain_before_cutoff_mm": 144.949,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            774.585,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1280,
+          "entry294_ms": 1395,
+          "depth_limit_ms": 1440,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -173.505,
+          "last_supported_ms": 1390,
+          "gain_before_cutoff_mm": 144.949,
+          "old_gain_1050_mm": 43.64,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            774.585,
+            1000.0
+          ]
+        }
+      }
+    },
+    "rolling_continue_native": {
+      "sha256": "91a5e33102e87a408505af420cd0b9bb1f496dea56345ca9039461dbc4587787",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 152.2581,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 126.4211,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.2980000078678131
+      ],
+      "last_wire_mm_s": [
+        0,
+        298,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "stage_buzzer_beater",
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.65
+        },
+        "gate": "native",
+        "odom": [
+          450.0,
+          920.7294967939379
+        ],
+        "initial": [
+          0.0,
+          -0.29764997959136963
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          450.0,
+          1850.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 5,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 5,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 8.243,
+          "old_gain_1050_mm": -11.653,
+          "old_gain_mm": 8.243,
+          "new_gain_mm": 114.431,
+          "free_end_mm": [
+            450.0,
+            1035.16
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1125,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -8.24,
+          "old_gain_1050_mm": -7.769,
+          "old_gain_mm": -8.24,
+          "new_gain_mm": -27.805,
+          "free_end_mm": [
+            450.0,
+            892.925
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1160,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -1.792,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": -1.792,
+          "new_gain_mm": -28.885,
+          "free_end_mm": [
+            457.242,
+            891.872
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1385,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 36.33,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 36.33,
+          "new_gain_mm": -17.528,
+          "free_end_mm": [
+            493.332,
+            904.194
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1540,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 71.434,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 71.434,
+          "new_gain_mm": -7.242,
+          "free_end_mm": [
+            526.173,
+            916.591
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1690,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 106.181,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 106.181,
+          "new_gain_mm": 1.62,
+          "free_end_mm": [
+            558.726,
+            928.743
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1840,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 140.92,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 140.92,
+          "new_gain_mm": 9.251,
+          "free_end_mm": [
+            591.272,
+            940.892
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 175.214,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 175.214,
+          "new_gain_mm": 15.55,
+          "free_end_mm": [
+            623.401,
+            952.884
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 192.823,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 192.823,
+          "new_gain_mm": 18.3,
+          "free_end_mm": [
+            639.898,
+            959.042
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 296.271,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 10.123,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 10.123,
+          "new_gain_mm": 138.941,
+          "free_end_mm": [
+            455.822,
+            1059.692
+          ]
+        }
+      }
+    },
+    "rolling_continue_wait": {
+      "sha256": "7537fc7791ed8d63b3099aeed6be3ada81e1cd4e3ddf4591272feea88e80227c",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 145.1117,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 119.2747,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        0,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "stage_buzzer_beater",
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.65
+        },
+        "gate": "native",
+        "odom": [
+          450.0,
+          986.8604150507508
+        ],
+        "initial": [
+          0.0,
+          -2.2951400751480833e-05
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          450.0,
+          1850.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 5,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 5,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 154.441,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -86.992,
+          "old_gain_1050_mm": 0.227,
+          "old_gain_mm": -86.992,
+          "new_gain_mm": 258.059,
+          "free_end_mm": [
+            450.0,
+            1244.92
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 910,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 230.14,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -0.0,
+          "old_gain_1050_mm": -0.0,
+          "old_gain_mm": -0.0,
+          "new_gain_mm": -0.001,
+          "free_end_mm": [
+            450.0,
+            986.86
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1180,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 230.14,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 13.23,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": 13.23,
+          "new_gain_mm": 1.94,
+          "free_end_mm": [
+            463.157,
+            988.901
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1410,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 230.14,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 58.695,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": 58.695,
+          "new_gain_mm": 2.077,
+          "free_end_mm": [
+            508.578,
+            990.932
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1570,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 230.14,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 104.032,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": 104.032,
+          "new_gain_mm": -0.495,
+          "free_end_mm": [
+            553.883,
+            992.636
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1720,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 230.14,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 147.136,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": 147.136,
+          "new_gain_mm": -5.101,
+          "free_end_mm": [
+            596.955,
+            994.286
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1870,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 230.14,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 190.207,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": 190.207,
+          "new_gain_mm": -11.803,
+          "free_end_mm": [
+            639.994,
+            995.936
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1760,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 230.14,
+          "last_supported_ms": 1750,
+          "gain_before_cutoff_mm": 192.925,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            681.881,
+            997.541
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1760,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 230.14,
+          "last_supported_ms": 1750,
+          "gain_before_cutoff_mm": 192.925,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            700.11,
+            998.24
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 230.14,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -28.673,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": -28.673,
+          "new_gain_mm": 168.944,
+          "free_end_mm": [
+            460.317,
+            1155.881
+          ]
+        }
+      }
+    },
+    "rolling_continue_tap": {
+      "sha256": "de5ec5cc076d1198b30a459184fe00b03327f47f92c09d5eefd216b94f2f6820",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 132.2338,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 106.3968,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        -0.0
+      ],
+      "last_wire_mm_s": [
+        0,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "stage_buzzer_beater",
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.65
+        },
+        "gate": "native",
+        "odom": [
+          462.8069264785154,
+          987.5671582526775
+        ],
+        "initial": [
+          0.0023355858866125345,
+          9.458860586164519e-05
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          462.8069152832031,
+          1850.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 5,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 4,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 153.731,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -90.392,
+          "old_gain_1050_mm": 0.289,
+          "old_gain_mm": -90.392,
+          "new_gain_mm": 258.063,
+          "free_end_mm": [
+            462.877,
+            1245.63
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 910,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 229.433,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 0.07,
+          "old_gain_1050_mm": 0.069,
+          "old_gain_mm": 0.07,
+          "new_gain_mm": 0.003,
+          "free_end_mm": [
+            462.877,
+            987.57
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1180,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 229.433,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 13.292,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": 13.292,
+          "new_gain_mm": 1.793,
+          "free_end_mm": [
+            476.033,
+            989.462
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1410,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 229.433,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 58.759,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": 58.759,
+          "new_gain_mm": 1.934,
+          "free_end_mm": [
+            521.454,
+            991.502
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1570,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 229.433,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 104.096,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": 104.096,
+          "new_gain_mm": -0.644,
+          "free_end_mm": [
+            566.76,
+            993.206
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1720,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 229.433,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 147.2,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": 147.2,
+          "new_gain_mm": -5.258,
+          "free_end_mm": [
+            609.832,
+            994.856
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1730,
+          "rest_ms": 1870,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 229.433,
+          "last_supported_ms": 1720,
+          "gain_before_cutoff_mm": 180.862,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            652.871,
+            996.506
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1710,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 229.433,
+          "last_supported_ms": 1700,
+          "gain_before_cutoff_mm": 178.646,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            695.011,
+            997.917
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1710,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 229.433,
+          "last_supported_ms": 1700,
+          "gain_before_cutoff_mm": 178.646,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            713.137,
+            998.66
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 229.433,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -30.495,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": -30.495,
+          "new_gain_mm": 168.797,
+          "free_end_mm": [
+            473.193,
+            1156.442
+          ]
+        }
+      }
+    },
+    "rolling_continue_renew": {
+      "sha256": "9737ae91789a37b9e99cf126ef09bda3a467c3c958357939dea6852460c3e73b",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 50.3051,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 24.4681,
+        "pending_clear": true,
+        "admit": false,
+        "reason": "prior_clear"
+      },
+      "body_m_s": [
+        0.28600001335144043,
+        -0.012000000104308128
+      ],
+      "last_wire_mm_s": [
+        286,
+        -12,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "stop",
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.0
+        },
+        "gate": "clear",
+        "odom": [
+          485.3624286415288,
+          988.846763886977
+        ],
+        "initial": [
+          0.2612479329109192,
+          0.011905983090400696
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          485.3624267578125,
+          1850.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 5,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 3,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 200.134,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -53.18,
+          "old_gain_1050_mm": 22.059,
+          "old_gain_mm": -53.18,
+          "new_gain_mm": 210.165,
+          "free_end_mm": [
+            502.077,
+            1199.227
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1110,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 228.153,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 22.907,
+          "old_gain_1050_mm": 22.059,
+          "old_gain_mm": 22.907,
+          "new_gain_mm": 0.716,
+          "free_end_mm": [
+            508.247,
+            989.867
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1270,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 228.153,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 68.03,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": 68.03,
+          "new_gain_mm": 0.193,
+          "free_end_mm": [
+            553.331,
+            991.727
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1420,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 228.153,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 110.99,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": 110.99,
+          "new_gain_mm": -2.468,
+          "free_end_mm": [
+            596.253,
+            993.528
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1570,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 228.153,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 153.928,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": 153.928,
+          "new_gain_mm": -7.245,
+          "free_end_mm": [
+            639.154,
+            995.328
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1460,
+          "rest_ms": 1720,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 228.153,
+          "last_supported_ms": 1450,
+          "gain_before_cutoff_mm": 156.696,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            682.054,
+            997.128
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1460,
+          "rest_ms": 1870,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 228.153,
+          "last_supported_ms": 1450,
+          "gain_before_cutoff_mm": 156.696,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            724.942,
+            998.927
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1460,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 228.153,
+          "last_supported_ms": 1450,
+          "gain_before_cutoff_mm": 156.696,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            766.697,
+            1000.679
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1460,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 228.153,
+          "last_supported_ms": 1450,
+          "gain_before_cutoff_mm": 156.696,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            766.697,
+            1000.679
+          ]
+        }
+      }
+    },
+    "rolling_return_native": {
+      "sha256": "65161e8c68b694d25734cff1304f630cf69aa12a90b8392b309aa6247e2c38cc",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 152.2581,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 126.4211,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.2980000078678131
+      ],
+      "last_wire_mm_s": [
+        0,
+        298,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.0,
+          "vy_m_s": -0.65
+        },
+        "gate": "native",
+        "odom": [
+          450.0,
+          920.7294967939379
+        ],
+        "initial": [
+          0.0,
+          -0.29764997959136963
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          450.0,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 5,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            -0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 147.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -183.454,
+          "old_gain_1050_mm": -14.305,
+          "old_gain_mm": -183.454,
+          "new_gain_mm": 312.889,
+          "free_end_mm": [
+            450.0,
+            607.84
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1125,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 147.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -8.24,
+          "old_gain_1050_mm": -7.769,
+          "old_gain_mm": -8.24,
+          "new_gain_mm": 27.805,
+          "free_end_mm": [
+            450.0,
+            892.925
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1160,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 139.758,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -1.792,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": -1.792,
+          "new_gain_mm": 28.787,
+          "free_end_mm": [
+            457.242,
+            891.872
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1385,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 103.668,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 36.33,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 36.33,
+          "new_gain_mm": 14.1,
+          "free_end_mm": [
+            493.332,
+            904.194
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1540,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 70.827,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 71.434,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 71.434,
+          "new_gain_mm": -3.11,
+          "free_end_mm": [
+            526.173,
+            916.591
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1690,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 38.274,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 106.181,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 106.181,
+          "new_gain_mm": -22.227,
+          "free_end_mm": [
+            558.726,
+            928.743
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1840,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 5.728,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 140.92,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 140.92,
+          "new_gain_mm": -43.238,
+          "free_end_mm": [
+            591.272,
+            940.892
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": 1755,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -26.401,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 175.214,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": 175.214,
+          "new_gain_mm": -65.593,
+          "free_end_mm": [
+            623.401,
+            952.884
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": 1755,
+          "entry294_ms": 1910,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -42.898,
+          "last_supported_ms": 1905,
+          "gain_before_cutoff_mm": 182.399,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            639.898,
+            959.042
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.62843,
+            0.16605
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 139.785,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -93.858,
+          "old_gain_1050_mm": -4.408,
+          "old_gain_mm": -93.858,
+          "new_gain_mm": 195.387,
+          "free_end_mm": [
+            453.542,
+            725.312
+          ]
+        }
+      }
+    },
+    "rolling_return_wait": {
+      "sha256": "6ff8acac0ec7b4c644fee519cde782cc34246524146f8084c9d82b6312f5841d",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 145.1117,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 119.2747,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        0,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.0,
+          "vy_m_s": -0.65
+        },
+        "gate": "native",
+        "odom": [
+          450.0,
+          986.8604150507508
+        ],
+        "initial": [
+          0.0,
+          -2.2951400751480833e-05
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          450.0,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 4,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            -0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 147.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -104.125,
+          "old_gain_1050_mm": -0.396,
+          "old_gain_mm": -104.125,
+          "new_gain_mm": 258.061,
+          "free_end_mm": [
+            450.0,
+            728.8
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 910,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 147.0,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -0.0,
+          "old_gain_1050_mm": -0.0,
+          "old_gain_mm": -0.0,
+          "new_gain_mm": 0.001,
+          "free_end_mm": [
+            450.0,
+            986.86
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1180,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 133.843,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 13.23,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": 13.23,
+          "new_gain_mm": -2.225,
+          "free_end_mm": [
+            463.157,
+            988.901
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1410,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 88.422,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 58.695,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": 58.695,
+          "new_gain_mm": -7.701,
+          "free_end_mm": [
+            508.578,
+            990.932
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1570,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 43.117,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 104.032,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": 104.032,
+          "new_gain_mm": -17.057,
+          "free_end_mm": [
+            553.883,
+            992.636
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1720,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 0.045,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 147.136,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": 147.136,
+          "new_gain_mm": -29.671,
+          "free_end_mm": [
+            596.955,
+            994.286
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": 1595,
+          "entry294_ms": 1725,
+          "depth_limit_ms": null,
+          "rest_ms": 1870,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -42.994,
+          "last_supported_ms": 1720,
+          "gain_before_cutoff_mm": 180.798,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            639.994,
+            995.936
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": 1595,
+          "entry294_ms": 1710,
+          "depth_limit_ms": 1760,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -84.881,
+          "last_supported_ms": 1705,
+          "gain_before_cutoff_mm": 180.0,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            681.881,
+            997.541
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": 1595,
+          "entry294_ms": 1710,
+          "depth_limit_ms": 1760,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -103.11,
+          "last_supported_ms": 1705,
+          "gain_before_cutoff_mm": 180.0,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            700.11,
+            998.24
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.64938,
+            0.02844
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 133.893,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -41.167,
+          "old_gain_1050_mm": 7.172,
+          "old_gain_mm": -41.167,
+          "new_gain_mm": 163.567,
+          "free_end_mm": [
+            457.887,
+            823.191
+          ]
+        }
+      }
+    },
+    "rolling_return_tap": {
+      "sha256": "e3fc9cd8a071f0d4cf891f1e0f333d8d52ed31432843bca46fd84f94f16cd1fe",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 132.2338,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 106.3968,
+        "pending_clear": false,
+        "admit": true,
+        "reason": "one_then_clear"
+      },
+      "body_m_s": [
+        0.0,
+        -0.0
+      ],
+      "last_wire_mm_s": [
+        0,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.0,
+          "vy_m_s": -0.65
+        },
+        "gate": "native",
+        "odom": [
+          462.8069264785154,
+          987.5671582526775
+        ],
+        "initial": [
+          0.0023355858866125345,
+          9.458860586164519e-05
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          462.8069152832031,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "old_1",
+      "latest_stopped_clear_pulse_count": 3,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            -0.65
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 134.123,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -107.005,
+          "old_gain_1050_mm": -0.326,
+          "old_gain_mm": -107.005,
+          "new_gain_mm": 258.057,
+          "free_end_mm": [
+            462.877,
+            729.51
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 910,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 134.123,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 0.07,
+          "old_gain_1050_mm": 0.069,
+          "old_gain_mm": 0.07,
+          "new_gain_mm": -0.003,
+          "free_end_mm": [
+            462.877,
+            987.57
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1180,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 120.967,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 13.292,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": 13.292,
+          "new_gain_mm": -2.081,
+          "free_end_mm": [
+            476.033,
+            989.462
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1410,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 75.546,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 58.759,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": 58.759,
+          "new_gain_mm": -7.568,
+          "free_end_mm": [
+            521.454,
+            991.502
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1570,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 30.24,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 104.096,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": 104.096,
+          "new_gain_mm": -16.922,
+          "free_end_mm": [
+            566.76,
+            993.206
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": 1555,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1720,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -12.832,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 147.2,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": 147.2,
+          "new_gain_mm": -29.529,
+          "free_end_mm": [
+            609.832,
+            994.856
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": 1550,
+          "entry294_ms": 1665,
+          "depth_limit_ms": 1730,
+          "rest_ms": 1870,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -55.871,
+          "last_supported_ms": 1660,
+          "gain_before_cutoff_mm": 167.139,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            652.871,
+            996.506
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": 1550,
+          "entry294_ms": 1665,
+          "depth_limit_ms": 1710,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -98.011,
+          "last_supported_ms": 1660,
+          "gain_before_cutoff_mm": 167.139,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            695.011,
+            997.917
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": 1550,
+          "entry294_ms": 1665,
+          "depth_limit_ms": 1710,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -116.137,
+          "last_supported_ms": 1660,
+          "gain_before_cutoff_mm": 167.139,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            713.137,
+            998.66
+          ]
+        },
+        "one_resume": {
+          "first_request": [
+            0.64939,
+            0.02811
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 121.018,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -42.78,
+          "old_gain_1050_mm": 7.237,
+          "old_gain_mm": -42.78,
+          "new_gain_mm": 163.604,
+          "free_end_mm": [
+            470.652,
+            823.862
+          ]
+        }
+      }
+    },
+    "rolling_return_renew": {
+      "sha256": "3f1f4a419c19a9c9190d5fd3d7e98c627e3ce970499dca8f075cf1306579b351",
+      "archive_end_ms": 1950,
+      "decision": {
+        "age_ms": 550,
+        "margin_mm": 50.3051,
+        "relative_clear": true,
+        "margin_minus_sigma_mm": 24.4681,
+        "pending_clear": true,
+        "admit": false,
+        "reason": "prior_clear"
+      },
+      "body_m_s": [
+        0.28600001335144043,
+        -0.012000000104308128
+      ],
+      "last_wire_mm_s": [
+        286,
+        -12,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "stop",
+          "vx_m_s": 0.0,
+          "vy_m_s": 0.0
+        },
+        "gate": "clear",
+        "odom": [
+          485.3624286415288,
+          988.846763886977
+        ],
+        "initial": [
+          0.2612479329109192,
+          0.011905983090400696
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          485.3624267578125,
+          520.0
+        ],
+        "fix": {
+          "time_s": 0.35,
+          "xy": [
+            937.1015512646085,
+            1175.8786565338219
+          ],
+          "velocity": [
+            10.659826728175519,
+            630.7661327651243
+          ],
+          "sigma_mm": [
+            25.836998811764836,
+            25.58862328512147
+          ]
+        },
+        "new_skill": 8,
+        "committed": true,
+        "prior_deadline_s": 0.8999999761581421
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 2,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 89.137,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": -67.739,
+          "old_gain_1050_mm": 22.059,
+          "old_gain_mm": -67.739,
+          "new_gain_mm": 204.619,
+          "free_end_mm": [
+            497.097,
+            783.967
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1110,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 88.753,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 22.907,
+          "old_gain_1050_mm": 22.059,
+          "old_gain_mm": 22.907,
+          "new_gain_mm": -1.577,
+          "free_end_mm": [
+            508.247,
+            989.867
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1270,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 43.669,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 68.03,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": 68.03,
+          "new_gain_mm": -7.752,
+          "free_end_mm": [
+            553.331,
+            991.727
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": null,
+          "rest_ms": 1420,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 0.747,
+          "last_supported_ms": 1950,
+          "gain_before_cutoff_mm": 110.99,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": 110.99,
+          "new_gain_mm": -17.492,
+          "free_end_mm": [
+            596.253,
+            993.528
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": 1295,
+          "entry294_ms": 1430,
+          "depth_limit_ms": null,
+          "rest_ms": 1570,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -42.154,
+          "last_supported_ms": 1425,
+          "gain_before_cutoff_mm": 145.445,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            639.154,
+            995.328
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": 1295,
+          "entry294_ms": 1415,
+          "depth_limit_ms": 1460,
+          "rest_ms": 1720,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -85.054,
+          "last_supported_ms": 1410,
+          "gain_before_cutoff_mm": 145.246,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            682.054,
+            997.128
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": 1295,
+          "entry294_ms": 1415,
+          "depth_limit_ms": 1460,
+          "rest_ms": 1870,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -127.942,
+          "last_supported_ms": 1410,
+          "gain_before_cutoff_mm": 145.246,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            724.942,
+            998.927
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": 1295,
+          "entry294_ms": 1415,
+          "depth_limit_ms": 1460,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -166.507,
+          "last_supported_ms": 1410,
+          "gain_before_cutoff_mm": 145.246,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            766.697,
+            1000.679
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.64942,
+            0.02737
+          ],
+          "entry328_ms": 1295,
+          "entry294_ms": 1415,
+          "depth_limit_ms": 1460,
+          "rest_ms": null,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -166.507,
+          "last_supported_ms": 1410,
+          "gain_before_cutoff_mm": 145.246,
+          "old_gain_1050_mm": 42.203,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            766.697,
+            1000.679
+          ]
+        }
+      }
+    },
+    "free_continue_native": {
+      "sha256": "a130e0641503a924b6ac1adaa07b08f73753a4b7e2d345d02744eb1aff5fb898",
+      "archive_end_ms": 980,
+      "decision": {
+        "age_ms": null,
+        "margin_mm": null,
+        "relative_clear": null,
+        "margin_minus_sigma_mm": null,
+        "pending_clear": false,
+        "admit": false,
+        "reason": "no_fix"
+      },
+      "body_m_s": [
+        0.2980000078678131,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.65,
+          "vy_m_s": 0.0
+        },
+        "gate": "native",
+        "odom": [
+          618.6600054631708,
+          1000.0
+        ],
+        "initial": [
+          0.29799991846084595,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          750.0,
+          1000.0
+        ],
+        "fix": null,
+        "new_skill": 8,
+        "committed": false,
+        "prior_deadline_s": 2.716730833053589
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 0,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1040,
+          "rest_ms": 1125,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1030,
+          "gain_before_cutoff_mm": 25.24,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.91,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        }
+      }
+    },
+    "free_continue_wait": {
+      "sha256": "000187721e0f541c3621c341087903bad0021acf552885f27702ad8362ac27e6",
+      "archive_end_ms": 980,
+      "decision": {
+        "age_ms": null,
+        "margin_mm": null,
+        "relative_clear": null,
+        "margin_minus_sigma_mm": null,
+        "pending_clear": false,
+        "admit": false,
+        "reason": "no_fix"
+      },
+      "body_m_s": [
+        0.2980000078678131,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.65,
+          "vy_m_s": 0.0
+        },
+        "gate": "native",
+        "odom": [
+          618.6600054631708,
+          1000.0
+        ],
+        "initial": [
+          0.29799991846084595,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          750.0,
+          1000.0
+        ],
+        "fix": null,
+        "new_skill": 8,
+        "committed": false,
+        "prior_deadline_s": 2.716730833053589
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 0,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1040,
+          "rest_ms": 1125,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1030,
+          "gain_before_cutoff_mm": 25.24,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.91,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        }
+      }
+    },
+    "free_continue_tap": {
+      "sha256": "27306cb13c390522e1e43b9e19f0d930d727efab9dc969fb54138baaabc1deff",
+      "archive_end_ms": 980,
+      "decision": {
+        "age_ms": null,
+        "margin_mm": null,
+        "relative_clear": null,
+        "margin_minus_sigma_mm": null,
+        "pending_clear": false,
+        "admit": false,
+        "reason": "no_fix"
+      },
+      "body_m_s": [
+        0.2980000078678131,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.65,
+          "vy_m_s": 0.0
+        },
+        "gate": "native",
+        "odom": [
+          618.6600054631708,
+          1000.0
+        ],
+        "initial": [
+          0.29799991846084595,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          750.0,
+          1000.0
+        ],
+        "fix": null,
+        "new_skill": 8,
+        "committed": false,
+        "prior_deadline_s": 2.716730833053589
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 0,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1040,
+          "rest_ms": 1125,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1030,
+          "gain_before_cutoff_mm": 25.24,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.91,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        }
+      }
+    },
+    "free_continue_renew": {
+      "sha256": "3399851b69c63d20551aad4e08da79eda17258438bd73af8d8330017fd90c65d",
+      "archive_end_ms": 980,
+      "decision": {
+        "age_ms": null,
+        "margin_mm": null,
+        "relative_clear": null,
+        "margin_minus_sigma_mm": null,
+        "pending_clear": false,
+        "admit": false,
+        "reason": "no_fix"
+      },
+      "body_m_s": [
+        0.2980000078678131,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.65,
+          "vy_m_s": 0.0
+        },
+        "gate": "native",
+        "odom": [
+          618.6600054631708,
+          1000.0
+        ],
+        "initial": [
+          0.29799991846084595,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          750.0,
+          1000.0
+        ],
+        "fix": null,
+        "new_skill": 8,
+        "committed": false,
+        "prior_deadline_s": 2.716730833053589
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 0,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 1040,
+          "rest_ms": 1125,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 1030,
+          "gain_before_cutoff_mm": 25.24,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.91,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": null,
+          "entry294_ms": null,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": 217.0,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        }
+      }
+    },
+    "free_return_native": {
+      "sha256": "fa2b3aa20f877feded5072871e4254283a0ff9cb15614d8b8f00c4f421ce7def",
+      "archive_end_ms": 980,
+      "decision": {
+        "age_ms": null,
+        "margin_mm": null,
+        "relative_clear": null,
+        "margin_minus_sigma_mm": null,
+        "pending_clear": false,
+        "admit": false,
+        "reason": "no_fix"
+      },
+      "body_m_s": [
+        0.2980000078678131,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.65,
+          "vy_m_s": 0.0
+        },
+        "gate": "native",
+        "odom": [
+          618.6600054631708,
+          1000.0
+        ],
+        "initial": [
+          0.29799991846084595,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          750.0,
+          1000.0
+        ],
+        "fix": null,
+        "new_skill": 8,
+        "committed": false,
+        "prior_deadline_s": 2.716730833053589
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 0,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 1040,
+          "rest_ms": 1125,
+          "hit_after_rest": true,
+          "guard_after_rest": true,
+          "min_buffer_mm": -49.51,
+          "last_supported_ms": 1030,
+          "gain_before_cutoff_mm": 25.24,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -94.21,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -138.91,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.91,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        }
+      }
+    },
+    "free_return_wait": {
+      "sha256": "8868b20c5f3822320297353896330d14561f06a403db8f590ba27c917268706d",
+      "archive_end_ms": 980,
+      "decision": {
+        "age_ms": null,
+        "margin_mm": null,
+        "relative_clear": null,
+        "margin_minus_sigma_mm": null,
+        "pending_clear": false,
+        "admit": false,
+        "reason": "no_fix"
+      },
+      "body_m_s": [
+        0.2980000078678131,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.65,
+          "vy_m_s": 0.0
+        },
+        "gate": "native",
+        "odom": [
+          618.6600054631708,
+          1000.0
+        ],
+        "initial": [
+          0.29799991846084595,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          750.0,
+          1000.0
+        ],
+        "fix": null,
+        "new_skill": 8,
+        "committed": false,
+        "prior_deadline_s": 2.716730833053589
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 0,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 1040,
+          "rest_ms": 1125,
+          "hit_after_rest": true,
+          "guard_after_rest": true,
+          "min_buffer_mm": -49.51,
+          "last_supported_ms": 1030,
+          "gain_before_cutoff_mm": 25.24,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -94.21,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -138.91,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.91,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        }
+      }
+    },
+    "free_return_tap": {
+      "sha256": "f21b16ff6d6ab97b51130d2a37d27b7b38a2ef6bf0fa4a6ad5bf9cfa40e7f69b",
+      "archive_end_ms": 980,
+      "decision": {
+        "age_ms": null,
+        "margin_mm": null,
+        "relative_clear": null,
+        "margin_minus_sigma_mm": null,
+        "pending_clear": false,
+        "admit": false,
+        "reason": "no_fix"
+      },
+      "body_m_s": [
+        0.2980000078678131,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.65,
+          "vy_m_s": 0.0
+        },
+        "gate": "native",
+        "odom": [
+          618.6600054631708,
+          1000.0
+        ],
+        "initial": [
+          0.29799991846084595,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          750.0,
+          1000.0
+        ],
+        "fix": null,
+        "new_skill": 8,
+        "committed": false,
+        "prior_deadline_s": 2.716730833053589
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 0,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 1040,
+          "rest_ms": 1125,
+          "hit_after_rest": true,
+          "guard_after_rest": true,
+          "min_buffer_mm": -49.51,
+          "last_supported_ms": 1030,
+          "gain_before_cutoff_mm": 25.24,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -94.21,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -138.91,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.91,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        }
+      }
+    },
+    "free_return_renew": {
+      "sha256": "39102e57ef4f526b13b9788372794310d516276b8a266baeddbe50a8837c6aea",
+      "archive_end_ms": 980,
+      "decision": {
+        "age_ms": null,
+        "margin_mm": null,
+        "relative_clear": null,
+        "margin_minus_sigma_mm": null,
+        "pending_clear": false,
+        "admit": false,
+        "reason": "no_fix"
+      },
+      "body_m_s": [
+        0.2980000078678131,
+        0.0
+      ],
+      "last_wire_mm_s": [
+        298,
+        0,
+        0
+      ],
+      "observed": {
+        "dispatch": {
+          "action": "active_recon_raid",
+          "vx_m_s": 0.65,
+          "vy_m_s": 0.0
+        },
+        "gate": "native",
+        "odom": [
+          618.6600054631708,
+          1000.0
+        ],
+        "initial": [
+          0.29799991846084595,
+          0.0
+        ],
+        "old": [
+          750.0,
+          1000.0
+        ],
+        "new": [
+          750.0,
+          1000.0
+        ],
+        "fix": null,
+        "new_skill": 8,
+        "committed": false,
+        "prior_deadline_s": 2.716730833053589
+      },
+      "gated_choice": "replan",
+      "latest_stopped_clear_pulse_count": 0,
+      "scores": {
+        "replan": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "stop": {
+          "first_request": [
+            0.0,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 1040,
+          "rest_ms": 1125,
+          "hit_after_rest": true,
+          "guard_after_rest": true,
+          "min_buffer_mm": -49.51,
+          "last_supported_ms": 1030,
+          "gain_before_cutoff_mm": 25.24,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            646.51,
+            1000.0
+          ]
+        },
+        "old_1": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1275,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -94.21,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            691.21,
+            1000.0
+          ]
+        },
+        "old_2": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1425,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -138.91,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            735.91,
+            1000.0
+          ]
+        },
+        "old_3": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_4": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_5": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_6": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        },
+        "old_7": {
+          "first_request": [
+            0.65,
+            0.0
+          ],
+          "entry328_ms": 1150,
+          "entry294_ms": 1210,
+          "depth_limit_ms": 990,
+          "rest_ms": 1565,
+          "hit_after_rest": false,
+          "guard_after_rest": false,
+          "min_buffer_mm": -178.627,
+          "last_supported_ms": 980,
+          "gain_before_cutoff_mm": 23.84,
+          "old_gain_1050_mm": null,
+          "old_gain_mm": null,
+          "new_gain_mm": null,
+          "free_end_mm": [
+            775.627,
+            1000.0
+          ]
+        }
+      }
+    }
+  }
+}

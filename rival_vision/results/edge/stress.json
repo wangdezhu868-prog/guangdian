@@ -1,0 +1,1452 @@
+{
+  "source": "5710b554ac32e0f077a938fd05821c512bafdc31f22f7ff77147db73034d02d1",
+  "kernel": "91dd27a88e9a638afb3af63f21795d281bbeda4e3f1c02873a81aa476d5c1898",
+  "script": "327a88e08acf4b4c78cf92ba08fcb83f6d74a534ffbcb6957dfeab512b014bf8",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "shape": [
+    56,
+    400,
+    4
+  ],
+  "clock": "404ebf686738875698c3044744eeea4f109677d000ccd6f50b7817b5d3691f87",
+  "trajectories": 89600,
+  "cpu_checks": 23,
+  "max_diff": [
+    3.769e-05,
+    3.096e-05,
+    5.295e-05,
+    5.295e-05,
+    8.74e-06,
+    3e-08
+  ],
+  "table": {
+    "8130000_415_continue_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 45.338,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 47.516,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 31.167,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 48.243,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -110.902,
+          -81.491,
+          -48.216
+        ]
+      }
+    },
+    "8130000_415_return_watch_fixed": {
+      "watch": {
+        "steps": 362,
+        "full": false,
+        "guard": 1600,
+        "contact_sample": 1138,
+        "min_gap": -62.366,
+        "by_clock": {
+          "drop": 320,
+          "jitter": 320,
+          "late": 320,
+          "periodic": 320,
+          "zero": 320
+        },
+        "by_grip": {
+          "fixed": 400,
+          "brake80": 400,
+          "drive80": 400,
+          "lower": 400
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 362,
+        "full": false,
+        "guard": 1600,
+        "contact_sample": 1138,
+        "min_gap": -59.771,
+        "by_clock": {
+          "drop": 320,
+          "jitter": 320,
+          "late": 320,
+          "periodic": 320,
+          "zero": 320
+        },
+        "by_grip": {
+          "fixed": 400,
+          "brake80": 400,
+          "drive80": 400,
+          "lower": 400
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 754,
+        "contact_sample": 568,
+        "min_gap": -69.064,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 114,
+          "late": 320,
+          "periodic": 320,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 193,
+          "brake80": 184,
+          "drive80": 193,
+          "lower": 184
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 11.164,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -108.548,
+          -80.705,
+          -47.224
+        ]
+      }
+    },
+    "8130009_445_continue_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 75.095,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.107
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 77.493,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 59.93,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 78.243,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -110.902,
+          -81.491,
+          -48.216
+        ]
+      }
+    },
+    "8130009_445_return_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 1600,
+        "contact_sample": 301,
+        "min_gap": -48.166,
+        "by_clock": {
+          "drop": 320,
+          "jitter": 320,
+          "late": 320,
+          "periodic": 320,
+          "zero": 320
+        },
+        "by_grip": {
+          "fixed": 400,
+          "brake80": 400,
+          "drive80": 400,
+          "lower": 400
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.107
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 1600,
+        "contact_sample": 240,
+        "min_gap": -45.573,
+        "by_clock": {
+          "drop": 320,
+          "jitter": 320,
+          "late": 320,
+          "periodic": 320,
+          "zero": 320
+        },
+        "by_grip": {
+          "fixed": 400,
+          "brake80": 400,
+          "drive80": 400,
+          "lower": 400
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 570,
+        "contact_sample": 80,
+        "min_gap": -43.259,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 10,
+          "late": 320,
+          "periodic": 240,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 143,
+          "brake80": 142,
+          "drive80": 143,
+          "lower": 142
+        },
+        "end_x_mm": [
+          -60.72,
+          -31.248,
+          37.2
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 37.221,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -104.727,
+          -76.066,
+          -43.281
+        ]
+      }
+    },
+    "8130011_510_continue_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 95.653,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          47.624,
+          68.991,
+          91.379
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 142.487,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 124.919,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -67.006,
+          -36.615,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 143.243,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -110.902,
+          -81.491,
+          -48.216
+        ]
+      }
+    },
+    "8130011_510_return_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 1378,
+        "contact_sample": 0,
+        "min_gap": -32.439,
+        "by_clock": {
+          "drop": 140,
+          "jitter": 278,
+          "late": 320,
+          "periodic": 320,
+          "zero": 320
+        },
+        "by_grip": {
+          "fixed": 326,
+          "brake80": 362,
+          "drive80": 326,
+          "lower": 364
+        },
+        "end_x_mm": [
+          47.624,
+          68.991,
+          91.379
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 19.427,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 25.731,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -66.761,
+          -36.35,
+          33.21
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 49.449,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -54.079,
+          -24.455,
+          9.492
+        ]
+      }
+    },
+    "8240002_510_continue_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 139.918,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 142.487,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 124.919,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 143.243,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -110.902,
+          -81.491,
+          -48.216
+        ]
+      }
+    },
+    "8240002_510_return_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 16.832,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 19.427,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 25.936,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 103.954,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -106.958,
+          -77.98,
+          -45.014
+        ]
+      }
+    },
+    "8240005_510_continue_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 139.918,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 142.487,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 124.919,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 143.243,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -110.902,
+          -81.491,
+          -48.216
+        ]
+      }
+    },
+    "8240005_510_return_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 16.832,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 19.427,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 25.936,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 102.064,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -104.588,
+          -75.91,
+          -43.124
+        ]
+      }
+    },
+    "8240006_415_continue_watch_fixed": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 45.338,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 47.516,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 31.167,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 48.243,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -64.901,
+          -33.458,
+          12.691
+        ]
+      }
+    },
+    "8240006_415_return_watch_fixed": {
+      "watch": {
+        "steps": 362,
+        "full": false,
+        "guard": 1600,
+        "contact_sample": 1138,
+        "min_gap": -62.366,
+        "by_clock": {
+          "drop": 320,
+          "jitter": 320,
+          "late": 320,
+          "periodic": 320,
+          "zero": 320
+        },
+        "by_grip": {
+          "fixed": 400,
+          "brake80": 400,
+          "drive80": 400,
+          "lower": 400
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 362,
+        "full": false,
+        "guard": 1600,
+        "contact_sample": 1138,
+        "min_gap": -59.771,
+        "by_clock": {
+          "drop": 320,
+          "jitter": 320,
+          "late": 320,
+          "periodic": 320,
+          "zero": 320
+        },
+        "by_grip": {
+          "fixed": 400,
+          "brake80": 400,
+          "drive80": 400,
+          "lower": 400
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 754,
+        "contact_sample": 568,
+        "min_gap": -69.064,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 114,
+          "late": 320,
+          "periodic": 320,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 193,
+          "brake80": 184,
+          "drive80": 193,
+          "lower": 184
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 908,
+        "contact_sample": 60,
+        "min_gap": -48.751,
+        "by_clock": {
+          "drop": 220,
+          "jitter": 48,
+          "late": 320,
+          "periodic": 320,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 227,
+          "brake80": 227,
+          "drive80": 227,
+          "lower": 227
+        },
+        "end_x_mm": [
+          -64.901,
+          -33.458,
+          12.691
+        ]
+      }
+    },
+    "8130000_415_continue_watch_weak": {
+      "watch": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 45.338,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 47.516,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 31.167,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 48.243,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -110.902,
+          -81.491,
+          -48.216
+        ]
+      }
+    },
+    "8130000_415_return_watch_weak": {
+      "watch": {
+        "steps": 360,
+        "full": false,
+        "guard": 1600,
+        "contact_sample": 748,
+        "min_gap": -61.238,
+        "by_clock": {
+          "drop": 320,
+          "jitter": 320,
+          "late": 320,
+          "periodic": 320,
+          "zero": 320
+        },
+        "by_grip": {
+          "fixed": 400,
+          "brake80": 400,
+          "drive80": 400,
+          "lower": 400
+        },
+        "end_x_mm": [
+          8.153,
+          14.477,
+          42.109
+        ]
+      },
+      "brake": {
+        "steps": 360,
+        "full": false,
+        "guard": 1600,
+        "contact_sample": 748,
+        "min_gap": -58.642,
+        "by_clock": {
+          "drop": 320,
+          "jitter": 320,
+          "late": 320,
+          "periodic": 320,
+          "zero": 320
+        },
+        "by_grip": {
+          "fixed": 400,
+          "brake80": 400,
+          "drive80": 400,
+          "lower": 400
+        },
+        "end_x_mm": [
+          8.13,
+          13.99,
+          39.513
+        ]
+      },
+      "room": {
+        "steps": 390,
+        "full": true,
+        "guard": 754,
+        "contact_sample": 568,
+        "min_gap": -69.064,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 114,
+          "late": 320,
+          "periodic": 320,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 193,
+          "brake80": 184,
+          "drive80": 193,
+          "lower": 184
+        },
+        "end_x_mm": [
+          -65.955,
+          -36.613,
+          33.005
+        ]
+      },
+      "flip": {
+        "steps": 390,
+        "full": true,
+        "guard": 0,
+        "contact_sample": 0,
+        "min_gap": 3.469,
+        "by_clock": {
+          "drop": 0,
+          "jitter": 0,
+          "late": 0,
+          "periodic": 0,
+          "zero": 0
+        },
+        "by_grip": {
+          "fixed": 0,
+          "brake80": 0,
+          "drive80": 0,
+          "lower": 0
+        },
+        "end_x_mm": [
+          -100.033,
+          -71.905,
+          -39.529
+        ]
+      }
+    }
+  }
+}

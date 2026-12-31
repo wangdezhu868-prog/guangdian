@@ -1,0 +1,721 @@
+[
+  {
+    "source": "synthetic",
+    "run_id": null,
+    "golden": false,
+    "reference": {
+      "kind": "synthetic_live_probe_analytic"
+    },
+    "duration_ms": 2703.0,
+    "decisions": 18,
+    "observations": 13,
+    "fixes": 10,
+    "position_mm": {
+      "n": 10,
+      "p50": 7.538386464748023,
+      "p95": 18.721457374195772,
+      "maximum": 20.815598312540946,
+      "rmse": 10.958592065432844
+    },
+    "velocity_mm_s": {
+      "n": 10,
+      "p50": 33.981468853505355,
+      "p95": 140.97866900415937,
+      "maximum": 170.34361712809869,
+      "rmse": 69.7628944185136
+    },
+    "at_decision": {
+      "hold_mm": {
+        "n": 10,
+        "p50": 17.798245098821056,
+        "p95": 28.195993294309115,
+        "maximum": 31.774707957415846,
+        "rmse": 19.685227160046765
+      },
+      "constant_velocity_mm": {
+        "n": 10,
+        "p50": 15.28873686501942,
+        "p95": 28.181981104353017,
+        "maximum": 31.554272465118114,
+        "rmse": 17.849596904386225
+      },
+      "improved": 8,
+      "worsened": 2,
+      "unavailable": 0
+    },
+    "unmatched_position": 0,
+    "unmatched_velocity": 0,
+    "within75": 10,
+    "within150": 10,
+    "delivery_age_ms": {
+      "n": 10,
+      "p50": 156.0,
+      "p95": 170.79999999999998,
+      "maximum": 178.0,
+      "rmse": 157.79100101083077
+    },
+    "first_fix_ms": 359.0,
+    "fresh_time_fraction": 0.6418793932667407,
+    "losses": 1,
+    "reacquired": 1,
+    "reacquisition_ms": {
+      "n": 1,
+      "p50": 609.0,
+      "p95": 609.0,
+      "maximum": 609.0,
+      "rmse": 609.0
+    },
+    "stops": {
+      "camera_timeout": 3,
+      "radar_timeout": 3
+    },
+    "outages": [
+      {
+        "lost_ns": 49844531000000,
+        "recovered_ns": 49845140000000,
+        "duration_ms": 609.0
+      }
+    ],
+    "events": [
+      {
+        "exposure_ns": 49843481000000,
+        "decision_ns": 49843640000000,
+        "age_ms": 159.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1288.9532343355636,
+          871.3939532112432
+        ],
+        "velocity_mm_s": [
+          -26.488407899585166,
+          48.091755142969824
+        ],
+        "position_error_mm": 20.815598312540946,
+        "velocity_error_mm_s": 22.969337369657804,
+        "reference_mm": [
+          1270.0,
+          880.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 31.774707957415846,
+        "at_tick_cv_mm": 24.060291663417917
+      },
+      {
+        "exposure_ns": 49843631000000,
+        "decision_ns": 49843781000000,
+        "age_ms": 150.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1257.4952536162386,
+          888.6490835576036
+        ],
+        "velocity_mm_s": [
+          -203.18922529193938,
+          115.5156650688952
+        ],
+        "position_error_mm": 6.643545796590357,
+        "velocity_error_mm_s": 170.34361712809869,
+        "reference_mm": [
+          1264.0,
+          890.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 11.362133294156738,
+        "at_tick_cv_mm": 31.554272465118114
+      },
+      {
+        "exposure_ns": 49843781000000,
+        "decision_ns": 49843937000000,
+        "age_ms": 156.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1251.4408258277979,
+          897.663486128585
+        ],
+        "velocity_mm_s": [
+          -40.362958355793666,
+          58.11268780739833
+        ],
+        "position_error_mm": 6.962906210239963,
+        "velocity_error_mm_s": 8.56167583437087,
+        "reference_mm": [
+          1258.0,
+          900.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 12.740512460217131,
+        "at_tick_cv_mm": 7.56601037967291
+      },
+      {
+        "exposure_ns": 49843931000000,
+        "decision_ns": 49844109000000,
+        "age_ms": 178.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1249.850339260746,
+          905.198315606948
+        ],
+        "velocity_mm_s": [
+          -10.485027568097276,
+          49.99250563336283
+        ],
+        "position_error_mm": 5.260913827879068,
+        "velocity_error_mm_s": 33.89928087468119,
+        "reference_mm": [
+          1252.0,
+          910.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 17.39362525228534,
+        "at_tick_cv_mm": 8.366770518663753
+      },
+      {
+        "exposure_ns": 49844081000000,
+        "decision_ns": 49844234000000,
+        "age_ms": 153.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1243.3502639963413,
+          912.3309888350084
+        ],
+        "velocity_mm_s": [
+          -43.726647123751576,
+          47.058957278481344
+        ],
+        "position_error_mm": 8.113866719256084,
+        "velocity_error_mm_s": 19.958711537484,
+        "reference_mm": [
+          1246.0,
+          920.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 18.20286494535677,
+        "at_tick_cv_mm": 11.144290125500262
+      },
+      {
+        "exposure_ns": 49844981000000,
+        "decision_ns": 49845140000000,
+        "age_ms": 159.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1200.3979601865599,
+          966.9996339723294
+        ],
+        "velocity_mm_s": [
+          -55.247361285778425,
+          36.20602500218995
+        ],
+        "position_error_mm": 16.161951782885012,
+        "velocity_error_mm_s": 34.06365683232952,
+        "reference_mm": [
+          1210.0,
+          980.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 23.822008706067578,
+        "at_tick_cv_mm": 21.51808378793291
+      },
+      {
+        "exposure_ns": 49845131000000,
+        "decision_ns": 49845281000000,
+        "age_ms": 150.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1199.5268039243122,
+          977.0994131840091
+        ],
+        "velocity_mm_s": [
+          -4.564674915402591,
+          69.8983507291592
+        ],
+        "position_error_mm": 13.654106463934836,
+        "velocity_error_mm_s": 35.58238392422389,
+        "reference_mm": [
+          1204.0,
+          990.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 22.95142711772039,
+        "at_tick_cv_mm": 12.444359203336091
+      },
+      {
+        "exposure_ns": 49845281000000,
+        "decision_ns": 49845437000000,
+        "age_ms": 156.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1201.4244346816936,
+          999.7015340686482
+        ],
+        "velocity_mm_s": [
+          13.055720197405414,
+          157.37838293614521
+        ],
+        "position_error_mm": 3.4374168791933726,
+        "velocity_error_mm_s": 105.08817685267812,
+        "reference_mm": [
+          1198.0,
+          1000.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 14.417297631699766,
+        "at_tick_cv_mm": 18.133114526702748
+      },
+      {
+        "exposure_ns": 49845431000000,
+        "decision_ns": 49845593000000,
+        "age_ms": 162.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1193.0247610308277,
+          1006.0291651503455
+        ],
+        "velocity_mm_s": [
+          -50.54288614827991,
+          35.81483843631605
+        ],
+        "position_error_mm": 4.100934597568389,
+        "velocity_error_mm_s": 32.603492964568254,
+        "reference_mm": [
+          1192.0,
+          1010.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 16.568011355790272,
+        "at_tick_cv_mm": 8.994813713847416
+      },
+      {
+        "exposure_ns": 49845581000000,
+        "decision_ns": 49845734000000,
+        "age_ms": 153.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1180.8046581418623,
+          1011.155845364772
+        ],
+        "velocity_mm_s": [
+          -83.64618119922005,
+          34.027399604670286
+        ],
+        "position_error_mm": 10.257224197351997,
+        "velocity_error_mm_s": 54.500558599150814,
+        "reference_mm": [
+          1186.0,
+          1020.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 19.06658906175386,
+        "at_tick_cv_mm": 18.233547770770752
+      }
+    ]
+  },
+  {
+    "source": "synthetic",
+    "run_id": null,
+    "golden": true,
+    "reference": {
+      "kind": "synthetic_live_probe_analytic"
+    },
+    "duration_ms": 2703.0,
+    "decisions": 18,
+    "observations": 13,
+    "fixes": 10,
+    "position_mm": {
+      "n": 10,
+      "p50": 7.538386464748023,
+      "p95": 18.721457374195772,
+      "maximum": 20.815598312540946,
+      "rmse": 10.958592065432844
+    },
+    "velocity_mm_s": {
+      "n": 10,
+      "p50": 33.981468853505355,
+      "p95": 140.97866900415937,
+      "maximum": 170.34361712809869,
+      "rmse": 69.7628944185136
+    },
+    "at_decision": {
+      "hold_mm": {
+        "n": 10,
+        "p50": 17.38543815057352,
+        "p95": 28.195993294309115,
+        "maximum": 31.774707957415846,
+        "rmse": 19.582410163263997
+      },
+      "constant_velocity_mm": {
+        "n": 10,
+        "p50": 15.28873686501942,
+        "p95": 28.181981104353017,
+        "maximum": 31.554272465118114,
+        "rmse": 17.83058585442822
+      },
+      "improved": 8,
+      "worsened": 2,
+      "unavailable": 0
+    },
+    "unmatched_position": 0,
+    "unmatched_velocity": 0,
+    "within75": 10,
+    "within150": 10,
+    "delivery_age_ms": {
+      "n": 10,
+      "p50": 156.0,
+      "p95": 162.0,
+      "maximum": 162.0,
+      "rmse": 156.05768164367944
+    },
+    "first_fix_ms": 359.0,
+    "fresh_time_fraction": 0.6418793932667407,
+    "losses": 1,
+    "reacquired": 1,
+    "reacquisition_ms": {
+      "n": 1,
+      "p50": 609.0,
+      "p95": 609.0,
+      "maximum": 609.0,
+      "rmse": 609.0
+    },
+    "stops": {
+      "camera_timeout": 3
+    },
+    "outages": [
+      {
+        "lost_ns": 49847578000000,
+        "recovered_ns": 49848187000000,
+        "duration_ms": 609.0
+      }
+    ],
+    "events": [
+      {
+        "exposure_ns": 49846528000000,
+        "decision_ns": 49846687000000,
+        "age_ms": 159.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1288.9532343355636,
+          871.3939532112432
+        ],
+        "velocity_mm_s": [
+          -26.488407899585166,
+          48.091755142969824
+        ],
+        "position_error_mm": 20.815598312540946,
+        "velocity_error_mm_s": 22.969337369657804,
+        "reference_mm": [
+          1270.0,
+          880.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 31.774707957415846,
+        "at_tick_cv_mm": 24.060291663417917
+      },
+      {
+        "exposure_ns": 49846678000000,
+        "decision_ns": 49846828000000,
+        "age_ms": 150.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1257.4952536162386,
+          888.6490835576036
+        ],
+        "velocity_mm_s": [
+          -203.18922529193938,
+          115.5156650688952
+        ],
+        "position_error_mm": 6.643545796590357,
+        "velocity_error_mm_s": 170.34361712809869,
+        "reference_mm": [
+          1264.0,
+          890.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 11.362133294156738,
+        "at_tick_cv_mm": 31.554272465118114
+      },
+      {
+        "exposure_ns": 49846828000000,
+        "decision_ns": 49846984000000,
+        "age_ms": 156.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1251.4408258277979,
+          897.663486128585
+        ],
+        "velocity_mm_s": [
+          -40.362958355793666,
+          58.11268780739833
+        ],
+        "position_error_mm": 6.962906210239963,
+        "velocity_error_mm_s": 8.56167583437087,
+        "reference_mm": [
+          1258.0,
+          900.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 12.740512460217131,
+        "at_tick_cv_mm": 7.56601037967291
+      },
+      {
+        "exposure_ns": 49846978000000,
+        "decision_ns": 49847140000000,
+        "age_ms": 162.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1249.850339260746,
+          905.198315606948
+        ],
+        "velocity_mm_s": [
+          -10.485027568097276,
+          49.99250563336283
+        ],
+        "position_error_mm": 5.260913827879068,
+        "velocity_error_mm_s": 33.89928087468119,
+        "reference_mm": [
+          1252.0,
+          910.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 16.191491407945122,
+        "at_tick_cv_mm": 7.951079897887813
+      },
+      {
+        "exposure_ns": 49847128000000,
+        "decision_ns": 49847281000000,
+        "age_ms": 153.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1243.3502639963413,
+          912.3309888350084
+        ],
+        "velocity_mm_s": [
+          -43.726647123751576,
+          47.058957278481344
+        ],
+        "position_error_mm": 8.113866719256084,
+        "velocity_error_mm_s": 19.958711537484,
+        "reference_mm": [
+          1246.0,
+          920.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 18.20286494535677,
+        "at_tick_cv_mm": 11.144290125500262
+      },
+      {
+        "exposure_ns": 49848028000000,
+        "decision_ns": 49848187000000,
+        "age_ms": 159.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1200.3979601865599,
+          966.9996339723294
+        ],
+        "velocity_mm_s": [
+          -55.247361285778425,
+          36.20602500218995
+        ],
+        "position_error_mm": 16.161951782885012,
+        "velocity_error_mm_s": 34.06365683232952,
+        "reference_mm": [
+          1210.0,
+          980.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 23.822008706067578,
+        "at_tick_cv_mm": 21.51808378793291
+      },
+      {
+        "exposure_ns": 49848178000000,
+        "decision_ns": 49848328000000,
+        "age_ms": 150.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1199.5268039243122,
+          977.0994131840091
+        ],
+        "velocity_mm_s": [
+          -4.564674915402591,
+          69.8983507291592
+        ],
+        "position_error_mm": 13.654106463934836,
+        "velocity_error_mm_s": 35.58238392422389,
+        "reference_mm": [
+          1204.0,
+          990.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 22.95142711772039,
+        "at_tick_cv_mm": 12.444359203336091
+      },
+      {
+        "exposure_ns": 49848328000000,
+        "decision_ns": 49848484000000,
+        "age_ms": 156.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1201.4244346816936,
+          999.7015340686482
+        ],
+        "velocity_mm_s": [
+          13.055720197405414,
+          157.37838293614521
+        ],
+        "position_error_mm": 3.4374168791933726,
+        "velocity_error_mm_s": 105.08817685267812,
+        "reference_mm": [
+          1198.0,
+          1000.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 14.417297631699766,
+        "at_tick_cv_mm": 18.133114526702748
+      },
+      {
+        "exposure_ns": 49848478000000,
+        "decision_ns": 49848640000000,
+        "age_ms": 162.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1193.0247610308277,
+          1006.0291651503455
+        ],
+        "velocity_mm_s": [
+          -50.54288614827991,
+          35.81483843631605
+        ],
+        "position_error_mm": 4.100934597568389,
+        "velocity_error_mm_s": 32.603492964568254,
+        "reference_mm": [
+          1192.0,
+          1010.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 16.568011355790272,
+        "at_tick_cv_mm": 8.994813713847416
+      },
+      {
+        "exposure_ns": 49848628000000,
+        "decision_ns": 49848781000000,
+        "age_ms": 153.0,
+        "cameras": [
+          "front"
+        ],
+        "position_mm": [
+          1180.8046581418623,
+          1011.155845364772
+        ],
+        "velocity_mm_s": [
+          -83.64618119922005,
+          34.027399604670286
+        ],
+        "position_error_mm": 10.257224197351997,
+        "velocity_error_mm_s": 54.500558599150814,
+        "reference_mm": [
+          1186.0,
+          1020.0
+        ],
+        "reference_mm_s": [
+          -40.0,
+          66.66666666666667
+        ],
+        "at_tick_hold_mm": 19.06658906175386,
+        "at_tick_cv_mm": 18.233547770770752
+      }
+    ]
+  }
+]

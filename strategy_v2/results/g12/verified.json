@@ -1,0 +1,42 @@
+{
+  "layouts": 48,
+  "starts": 1920,
+  "raw_branches": 7680,
+  "scripts": {
+    "g12_audit.py": "a90666e508aba3272ac6406b7b5812b8b6fe5607110e38bb7e9b459a470ba00d",
+    "g12_check.py": "6a8a54ddc1623cafdaf97aa04ec958a8672197884053dd62eb17edd7084ccedf",
+    "g12_detail.py": "0b7151ba93b68e09160f5ddd7247f8e5aee0f137bfae427c1e63491c26e59b6b",
+    "g12_gpu.py": "a1eab462206e5a0943e951b19a15fad61e6c99dd56bbfb5a7b69e7ae03553821",
+    "g12_plan.py": "df23ee4558ba91be0478302810f292f8f557abf89f0203fd22098c53369cefc5",
+    "g12_report.py": "52d7eab759b5a97efe54b53d6ea19568060e4ae5bed2c4a2ef9473854a0c03da",
+    "g12_run.py": "9edb3ef73266bcf99a50502ebae80dcccc0ba2394568ec828156f0bb05dcb06b"
+  },
+  "data": {
+    "choices.npz": "1e30331b851d22199c19bd894b820c1875316daa367f7a076b6e6ffe01d955f4",
+    "detail.json": "70f24084c611fda56f3c878c2b64fdbdb0c5971bd2b42e69e18cf6fe068927ac",
+    "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+    "main_A.json": "c03d1e9abdd3c58857a34c5515102928772614fb85ade1b3b6211ec30e8039c6",
+    "main_A.npz": "b5ca6a155014f084bfff104114ff9bc2ae82cad076b55545d1d0910d7f19800c",
+    "main_B.json": "b77ef6d00a30ef2499d279e20482e6c8a667450c081582961db40c90e136e06b",
+    "main_B.npz": "e8f62bf914045a5445351cd3885ae603d8ec7e65c4f6a4c3ca0698193d37d5f2",
+    "pairs.csv": "c5f762d9a3d026903ab4c7a472e0284f0973087369852a45aec97e04ed52d995",
+    "plan.json": "4d6eea026bec0d91c6d9881da62247182f407246176d38257e21d1672462db67",
+    "random_A.json": "30ae018433f08a2defc3d7ba4c33cae0bc68e46d6ff9c9673b9c7fd827bb1464",
+    "random_A.npz": "2c9fe140fdf1588bdd03fd5c93d615556fafd6ada2c63f7c2da0328d32ef21df",
+    "random_B.json": "0504d4e014f3b6242d3254453a9428eae9b18380738a3d802e23c7f4b902a2c2",
+    "random_B.npz": "8f5db467f0442acfba0a1c5e0bddf20621cedc4f283ff4d2fe32f4d351fffdfb",
+    "report.json": "986b51fa3ae9a4440ab856ae874097af05cb93bd7be8e3ff86a52ac5e1d6353e"
+  },
+  "primary": {
+    "delta": 1.0,
+    "pp": 0.0521,
+    "ci": [
+      -0.8854,
+      1.0417
+    ],
+    "positive_layouts": 10,
+    "negative_layouts": 10,
+    "zero_layouts": 28,
+    "layouts": 48
+  }
+}

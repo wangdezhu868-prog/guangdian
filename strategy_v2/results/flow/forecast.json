@@ -1,0 +1,110 @@
+{
+  "test": {
+    "estimated": {
+      "tracker": {
+        "mae": [
+          3.5786306858062744,
+          4.045927047729492
+        ],
+        "near_true_positive": 42012,
+        "near_false_negative": 6595,
+        "near_false_positive": 42,
+        "near_true_negative": 257
+      },
+      "recurrent": {
+        "mae": [
+          2.1267244815826416,
+          3.1345536708831787
+        ],
+        "near_true_positive": 48488,
+        "near_false_negative": 119,
+        "near_false_positive": 120,
+        "near_true_negative": 179
+      }
+    },
+    "tracking_gap": 3527,
+    "recovered": 3425,
+    "opponent_1p2s_mm": {
+      "hold": 362.970947265625,
+      "linear": 333.02496337890625,
+      "recurrent": 292.38262939453125
+    },
+    "sustained_actions": {
+      "1.2": {
+        "samples": 90671,
+        "score_mae": [
+          2.282086133956909,
+          3.4611196517944336
+        ]
+      },
+      "4.8": {
+        "samples": 67471,
+        "score_mae": [
+          2.6477065086364746,
+          4.187005519866943
+        ]
+      },
+      "9.0": {
+        "samples": 55736,
+        "score_mae": [
+          2.8592796325683594,
+          4.660325050354004
+        ]
+      }
+    }
+  },
+  "test_dr": {
+    "estimated": {
+      "tracker": {
+        "mae": [
+          3.1720809936523438,
+          3.8661270141601562
+        ],
+        "near_true_positive": 34240,
+        "near_false_negative": 9468,
+        "near_false_positive": 30,
+        "near_true_negative": 540
+      },
+      "recurrent": {
+        "mae": [
+          2.1700520515441895,
+          3.161130905151367
+        ],
+        "near_true_positive": 43619,
+        "near_false_negative": 89,
+        "near_false_positive": 421,
+        "near_true_negative": 149
+      }
+    },
+    "tracking_gap": 5856,
+    "recovered": 5782,
+    "opponent_1p2s_mm": {
+      "hold": 350.0921936035156,
+      "linear": 378.4063415527344,
+      "recurrent": 312.4764404296875
+    },
+    "sustained_actions": {
+      "1.2": {
+        "samples": 89585,
+        "score_mae": [
+          2.3590073585510254,
+          3.5390286445617676
+        ]
+      },
+      "4.8": {
+        "samples": 65761,
+        "score_mae": [
+          2.798741340637207,
+          4.475086688995361
+        ]
+      },
+      "9.0": {
+        "samples": 52626,
+        "score_mae": [
+          3.192894220352173,
+          5.184340476989746
+        ]
+      }
+    }
+  }
+}

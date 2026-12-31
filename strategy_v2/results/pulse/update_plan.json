@@ -1,0 +1,14 @@
+{
+  "base": "aa61ab87a1bf76937fe6ea28b670cb161c909d44ca1cf289cef40a506ef5f92e",
+  "source": "e697f2c736214e85048ba670c0e71549fc34255dc8a2fe20db4b2c914fb9e7d1",
+  "fit": "main only, external valid guards with both readings fresh. Probe and direct under no intervention at 78. Duplicate intentional if probe is itself direct.",
+  "assess": "noise external, directions at 105 s, change relative to read, return and leave under this branch only. Report Brier vs GRU and same trees without new observation; no control change.",
+  "params": {
+    "n_estimators": 128,
+    "max_depth": 10,
+    "min_samples_leaf": 6,
+    "max_features": 0.7,
+    "n_jobs": 2,
+    "random_state": 845
+  }
+}

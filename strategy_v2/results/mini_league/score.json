@@ -1,0 +1,1317 @@
+{
+  "manifest": "7d1d73646aac662fe6b45079c931612ef1e8cb9ab0fa79befedff301c1ab8121",
+  "standard": {
+    "starts": 768,
+    "joint": {
+      "n": 768,
+      "old": {
+        "wins": 378,
+        "draws": 3,
+        "alerts": 74,
+        "entered": 602,
+        "median_push_ms": 4500.0
+      },
+      "league": {
+        "wins": 383,
+        "draws": 1,
+        "alerts": 77,
+        "entered": 607,
+        "median_push_ms": 4500.0
+      },
+      "old_project": {
+        "wins": 375,
+        "draws": 4,
+        "alerts": 61,
+        "entered": 585,
+        "median_push_ms": 4500.0
+      },
+      "league_project": {
+        "wins": 379,
+        "draws": 3,
+        "alerts": 80,
+        "entered": 592,
+        "median_push_ms": 4500.0
+      }
+    },
+    "invalid": 0,
+    "role": {
+      "ppo": {
+        "n": 192,
+        "old": {
+          "wins": 89,
+          "draws": 1,
+          "alerts": 16,
+          "entered": 140,
+          "median_push_ms": 4500.0
+        },
+        "league": {
+          "wins": 86,
+          "draws": 0,
+          "alerts": 18,
+          "entered": 138,
+          "median_push_ms": 4500.0
+        },
+        "old_project": {
+          "wins": 90,
+          "draws": 1,
+          "alerts": 12,
+          "entered": 134,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 92,
+          "draws": 1,
+          "alerts": 17,
+          "entered": 138,
+          "median_push_ms": 4500.0
+        }
+      },
+      "br2": {
+        "n": 192,
+        "old": {
+          "wins": 95,
+          "draws": 0,
+          "alerts": 20,
+          "entered": 146,
+          "median_push_ms": 4500.0
+        },
+        "league": {
+          "wins": 95,
+          "draws": 0,
+          "alerts": 20,
+          "entered": 148,
+          "median_push_ms": 4500.0
+        },
+        "old_project": {
+          "wins": 93,
+          "draws": 1,
+          "alerts": 14,
+          "entered": 143,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 96,
+          "draws": 1,
+          "alerts": 20,
+          "entered": 146,
+          "median_push_ms": 4500.0
+        }
+      },
+      "br3": {
+        "n": 192,
+        "old": {
+          "wins": 100,
+          "draws": 2,
+          "alerts": 18,
+          "entered": 150,
+          "median_push_ms": 4500.0
+        },
+        "league": {
+          "wins": 102,
+          "draws": 1,
+          "alerts": 18,
+          "entered": 154,
+          "median_push_ms": 4500.0
+        },
+        "old_project": {
+          "wins": 100,
+          "draws": 1,
+          "alerts": 16,
+          "entered": 147,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 102,
+          "draws": 1,
+          "alerts": 21,
+          "entered": 150,
+          "median_push_ms": 4500.0
+        }
+      },
+      "raid": {
+        "n": 192,
+        "old": {
+          "wins": 94,
+          "draws": 0,
+          "alerts": 20,
+          "entered": 166,
+          "median_push_ms": 4500.0
+        },
+        "league": {
+          "wins": 100,
+          "draws": 0,
+          "alerts": 21,
+          "entered": 167,
+          "median_push_ms": 4500.0
+        },
+        "old_project": {
+          "wins": 92,
+          "draws": 1,
+          "alerts": 19,
+          "entered": 161,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 89,
+          "draws": 0,
+          "alerts": 22,
+          "entered": 158,
+          "median_push_ms": 4500.0
+        }
+      }
+    },
+    "domain": {
+      "fixed": {
+        "n": 384,
+        "old": {
+          "wins": 181,
+          "draws": 0,
+          "alerts": 41,
+          "entered": 301,
+          "median_push_ms": 4500.0
+        },
+        "league": {
+          "wins": 188,
+          "draws": 0,
+          "alerts": 46,
+          "entered": 302,
+          "median_push_ms": 4500.0
+        },
+        "old_project": {
+          "wins": 179,
+          "draws": 0,
+          "alerts": 26,
+          "entered": 289,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 185,
+          "draws": 0,
+          "alerts": 28,
+          "entered": 303,
+          "median_push_ms": 4500.0
+        }
+      },
+      "noise": {
+        "n": 384,
+        "old": {
+          "wins": 197,
+          "draws": 3,
+          "alerts": 33,
+          "entered": 301,
+          "median_push_ms": 4650.0
+        },
+        "league": {
+          "wins": 195,
+          "draws": 1,
+          "alerts": 31,
+          "entered": 305,
+          "median_push_ms": 4650.0
+        },
+        "old_project": {
+          "wins": 196,
+          "draws": 4,
+          "alerts": 35,
+          "entered": 296,
+          "median_push_ms": 4575.0
+        },
+        "league_project": {
+          "wins": 194,
+          "draws": 3,
+          "alerts": 52,
+          "entered": 289,
+          "median_push_ms": 4500.0
+        }
+      }
+    },
+    "opening_order": {
+      "rival_first": {
+        "n": 379,
+        "old": {
+          "wins": 66,
+          "draws": 2,
+          "alerts": 29,
+          "entered": 213,
+          "median_push_ms": 5700.0
+        },
+        "league": {
+          "wins": 78,
+          "draws": 0,
+          "alerts": 37,
+          "entered": 220,
+          "median_push_ms": 5550.0
+        },
+        "old_project": {
+          "wins": 106,
+          "draws": 3,
+          "alerts": 32,
+          "entered": 238,
+          "median_push_ms": 5100.0
+        },
+        "league_project": {
+          "wins": 111,
+          "draws": 3,
+          "alerts": 40,
+          "entered": 250,
+          "median_push_ms": 5100.0
+        }
+      },
+      "our_first": {
+        "n": 361,
+        "old": {
+          "wins": 296,
+          "draws": 1,
+          "alerts": 38,
+          "entered": 361,
+          "median_push_ms": 4200.0
+        },
+        "league": {
+          "wins": 293,
+          "draws": 1,
+          "alerts": 37,
+          "entered": 360,
+          "median_push_ms": 4200.0
+        },
+        "old_project": {
+          "wins": 257,
+          "draws": 0,
+          "alerts": 25,
+          "entered": 324,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 257,
+          "draws": 0,
+          "alerts": 37,
+          "entered": 322,
+          "median_push_ms": 4500.0
+        }
+      },
+      "same_or_none": {
+        "n": 28,
+        "old": {
+          "wins": 16,
+          "draws": 0,
+          "alerts": 7,
+          "entered": 28,
+          "median_push_ms": 4500.0
+        },
+        "league": {
+          "wins": 12,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 27,
+          "median_push_ms": 5400.0
+        },
+        "old_project": {
+          "wins": 12,
+          "draws": 1,
+          "alerts": 4,
+          "entered": 23,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 11,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 20,
+          "median_push_ms": 4500.0
+        }
+      }
+    },
+    "untrained_roles": {
+      "n": 384,
+      "old": {
+        "wins": 195,
+        "draws": 2,
+        "alerts": 38,
+        "entered": 296,
+        "median_push_ms": 4500.0
+      },
+      "league": {
+        "wins": 197,
+        "draws": 1,
+        "alerts": 38,
+        "entered": 302,
+        "median_push_ms": 4500.0
+      },
+      "old_project": {
+        "wins": 193,
+        "draws": 2,
+        "alerts": 30,
+        "entered": 290,
+        "median_push_ms": 4500.0
+      },
+      "league_project": {
+        "wins": 198,
+        "draws": 2,
+        "alerts": 41,
+        "entered": 296,
+        "median_push_ms": 4500.0
+      }
+    },
+    "opening_changed": 92,
+    "push_skill_changed": 90,
+    "opening_skills": {
+      "old": {
+        "0": 424,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 344,
+        "11": 0
+      },
+      "league": {
+        "0": 460,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 308,
+        "11": 0
+      },
+      "old_project": {
+        "0": 424,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 344,
+        "11": 0
+      },
+      "league_project": {
+        "0": 460,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 308,
+        "11": 0
+      }
+    },
+    "league_vs_old": {
+      "added": 26,
+      "lost": 21,
+      "delta_pp": 0.651,
+      "interval95_pp": [
+        -2.008,
+        3.516
+      ]
+    },
+    "old_project_vs_old": {
+      "added": 89,
+      "lost": 92,
+      "delta_pp": -0.391,
+      "interval95_pp": [
+        -6.12,
+        5.469
+      ]
+    },
+    "league_project_vs_league": {
+      "added": 98,
+      "lost": 102,
+      "delta_pp": -0.521,
+      "interval95_pp": [
+        -6.25,
+        5.339
+      ]
+    }
+  },
+  "low": {
+    "starts": 384,
+    "joint": {
+      "n": 384,
+      "old": {
+        "wins": 21,
+        "draws": 0,
+        "alerts": 3,
+        "entered": 95,
+        "median_push_ms": 7650.0
+      },
+      "league": {
+        "wins": 18,
+        "draws": 0,
+        "alerts": 3,
+        "entered": 78,
+        "median_push_ms": 7500.0
+      },
+      "old_project": {
+        "wins": 32,
+        "draws": 0,
+        "alerts": 3,
+        "entered": 88,
+        "median_push_ms": 7050.0
+      },
+      "league_project": {
+        "wins": 30,
+        "draws": 0,
+        "alerts": 3,
+        "entered": 89,
+        "median_push_ms": 7050.0
+      }
+    },
+    "invalid": 0,
+    "role": {
+      "ppo": {
+        "n": 96,
+        "old": {
+          "wins": 4,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 20,
+          "median_push_ms": 7650.0
+        },
+        "league": {
+          "wins": 3,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 16,
+          "median_push_ms": 7650.0
+        },
+        "old_project": {
+          "wins": 7,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 19,
+          "median_push_ms": 7050.0
+        },
+        "league_project": {
+          "wins": 7,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 19,
+          "median_push_ms": 7050.0
+        }
+      },
+      "br2": {
+        "n": 96,
+        "old": {
+          "wins": 5,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 23,
+          "median_push_ms": 7650.0
+        },
+        "league": {
+          "wins": 4,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 18,
+          "median_push_ms": 7575.0
+        },
+        "old_project": {
+          "wins": 8,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 20,
+          "median_push_ms": 7050.0
+        },
+        "league_project": {
+          "wins": 8,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 21,
+          "median_push_ms": 7050.0
+        }
+      },
+      "br3": {
+        "n": 96,
+        "old": {
+          "wins": 4,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 24,
+          "median_push_ms": 7575.0
+        },
+        "league": {
+          "wins": 4,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 19,
+          "median_push_ms": 7500.0
+        },
+        "old_project": {
+          "wins": 8,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 21,
+          "median_push_ms": 7050.0
+        },
+        "league_project": {
+          "wins": 8,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 22,
+          "median_push_ms": 7050.0
+        }
+      },
+      "raid": {
+        "n": 96,
+        "old": {
+          "wins": 8,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 28,
+          "median_push_ms": 7500.0
+        },
+        "league": {
+          "wins": 7,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 25,
+          "median_push_ms": 7500.0
+        },
+        "old_project": {
+          "wins": 9,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 28,
+          "median_push_ms": 7500.0
+        },
+        "league_project": {
+          "wins": 7,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 27,
+          "median_push_ms": 7500.0
+        }
+      }
+    },
+    "domain": {
+      "fixed": {
+        "n": 192,
+        "old": {
+          "wins": 3,
+          "draws": 0,
+          "alerts": 2,
+          "entered": 41,
+          "median_push_ms": 6900.0
+        },
+        "league": {
+          "wins": 1,
+          "draws": 0,
+          "alerts": 2,
+          "entered": 27,
+          "median_push_ms": 6900.0
+        },
+        "old_project": {
+          "wins": 6,
+          "draws": 0,
+          "alerts": 2,
+          "entered": 31,
+          "median_push_ms": 7500.0
+        },
+        "league_project": {
+          "wins": 6,
+          "draws": 0,
+          "alerts": 2,
+          "entered": 29,
+          "median_push_ms": 7650.0
+        }
+      },
+      "noise": {
+        "n": 192,
+        "old": {
+          "wins": 18,
+          "draws": 0,
+          "alerts": 1,
+          "entered": 54,
+          "median_push_ms": 7800.0
+        },
+        "league": {
+          "wins": 17,
+          "draws": 0,
+          "alerts": 1,
+          "entered": 51,
+          "median_push_ms": 7800.0
+        },
+        "old_project": {
+          "wins": 26,
+          "draws": 0,
+          "alerts": 1,
+          "entered": 57,
+          "median_push_ms": 7050.0
+        },
+        "league_project": {
+          "wins": 24,
+          "draws": 0,
+          "alerts": 1,
+          "entered": 60,
+          "median_push_ms": 6975.0
+        }
+      }
+    },
+    "opening_order": {
+      "rival_first": {
+        "n": 374,
+        "old": {
+          "wins": 15,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 85,
+          "median_push_ms": 7500.0
+        },
+        "league": {
+          "wins": 12,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 68,
+          "median_push_ms": 7500.0
+        },
+        "old_project": {
+          "wins": 23,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 78,
+          "median_push_ms": 7050.0
+        },
+        "league_project": {
+          "wins": 22,
+          "draws": 0,
+          "alerts": 3,
+          "entered": 79,
+          "median_push_ms": 7050.0
+        }
+      },
+      "our_first": {
+        "n": 10,
+        "old": {
+          "wins": 6,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 10,
+          "median_push_ms": 8250.0
+        },
+        "league": {
+          "wins": 6,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 10,
+          "median_push_ms": 8250.0
+        },
+        "old_project": {
+          "wins": 9,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 10,
+          "median_push_ms": 8250.0
+        },
+        "league_project": {
+          "wins": 8,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 10,
+          "median_push_ms": 8250.0
+        }
+      },
+      "same_or_none": {
+        "n": 0,
+        "old": {
+          "wins": 0,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 0,
+          "median_push_ms": null
+        },
+        "league": {
+          "wins": 0,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 0,
+          "median_push_ms": null
+        },
+        "old_project": {
+          "wins": 0,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 0,
+          "median_push_ms": null
+        },
+        "league_project": {
+          "wins": 0,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 0,
+          "median_push_ms": null
+        }
+      }
+    },
+    "untrained_roles": {
+      "n": 192,
+      "old": {
+        "wins": 9,
+        "draws": 0,
+        "alerts": 0,
+        "entered": 47,
+        "median_push_ms": 7650.0
+      },
+      "league": {
+        "wins": 8,
+        "draws": 0,
+        "alerts": 0,
+        "entered": 37,
+        "median_push_ms": 7500.0
+      },
+      "old_project": {
+        "wins": 16,
+        "draws": 0,
+        "alerts": 0,
+        "entered": 41,
+        "median_push_ms": 7050.0
+      },
+      "league_project": {
+        "wins": 16,
+        "draws": 0,
+        "alerts": 0,
+        "entered": 43,
+        "median_push_ms": 7050.0
+      }
+    },
+    "opening_changed": 40,
+    "push_skill_changed": 30,
+    "opening_skills": {
+      "old": {
+        "0": 208,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 176,
+        "11": 0
+      },
+      "league": {
+        "0": 208,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 176,
+        "11": 0
+      },
+      "old_project": {
+        "0": 208,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 176,
+        "11": 0
+      },
+      "league_project": {
+        "0": 208,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 176,
+        "11": 0
+      }
+    },
+    "league_vs_old": {
+      "added": 0,
+      "lost": 3,
+      "delta_pp": -0.781,
+      "interval95_pp": [
+        -2.083,
+        0.0
+      ]
+    },
+    "old_project_vs_old": {
+      "added": 20,
+      "lost": 9,
+      "delta_pp": 2.865,
+      "interval95_pp": [
+        -0.781,
+        6.771
+      ]
+    },
+    "league_project_vs_league": {
+      "added": 19,
+      "lost": 7,
+      "delta_pp": 3.125,
+      "interval95_pp": [
+        -0.521,
+        7.292
+      ]
+    }
+  },
+  "peer": {
+    "starts": 384,
+    "joint": {
+      "n": 384,
+      "old": {
+        "wins": 196,
+        "draws": 0,
+        "alerts": 45,
+        "entered": 311,
+        "median_push_ms": 4500.0
+      },
+      "league": {
+        "wins": 200,
+        "draws": 0,
+        "alerts": 47,
+        "entered": 316,
+        "median_push_ms": 4500.0
+      },
+      "old_project": {
+        "wins": 180,
+        "draws": 2,
+        "alerts": 35,
+        "entered": 295,
+        "median_push_ms": 4500.0
+      },
+      "league_project": {
+        "wins": 194,
+        "draws": 0,
+        "alerts": 38,
+        "entered": 302,
+        "median_push_ms": 4500.0
+      }
+    },
+    "invalid": 0,
+    "role": {
+      "ppo": {
+        "n": 96,
+        "old": {
+          "wins": 48,
+          "draws": 0,
+          "alerts": 10,
+          "entered": 74,
+          "median_push_ms": 4500.0
+        },
+        "league": {
+          "wins": 49,
+          "draws": 0,
+          "alerts": 10,
+          "entered": 75,
+          "median_push_ms": 4500.0
+        },
+        "old_project": {
+          "wins": 47,
+          "draws": 0,
+          "alerts": 6,
+          "entered": 72,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 50,
+          "draws": 0,
+          "alerts": 8,
+          "entered": 74,
+          "median_push_ms": 4500.0
+        }
+      },
+      "br2": {
+        "n": 96,
+        "old": {
+          "wins": 50,
+          "draws": 0,
+          "alerts": 11,
+          "entered": 76,
+          "median_push_ms": 4500.0
+        },
+        "league": {
+          "wins": 51,
+          "draws": 0,
+          "alerts": 11,
+          "entered": 78,
+          "median_push_ms": 4500.0
+        },
+        "old_project": {
+          "wins": 47,
+          "draws": 1,
+          "alerts": 7,
+          "entered": 72,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 50,
+          "draws": 0,
+          "alerts": 7,
+          "entered": 75,
+          "median_push_ms": 4500.0
+        }
+      },
+      "br3": {
+        "n": 96,
+        "old": {
+          "wins": 51,
+          "draws": 0,
+          "alerts": 10,
+          "entered": 76,
+          "median_push_ms": 4500.0
+        },
+        "league": {
+          "wins": 52,
+          "draws": 0,
+          "alerts": 11,
+          "entered": 78,
+          "median_push_ms": 4500.0
+        },
+        "old_project": {
+          "wins": 45,
+          "draws": 1,
+          "alerts": 7,
+          "entered": 72,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 49,
+          "draws": 0,
+          "alerts": 8,
+          "entered": 75,
+          "median_push_ms": 4500.0
+        }
+      },
+      "raid": {
+        "n": 96,
+        "old": {
+          "wins": 47,
+          "draws": 0,
+          "alerts": 14,
+          "entered": 85,
+          "median_push_ms": 4650.0
+        },
+        "league": {
+          "wins": 48,
+          "draws": 0,
+          "alerts": 15,
+          "entered": 85,
+          "median_push_ms": 4650.0
+        },
+        "old_project": {
+          "wins": 41,
+          "draws": 0,
+          "alerts": 15,
+          "entered": 79,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 45,
+          "draws": 0,
+          "alerts": 15,
+          "entered": 78,
+          "median_push_ms": 4500.0
+        }
+      }
+    },
+    "domain": {
+      "fixed": {
+        "n": 192,
+        "old": {
+          "wins": 94,
+          "draws": 0,
+          "alerts": 23,
+          "entered": 151,
+          "median_push_ms": 4200.0
+        },
+        "league": {
+          "wins": 93,
+          "draws": 0,
+          "alerts": 23,
+          "entered": 156,
+          "median_push_ms": 4275.0
+        },
+        "old_project": {
+          "wins": 96,
+          "draws": 0,
+          "alerts": 18,
+          "entered": 153,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 103,
+          "draws": 0,
+          "alerts": 20,
+          "entered": 157,
+          "median_push_ms": 4500.0
+        }
+      },
+      "noise": {
+        "n": 192,
+        "old": {
+          "wins": 102,
+          "draws": 0,
+          "alerts": 22,
+          "entered": 160,
+          "median_push_ms": 4650.0
+        },
+        "league": {
+          "wins": 107,
+          "draws": 0,
+          "alerts": 24,
+          "entered": 160,
+          "median_push_ms": 4650.0
+        },
+        "old_project": {
+          "wins": 84,
+          "draws": 2,
+          "alerts": 17,
+          "entered": 142,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 91,
+          "draws": 0,
+          "alerts": 18,
+          "entered": 145,
+          "median_push_ms": 4500.0
+        }
+      }
+    },
+    "opening_order": {
+      "rival_first": {
+        "n": 170,
+        "old": {
+          "wins": 23,
+          "draws": 0,
+          "alerts": 20,
+          "entered": 97,
+          "median_push_ms": 5400.0
+        },
+        "league": {
+          "wins": 38,
+          "draws": 0,
+          "alerts": 21,
+          "entered": 102,
+          "median_push_ms": 5100.0
+        },
+        "old_project": {
+          "wins": 42,
+          "draws": 0,
+          "alerts": 17,
+          "entered": 95,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 53,
+          "draws": 0,
+          "alerts": 19,
+          "entered": 102,
+          "median_push_ms": 4500.0
+        }
+      },
+      "our_first": {
+        "n": 206,
+        "old": {
+          "wins": 166,
+          "draws": 0,
+          "alerts": 25,
+          "entered": 206,
+          "median_push_ms": 4050.0
+        },
+        "league": {
+          "wins": 155,
+          "draws": 0,
+          "alerts": 25,
+          "entered": 206,
+          "median_push_ms": 4050.0
+        },
+        "old_project": {
+          "wins": 131,
+          "draws": 2,
+          "alerts": 18,
+          "entered": 192,
+          "median_push_ms": 4500.0
+        },
+        "league_project": {
+          "wins": 139,
+          "draws": 0,
+          "alerts": 19,
+          "entered": 192,
+          "median_push_ms": 4500.0
+        }
+      },
+      "same_or_none": {
+        "n": 8,
+        "old": {
+          "wins": 7,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 8,
+          "median_push_ms": 4800.0
+        },
+        "league": {
+          "wins": 7,
+          "draws": 0,
+          "alerts": 1,
+          "entered": 8,
+          "median_push_ms": 5700.0
+        },
+        "old_project": {
+          "wins": 7,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 8,
+          "median_push_ms": 4800.0
+        },
+        "league_project": {
+          "wins": 2,
+          "draws": 0,
+          "alerts": 0,
+          "entered": 8,
+          "median_push_ms": 5700.0
+        }
+      }
+    },
+    "untrained_roles": {
+      "n": 192,
+      "old": {
+        "wins": 101,
+        "draws": 0,
+        "alerts": 21,
+        "entered": 152,
+        "median_push_ms": 4500.0
+      },
+      "league": {
+        "wins": 103,
+        "draws": 0,
+        "alerts": 22,
+        "entered": 156,
+        "median_push_ms": 4500.0
+      },
+      "old_project": {
+        "wins": 92,
+        "draws": 2,
+        "alerts": 14,
+        "entered": 144,
+        "median_push_ms": 4500.0
+      },
+      "league_project": {
+        "wins": 99,
+        "draws": 0,
+        "alerts": 15,
+        "entered": 150,
+        "median_push_ms": 4500.0
+      }
+    },
+    "opening_changed": 40,
+    "push_skill_changed": 48,
+    "opening_skills": {
+      "old": {
+        "0": 208,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 176,
+        "11": 0
+      },
+      "league": {
+        "0": 208,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 176,
+        "11": 0
+      },
+      "old_project": {
+        "0": 208,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 176,
+        "11": 0
+      },
+      "league_project": {
+        "0": 208,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 176,
+        "11": 0
+      }
+    },
+    "league_vs_old": {
+      "added": 15,
+      "lost": 11,
+      "delta_pp": 1.042,
+      "interval95_pp": [
+        -3.646,
+        5.729
+      ]
+    },
+    "old_project_vs_old": {
+      "added": 52,
+      "lost": 68,
+      "delta_pp": -4.167,
+      "interval95_pp": [
+        -13.021,
+        4.688
+      ]
+    },
+    "league_project_vs_league": {
+      "added": 54,
+      "lost": 60,
+      "delta_pp": -1.562,
+      "interval95_pp": [
+        -9.896,
+        6.771
+      ]
+    }
+  }
+}

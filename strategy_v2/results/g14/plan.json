@@ -1,0 +1,15 @@
+{
+  "inputs": {
+    "g14_design.py": "e102bc3b7f1ecfe8c1776da432e8359ef3b29cba74b32b18c60a037e0cf566df",
+    "g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "g10_inputs.py": "3a68e6628d74c3e774f30f414b290fa9db1ea490b571a675510b6e6608bd2b34",
+    "g7_options.py": "be3fa62f38a2db4ca462e1585d1be9fac9fb9f89da31d829713873df9c89d8f0",
+    "results/g11/plan.json": "63d3db30a6507cdec6aae2598fc298883d78f04a5e1d0fc113330ef414f98b03",
+    "results/g12/plan.json": "4d6eea026bec0d91c6d9881da62247182f407246176d38257e21d1672462db67",
+    "results/g13/plan.json": "14f7ed3f15c4bdbd1c7faa6e1ecd927694f679a1b6051842f5b10b2128703c7b"
+  },
+  "training": "G11 and G12 baseline PPO arm 0 only, active and healthy. Cluster split board mod 5 == 0 for validation. Fit GRU 64 length 8 on causal G10 features at ticks 20..28 inclusive. Two fixed init seeds 309 and 510, max 24 epochs. Min validation objective. No G13 updates.",
+  "labels": "Opponent individual win before timeout, own individual win, unresolved. Second task t+4 and t+8 commanded direction including ended, normalized for side.",
+  "primary": "G13 PPO arm 0, t=28 before own command. Opponent individual win Brier score vs constant training risk, AUC. Report direction accuracy on active future rows and ended separately. Add ExtraTrees using the same inputs as comparator. Cluster at base layout across A/B, red/white and both domains. Secondary transfer to vision arm 0, same G13 boards.",
+  "caution": "Forecast task only. G13 aggregated results may be available during the study. No promotion, no threshold search, no action selected from test predictions."
+}

@@ -1,0 +1,56 @@
+{
+  "seed": 31710000,
+  "dr": 31719003,
+  "batches": [
+    "main_A",
+    "main_B",
+    "random_A",
+    "random_B"
+  ],
+  "rivals": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid",
+    "buzzer"
+  ],
+  "arms": [
+    "ppo",
+    "repeat",
+    "race",
+    "late"
+  ],
+  "batch": 480,
+  "layouts": 48,
+  "sources": {
+    "g16_run.py": "be18734c8d1970d4edb7c4d0f1585a527975bc9d21e1ee00478cdaf0d1abfa21",
+    "g16_eval.py": "5e492861042f74ae61d7f0d25de0ece09b870530c94218869cb169184544fc2d",
+    "g16_live.py": "223b2b93e5da1c1dbe799e3c01f2a00d80b5361748698e1d255157c4868215c8",
+    "g16_fit.py": "b6fe0f630c9868f605bda451eaceddd0169ccacea9f6a84f3670a107c815f157",
+    "g15_audit.py": "cfee84d18ed322dc4f047d875d09024bef4981736321337eec87917e88458a8b",
+    "g15_live.py": "46ec70be6d9017f02dc7b5936d892b36001214e36a310c665f8ab74ce1dba9c1",
+    "g15_extra.py": "e19683669f2cc4d6c36c27f63505dcfa8b319560bb08f9ca2d3391ed00df0e76",
+    "g12_gpu.py": "a1eab462206e5a0943e951b19a15fad61e6c99dd56bbfb5a7b69e7ae03553821",
+    "g12_audit.py": "a90666e508aba3272ac6406b7b5812b8b6fe5607110e38bb7e9b459a470ba00d",
+    "g12_report.py": "52d7eab759b5a97efe54b53d6ea19568060e4ae5bed2c4a2ef9473854a0c03da",
+    "g9_gpu.py": "99dafb6587b6534d5c3d12fc74612bd8c5851f232fe99be3fb249fb4313e8128",
+    "g9_design.py": "ba564b8414c2d5ee20584a933f70a2b45e2bd41b53da9ee06a2a635c98c47f00",
+    "mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+    "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "match_runner.py": "75e51aa4eba49fd231812520d5cc2a1ced8e08c8cc62b1f63bae513c0cecab26",
+    "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+    "results/g11_audit/mirror.py": "3eeaaf102b6d01c153e0b2c924dffa19095a698d850784370313aefab6ab38f8"
+  },
+  "weights": "1b9ff4aa64749722cf3614e0b444421944ff7c2749f07d09f27b5d2ca18dd482",
+  "controls": {
+    "fit.json": "dd1473a39b328540be936eea7ff3014d3213f66cbeed4ef5bb05c2aa90429b96",
+    "extra.json": "dc7afebb588bd542e24cc4c2211a902f273f23879665250893305ab27b756c8d",
+    "keep.npz": "902545ce5c76226ca332e1ef49cb8e49211b2f41baa080d49e2be1beb5e17478",
+    "extra.npz": "ea582142d5721e98c3dd9e68b54956f22ab8749feea9f12b1cd4dbc93d95e2a6"
+  },
+  "primary": "Robust vs PPO, all starts, per-start minimum of two win deltas. Pass means neither benefit nor penalty. Aggregate paired by 48 base layouts, 16384 percentile draws. Veto if estimated worst flag increase positive or estimated lower advantage <=.02. Only t20.",
+  "secondary": "Report individual PPO, repeat on requests, actual per-start upper flag difference, mean heads, no explicit path, no risk gate, G11 vision, G15 controls. No search or replacement.",
+  "integrity": "Old G15 format. Healthy in every branch/domain/variant of entire layout. Verify both score rectangles, 294 mm, camera only, same active prefix and actions with G15 validator. Report raw PPO versus replay across all starts separately.",
+  "engine": "Optional process-only injection. Hash engine and callback return before collecting first frame. Never mix engines.",
+  "review": "No automatic promotion. For further review require all 48 layouts, primary lower 95% >0, positive in both domains/colors/mirrors and raid+buzzer combined, worst per-start risk sum <=0."
+}

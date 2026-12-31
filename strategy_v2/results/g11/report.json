@@ -1,0 +1,2139 @@
+{
+  "source": "bbb0f5e7795c524b1cabff12b0198c1dae0b88b87a94c372b30012b4e3cb296a",
+  "audit": "3b9565f4abc0aeee8fab56f5f4e848c4d79d078b6e8e6dc44f778195ec958943",
+  "fit": "3d546ccea785972cc18d3648ca54ad36959e0600565f8ef4089ad1fdf8fc19dc",
+  "predictions": "440585df09883b305e3b74ebb638490e34279764ae235b42c7e92629af377e79",
+  "proof": {
+    "main": {
+      "manifest": "20b244233b5b0e6b297eee8d12bfbab34ccc0cecd12b476661fbb3dfb8871627",
+      "valid_by_arm": [
+        480,
+        480,
+        480,
+        480
+      ],
+      "n": 480,
+      "wall_time_s": 90.41,
+      "changed_first_commands": [
+        0,
+        412,
+        404
+      ]
+    },
+    "random": {
+      "manifest": "ea31b1863913d16d9a18fd13d41f81d9d3bb485ec513adc82f7e3421880dead0",
+      "valid_by_arm": [
+        480,
+        480,
+        480,
+        480
+      ],
+      "n": 480,
+      "wall_time_s": 91.91,
+      "changed_first_commands": [
+        0,
+        453,
+        427
+      ]
+    }
+  },
+  "comparisons": {
+    "fused": {
+      "n": 960,
+      "requests": 194,
+      "wins": 471,
+      "losses": 484,
+      "pending": 5,
+      "win_pct": 49.0625,
+      "risk": 86,
+      "selected_before_after": [
+        77,
+        75
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 43,
+        "worse": 45,
+        "gain": -2.0,
+        "delta_pp": -0.21,
+        "ci_pp": [
+          -3.02,
+          2.6
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 17,
+        "worse": 15,
+        "gain": 2.0,
+        "delta_pp": 0.21,
+        "ci_pp": [
+          -1.77,
+          2.08
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 26,
+          "worse": 15,
+          "gain": 11.0,
+          "delta_pp": 2.29,
+          "ci_pp": [
+            -2.08,
+            6.92
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 17,
+          "worse": 30,
+          "gain": -13.0,
+          "delta_pp": -2.71,
+          "ci_pp": [
+            -6.25,
+            0.42
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 6,
+          "worse": 10,
+          "gain": -4.0,
+          "delta_pp": -2.08,
+          "ci_pp": [
+            -5.73,
+            1.56
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 6,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -2.6,
+            4.69
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 11,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.69,
+            4.69
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 9,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.17,
+            4.17
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 9,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -3.65,
+            3.65
+          ]
+        }
+      },
+      "actions": [
+        766,
+        0,
+        191,
+        3
+      ]
+    },
+    "vision": {
+      "n": 960,
+      "requests": 210,
+      "wins": 479,
+      "losses": 476,
+      "pending": 5,
+      "win_pct": 49.8958,
+      "risk": 84,
+      "selected_before_after": [
+        75,
+        81
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 49,
+        "worse": 43,
+        "gain": 6.0,
+        "delta_pp": 0.62,
+        "ci_pp": [
+          -2.29,
+          3.65
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 15,
+        "worse": 15,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          -1.77,
+          1.67
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 32,
+          "worse": 12,
+          "gain": 20.0,
+          "delta_pp": 4.17,
+          "ci_pp": [
+            -0.21,
+            9.17
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 17,
+          "worse": 31,
+          "gain": -14.0,
+          "delta_pp": -2.92,
+          "ci_pp": [
+            -6.67,
+            0.21
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 10,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -5.73,
+            2.6
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 6,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -2.08,
+            5.21
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 13,
+          "worse": 10,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -3.12,
+            6.25
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 9,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -3.12,
+            5.21
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 8,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -3.12,
+            4.17
+          ]
+        }
+      },
+      "actions": [
+        750,
+        0,
+        207,
+        3
+      ]
+    },
+    "no_forecast": {
+      "n": 960,
+      "requests": 210,
+      "wins": 467,
+      "losses": 487,
+      "pending": 6,
+      "win_pct": 48.6458,
+      "risk": 84,
+      "selected_before_after": [
+        87,
+        81
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 45,
+        "worse": 51,
+        "gain": -6.0,
+        "delta_pp": -0.62,
+        "ci_pp": [
+          -3.96,
+          2.81
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 17,
+        "worse": 17,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          -1.98,
+          1.88
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 34,
+          "worse": 15,
+          "gain": 19.0,
+          "delta_pp": 3.96,
+          "ci_pp": [
+            -1.04,
+            9.38
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 11,
+          "worse": 36,
+          "gain": -25.0,
+          "delta_pp": -5.21,
+          "ci_pp": [
+            -9.79,
+            -1.25
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 10,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -5.73,
+            2.6
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 6,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -2.6,
+            4.69
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 11,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.69,
+            4.69
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 10,
+          "worse": 13,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -6.25,
+            3.12
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 11,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -5.21,
+            3.65
+          ]
+        }
+      },
+      "actions": [
+        750,
+        0,
+        207,
+        3
+      ]
+    },
+    "ppo": {
+      "n": 960,
+      "requests": 0,
+      "wins": 473,
+      "losses": 474,
+      "pending": 13,
+      "win_pct": 49.2708,
+      "risk": 84,
+      "selected_before_after": [
+        0,
+        0
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "actions": [
+        960,
+        0,
+        0,
+        0
+      ]
+    },
+    "repeat": {
+      "n": 960,
+      "requests": 960,
+      "wins": 467,
+      "losses": 482,
+      "pending": 11,
+      "win_pct": 48.6458,
+      "risk": 86,
+      "selected_before_after": [
+        473,
+        467
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 48,
+        "worse": 54,
+        "gain": -6.0,
+        "delta_pp": -0.62,
+        "ci_pp": [
+          -2.29,
+          1.15
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 24,
+        "worse": 22,
+        "gain": 2.0,
+        "delta_pp": 0.21,
+        "ci_pp": [
+          -1.35,
+          1.77
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 12,
+          "worse": 25,
+          "gain": -13.0,
+          "delta_pp": -2.71,
+          "ci_pp": [
+            -5.0,
+            -0.42
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 36,
+          "worse": 29,
+          "gain": 7.0,
+          "delta_pp": 1.46,
+          "ci_pp": [
+            -1.04,
+            4.38
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 4,
+          "worse": 6,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -3.65,
+            1.56
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 3,
+          "gain": 5.0,
+          "delta_pp": 2.6,
+          "ci_pp": [
+            -0.52,
+            6.25
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 11,
+          "gain": -4.0,
+          "delta_pp": -2.08,
+          "ci_pp": [
+            -7.29,
+            2.6
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 14,
+          "worse": 16,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -6.25,
+            4.17
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 15,
+          "worse": 18,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -7.29,
+            4.17
+          ]
+        }
+      },
+      "actions": [
+        0,
+        960,
+        0,
+        0
+      ]
+    },
+    "g8": {
+      "n": 960,
+      "requests": 214,
+      "wins": 468,
+      "losses": 483,
+      "pending": 9,
+      "win_pct": 48.75,
+      "risk": 89,
+      "selected_before_after": [
+        86,
+        81
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 53,
+        "worse": 58,
+        "gain": -5.0,
+        "delta_pp": -0.52,
+        "ci_pp": [
+          -3.85,
+          2.92
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 27,
+        "worse": 22,
+        "gain": 5.0,
+        "delta_pp": 0.52,
+        "ci_pp": [
+          -1.77,
+          2.92
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 39,
+          "worse": 25,
+          "gain": 14.0,
+          "delta_pp": 2.92,
+          "ci_pp": [
+            -1.88,
+            8.12
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 14,
+          "worse": 33,
+          "gain": -19.0,
+          "delta_pp": -3.96,
+          "ci_pp": [
+            -8.54,
+            0.42
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 9,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -3.65,
+            3.65
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 11,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.69,
+            4.69
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 12,
+          "worse": 15,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -6.25,
+            3.12
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 13,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -5.73,
+            3.65
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 10,
+          "worse": 10,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.17,
+            4.17
+          ]
+        }
+      },
+      "actions": [
+        746,
+        0,
+        214,
+        0
+      ]
+    },
+    "always_early": {
+      "n": 960,
+      "requests": 960,
+      "wins": 387,
+      "losses": 565,
+      "pending": 8,
+      "win_pct": 40.3125,
+      "risk": 90,
+      "selected_before_after": [
+        473,
+        387
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 158,
+        "worse": 244,
+        "gain": -86.0,
+        "delta_pp": -8.96,
+        "ci_pp": [
+          -15.0,
+          -2.92
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 72,
+        "worse": 66,
+        "gain": 6.0,
+        "delta_pp": 0.62,
+        "ci_pp": [
+          -3.23,
+          4.38
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 71,
+          "worse": 96,
+          "gain": -25.0,
+          "delta_pp": -5.21,
+          "ci_pp": [
+            -14.58,
+            4.17
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 87,
+          "worse": 148,
+          "gain": -61.0,
+          "delta_pp": -12.71,
+          "ci_pp": [
+            -20.21,
+            -5.21
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 29,
+          "worse": 49,
+          "gain": -20.0,
+          "delta_pp": -10.42,
+          "ci_pp": [
+            -17.71,
+            -3.12
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 29,
+          "worse": 50,
+          "gain": -21.0,
+          "delta_pp": -10.94,
+          "ci_pp": [
+            -18.23,
+            -3.12
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 32,
+          "worse": 54,
+          "gain": -22.0,
+          "delta_pp": -11.46,
+          "ci_pp": [
+            -19.27,
+            -3.65
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 32,
+          "worse": 45,
+          "gain": -13.0,
+          "delta_pp": -6.77,
+          "ci_pp": [
+            -15.1,
+            1.56
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 36,
+          "worse": 46,
+          "gain": -10.0,
+          "delta_pp": -5.21,
+          "ci_pp": [
+            -13.54,
+            3.12
+          ]
+        }
+      },
+      "actions": [
+        0,
+        0,
+        960,
+        0
+      ]
+    },
+    "always_late": {
+      "n": 960,
+      "requests": 960,
+      "wins": 374,
+      "losses": 575,
+      "pending": 11,
+      "win_pct": 38.9583,
+      "risk": 90,
+      "selected_before_after": [
+        473,
+        374
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 106,
+        "worse": 205,
+        "gain": -99.0,
+        "delta_pp": -10.31,
+        "ci_pp": [
+          -15.73,
+          -4.69
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 63,
+        "worse": 57,
+        "gain": 6.0,
+        "delta_pp": 0.62,
+        "ci_pp": [
+          -3.23,
+          4.27
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 51,
+          "worse": 104,
+          "gain": -53.0,
+          "delta_pp": -11.04,
+          "ci_pp": [
+            -19.38,
+            -2.71
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 55,
+          "worse": 101,
+          "gain": -46.0,
+          "delta_pp": -9.58,
+          "ci_pp": [
+            -16.67,
+            -2.5
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 15,
+          "worse": 34,
+          "gain": -19.0,
+          "delta_pp": -9.9,
+          "ci_pp": [
+            -15.62,
+            -3.65
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 21,
+          "worse": 36,
+          "gain": -15.0,
+          "delta_pp": -7.81,
+          "ci_pp": [
+            -15.1,
+            -0.52
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 19,
+          "worse": 43,
+          "gain": -24.0,
+          "delta_pp": -12.5,
+          "ci_pp": [
+            -20.31,
+            -4.69
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 21,
+          "worse": 46,
+          "gain": -25.0,
+          "delta_pp": -13.02,
+          "ci_pp": [
+            -20.83,
+            -5.21
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 30,
+          "worse": 46,
+          "gain": -16.0,
+          "delta_pp": -8.33,
+          "ci_pp": [
+            -17.19,
+            0.52
+          ]
+        }
+      },
+      "actions": [
+        0,
+        0,
+        0,
+        960
+      ]
+    },
+    "early_only": {
+      "n": 960,
+      "requests": 191,
+      "wins": 473,
+      "losses": 482,
+      "pending": 5,
+      "win_pct": 49.2708,
+      "risk": 86,
+      "selected_before_after": [
+        75,
+        75
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 43,
+        "worse": 43,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          -2.81,
+          2.81
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 17,
+        "worse": 15,
+        "gain": 2.0,
+        "delta_pp": 0.21,
+        "ci_pp": [
+          -1.77,
+          2.08
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 26,
+          "worse": 15,
+          "gain": 11.0,
+          "delta_pp": 2.29,
+          "ci_pp": [
+            -2.08,
+            6.92
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 17,
+          "worse": 28,
+          "gain": -11.0,
+          "delta_pp": -2.29,
+          "ci_pp": [
+            -5.83,
+            0.62
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 6,
+          "worse": 9,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -5.21,
+            2.08
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 5,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -1.56,
+            4.69
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 11,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.69,
+            4.69
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 9,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.17,
+            4.17
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 9,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -3.65,
+            3.65
+          ]
+        }
+      },
+      "actions": [
+        769,
+        0,
+        191,
+        0
+      ]
+    },
+    "late_only": {
+      "n": 960,
+      "requests": 3,
+      "wins": 471,
+      "losses": 476,
+      "pending": 13,
+      "win_pct": 49.0625,
+      "risk": 84,
+      "selected_before_after": [
+        2,
+        0
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 0,
+        "worse": 2,
+        "gain": -2.0,
+        "delta_pp": -0.21,
+        "ci_pp": [
+          -0.62,
+          0.0
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 2,
+          "gain": -2.0,
+          "delta_pp": -0.42,
+          "ci_pp": [
+            -1.25,
+            0.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 1,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -1.56,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 1,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -1.56,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "actions": [
+        957,
+        0,
+        0,
+        3
+      ]
+    },
+    "ungated": {
+      "n": 960,
+      "requests": 201,
+      "wins": 471,
+      "losses": 484,
+      "pending": 5,
+      "win_pct": 49.0625,
+      "risk": 86,
+      "selected_before_after": [
+        81,
+        79
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 43,
+        "worse": 45,
+        "gain": -2.0,
+        "delta_pp": -0.21,
+        "ci_pp": [
+          -3.02,
+          2.6
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 17,
+        "worse": 15,
+        "gain": 2.0,
+        "delta_pp": 0.21,
+        "ci_pp": [
+          -1.77,
+          2.08
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 26,
+          "worse": 15,
+          "gain": 11.0,
+          "delta_pp": 2.29,
+          "ci_pp": [
+            -2.08,
+            6.92
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 17,
+          "worse": 30,
+          "gain": -13.0,
+          "delta_pp": -2.71,
+          "ci_pp": [
+            -6.25,
+            0.42
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 6,
+          "worse": 10,
+          "gain": -4.0,
+          "delta_pp": -2.08,
+          "ci_pp": [
+            -5.73,
+            1.56
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 6,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -2.6,
+            4.69
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 11,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.69,
+            4.69
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 9,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.17,
+            4.17
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 9,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -3.65,
+            3.65
+          ]
+        }
+      },
+      "actions": [
+        759,
+        0,
+        191,
+        10
+      ]
+    },
+    "vs_repeat_requested": {
+      "n": 960,
+      "requests": 194,
+      "wins": 467,
+      "losses": 489,
+      "pending": 4,
+      "win_pct": 48.6458,
+      "risk": 87,
+      "selected_before_after": [
+        75,
+        75
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 41,
+        "worse": 41,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          -2.63,
+          2.6
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 16,
+        "worse": 15,
+        "gain": 1.0,
+        "delta_pp": 0.1,
+        "ci_pp": [
+          -1.98,
+          1.98
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 26,
+          "worse": 13,
+          "gain": 13.0,
+          "delta_pp": 2.71,
+          "ci_pp": [
+            -1.46,
+            7.08
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 15,
+          "worse": 28,
+          "gain": -13.0,
+          "delta_pp": -2.71,
+          "ci_pp": [
+            -6.04,
+            0.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 10,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -5.73,
+            3.12
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 10,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -5.21,
+            2.08
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 9,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -4.69,
+            3.65
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 7,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -3.12,
+            4.17
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 10,
+          "worse": 5,
+          "gain": 5.0,
+          "delta_pp": 2.6,
+          "ci_pp": [
+            -1.04,
+            6.25
+          ]
+        }
+      },
+      "actions": [
+        766,
+        0,
+        191,
+        3
+      ]
+    },
+    "repeat_requested": {
+      "n": 960,
+      "requests": 194,
+      "wins": 471,
+      "losses": 477,
+      "pending": 12,
+      "win_pct": 49.0625,
+      "risk": 85,
+      "selected_before_after": [
+        77,
+        75
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 16,
+        "worse": 18,
+        "gain": -2.0,
+        "delta_pp": -0.21,
+        "ci_pp": [
+          -1.15,
+          0.83
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 7,
+        "worse": 6,
+        "gain": 1.0,
+        "delta_pp": 0.1,
+        "ci_pp": [
+          -0.83,
+          1.04
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 7,
+          "worse": 9,
+          "gain": -2.0,
+          "delta_pp": -0.42,
+          "ci_pp": [
+            -2.29,
+            1.46
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 9,
+          "worse": 9,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -0.83,
+            0.83
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 1,
+          "worse": 3,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -3.12,
+            1.04
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 6,
+          "worse": 1,
+          "gain": 5.0,
+          "delta_pp": 2.6,
+          "ci_pp": [
+            0.0,
+            5.73
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 3,
+          "worse": 2,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -1.56,
+            2.6
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 4,
+          "worse": 5,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -3.65,
+            2.6
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 2,
+          "worse": 7,
+          "gain": -5.0,
+          "delta_pp": -2.6,
+          "ci_pp": [
+            -5.73,
+            0.52
+          ]
+        }
+      },
+      "actions": [
+        766,
+        194,
+        0,
+        0
+      ]
+    },
+    "vs_vision": {
+      "n": 960,
+      "requests": 44,
+      "wins": 471,
+      "losses": 484,
+      "pending": 5,
+      "win_pct": 49.0625,
+      "risk": 86,
+      "selected_before_after": [
+        11,
+        3
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 3,
+        "worse": 11,
+        "gain": -8.0,
+        "delta_pp": -0.83,
+        "ci_pp": [
+          -2.29,
+          0.21
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 6,
+        "worse": 4,
+        "gain": 2.0,
+        "delta_pp": 0.21,
+        "ci_pp": [
+          -0.73,
+          1.04
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 1,
+          "worse": 10,
+          "gain": -9.0,
+          "delta_pp": -1.88,
+          "ci_pp": [
+            -4.58,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 2,
+          "worse": 1,
+          "gain": 1.0,
+          "delta_pp": 0.21,
+          "ci_pp": [
+            -0.42,
+            1.04
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 1,
+          "worse": 2,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -2.08,
+            1.04
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 1,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -1.56,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 3,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -3.65,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 1,
+          "worse": 3,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -2.6,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 1,
+          "worse": 2,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -2.08,
+            1.04
+          ]
+        }
+      },
+      "actions": [
+        766,
+        0,
+        191,
+        3
+      ]
+    },
+    "vs_no_forecast": {
+      "n": 960,
+      "requests": 56,
+      "wins": 471,
+      "losses": 484,
+      "pending": 5,
+      "win_pct": 49.0625,
+      "risk": 86,
+      "selected_before_after": [
+        19,
+        23
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 16,
+        "worse": 12,
+        "gain": 4.0,
+        "delta_pp": 0.42,
+        "ci_pp": [
+          -1.46,
+          2.4
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 7,
+        "worse": 5,
+        "gain": 2.0,
+        "delta_pp": 0.21,
+        "ci_pp": [
+          -0.83,
+          1.15
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 3,
+          "worse": 11,
+          "gain": -8.0,
+          "delta_pp": -1.67,
+          "ci_pp": [
+            -4.58,
+            0.62
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 13,
+          "worse": 1,
+          "gain": 12.0,
+          "delta_pp": 2.5,
+          "ci_pp": [
+            0.0,
+            5.83
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 3,
+          "worse": 4,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -3.12,
+            2.08
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 2,
+          "worse": 2,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -2.08,
+            2.08
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 2,
+          "worse": 2,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -2.08,
+            2.08
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 5,
+          "worse": 2,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -1.04,
+            4.17
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 4,
+          "worse": 2,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -1.56,
+            3.65
+          ]
+        }
+      },
+      "actions": [
+        766,
+        0,
+        191,
+        3
+      ]
+    },
+    "vs_g8": {
+      "n": 960,
+      "requests": 230,
+      "wins": 471,
+      "losses": 484,
+      "pending": 5,
+      "win_pct": 49.0625,
+      "risk": 86,
+      "selected_before_after": [
+        90,
+        93
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 55,
+        "worse": 52,
+        "gain": 3.0,
+        "delta_pp": 0.31,
+        "ci_pp": [
+          -3.44,
+          3.96
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 19,
+        "worse": 22,
+        "gain": -3.0,
+        "delta_pp": -0.31,
+        "ci_pp": [
+          -2.6,
+          1.77
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 20,
+          "worse": 23,
+          "gain": -3.0,
+          "delta_pp": -0.62,
+          "ci_pp": [
+            -5.62,
+            4.17
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 35,
+          "worse": 29,
+          "gain": 6.0,
+          "delta_pp": 1.25,
+          "ci_pp": [
+            -4.38,
+            7.08
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 11,
+          "gain": -4.0,
+          "delta_pp": -2.08,
+          "ci_pp": [
+            -6.25,
+            2.08
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 10,
+          "worse": 8,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -3.12,
+            5.21
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 15,
+          "worse": 12,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -3.65,
+            6.77
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 13,
+          "worse": 11,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -4.17,
+            6.25
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 10,
+          "worse": 10,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.17,
+            4.17
+          ]
+        }
+      },
+      "actions": [
+        766,
+        0,
+        191,
+        3
+      ]
+    }
+  },
+  "eligible_for_review": false
+}

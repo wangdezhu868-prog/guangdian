@@ -1,0 +1,1022 @@
+{
+  "confirm": {
+    "arms": {
+      "read": {
+        "valid": 255,
+        "wins": 149,
+        "losses": 106,
+        "ties": 0,
+        "win_pct": 58.43,
+        "pct": 58.43,
+        "regular_wins": 83,
+        "gold": 119,
+        "risk": [
+          75,
+          4,
+          0
+        ],
+        "risky_games": 64
+      },
+      "gate": {
+        "valid": 256,
+        "wins": 159,
+        "losses": 97,
+        "ties": 0,
+        "win_pct": 62.11,
+        "pct": 62.11,
+        "regular_wins": 103,
+        "gold": 90,
+        "risk": [
+          95,
+          4,
+          0
+        ],
+        "risky_games": 70
+      },
+      "direct": {
+        "valid": 255,
+        "wins": 152,
+        "losses": 103,
+        "ties": 0,
+        "win_pct": 59.61,
+        "pct": 59.61,
+        "regular_wins": 81,
+        "gold": 125,
+        "risk": [
+          106,
+          10,
+          0
+        ],
+        "risky_games": 65
+      }
+    },
+    "gate_read": {
+      "n": 254,
+      "gain": 9.0,
+      "better": 48,
+      "worse": 39,
+      "pp": 3.54,
+      "ci": [
+        -3.97,
+        12.11
+      ],
+      "wins_only": {
+        "n": 254,
+        "gain": 9.0,
+        "better": 48,
+        "worse": 39,
+        "pp": 3.54,
+        "ci": [
+          -3.97,
+          12.11
+        ]
+      },
+      "candidate": {
+        "valid": 254,
+        "wins": 157,
+        "losses": 97,
+        "ties": 0,
+        "win_pct": 61.81,
+        "pct": 61.81,
+        "regular_wins": 102,
+        "gold": 89,
+        "risk": [
+          95,
+          4,
+          0
+        ],
+        "risky_games": 70
+      },
+      "control": {
+        "valid": 254,
+        "wins": 148,
+        "losses": 106,
+        "ties": 0,
+        "win_pct": 58.27,
+        "pct": 58.27,
+        "regular_wins": 82,
+        "gold": 119,
+        "risk": [
+          75,
+          4,
+          0
+        ],
+        "risky_games": 64
+      },
+      "opponents": {
+        "buzzer": {
+          "n": 32,
+          "gain": 2.0,
+          "better": 6,
+          "worse": 4,
+          "pp": 6.25,
+          "ci": [
+            -9.38,
+            21.88
+          ]
+        },
+        "br3": {
+          "n": 30,
+          "gain": 0.0,
+          "better": 4,
+          "worse": 4,
+          "pp": 0.0,
+          "ci": [
+            -23.33,
+            21.88
+          ]
+        },
+        "ppo": {
+          "n": 32,
+          "gain": -1.0,
+          "better": 3,
+          "worse": 4,
+          "pp": -3.12,
+          "ci": [
+            -18.75,
+            15.62
+          ]
+        },
+        "raid": {
+          "n": 32,
+          "gain": -1.0,
+          "better": 5,
+          "worse": 6,
+          "pp": -3.12,
+          "ci": [
+            -21.88,
+            18.75
+          ]
+        },
+        "br2": {
+          "n": 32,
+          "gain": 2.0,
+          "better": 8,
+          "worse": 6,
+          "pp": 6.25,
+          "ci": [
+            -18.75,
+            28.12
+          ]
+        },
+        "shadow": {
+          "n": 32,
+          "gain": -2.0,
+          "better": 4,
+          "worse": 6,
+          "pp": -6.25,
+          "ci": [
+            -25.0,
+            9.38
+          ]
+        },
+        "mirror": {
+          "n": 32,
+          "gain": 5.0,
+          "better": 8,
+          "worse": 3,
+          "pp": 15.62,
+          "ci": [
+            0.0,
+            34.38
+          ]
+        },
+        "defender": {
+          "n": 32,
+          "gain": 4.0,
+          "better": 10,
+          "worse": 6,
+          "pp": 12.5,
+          "ci": [
+            -15.62,
+            37.5
+          ]
+        }
+      }
+    },
+    "gate_direct": {
+      "n": 254,
+      "gain": 6.0,
+      "better": 41,
+      "worse": 35,
+      "pp": 2.36,
+      "ci": [
+        -6.25,
+        10.94
+      ],
+      "wins_only": {
+        "n": 254,
+        "gain": 6.0,
+        "better": 41,
+        "worse": 35,
+        "pp": 2.36,
+        "ci": [
+          -6.25,
+          10.94
+        ]
+      },
+      "candidate": {
+        "valid": 254,
+        "wins": 157,
+        "losses": 97,
+        "ties": 0,
+        "win_pct": 61.81,
+        "pct": 61.81,
+        "regular_wins": 103,
+        "gold": 88,
+        "risk": [
+          93,
+          4,
+          0
+        ],
+        "risky_games": 69
+      },
+      "control": {
+        "valid": 254,
+        "wins": 151,
+        "losses": 103,
+        "ties": 0,
+        "win_pct": 59.45,
+        "pct": 59.45,
+        "regular_wins": 81,
+        "gold": 124,
+        "risk": [
+          106,
+          10,
+          0
+        ],
+        "risky_games": 65
+      },
+      "opponents": {
+        "buzzer": {
+          "n": 32,
+          "gain": -3.0,
+          "better": 2,
+          "worse": 5,
+          "pp": -9.38,
+          "ci": [
+            -21.88,
+            3.12
+          ]
+        },
+        "br3": {
+          "n": 30,
+          "gain": 1.0,
+          "better": 6,
+          "worse": 5,
+          "pp": 3.33,
+          "ci": [
+            -20.0,
+            23.33
+          ]
+        },
+        "ppo": {
+          "n": 32,
+          "gain": 0.0,
+          "better": 3,
+          "worse": 3,
+          "pp": 0.0,
+          "ci": [
+            -15.62,
+            15.62
+          ]
+        },
+        "raid": {
+          "n": 32,
+          "gain": 0.0,
+          "better": 4,
+          "worse": 4,
+          "pp": 0.0,
+          "ci": [
+            -18.75,
+            15.62
+          ]
+        },
+        "br2": {
+          "n": 32,
+          "gain": 5.0,
+          "better": 8,
+          "worse": 3,
+          "pp": 15.62,
+          "ci": [
+            -3.12,
+            37.5
+          ]
+        },
+        "shadow": {
+          "n": 32,
+          "gain": -1.0,
+          "better": 6,
+          "worse": 7,
+          "pp": -3.12,
+          "ci": [
+            -25.0,
+            18.75
+          ]
+        },
+        "mirror": {
+          "n": 32,
+          "gain": 1.0,
+          "better": 4,
+          "worse": 3,
+          "pp": 3.12,
+          "ci": [
+            -9.38,
+            15.62
+          ]
+        },
+        "defender": {
+          "n": 32,
+          "gain": 3.0,
+          "better": 8,
+          "worse": 5,
+          "pp": 9.38,
+          "ci": [
+            -15.62,
+            34.38
+          ]
+        }
+      }
+    }
+  },
+  "confirm_dr": {
+    "arms": {
+      "read": {
+        "valid": 256,
+        "wins": 133,
+        "losses": 123,
+        "ties": 0,
+        "win_pct": 51.95,
+        "pct": 51.95,
+        "regular_wins": 99,
+        "gold": 93,
+        "risk": [
+          85,
+          4,
+          0
+        ],
+        "risky_games": 59
+      },
+      "gate": {
+        "valid": 256,
+        "wins": 125,
+        "losses": 131,
+        "ties": 0,
+        "win_pct": 48.83,
+        "pct": 48.83,
+        "regular_wins": 98,
+        "gold": 75,
+        "risk": [
+          107,
+          7,
+          0
+        ],
+        "risky_games": 64
+      },
+      "direct": {
+        "valid": 254,
+        "wins": 128,
+        "losses": 126,
+        "ties": 0,
+        "win_pct": 50.39,
+        "pct": 50.39,
+        "regular_wins": 99,
+        "gold": 82,
+        "risk": [
+          83,
+          6,
+          0
+        ],
+        "risky_games": 67
+      }
+    },
+    "gate_read": {
+      "n": 256,
+      "gain": -8.0,
+      "better": 47,
+      "worse": 55,
+      "pp": -3.12,
+      "ci": [
+        -11.33,
+        4.69
+      ],
+      "wins_only": {
+        "n": 256,
+        "gain": -8.0,
+        "better": 47,
+        "worse": 55,
+        "pp": -3.12,
+        "ci": [
+          -11.33,
+          4.69
+        ]
+      },
+      "candidate": {
+        "valid": 256,
+        "wins": 125,
+        "losses": 131,
+        "ties": 0,
+        "win_pct": 48.83,
+        "pct": 48.83,
+        "regular_wins": 98,
+        "gold": 75,
+        "risk": [
+          107,
+          7,
+          0
+        ],
+        "risky_games": 64
+      },
+      "control": {
+        "valid": 256,
+        "wins": 133,
+        "losses": 123,
+        "ties": 0,
+        "win_pct": 51.95,
+        "pct": 51.95,
+        "regular_wins": 99,
+        "gold": 93,
+        "risk": [
+          85,
+          4,
+          0
+        ],
+        "risky_games": 59
+      },
+      "opponents": {
+        "buzzer": {
+          "n": 32,
+          "gain": -2.0,
+          "better": 8,
+          "worse": 10,
+          "pp": -6.25,
+          "ci": [
+            -31.25,
+            18.75
+          ]
+        },
+        "br3": {
+          "n": 32,
+          "gain": -1.0,
+          "better": 6,
+          "worse": 7,
+          "pp": -3.12,
+          "ci": [
+            -21.88,
+            18.75
+          ]
+        },
+        "ppo": {
+          "n": 32,
+          "gain": 4.0,
+          "better": 11,
+          "worse": 7,
+          "pp": 12.5,
+          "ci": [
+            -9.38,
+            37.5
+          ]
+        },
+        "raid": {
+          "n": 32,
+          "gain": -1.0,
+          "better": 6,
+          "worse": 7,
+          "pp": -3.12,
+          "ci": [
+            -25.0,
+            18.75
+          ]
+        },
+        "br2": {
+          "n": 32,
+          "gain": -8.0,
+          "better": 2,
+          "worse": 10,
+          "pp": -25.0,
+          "ci": [
+            -46.88,
+            -3.12
+          ]
+        },
+        "shadow": {
+          "n": 32,
+          "gain": 2.0,
+          "better": 6,
+          "worse": 4,
+          "pp": 6.25,
+          "ci": [
+            -12.5,
+            25.0
+          ]
+        },
+        "mirror": {
+          "n": 32,
+          "gain": 0.0,
+          "better": 3,
+          "worse": 3,
+          "pp": 0.0,
+          "ci": [
+            -12.5,
+            12.5
+          ]
+        },
+        "defender": {
+          "n": 32,
+          "gain": -2.0,
+          "better": 5,
+          "worse": 7,
+          "pp": -6.25,
+          "ci": [
+            -28.12,
+            15.62
+          ]
+        }
+      }
+    },
+    "gate_direct": {
+      "n": 252,
+      "gain": -3.0,
+      "better": 40,
+      "worse": 43,
+      "pp": -1.19,
+      "ci": [
+        -10.8,
+        7.6
+      ],
+      "wins_only": {
+        "n": 252,
+        "gain": -3.0,
+        "better": 40,
+        "worse": 43,
+        "pp": -1.19,
+        "ci": [
+          -10.8,
+          7.6
+        ]
+      },
+      "candidate": {
+        "valid": 252,
+        "wins": 124,
+        "losses": 128,
+        "ties": 0,
+        "win_pct": 49.21,
+        "pct": 49.21,
+        "regular_wins": 97,
+        "gold": 74,
+        "risk": [
+          106,
+          7,
+          0
+        ],
+        "risky_games": 63
+      },
+      "control": {
+        "valid": 252,
+        "wins": 127,
+        "losses": 125,
+        "ties": 0,
+        "win_pct": 50.4,
+        "pct": 50.4,
+        "regular_wins": 98,
+        "gold": 82,
+        "risk": [
+          82,
+          6,
+          0
+        ],
+        "risky_games": 66
+      },
+      "opponents": {
+        "buzzer": {
+          "n": 32,
+          "gain": 2.0,
+          "better": 8,
+          "worse": 6,
+          "pp": 6.25,
+          "ci": [
+            -15.62,
+            28.12
+          ]
+        },
+        "br3": {
+          "n": 32,
+          "gain": 2.0,
+          "better": 4,
+          "worse": 2,
+          "pp": 6.25,
+          "ci": [
+            -9.38,
+            21.88
+          ]
+        },
+        "ppo": {
+          "n": 32,
+          "gain": 0.0,
+          "better": 6,
+          "worse": 6,
+          "pp": 0.0,
+          "ci": [
+            -21.88,
+            25.0
+          ]
+        },
+        "raid": {
+          "n": 28,
+          "gain": 1.0,
+          "better": 4,
+          "worse": 3,
+          "pp": 3.57,
+          "ci": [
+            -16.67,
+            25.0
+          ]
+        },
+        "br2": {
+          "n": 32,
+          "gain": -7.0,
+          "better": 4,
+          "worse": 11,
+          "pp": -21.88,
+          "ci": [
+            -43.75,
+            3.12
+          ]
+        },
+        "shadow": {
+          "n": 32,
+          "gain": 1.0,
+          "better": 6,
+          "worse": 5,
+          "pp": 3.12,
+          "ci": [
+            -18.75,
+            25.0
+          ]
+        },
+        "mirror": {
+          "n": 32,
+          "gain": 0.0,
+          "better": 3,
+          "worse": 3,
+          "pp": 0.0,
+          "ci": [
+            -15.62,
+            15.62
+          ]
+        },
+        "defender": {
+          "n": 32,
+          "gain": -2.0,
+          "better": 5,
+          "worse": 7,
+          "pp": -6.25,
+          "ci": [
+            -25.0,
+            12.5
+          ]
+        }
+      }
+    }
+  },
+  "combined": {
+    "arms": {
+      "read": {
+        "valid": 511,
+        "wins": 282,
+        "losses": 229,
+        "ties": 0,
+        "win_pct": 55.19,
+        "pct": 55.19,
+        "regular_wins": 182,
+        "gold": 212,
+        "risk": [
+          160,
+          8,
+          0
+        ],
+        "risky_games": 123
+      },
+      "gate": {
+        "valid": 512,
+        "wins": 284,
+        "losses": 228,
+        "ties": 0,
+        "win_pct": 55.47,
+        "pct": 55.47,
+        "regular_wins": 201,
+        "gold": 165,
+        "risk": [
+          202,
+          11,
+          0
+        ],
+        "risky_games": 134
+      },
+      "direct": {
+        "valid": 509,
+        "wins": 280,
+        "losses": 229,
+        "ties": 0,
+        "win_pct": 55.01,
+        "pct": 55.01,
+        "regular_wins": 180,
+        "gold": 207,
+        "risk": [
+          189,
+          16,
+          0
+        ],
+        "risky_games": 132
+      }
+    },
+    "gate_read": {
+      "n": 510,
+      "gain": 1.0,
+      "better": 95,
+      "worse": 94,
+      "pp": 0.2,
+      "ci": [
+        -5.49,
+        5.88
+      ],
+      "wins_only": {
+        "n": 510,
+        "gain": 1.0,
+        "better": 95,
+        "worse": 94,
+        "pp": 0.2,
+        "ci": [
+          -5.49,
+          5.88
+        ]
+      },
+      "candidate": {
+        "valid": 510,
+        "wins": 282,
+        "losses": 228,
+        "ties": 0,
+        "win_pct": 55.29,
+        "pct": 55.29,
+        "regular_wins": 200,
+        "gold": 164,
+        "risk": [
+          202,
+          11,
+          0
+        ],
+        "risky_games": 134
+      },
+      "control": {
+        "valid": 510,
+        "wins": 281,
+        "losses": 229,
+        "ties": 0,
+        "win_pct": 55.1,
+        "pct": 55.1,
+        "regular_wins": 181,
+        "gold": 212,
+        "risk": [
+          160,
+          8,
+          0
+        ],
+        "risky_games": 123
+      },
+      "opponents": {
+        "buzzer": {
+          "n": 64,
+          "gain": 0.0,
+          "better": 14,
+          "worse": 14,
+          "pp": 0.0,
+          "ci": [
+            -14.06,
+            15.62
+          ]
+        },
+        "br3": {
+          "n": 62,
+          "gain": -1.0,
+          "better": 10,
+          "worse": 11,
+          "pp": -1.61,
+          "ci": [
+            -16.67,
+            14.06
+          ]
+        },
+        "ppo": {
+          "n": 64,
+          "gain": 3.0,
+          "better": 14,
+          "worse": 11,
+          "pp": 4.69,
+          "ci": [
+            -9.73,
+            20.31
+          ]
+        },
+        "raid": {
+          "n": 64,
+          "gain": -2.0,
+          "better": 11,
+          "worse": 13,
+          "pp": -3.12,
+          "ci": [
+            -18.75,
+            12.5
+          ]
+        },
+        "br2": {
+          "n": 64,
+          "gain": -6.0,
+          "better": 10,
+          "worse": 16,
+          "pp": -9.38,
+          "ci": [
+            -25.0,
+            6.25
+          ]
+        },
+        "shadow": {
+          "n": 64,
+          "gain": 0.0,
+          "better": 10,
+          "worse": 10,
+          "pp": 0.0,
+          "ci": [
+            -12.5,
+            12.5
+          ]
+        },
+        "mirror": {
+          "n": 64,
+          "gain": 5.0,
+          "better": 11,
+          "worse": 6,
+          "pp": 7.81,
+          "ci": [
+            -1.56,
+            18.75
+          ]
+        },
+        "defender": {
+          "n": 64,
+          "gain": 2.0,
+          "better": 15,
+          "worse": 13,
+          "pp": 3.12,
+          "ci": [
+            -14.06,
+            20.31
+          ]
+        }
+      }
+    },
+    "gate_direct": {
+      "n": 506,
+      "gain": 3.0,
+      "better": 81,
+      "worse": 78,
+      "pp": 0.59,
+      "ci": [
+        -5.73,
+        6.65
+      ],
+      "wins_only": {
+        "n": 506,
+        "gain": 3.0,
+        "better": 81,
+        "worse": 78,
+        "pp": 0.59,
+        "ci": [
+          -5.73,
+          6.65
+        ]
+      },
+      "candidate": {
+        "valid": 506,
+        "wins": 281,
+        "losses": 225,
+        "ties": 0,
+        "win_pct": 55.53,
+        "pct": 55.53,
+        "regular_wins": 200,
+        "gold": 162,
+        "risk": [
+          199,
+          11,
+          0
+        ],
+        "risky_games": 132
+      },
+      "control": {
+        "valid": 506,
+        "wins": 278,
+        "losses": 228,
+        "ties": 0,
+        "win_pct": 54.94,
+        "pct": 54.94,
+        "regular_wins": 179,
+        "gold": 206,
+        "risk": [
+          188,
+          16,
+          0
+        ],
+        "risky_games": 131
+      },
+      "opponents": {
+        "buzzer": {
+          "n": 64,
+          "gain": -1.0,
+          "better": 10,
+          "worse": 11,
+          "pp": -1.56,
+          "ci": [
+            -14.06,
+            10.94
+          ]
+        },
+        "br3": {
+          "n": 62,
+          "gain": 3.0,
+          "better": 10,
+          "worse": 7,
+          "pp": 4.84,
+          "ci": [
+            -8.62,
+            17.24
+          ]
+        },
+        "ppo": {
+          "n": 64,
+          "gain": 0.0,
+          "better": 9,
+          "worse": 9,
+          "pp": 0.0,
+          "ci": [
+            -14.06,
+            14.06
+          ]
+        },
+        "raid": {
+          "n": 60,
+          "gain": 1.0,
+          "better": 8,
+          "worse": 7,
+          "pp": 1.67,
+          "ci": [
+            -11.67,
+            15.0
+          ]
+        },
+        "br2": {
+          "n": 64,
+          "gain": -2.0,
+          "better": 12,
+          "worse": 14,
+          "pp": -3.12,
+          "ci": [
+            -18.75,
+            12.5
+          ]
+        },
+        "shadow": {
+          "n": 64,
+          "gain": 0.0,
+          "better": 12,
+          "worse": 12,
+          "pp": 0.0,
+          "ci": [
+            -15.62,
+            14.41
+          ]
+        },
+        "mirror": {
+          "n": 64,
+          "gain": 1.0,
+          "better": 7,
+          "worse": 6,
+          "pp": 1.56,
+          "ci": [
+            -7.81,
+            12.5
+          ]
+        },
+        "defender": {
+          "n": 64,
+          "gain": 1.0,
+          "better": 13,
+          "worse": 12,
+          "pp": 1.56,
+          "ci": [
+            -14.06,
+            17.19
+          ]
+        }
+      }
+    }
+  }
+}

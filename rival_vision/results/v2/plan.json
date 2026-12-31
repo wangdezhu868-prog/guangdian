@@ -1,0 +1,20 @@
+{
+  "initial": "7ff982ec84b650c4d4442dc5553c30bda2a5983dfa7b050e7a96365b650a8d8f",
+  "train": [
+    810000,
+    2000
+  ],
+  "val": [
+    820000,
+    320
+  ],
+  "unseen": [
+    830000,
+    800
+  ],
+  "seed": 8407,
+  "geometry": "train adds arch, CAD remains evaluation-only",
+  "epochs": 5,
+  "batch": 40,
+  "forecasts": "v2 checkpoint by minimum validation loss; threshold on mixed validation"
+}

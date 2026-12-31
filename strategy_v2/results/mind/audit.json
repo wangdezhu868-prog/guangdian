@@ -1,0 +1,964 @@
+{
+  "frozen_source_hashes_verified": 8,
+  "inputs": {
+    "confirm_plan.json": "4a7ee3a0b0631e2416fc760376bf56f0acef57e47b38cad498a56666a0171061",
+    "report.json": "2f324c6981e982b6cd6d77726cd03822d3336ea559018a93f85c60b7f341bafa",
+    "confirm_report.json": "e88f5b000065c637f39f8abf7e5ce83d56bc143ba23510f4111c3e8cfa129b45",
+    "confirm/manifest.json": "60ab5ad3c095dec163285c4365816a11581e25b895f291a2c7fb507d3a5a89ad",
+    "confirm/games.json": "591288e5ef027bc7b621a70b3bbc59123d98f32476a8179aa4a8851c7288a7c7",
+    "confirm_gold/manifest.json": "b885afb005493e7f42d13290d4a3698897b64b6b0b6972dee2f4db4a8ce1c141",
+    "confirm_gold/ppo.json": "6f081600fd5813b7414801a6caa07c3c80dedcc11a8f14e9da2a03de6740872d",
+    "confirm_dr/manifest.json": "0d660b47ac7f1d5909d4c99ea5521a97883d7556acf2fea61679bf7e8886f54c",
+    "confirm_dr/games.json": "99fc0d4093d08b0ad78e997eeed3fdda8db62f3081df3132ed8404b0940fcba2",
+    "confirm_dr_gold/manifest.json": "425b5595de857ba918d914c34f2577749562cd68b5a51166b01623a6b620824a",
+    "confirm_dr_gold/ppo.json": "33680ecc3a52f8d640a05e15d851de8ea641992f1f389b733002d41f34ab2089"
+  },
+  "domains": {
+    "confirm": {
+      "source_hashes_verified": 66,
+      "raw_games": 768,
+      "gold_games": 256,
+      "valid_gold": 256,
+      "invalid": [
+        {
+          "arm": "read",
+          "opponent": "br3",
+          "board": 16300003,
+          "color": 0,
+          "health": 16,
+          "gold_valid": true
+        },
+        {
+          "arm": "direct",
+          "opponent": "br3",
+          "board": 16300009,
+          "color": 0,
+          "health": 16,
+          "gold_valid": true
+        }
+      ],
+      "gold_offset": 800000,
+      "first_seed": 16300000,
+      "registered_hashes": {
+        "protocol": "4a7ee3a0b0631e2416fc760376bf56f0acef57e47b38cad498a56666a0171061",
+        "gold": "6f081600fd5813b7414801a6caa07c3c80dedcc11a8f14e9da2a03de6740872d"
+      },
+      "raw_games_hash_has_external_reference": false
+    },
+    "confirm_dr": {
+      "source_hashes_verified": 66,
+      "raw_games": 768,
+      "gold_games": 256,
+      "valid_gold": 256,
+      "invalid": [
+        {
+          "arm": "direct",
+          "opponent": "raid",
+          "board": 16310007,
+          "color": 0,
+          "health": 16,
+          "gold_valid": true
+        },
+        {
+          "arm": "direct",
+          "opponent": "raid",
+          "board": 16310010,
+          "color": 1,
+          "health": 16,
+          "gold_valid": true
+        }
+      ],
+      "gold_offset": 800000,
+      "first_seed": 16310000,
+      "registered_hashes": {
+        "protocol": "4a7ee3a0b0631e2416fc760376bf56f0acef57e47b38cad498a56666a0171061",
+        "gold": "33680ecc3a52f8d640a05e15d851de8ea641992f1f389b733002d41f34ab2089"
+      },
+      "raw_games_hash_has_external_reference": false
+    }
+  },
+  "paired": {
+    "confirm": {
+      "read": {
+        "gate": {
+          "valid": 254,
+          "wins": 157,
+          "losses": 97,
+          "ties": 0,
+          "regular_wins": 102,
+          "regular_losses": 63,
+          "gold": 89,
+          "gold_wins": 55,
+          "gold_losses": 34,
+          "risk": [
+            95,
+            4,
+            0
+          ],
+          "risky_games": 70,
+          "gold_risk": [
+            4,
+            0,
+            0
+          ],
+          "gold_risky_games": 3,
+          "any_period_risky_games": 71,
+          "win_pct": 61.811
+        },
+        "baseline_name": "read",
+        "baseline": {
+          "valid": 254,
+          "wins": 148,
+          "losses": 106,
+          "ties": 0,
+          "regular_wins": 82,
+          "regular_losses": 53,
+          "gold": 119,
+          "gold_wins": 66,
+          "gold_losses": 53,
+          "risk": [
+            75,
+            4,
+            0
+          ],
+          "risky_games": 64,
+          "gold_risk": [
+            18,
+            2,
+            0
+          ],
+          "gold_risky_games": 5,
+          "any_period_risky_games": 68,
+          "win_pct": 58.2677
+        },
+        "n": 254,
+        "individual_common": 255,
+        "color_companions_removed": 1,
+        "only_gate_wins": 48,
+        "only_baseline_wins": 39,
+        "net_wins": 9,
+        "net_win_pp": 3.543307,
+        "net_regular_wins": 20,
+        "net_gold_wins": -11,
+        "delta_gold_entries": -30,
+        "shared_gold": 49,
+        "transition_order": [
+          "win",
+          "gold",
+          "loss"
+        ],
+        "rows_baseline_columns_gate": [
+          [
+            34,
+            29,
+            19
+          ],
+          [
+            44,
+            49,
+            26
+          ],
+          [
+            24,
+            11,
+            18
+          ]
+        ],
+        "win_delta_by_transition": [
+          [
+            0,
+            -7,
+            -19
+          ],
+          [
+            20,
+            0,
+            -13
+          ],
+          [
+            24,
+            4,
+            0
+          ]
+        ],
+        "equal_gold_win_probability": {
+          "intercept": 20,
+          "slope": -30,
+          "break_even": 0.6666666666666666,
+          "scenarios": [
+            {
+              "q": 0,
+              "expected_net_wins": 20,
+              "expected_net_win_pp": 7.874
+            },
+            {
+              "q": 0.25,
+              "expected_net_wins": 12.5,
+              "expected_net_win_pp": 4.9213
+            },
+            {
+              "q": 0.4,
+              "expected_net_wins": 8.0,
+              "expected_net_win_pp": 3.1496
+            },
+            {
+              "q": 0.5,
+              "expected_net_wins": 5.0,
+              "expected_net_win_pp": 1.9685
+            },
+            {
+              "q": 0.6,
+              "expected_net_wins": 2.0,
+              "expected_net_win_pp": 0.7874
+            },
+            {
+              "q": 0.75,
+              "expected_net_wins": -2.5,
+              "expected_net_win_pp": -0.9843
+            },
+            {
+              "q": 1,
+              "expected_net_wins": -10,
+              "expected_net_win_pp": -3.937
+            }
+          ]
+        }
+      },
+      "direct": {
+        "gate": {
+          "valid": 254,
+          "wins": 157,
+          "losses": 97,
+          "ties": 0,
+          "regular_wins": 103,
+          "regular_losses": 63,
+          "gold": 88,
+          "gold_wins": 54,
+          "gold_losses": 34,
+          "risk": [
+            93,
+            4,
+            0
+          ],
+          "risky_games": 69,
+          "gold_risk": [
+            3,
+            0,
+            0
+          ],
+          "gold_risky_games": 2,
+          "any_period_risky_games": 70,
+          "win_pct": 61.811
+        },
+        "baseline_name": "direct",
+        "baseline": {
+          "valid": 254,
+          "wins": 151,
+          "losses": 103,
+          "ties": 0,
+          "regular_wins": 81,
+          "regular_losses": 49,
+          "gold": 124,
+          "gold_wins": 70,
+          "gold_losses": 54,
+          "risk": [
+            106,
+            10,
+            0
+          ],
+          "risky_games": 65,
+          "gold_risk": [
+            6,
+            0,
+            0
+          ],
+          "gold_risky_games": 4,
+          "any_period_risky_games": 69,
+          "win_pct": 59.4488
+        },
+        "n": 254,
+        "individual_common": 255,
+        "color_companions_removed": 1,
+        "only_gate_wins": 41,
+        "only_baseline_wins": 35,
+        "net_wins": 6,
+        "net_win_pp": 2.362205,
+        "net_regular_wins": 22,
+        "net_gold_wins": -16,
+        "delta_gold_entries": -36,
+        "shared_gold": 56,
+        "transition_order": [
+          "win",
+          "gold",
+          "loss"
+        ],
+        "rows_baseline_columns_gate": [
+          [
+            49,
+            20,
+            12
+          ],
+          [
+            37,
+            56,
+            31
+          ],
+          [
+            17,
+            12,
+            20
+          ]
+        ],
+        "win_delta_by_transition": [
+          [
+            0,
+            -5,
+            -12
+          ],
+          [
+            16,
+            0,
+            -18
+          ],
+          [
+            17,
+            8,
+            0
+          ]
+        ],
+        "equal_gold_win_probability": {
+          "intercept": 22,
+          "slope": -36,
+          "break_even": 0.6111111111111112,
+          "scenarios": [
+            {
+              "q": 0,
+              "expected_net_wins": 22,
+              "expected_net_win_pp": 8.6614
+            },
+            {
+              "q": 0.25,
+              "expected_net_wins": 13.0,
+              "expected_net_win_pp": 5.1181
+            },
+            {
+              "q": 0.4,
+              "expected_net_wins": 7.6,
+              "expected_net_win_pp": 2.9921
+            },
+            {
+              "q": 0.5,
+              "expected_net_wins": 4.0,
+              "expected_net_win_pp": 1.5748
+            },
+            {
+              "q": 0.6,
+              "expected_net_wins": 0.4,
+              "expected_net_win_pp": 0.1575
+            },
+            {
+              "q": 0.75,
+              "expected_net_wins": -5.0,
+              "expected_net_win_pp": -1.9685
+            },
+            {
+              "q": 1,
+              "expected_net_wins": -14,
+              "expected_net_win_pp": -5.5118
+            }
+          ]
+        }
+      }
+    },
+    "confirm_dr": {
+      "read": {
+        "gate": {
+          "valid": 256,
+          "wins": 125,
+          "losses": 131,
+          "ties": 0,
+          "regular_wins": 98,
+          "regular_losses": 83,
+          "gold": 75,
+          "gold_wins": 27,
+          "gold_losses": 48,
+          "risk": [
+            107,
+            7,
+            0
+          ],
+          "risky_games": 64,
+          "gold_risk": [
+            32,
+            9,
+            0
+          ],
+          "gold_risky_games": 7,
+          "any_period_risky_games": 70,
+          "win_pct": 48.8281
+        },
+        "baseline_name": "read",
+        "baseline": {
+          "valid": 256,
+          "wins": 133,
+          "losses": 123,
+          "ties": 0,
+          "regular_wins": 99,
+          "regular_losses": 64,
+          "gold": 93,
+          "gold_wins": 34,
+          "gold_losses": 59,
+          "risk": [
+            85,
+            4,
+            0
+          ],
+          "risky_games": 59,
+          "gold_risk": [
+            18,
+            3,
+            0
+          ],
+          "gold_risky_games": 5,
+          "any_period_risky_games": 62,
+          "win_pct": 51.9531
+        },
+        "n": 256,
+        "individual_common": 256,
+        "color_companions_removed": 0,
+        "only_gate_wins": 47,
+        "only_baseline_wins": 55,
+        "net_wins": -8,
+        "net_win_pp": -3.125,
+        "net_regular_wins": -1,
+        "net_gold_wins": -7,
+        "delta_gold_entries": -18,
+        "shared_gold": 33,
+        "transition_order": [
+          "win",
+          "gold",
+          "loss"
+        ],
+        "rows_baseline_columns_gate": [
+          [
+            46,
+            23,
+            30
+          ],
+          [
+            31,
+            33,
+            29
+          ],
+          [
+            21,
+            19,
+            24
+          ]
+        ],
+        "win_delta_by_transition": [
+          [
+            0,
+            -13,
+            -30
+          ],
+          [
+            18,
+            0,
+            -12
+          ],
+          [
+            21,
+            8,
+            0
+          ]
+        ],
+        "equal_gold_win_probability": {
+          "intercept": -1,
+          "slope": -18,
+          "break_even": null,
+          "scenarios": [
+            {
+              "q": 0,
+              "expected_net_wins": -1,
+              "expected_net_win_pp": -0.3906
+            },
+            {
+              "q": 0.25,
+              "expected_net_wins": -5.5,
+              "expected_net_win_pp": -2.1484
+            },
+            {
+              "q": 0.4,
+              "expected_net_wins": -8.2,
+              "expected_net_win_pp": -3.2031
+            },
+            {
+              "q": 0.5,
+              "expected_net_wins": -10.0,
+              "expected_net_win_pp": -3.9062
+            },
+            {
+              "q": 0.6,
+              "expected_net_wins": -11.8,
+              "expected_net_win_pp": -4.6094
+            },
+            {
+              "q": 0.75,
+              "expected_net_wins": -14.5,
+              "expected_net_win_pp": -5.6641
+            },
+            {
+              "q": 1,
+              "expected_net_wins": -19,
+              "expected_net_win_pp": -7.4219
+            }
+          ]
+        }
+      },
+      "direct": {
+        "gate": {
+          "valid": 252,
+          "wins": 124,
+          "losses": 128,
+          "ties": 0,
+          "regular_wins": 97,
+          "regular_losses": 81,
+          "gold": 74,
+          "gold_wins": 27,
+          "gold_losses": 47,
+          "risk": [
+            106,
+            7,
+            0
+          ],
+          "risky_games": 63,
+          "gold_risk": [
+            32,
+            9,
+            0
+          ],
+          "gold_risky_games": 7,
+          "any_period_risky_games": 69,
+          "win_pct": 49.2063
+        },
+        "baseline_name": "direct",
+        "baseline": {
+          "valid": 252,
+          "wins": 127,
+          "losses": 125,
+          "ties": 0,
+          "regular_wins": 98,
+          "regular_losses": 72,
+          "gold": 82,
+          "gold_wins": 29,
+          "gold_losses": 53,
+          "risk": [
+            82,
+            6,
+            0
+          ],
+          "risky_games": 66,
+          "gold_risk": [
+            29,
+            6,
+            0
+          ],
+          "gold_risky_games": 9,
+          "any_period_risky_games": 72,
+          "win_pct": 50.3968
+        },
+        "n": 252,
+        "individual_common": 254,
+        "color_companions_removed": 2,
+        "only_gate_wins": 40,
+        "only_baseline_wins": 43,
+        "net_wins": -3,
+        "net_win_pp": -1.190476,
+        "net_regular_wins": -1,
+        "net_gold_wins": -2,
+        "delta_gold_entries": -8,
+        "shared_gold": 34,
+        "transition_order": [
+          "win",
+          "gold",
+          "loss"
+        ],
+        "rows_baseline_columns_gate": [
+          [
+            54,
+            23,
+            21
+          ],
+          [
+            21,
+            34,
+            27
+          ],
+          [
+            22,
+            17,
+            33
+          ]
+        ],
+        "win_delta_by_transition": [
+          [
+            0,
+            -13,
+            -21
+          ],
+          [
+            10,
+            0,
+            -9
+          ],
+          [
+            22,
+            8,
+            0
+          ]
+        ],
+        "equal_gold_win_probability": {
+          "intercept": -1,
+          "slope": -8,
+          "break_even": null,
+          "scenarios": [
+            {
+              "q": 0,
+              "expected_net_wins": -1,
+              "expected_net_win_pp": -0.3968
+            },
+            {
+              "q": 0.25,
+              "expected_net_wins": -3.0,
+              "expected_net_win_pp": -1.1905
+            },
+            {
+              "q": 0.4,
+              "expected_net_wins": -4.2,
+              "expected_net_win_pp": -1.6667
+            },
+            {
+              "q": 0.5,
+              "expected_net_wins": -5.0,
+              "expected_net_win_pp": -1.9841
+            },
+            {
+              "q": 0.6,
+              "expected_net_wins": -5.8,
+              "expected_net_win_pp": -2.3016
+            },
+            {
+              "q": 0.75,
+              "expected_net_wins": -7.0,
+              "expected_net_win_pp": -2.7778
+            },
+            {
+              "q": 1,
+              "expected_net_wins": -9,
+              "expected_net_win_pp": -3.5714
+            }
+          ]
+        }
+      }
+    },
+    "combined": {
+      "read": {
+        "gate": {
+          "valid": 510,
+          "wins": 282,
+          "losses": 228,
+          "ties": 0,
+          "regular_wins": 200,
+          "regular_losses": 146,
+          "gold": 164,
+          "gold_wins": 82,
+          "gold_losses": 82,
+          "risk": [
+            202,
+            11,
+            0
+          ],
+          "risky_games": 134,
+          "gold_risk": [
+            36,
+            9,
+            0
+          ],
+          "gold_risky_games": 10,
+          "any_period_risky_games": 141,
+          "win_pct": 55.2941
+        },
+        "baseline_name": "read",
+        "baseline": {
+          "valid": 510,
+          "wins": 281,
+          "losses": 229,
+          "ties": 0,
+          "regular_wins": 181,
+          "regular_losses": 117,
+          "gold": 212,
+          "gold_wins": 100,
+          "gold_losses": 112,
+          "risk": [
+            160,
+            8,
+            0
+          ],
+          "risky_games": 123,
+          "gold_risk": [
+            36,
+            5,
+            0
+          ],
+          "gold_risky_games": 10,
+          "any_period_risky_games": 130,
+          "win_pct": 55.098
+        },
+        "n": 510,
+        "individual_common": 511,
+        "color_companions_removed": 1,
+        "only_gate_wins": 95,
+        "only_baseline_wins": 94,
+        "net_wins": 1,
+        "net_win_pp": 0.196078,
+        "net_regular_wins": 19,
+        "net_gold_wins": -18,
+        "delta_gold_entries": -48,
+        "shared_gold": 82,
+        "transition_order": [
+          "win",
+          "gold",
+          "loss"
+        ],
+        "rows_baseline_columns_gate": [
+          [
+            80,
+            52,
+            49
+          ],
+          [
+            75,
+            82,
+            55
+          ],
+          [
+            45,
+            30,
+            42
+          ]
+        ],
+        "win_delta_by_transition": [
+          [
+            0,
+            -20,
+            -49
+          ],
+          [
+            38,
+            0,
+            -25
+          ],
+          [
+            45,
+            12,
+            0
+          ]
+        ],
+        "equal_gold_win_probability": {
+          "intercept": 19,
+          "slope": -48,
+          "break_even": 0.3958333333333333,
+          "scenarios": [
+            {
+              "q": 0,
+              "expected_net_wins": 19,
+              "expected_net_win_pp": 3.7255
+            },
+            {
+              "q": 0.25,
+              "expected_net_wins": 7.0,
+              "expected_net_win_pp": 1.3725
+            },
+            {
+              "q": 0.4,
+              "expected_net_wins": -0.2,
+              "expected_net_win_pp": -0.0392
+            },
+            {
+              "q": 0.5,
+              "expected_net_wins": -5.0,
+              "expected_net_win_pp": -0.9804
+            },
+            {
+              "q": 0.6,
+              "expected_net_wins": -9.8,
+              "expected_net_win_pp": -1.9216
+            },
+            {
+              "q": 0.75,
+              "expected_net_wins": -17.0,
+              "expected_net_win_pp": -3.3333
+            },
+            {
+              "q": 1,
+              "expected_net_wins": -29,
+              "expected_net_win_pp": -5.6863
+            }
+          ]
+        }
+      },
+      "direct": {
+        "gate": {
+          "valid": 506,
+          "wins": 281,
+          "losses": 225,
+          "ties": 0,
+          "regular_wins": 200,
+          "regular_losses": 144,
+          "gold": 162,
+          "gold_wins": 81,
+          "gold_losses": 81,
+          "risk": [
+            199,
+            11,
+            0
+          ],
+          "risky_games": 132,
+          "gold_risk": [
+            35,
+            9,
+            0
+          ],
+          "gold_risky_games": 9,
+          "any_period_risky_games": 139,
+          "win_pct": 55.5336
+        },
+        "baseline_name": "direct",
+        "baseline": {
+          "valid": 506,
+          "wins": 278,
+          "losses": 228,
+          "ties": 0,
+          "regular_wins": 179,
+          "regular_losses": 121,
+          "gold": 206,
+          "gold_wins": 99,
+          "gold_losses": 107,
+          "risk": [
+            188,
+            16,
+            0
+          ],
+          "risky_games": 131,
+          "gold_risk": [
+            35,
+            6,
+            0
+          ],
+          "gold_risky_games": 13,
+          "any_period_risky_games": 141,
+          "win_pct": 54.9407
+        },
+        "n": 506,
+        "individual_common": 509,
+        "color_companions_removed": 3,
+        "only_gate_wins": 81,
+        "only_baseline_wins": 78,
+        "net_wins": 3,
+        "net_win_pp": 0.592885,
+        "net_regular_wins": 21,
+        "net_gold_wins": -18,
+        "delta_gold_entries": -44,
+        "shared_gold": 90,
+        "transition_order": [
+          "win",
+          "gold",
+          "loss"
+        ],
+        "rows_baseline_columns_gate": [
+          [
+            103,
+            43,
+            33
+          ],
+          [
+            58,
+            90,
+            58
+          ],
+          [
+            39,
+            29,
+            53
+          ]
+        ],
+        "win_delta_by_transition": [
+          [
+            0,
+            -18,
+            -33
+          ],
+          [
+            26,
+            0,
+            -27
+          ],
+          [
+            39,
+            16,
+            0
+          ]
+        ],
+        "equal_gold_win_probability": {
+          "intercept": 21,
+          "slope": -44,
+          "break_even": 0.4772727272727273,
+          "scenarios": [
+            {
+              "q": 0,
+              "expected_net_wins": 21,
+              "expected_net_win_pp": 4.1502
+            },
+            {
+              "q": 0.25,
+              "expected_net_wins": 10.0,
+              "expected_net_win_pp": 1.9763
+            },
+            {
+              "q": 0.4,
+              "expected_net_wins": 3.4,
+              "expected_net_win_pp": 0.6719
+            },
+            {
+              "q": 0.5,
+              "expected_net_wins": -1.0,
+              "expected_net_win_pp": -0.1976
+            },
+            {
+              "q": 0.6,
+              "expected_net_wins": -5.4,
+              "expected_net_win_pp": -1.0672
+            },
+            {
+              "q": 0.75,
+              "expected_net_wins": -12.0,
+              "expected_net_win_pp": -2.3715
+            },
+            {
+              "q": 1,
+              "expected_net_wins": -23,
+              "expected_net_win_pp": -4.5455
+            }
+          ]
+        }
+      }
+    }
+  },
+  "notes": [
+    "CPU 独立重算。常规比分按己方在前，winner 用绝对阵营。金球沿用同布局加 800000 的共享结果。只有两臂两色均有效才保留该组。",
+    "常规与金球接触警报分列。risk 顺序为冲入、持续顶靠、死锁，仅为代理指标，不是裁判判罚。",
+    "等胜率分析假设两臂进入金球后不分棋阵、对手、颜色都有同一胜率 q。期望净胜差等于 intercept + slope × q。进入金球的局面由策略选择，实际胜率可以不同，这项敏感性分析不作因果解释。",
+    "原始 games.json 无单独预存散列，本次首次记录其 SHA256，并独立核对比分、拼接和既有统计。对有预存散列的输入逐项核验。"
+  ]
+}

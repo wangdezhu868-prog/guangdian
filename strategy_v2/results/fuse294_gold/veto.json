@@ -1,0 +1,113 @@
+{
+  "fit": "23a57ce182eaf33636cd7d9de9feabfcad501de3cdbd7d35da97ad747f889267",
+  "source": "3ee3b346712667079245abb0b4ee244f9791bad8f00f5af1184de9a08702b467",
+  "fields": [
+    "net_win",
+    "net_warning",
+    "recover",
+    "lose",
+    "new_warning",
+    "clear_warning",
+    "both_600",
+    "change_600",
+    "both_1200",
+    "change_1200",
+    "both_2400",
+    "change_2400"
+  ],
+  "method": "Depth 2 exhaustive tree. Leaves >=30. OOF accepted G18 only. Delta win minus 0.75 times new warning. No credit for clearing a warning. PPO on ties.",
+  "n": 448,
+  "training_layouts": 96,
+  "models": {
+    "with_response": {
+      "tree": {
+        "j": 0,
+        "cut": 0.18263182044029236,
+        "left": {
+          "j": 2,
+          "cut": 0.2540934383869171,
+          "left": {
+            "accept": false,
+            "n": 164,
+            "sum": -63
+          },
+          "right": {
+            "accept": true,
+            "n": 145,
+            "sum": 140
+          }
+        },
+        "right": {
+          "j": 7,
+          "cut": 0.02011140249669552,
+          "left": {
+            "accept": true,
+            "n": 43,
+            "sum": 89
+          },
+          "right": {
+            "accept": false,
+            "n": 96,
+            "sum": -85
+          }
+        }
+      },
+      "gain": 229,
+      "train_accept": 188,
+      "check": 56,
+      "check_deltas": [
+        16,
+        9,
+        23,
+        7,
+        13,
+        4
+      ]
+    },
+    "effect_only": {
+      "tree": {
+        "j": 2,
+        "cut": 0.2540934383869171,
+        "left": {
+          "j": 2,
+          "cut": 0.21164606511592865,
+          "left": {
+            "accept": true,
+            "n": 90,
+            "sum": 36
+          },
+          "right": {
+            "accept": false,
+            "n": 74,
+            "sum": -99
+          }
+        },
+        "right": {
+          "j": 3,
+          "cut": 0.12781302630901337,
+          "left": {
+            "accept": false,
+            "n": 58,
+            "sum": -46
+          },
+          "right": {
+            "accept": true,
+            "n": 226,
+            "sum": 190
+          }
+        }
+      },
+      "gain": 226,
+      "train_accept": 316,
+      "check": 103,
+      "check_deltas": [
+        23,
+        11,
+        36,
+        13,
+        18,
+        7
+      ]
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "code": {
+    "g16_fit.py": "b6fe0f630c9868f605bda451eaceddd0169ccacea9f6a84f3670a107c815f157",
+    "g16_live.py": "223b2b93e5da1c1dbe799e3c01f2a00d80b5361748698e1d255157c4868215c8",
+    "g8_fit.py": "8fc54b21276e39da55bcd58eb47d46a88edf713307be110b9a75c738ee0e2ab9",
+    "g7_fit.py": "2aab8fa7bd2251f67ba582c1e95e309407ca05987f125ba273e6d933a2aa9ce1",
+    "g15_live.py": "46ec70be6d9017f02dc7b5936d892b36001214e36a310c665f8ab74ce1dba9c1",
+    "g11_policy.py": "f2833b08925bde614b7be348f6d71e1e94e1455fbaf823e980a4e1d74d3f5169",
+    "g10_lane.py": "a7ebb413da8bb750517d188c770f7fdee6d65109ac22a833a7898142ebfb3e17",
+    "g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8",
+    "g11_data.py": "123f9001695d3e026b4cd6934c9f1c3b2727079241001e350ffea5561bfe47ec",
+    "g10_data.py": "184b5eca1764d9b2a139360226602ea70f9f6bf7c3087168e0cc182c76bf6af0",
+    "g10_inputs.py": "3a68e6628d74c3e774f30f414b290fa9db1ea490b571a675510b6e6608bd2b34",
+    "g15_audit.py": "cfee84d18ed322dc4f047d875d09024bef4981736321337eec87917e88458a8b"
+  },
+  "data": {
+    "g11/report.json": "a564fc28d69a3dfbaf63f6ea583e378700717b67ff1d6edc36b9fd7bd1311084",
+    "g12/verified.json": "966c2aeea12a5994194d650880d6c1f9b2a7832b0223ac410415337c680522b8",
+    "g15/verified.json": "0f3eafc3abcdf76f8fc1a8db6eb6250d88736772ca3a28d8f4a2626c7b3769c4"
+  },
+  "margin": 0.02,
+  "source": "G11, G12, G15 all complete healthy base layouts; G13/G14 absent.",
+  "model": "Single frozen ExtraTrees G8 export, 128 trees depth 6 leaf 15 seed 7121. Train on legal, unheld, live t20 rows. Add G10 camera opponent position/velocity/availability history and lane geometry. No true physical labels as predictors.",
+  "primary": "Only t20. Early race iff predicted per-start lower win advantage over both PPO replicates >.02 and predicted worst risk increase <=0. Otherwise original PPO. No late action. No tuning or promotion from OOF.",
+  "controls": "Same forest mean heads and ungated-risk lower head, plus separate ExtraTrees without explicit lane history. Fixed G11 and G15 controls used only in new cohort.",
+  "split": "board mod 5, colors, mirrors, physics and opponents kept together. No threshold sweep."
+}

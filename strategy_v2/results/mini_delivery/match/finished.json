@@ -1,0 +1,131 @@
+{
+  "timing": {
+    "pair": [
+      3,
+      0,
+      0
+    ],
+    "lag": [
+      3,
+      0,
+      0
+    ],
+    "late": [
+      3,
+      0,
+      8
+    ],
+    "repeat": [
+      3,
+      0,
+      400
+    ],
+    "periodic5": [
+      3,
+      0,
+      0
+    ],
+    "ready5": [
+      3,
+      0,
+      0
+    ],
+    "periodic20": [
+      3,
+      0,
+      0
+    ],
+    "ready20": [
+      3,
+      0,
+      0
+    ]
+  },
+  "cycle": {
+    "pair": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "lag": [
+      30,
+      30,
+      30,
+      30
+    ],
+    "late": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "repeat": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "periodic5": [
+      8,
+      2,
+      4,
+      6
+    ],
+    "ready5": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "periodic20": [
+      8,
+      10,
+      4,
+      6
+    ],
+    "ready20": [
+      4,
+      4,
+      4,
+      4
+    ]
+  },
+  "seeds": {
+    "fixed": 75100000,
+    "noise": 75200000
+  },
+  "blocks": 2,
+  "count": 15,
+  "sha256": {
+    "strategy_v2/mini_optics.py": "62d90b06f2a692ddf167c9a2e537c01a0ace35ff63dcbe6a1da90d2aa8a078ff",
+    "strategy_v2/mini_optics_warp.py": "9adae9e8e7478ccdc49788a071acbcc4d98aa8b155977a6394b44628bcf42b5d",
+    "strategy_v2/mini_race_gpu.py": "556f648b8daef97bd83669c16be75ec1d2150464fbb8018ceedb54c1637264af",
+    "strategy_v2/mini_motion.py": "fbacab6449314aed958133457a291c2a34c1628232ad94ecbc0028b566fc9470",
+    "strategy_v2/mini_kernels.py": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89",
+    "strategy_v2/match_runner.py": "75e51aa4eba49fd231812520d5cc2a1ced8e08c8cc62b1f63bae513c0cecab26",
+    "strategy_v2/strategy_trials.py": "78f6df74f1178c6e2a4150c9567324fdbba9219787b046bdd95819262f2c7510",
+    "strategy_v2/skills.py": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+    "strategy_v2/belief.py": "117231b54c1f4ade032e9045545212c2a19b3092eefe92d9a90191d7c1558487",
+    "strategy_v2/obs_builder.py": "10b67c81bebe6b2fccc40f16ab7794cf897b7a13b189951bd796aa01a2549cbd",
+    "strategy_v2/opponent_model.py": "78809f704b03df92c07008937e1b350ebff5b927d2e5539c70d779705f89fcc6",
+    "strategy_v2/results/ppo_generalist/policy_best.pt": "09b0b5fb98c5ee1eca51222a60c955314e3bbb9d2a17f799e83a31a4ad5e1e72",
+    "strategy_v2/results/psro_league/br_round_2/policy_best.pt": "085d490322f26ab1460baccb7ffe89f8f9adc00f2abefa1bb373ca571aec2bc2",
+    "strategy_v2/results/psro_league/br_round_3/policy_best.pt": "a71d254ef79c3a94d718d18b5706a2e2096ebb1b9b27edf7a1ee5fd3903da48a",
+    "strategy_v2/mini_latency.py": "928f8db0536642c8baec74972f34ce672a1b647218ee391268745c88e87852a3",
+    "hardware_v3/rival/rig.py": "7584c94b6e77c86c973fa36713636c18383f5ab5672be4509196904834b269d4",
+    "hardware_v3/rival/tracker.py": "d250971de4ab2ba10eff3e98ffb31f3c822bbae5baae14e95d8e3423058a27bd",
+    "strategy_v2/mini_dispatch_gpu.py": "df8736d827cae2111e81e114cda8d41375df17fa72cc9f2774c121485b596c17",
+    "strategy_v2/mini_delivery.py": "63ff8cdcfe9abca5edd57bff9ccb0dad2dc667dfc25ec73d4fd3be2474b511c6",
+    "hardware_v3/electronics/delivery.py": "03fe232485537e99b0d38c946e755199d6989fbc74d3684b1e28ef241846b94f"
+  },
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "base": "fad82685c00bbffc9bb6bb78e529dbda498cd82a597ba5b8cdc2f2dda5919239",
+  "files": {
+    "fixed_75100000.csv": "3accef61604deb1f4741193966681dbf10cdafeecf2a40f75933d33d6420717a",
+    "fixed_75100015.csv": "eda4c446ec3b08256c04bbf05b0c85eb293f6d877df06405b81a6411e582a957",
+    "noise_75200000.csv": "4251091e6a9f0b64c45673aef127df9a1f8f456c20d6590ed64dee3309862c6a",
+    "noise_75200015.csv": "ff92ba4b561bf8caa9a5a0991e1fc8cc30d2bad56592a44180313d314dae72a3"
+  },
+  "verified": 480
+}

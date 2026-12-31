@@ -1,0 +1,578 @@
+{
+  "code": "5d8da6b8689d9fb15f5683260665fcbe16c2854c4139307e44581846f097de55",
+  "reference": "628f48519c88d0ce104c86753f28d0704f5f2e2924c0b1f44728731c6d0e9133",
+  "geometry_check": [
+    {
+      "tag": "test_main",
+      "disc_faces": 9077,
+      "disc_axis_disagrees": 6,
+      "rival_faces": 229,
+      "rival_axis_disagrees": 0,
+      "wall_faces": 0
+    },
+    {
+      "tag": "test_dr",
+      "disc_faces": 7664,
+      "disc_axis_disagrees": 1,
+      "rival_faces": 35,
+      "rival_axis_disagrees": 0,
+      "wall_faces": 0
+    }
+  ],
+  "assumptions": "11.707g. Concentrated force or 50% split. 0.0423N. Inward apparent load = mass times signed acceleration, clipped >=0. Backward difference of measured positions only. No high-rate dynamics or calibration.",
+  "scenarios": {
+    "nominal": {
+      "share": 1.0,
+      "on_N": 0.06,
+      "inertia_scale": 0.0,
+      "requests": 68,
+      "changed": 0,
+      "wins": 472,
+      "own": {
+        "n": 960,
+        "positive": 443,
+        "auc": 0.92681,
+        "brier": 0.111554,
+        "tp": 387,
+        "fp": 71
+      },
+      "slow": {
+        "n": 960,
+        "positive": 48,
+        "auc": 0.96137,
+        "brier": 0.035973,
+        "tp": 0,
+        "fp": 0
+      },
+      "slow_alarm": {
+        "n": 960,
+        "positives": 48,
+        "alarms": 104,
+        "tp": 43,
+        "fp": 61,
+        "fn": 5,
+        "precision": 0.413462,
+        "recall": 0.895833,
+        "f1": 0.565789
+      },
+      "samples": {
+        "20": {
+          "n": 960,
+          "on": 350,
+          "any_face_change": 0,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "24": {
+          "n": 960,
+          "on": 494,
+          "any_face_change": 0,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "28": {
+          "n": 960,
+          "on": 594,
+          "any_face_change": 0,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "32": {
+          "n": 864,
+          "on": 558,
+          "any_face_change": 0,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "36": {
+          "n": 743,
+          "on": 418,
+          "any_face_change": 0,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "40": {
+          "n": 606,
+          "on": 291,
+          "any_face_change": 0,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        }
+      }
+    },
+    "static": {
+      "share": 1.0,
+      "on_N": 0.0423,
+      "inertia_scale": 0.0,
+      "requests": 68,
+      "changed": 0,
+      "wins": 472,
+      "own": {
+        "n": 960,
+        "positive": 443,
+        "auc": 0.92675,
+        "brier": 0.111584,
+        "tp": 387,
+        "fp": 71
+      },
+      "slow": {
+        "n": 960,
+        "positive": 48,
+        "auc": 0.96139,
+        "brier": 0.035972,
+        "tp": 0,
+        "fp": 0
+      },
+      "slow_alarm": {
+        "n": 960,
+        "positives": 48,
+        "alarms": 104,
+        "tp": 43,
+        "fp": 61,
+        "fn": 5,
+        "precision": 0.413462,
+        "recall": 0.895833,
+        "f1": 0.565789
+      },
+      "samples": {
+        "20": {
+          "n": 960,
+          "on": 350,
+          "any_face_change": 7,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "24": {
+          "n": 960,
+          "on": 502,
+          "any_face_change": 8,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "28": {
+          "n": 960,
+          "on": 599,
+          "any_face_change": 5,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "32": {
+          "n": 864,
+          "on": 558,
+          "any_face_change": 1,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "36": {
+          "n": 743,
+          "on": 420,
+          "any_face_change": 2,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "40": {
+          "n": 606,
+          "on": 291,
+          "any_face_change": 0,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        }
+      }
+    },
+    "static_split": {
+      "share": 0.5,
+      "on_N": 0.0423,
+      "inertia_scale": 0.0,
+      "requests": 68,
+      "changed": 0,
+      "wins": 472,
+      "own": {
+        "n": 960,
+        "positive": 443,
+        "auc": 0.9266,
+        "brier": 0.111711,
+        "tp": 386,
+        "fp": 71
+      },
+      "slow": {
+        "n": 960,
+        "positive": 48,
+        "auc": 0.96137,
+        "brier": 0.035972,
+        "tp": 0,
+        "fp": 0
+      },
+      "slow_alarm": {
+        "n": 960,
+        "positives": 48,
+        "alarms": 104,
+        "tp": 43,
+        "fp": 61,
+        "fn": 5,
+        "precision": 0.413462,
+        "recall": 0.895833,
+        "f1": 0.565789
+      },
+      "samples": {
+        "20": {
+          "n": 960,
+          "on": 332,
+          "any_face_change": 18,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "24": {
+          "n": 960,
+          "on": 485,
+          "any_face_change": 12,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "28": {
+          "n": 960,
+          "on": 588,
+          "any_face_change": 8,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "32": {
+          "n": 864,
+          "on": 554,
+          "any_face_change": 6,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "36": {
+          "n": 743,
+          "on": 415,
+          "any_face_change": 6,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "40": {
+          "n": 606,
+          "on": 285,
+          "any_face_change": 8,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        }
+      }
+    },
+    "inertia": {
+      "share": 1.0,
+      "on_N": 0.0423,
+      "inertia_scale": 1.0,
+      "requests": 68,
+      "changed": 0,
+      "wins": 472,
+      "own": {
+        "n": 960,
+        "positive": 443,
+        "auc": 0.92648,
+        "brier": 0.111835,
+        "tp": 387,
+        "fp": 71
+      },
+      "slow": {
+        "n": 960,
+        "positive": 48,
+        "auc": 0.9613,
+        "brier": 0.035979,
+        "tp": 0,
+        "fp": 0
+      },
+      "slow_alarm": {
+        "n": 960,
+        "positives": 48,
+        "alarms": 104,
+        "tp": 43,
+        "fp": 61,
+        "fn": 5,
+        "precision": 0.413462,
+        "recall": 0.895833,
+        "f1": 0.565789
+      },
+      "samples": {
+        "20": {
+          "n": 960,
+          "on": 350,
+          "any_face_change": 5,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "24": {
+          "n": 960,
+          "on": 499,
+          "any_face_change": 6,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "28": {
+          "n": 960,
+          "on": 597,
+          "any_face_change": 5,
+          "unloaded_any": 0,
+          "unloaded_faces": 2
+        },
+        "32": {
+          "n": 864,
+          "on": 558,
+          "any_face_change": 1,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "36": {
+          "n": 743,
+          "on": 418,
+          "any_face_change": 0,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "40": {
+          "n": 606,
+          "on": 291,
+          "any_face_change": 0,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        }
+      }
+    },
+    "inertia_split": {
+      "share": 0.5,
+      "on_N": 0.0423,
+      "inertia_scale": 1.0,
+      "requests": 68,
+      "changed": 0,
+      "wins": 472,
+      "own": {
+        "n": 960,
+        "positive": 443,
+        "auc": 0.92673,
+        "brier": 0.111583,
+        "tp": 385,
+        "fp": 71
+      },
+      "slow": {
+        "n": 960,
+        "positive": 48,
+        "auc": 0.96137,
+        "brier": 0.035964,
+        "tp": 0,
+        "fp": 0
+      },
+      "slow_alarm": {
+        "n": 960,
+        "positives": 48,
+        "alarms": 104,
+        "tp": 43,
+        "fp": 61,
+        "fn": 5,
+        "precision": 0.413462,
+        "recall": 0.895833,
+        "f1": 0.565789
+      },
+      "samples": {
+        "20": {
+          "n": 960,
+          "on": 335,
+          "any_face_change": 15,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "24": {
+          "n": 960,
+          "on": 487,
+          "any_face_change": 10,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "28": {
+          "n": 960,
+          "on": 590,
+          "any_face_change": 6,
+          "unloaded_any": 0,
+          "unloaded_faces": 2
+        },
+        "32": {
+          "n": 864,
+          "on": 551,
+          "any_face_change": 9,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "36": {
+          "n": 743,
+          "on": 414,
+          "any_face_change": 5,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        },
+        "40": {
+          "n": 606,
+          "on": 283,
+          "any_face_change": 11,
+          "unloaded_any": 0,
+          "unloaded_faces": 0
+        }
+      }
+    },
+    "doubled": {
+      "share": 1.0,
+      "on_N": 0.0423,
+      "inertia_scale": 2.0,
+      "requests": 68,
+      "changed": 0,
+      "wins": 472,
+      "own": {
+        "n": 960,
+        "positive": 443,
+        "auc": 0.92255,
+        "brier": 0.115467,
+        "tp": 387,
+        "fp": 84
+      },
+      "slow": {
+        "n": 960,
+        "positive": 48,
+        "auc": 0.95911,
+        "brier": 0.036151,
+        "tp": 0,
+        "fp": 0
+      },
+      "slow_alarm": {
+        "n": 960,
+        "positives": 48,
+        "alarms": 108,
+        "tp": 43,
+        "fp": 65,
+        "fn": 5,
+        "precision": 0.398148,
+        "recall": 0.895833,
+        "f1": 0.551282
+      },
+      "samples": {
+        "20": {
+          "n": 960,
+          "on": 365,
+          "any_face_change": 55,
+          "unloaded_any": 25,
+          "unloaded_faces": 40
+        },
+        "24": {
+          "n": 960,
+          "on": 559,
+          "any_face_change": 78,
+          "unloaded_any": 60,
+          "unloaded_faces": 72
+        },
+        "28": {
+          "n": 960,
+          "on": 628,
+          "any_face_change": 50,
+          "unloaded_any": 31,
+          "unloaded_faces": 47
+        },
+        "32": {
+          "n": 864,
+          "on": 592,
+          "any_face_change": 51,
+          "unloaded_any": 37,
+          "unloaded_faces": 47
+        },
+        "36": {
+          "n": 743,
+          "on": 462,
+          "any_face_change": 60,
+          "unloaded_any": 43,
+          "unloaded_faces": 60
+        },
+        "40": {
+          "n": 606,
+          "on": 331,
+          "any_face_change": 55,
+          "unloaded_any": 42,
+          "unloaded_faces": 53
+        }
+      }
+    },
+    "doubled_split": {
+      "share": 0.5,
+      "on_N": 0.0423,
+      "inertia_scale": 2.0,
+      "requests": 68,
+      "changed": 0,
+      "wins": 472,
+      "own": {
+        "n": 960,
+        "positive": 443,
+        "auc": 0.92267,
+        "brier": 0.115322,
+        "tp": 385,
+        "fp": 82
+      },
+      "slow": {
+        "n": 960,
+        "positive": 48,
+        "auc": 0.95927,
+        "brier": 0.036132,
+        "tp": 0,
+        "fp": 0
+      },
+      "slow_alarm": {
+        "n": 960,
+        "positives": 48,
+        "alarms": 106,
+        "tp": 43,
+        "fp": 63,
+        "fn": 5,
+        "precision": 0.40566,
+        "recall": 0.895833,
+        "f1": 0.558442
+      },
+      "samples": {
+        "20": {
+          "n": 960,
+          "on": 360,
+          "any_face_change": 60,
+          "unloaded_any": 25,
+          "unloaded_faces": 40
+        },
+        "24": {
+          "n": 960,
+          "on": 552,
+          "any_face_change": 92,
+          "unloaded_any": 60,
+          "unloaded_faces": 72
+        },
+        "28": {
+          "n": 960,
+          "on": 619,
+          "any_face_change": 56,
+          "unloaded_any": 31,
+          "unloaded_faces": 47
+        },
+        "32": {
+          "n": 864,
+          "on": 586,
+          "any_face_change": 61,
+          "unloaded_any": 37,
+          "unloaded_faces": 47
+        },
+        "36": {
+          "n": 743,
+          "on": 458,
+          "any_face_change": 65,
+          "unloaded_any": 43,
+          "unloaded_faces": 60
+        },
+        "40": {
+          "n": 606,
+          "on": 324,
+          "any_face_change": 66,
+          "unloaded_any": 42,
+          "unloaded_faces": 53
+        }
+      }
+    }
+  }
+}

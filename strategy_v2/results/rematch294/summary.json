@@ -1,0 +1,946 @@
+{
+  "primary": {
+    "n": 762,
+    "arms": {
+      "whole": {
+        "wins": 447.5,
+        "ties": 3.5,
+        "losses": 311.0,
+        "win_rate": 0.5872703412073491,
+        "points": 0.5895669291338582,
+        "alerts": 184.0,
+        "events": [
+          310.5,
+          31.0,
+          0.0
+        ],
+        "reg_wins": 294,
+        "gold_calls": 288
+      },
+      "cart36": {
+        "wins": 451.0,
+        "ties": 2.5,
+        "losses": 308.5,
+        "win_rate": 0.5918635170603674,
+        "points": 0.593503937007874,
+        "alerts": 187.5,
+        "events": [
+          313.5,
+          34.0,
+          0.0
+        ],
+        "reg_wins": 302,
+        "gold_calls": 282
+      },
+      "blind36": {
+        "wins": 446.0,
+        "ties": 3.0,
+        "losses": 313.0,
+        "win_rate": 0.5853018372703412,
+        "points": 0.5872703412073491,
+        "alerts": 172.5,
+        "events": [
+          309.5,
+          32.5,
+          0.0
+        ],
+        "reg_wins": 292,
+        "gold_calls": 299
+      }
+    },
+    "contrast": {
+      "cart36": {
+        "boards": 48,
+        "ci975": [
+          -0.011169513797634692,
+          0.022339027595269383
+        ],
+        "ci95": [
+          -0.00980392156862745,
+          0.01971090670170828
+        ],
+        "alert_ci975": [
+          -0.005242463958060288,
+          0.017693315858453473
+        ],
+        "gain": 0.004593175853018373,
+        "net_wins": 3.5,
+        "reg": 8,
+        "from_gold": -4.5,
+        "net_alerts": 3.5,
+        "improved": 20,
+        "worse": 17,
+        "gained_weight": 15.5,
+        "lost_weight": 12.0,
+        "new_alert_weight": 9.5,
+        "cleared_alert_weight": 6.0
+      },
+      "blind36": {
+        "boards": 48,
+        "ci975": [
+          -0.032722513089005235,
+          0.028728604583696023
+        ],
+        "ci95": [
+          -0.02838004046663855,
+          0.02438784280802748
+        ],
+        "alert_ci975": [
+          -0.049033242223591005,
+          0.018401990109966144
+        ],
+        "gain": -0.001968503937007874,
+        "net_wins": -1.5,
+        "reg": -2,
+        "from_gold": 0.5,
+        "net_alerts": -11.5,
+        "improved": 54,
+        "worse": 56,
+        "gained_weight": 39.5,
+        "lost_weight": 41.0,
+        "new_alert_weight": 34.5,
+        "cleared_alert_weight": 46.0
+      }
+    }
+  },
+  "regulation": {
+    "n": 762,
+    "arms": {
+      "whole": {
+        "wins": 294.0,
+        "ties": 288.0,
+        "losses": 180.0,
+        "win_rate": 0.3858267716535433,
+        "points": 0.5748031496062992,
+        "alerts": 172.0,
+        "events": [
+          236.0,
+          12.0,
+          0.0
+        ],
+        "reg_wins": 294,
+        "gold_calls": 0
+      },
+      "cart36": {
+        "wins": 302.0,
+        "ties": 282.0,
+        "losses": 178.0,
+        "win_rate": 0.3963254593175853,
+        "points": 0.5813648293963255,
+        "alerts": 174.0,
+        "events": [
+          234.0,
+          14.0,
+          0.0
+        ],
+        "reg_wins": 302,
+        "gold_calls": 0
+      },
+      "blind36": {
+        "wins": 292.0,
+        "ties": 299.0,
+        "losses": 171.0,
+        "win_rate": 0.38320209973753283,
+        "points": 0.5793963254593176,
+        "alerts": 157.0,
+        "events": [
+          227.0,
+          11.0,
+          0.0
+        ],
+        "reg_wins": 292,
+        "gold_calls": 0
+      }
+    },
+    "contrast": {
+      "cart36": {
+        "boards": 48,
+        "ci975": [
+          -0.005235602094240838,
+          0.027704485488126648
+        ],
+        "ci95": [
+          -0.002631578947368421,
+          0.026143790849673203
+        ],
+        "alert_ci975": [
+          -0.007926023778071334,
+          0.0158311345646438
+        ],
+        "gain": 0.010498687664041995,
+        "net_wins": 8.0,
+        "reg": 8,
+        "from_gold": 0.0,
+        "net_alerts": 2.0,
+        "improved": 15,
+        "worse": 7,
+        "gained_weight": 15.0,
+        "lost_weight": 7.0,
+        "new_alert_weight": 9.0,
+        "cleared_alert_weight": 7.0
+      },
+      "blind36": {
+        "boards": 48,
+        "ci975": [
+          -0.03407601572739188,
+          0.030263157894736843
+        ],
+        "ci95": [
+          -0.030223390275952694,
+          0.02631578947368421
+        ],
+        "alert_ci975": [
+          -0.05498913252317594,
+          0.015748031496062992
+        ],
+        "gain": -0.0026246719160104987,
+        "net_wins": -2.0,
+        "reg": -2,
+        "from_gold": 0.0,
+        "net_alerts": -15.0,
+        "improved": 38,
+        "worse": 40,
+        "gained_weight": 38.0,
+        "lost_weight": 40.0,
+        "new_alert_weight": 32.0,
+        "cleared_alert_weight": 47.0
+      }
+    }
+  },
+  "selfplay": {
+    "n": 384,
+    "arms": {
+      "whole": {
+        "wins": 211.0,
+        "ties": 57.0,
+        "losses": 116.0,
+        "win_rate": 0.5494791666666666,
+        "points": 0.6236979166666666,
+        "alerts": 72.0,
+        "events": [
+          92.0,
+          3.0,
+          0.0
+        ],
+        "reg_wins": 211,
+        "gold_calls": 0
+      },
+      "cart36": {
+        "wins": 208.0,
+        "ties": 58.0,
+        "losses": 118.0,
+        "win_rate": 0.5416666666666666,
+        "points": 0.6171875,
+        "alerts": 71.0,
+        "events": [
+          91.0,
+          3.0,
+          0.0
+        ],
+        "reg_wins": 208,
+        "gold_calls": 0
+      },
+      "blind36": {
+        "wins": 200.0,
+        "ties": 66.0,
+        "losses": 118.0,
+        "win_rate": 0.5208333333333334,
+        "points": 0.6067708333333334,
+        "alerts": 70.0,
+        "events": [
+          91.0,
+          3.0,
+          0.0
+        ],
+        "reg_wins": 200,
+        "gold_calls": 0
+      }
+    },
+    "contrast": {
+      "cart36": {
+        "boards": 48,
+        "ci975": [
+          -0.026041666666666668,
+          0.010416666666666666
+        ],
+        "ci95": [
+          -0.0234375,
+          0.0078125
+        ],
+        "alert_ci975": [
+          -0.015625,
+          0.010416666666666666
+        ],
+        "gain": -0.0078125,
+        "net_wins": -3.0,
+        "reg": -3,
+        "from_gold": 0.0,
+        "net_alerts": -1.0,
+        "improved": 4,
+        "worse": 7,
+        "gained_weight": 4.0,
+        "lost_weight": 7.0,
+        "new_alert_weight": 2.0,
+        "cleared_alert_weight": 3.0
+      },
+      "blind36": {
+        "boards": 48,
+        "ci975": [
+          -0.078125,
+          0.018229166666666668
+        ],
+        "ci95": [
+          -0.0703125,
+          0.010416666666666666
+        ],
+        "alert_ci975": [
+          -0.028645833333333332,
+          0.018229166666666668
+        ],
+        "gain": -0.028645833333333332,
+        "net_wins": -11.0,
+        "reg": -11,
+        "from_gold": 0.0,
+        "net_alerts": -2.0,
+        "improved": 21,
+        "worse": 32,
+        "gained_weight": 21.0,
+        "lost_weight": 32.0,
+        "new_alert_weight": 10.0,
+        "cleared_alert_weight": 12.0
+      }
+    }
+  },
+  "paired": {
+    "cart36": {
+      "n": 763,
+      "arms": {
+        "whole": {
+          "wins": 448.5,
+          "ties": 3.5,
+          "losses": 311.0,
+          "win_rate": 0.5878112712975099,
+          "points": 0.5901048492791612,
+          "alerts": 185.0,
+          "events": [
+            311.5,
+            31.0,
+            0.0
+          ],
+          "reg_wins": 295,
+          "gold_calls": 288
+        },
+        "cart36": {
+          "wins": 452.0,
+          "ties": 2.5,
+          "losses": 308.5,
+          "win_rate": 0.5923984272608126,
+          "points": 0.5940366972477065,
+          "alerts": 188.5,
+          "events": [
+            314.5,
+            34.0,
+            0.0
+          ],
+          "reg_wins": 303,
+          "gold_calls": 282
+        }
+      },
+      "contrast": {
+        "cart36": {
+          "boards": 48,
+          "ci975": [
+            -0.011143342603963494,
+            0.022339027595269383
+          ],
+          "ci95": [
+            -0.0097911227154047,
+            0.01968503937007874
+          ],
+          "alert_ci975": [
+            -0.005235602094240838,
+            0.01767015706806283
+          ],
+          "gain": 0.0045871559633027525,
+          "net_wins": 3.5,
+          "reg": 8,
+          "from_gold": -4.5,
+          "net_alerts": 3.5,
+          "improved": 20,
+          "worse": 17,
+          "gained_weight": 15.5,
+          "lost_weight": 12.0,
+          "new_alert_weight": 9.5,
+          "cleared_alert_weight": 6.0
+        }
+      }
+    },
+    "blind36": {
+      "n": 762,
+      "arms": {
+        "whole": {
+          "wins": 447.5,
+          "ties": 3.5,
+          "losses": 311.0,
+          "win_rate": 0.5872703412073491,
+          "points": 0.5895669291338582,
+          "alerts": 184.0,
+          "events": [
+            310.5,
+            31.0,
+            0.0
+          ],
+          "reg_wins": 294,
+          "gold_calls": 288
+        },
+        "blind36": {
+          "wins": 446.0,
+          "ties": 3.0,
+          "losses": 313.0,
+          "win_rate": 0.5853018372703412,
+          "points": 0.5872703412073491,
+          "alerts": 172.5,
+          "events": [
+            309.5,
+            32.5,
+            0.0
+          ],
+          "reg_wins": 292,
+          "gold_calls": 299
+        }
+      },
+      "contrast": {
+        "blind36": {
+          "boards": 48,
+          "ci975": [
+            -0.032722513089005235,
+            0.028728604583696023
+          ],
+          "ci95": [
+            -0.02838004046663855,
+            0.02438784280802748
+          ],
+          "alert_ci975": [
+            -0.049033242223591005,
+            0.018401990109966144
+          ],
+          "gain": -0.001968503937007874,
+          "net_wins": -1.5,
+          "reg": -2,
+          "from_gold": 0.5,
+          "net_alerts": -11.5,
+          "improved": 54,
+          "worse": 56,
+          "gained_weight": 39.5,
+          "lost_weight": 41.0,
+          "new_alert_weight": 34.5,
+          "cleared_alert_weight": 46.0
+        }
+      }
+    }
+  },
+  "coins": [
+    {
+      "n": 762,
+      "arms": {
+        "whole": {
+          "wins": 434.0,
+          "ties": 5.0,
+          "losses": 323.0,
+          "win_rate": 0.5695538057742782,
+          "points": 0.5728346456692913,
+          "alerts": 191.0,
+          "events": [
+            356.0,
+            39.0,
+            0.0
+          ],
+          "reg_wins": 294,
+          "gold_calls": 288
+        },
+        "cart36": {
+          "wins": 437.0,
+          "ties": 4.0,
+          "losses": 321.0,
+          "win_rate": 0.573490813648294,
+          "points": 0.5761154855643045,
+          "alerts": 195.0,
+          "events": [
+            363.0,
+            42.0,
+            0.0
+          ],
+          "reg_wins": 302,
+          "gold_calls": 282
+        },
+        "blind36": {
+          "wins": 434.0,
+          "ties": 4.0,
+          "losses": 324.0,
+          "win_rate": 0.5695538057742782,
+          "points": 0.5721784776902887,
+          "alerts": 179.0,
+          "events": [
+            357.0,
+            37.0,
+            0.0
+          ],
+          "reg_wins": 292,
+          "gold_calls": 299
+        }
+      },
+      "contrast": {
+        "cart36": {
+          "boards": 48,
+          "ci975": [
+            -0.01310615989515072,
+            0.02102496714848883
+          ],
+          "ci95": [
+            -0.010512483574244415,
+            0.01844532279314888
+          ],
+          "alert_ci975": [
+            -0.005284015852047556,
+            0.018474841671226896
+          ],
+          "gain": 0.003937007874015748,
+          "net_wins": 3.0,
+          "reg": 8,
+          "from_gold": -5.0,
+          "net_alerts": 4.0,
+          "improved": 14,
+          "worse": 11,
+          "gained_weight": 14.0,
+          "lost_weight": 11.0,
+          "new_alert_weight": 10.0,
+          "cleared_alert_weight": 6.0
+        },
+        "blind36": {
+          "boards": 48,
+          "ci975": [
+            -0.031496062992125984,
+            0.030263157894736843
+          ],
+          "ci95": [
+            -0.02743037423846823,
+            0.027450980392156862
+          ],
+          "alert_ci975": [
+            -0.05006587615283267,
+            0.018421052631578946
+          ],
+          "gain": 0.0,
+          "net_wins": 0.0,
+          "reg": -2,
+          "from_gold": 2.0,
+          "net_alerts": -12.0,
+          "improved": 41,
+          "worse": 41,
+          "gained_weight": 41.0,
+          "lost_weight": 41.0,
+          "new_alert_weight": 35.0,
+          "cleared_alert_weight": 47.0
+        }
+      }
+    },
+    {
+      "n": 762,
+      "arms": {
+        "whole": {
+          "wins": 461.0,
+          "ties": 2.0,
+          "losses": 299.0,
+          "win_rate": 0.60498687664042,
+          "points": 0.6062992125984252,
+          "alerts": 177.0,
+          "events": [
+            265.0,
+            23.0,
+            0.0
+          ],
+          "reg_wins": 294,
+          "gold_calls": 288
+        },
+        "cart36": {
+          "wins": 465.0,
+          "ties": 1.0,
+          "losses": 296.0,
+          "win_rate": 0.610236220472441,
+          "points": 0.6108923884514436,
+          "alerts": 180.0,
+          "events": [
+            264.0,
+            26.0,
+            0.0
+          ],
+          "reg_wins": 302,
+          "gold_calls": 282
+        },
+        "blind36": {
+          "wins": 458.0,
+          "ties": 2.0,
+          "losses": 302.0,
+          "win_rate": 0.6010498687664042,
+          "points": 0.6023622047244095,
+          "alerts": 166.0,
+          "events": [
+            262.0,
+            28.0,
+            0.0
+          ],
+          "reg_wins": 292,
+          "gold_calls": 299
+        }
+      },
+      "contrast": {
+        "cart36": {
+          "boards": 48,
+          "ci975": [
+            -0.011826544021024968,
+            0.02621231979030144
+          ],
+          "ci95": [
+            -0.010471204188481676,
+            0.022397891963109356
+          ],
+          "alert_ci975": [
+            -0.006570302233902759,
+            0.017105263157894738
+          ],
+          "gain": 0.005249343832020997,
+          "net_wins": 4.0,
+          "reg": 8,
+          "from_gold": -4.0,
+          "net_alerts": 3.0,
+          "improved": 17,
+          "worse": 13,
+          "gained_weight": 17.0,
+          "lost_weight": 13.0,
+          "new_alert_weight": 9.0,
+          "cleared_alert_weight": 6.0
+        },
+        "blind36": {
+          "boards": 48,
+          "ci975": [
+            -0.03790849673202614,
+            0.030152574104842456
+          ],
+          "ci95": [
+            -0.03293807641633729,
+            0.02621231979030144
+          ],
+          "alert_ci975": [
+            -0.04868421052631579,
+            0.019659239842726082
+          ],
+          "gain": -0.003937007874015748,
+          "net_wins": -3.0,
+          "reg": -2,
+          "from_gold": -1.0,
+          "net_alerts": -11.0,
+          "improved": 38,
+          "worse": 41,
+          "gained_weight": 38.0,
+          "lost_weight": 41.0,
+          "new_alert_weight": 34.0,
+          "cleared_alert_weight": 45.0
+        }
+      }
+    }
+  ],
+  "fixed": {
+    "n": 379,
+    "arms": {
+      "whole": {
+        "wins": 228.5,
+        "ties": 0.0,
+        "losses": 150.5,
+        "win_rate": 0.6029023746701847,
+        "points": 0.6029023746701847,
+        "alerts": 90.0,
+        "events": [
+          142.0,
+          10.0,
+          0.0
+        ],
+        "reg_wins": 148,
+        "gold_calls": 145
+      },
+      "cart36": {
+        "wins": 229.5,
+        "ties": 0.0,
+        "losses": 149.5,
+        "win_rate": 0.6055408970976254,
+        "points": 0.6055408970976254,
+        "alerts": 91.0,
+        "events": [
+          145.0,
+          12.0,
+          0.0
+        ],
+        "reg_wins": 148,
+        "gold_calls": 149
+      },
+      "blind36": {
+        "wins": 215.5,
+        "ties": 0.0,
+        "losses": 163.5,
+        "win_rate": 0.5686015831134564,
+        "points": 0.5686015831134564,
+        "alerts": 81.5,
+        "events": [
+          139.5,
+          12.5,
+          0.0
+        ],
+        "reg_wins": 127,
+        "gold_calls": 173
+      }
+    },
+    "contrast": {
+      "cart36": {
+        "boards": 24,
+        "ci975": [
+          -0.01968503937007874,
+          0.024013636363636456
+        ],
+        "ci95": [
+          -0.017015706806282723,
+          0.0213903743315508
+        ],
+        "alert_ci975": [
+          -0.014511873350923483,
+          0.02680965147453083
+        ],
+        "gain": 0.002638522427440633,
+        "net_wins": 1.0,
+        "reg": 0,
+        "from_gold": 1.0,
+        "net_alerts": 1.0,
+        "improved": 8,
+        "worse": 7,
+        "gained_weight": 6.5,
+        "lost_weight": 5.5,
+        "new_alert_weight": 4.5,
+        "cleared_alert_weight": 3.5
+      },
+      "blind36": {
+        "boards": 24,
+        "ci975": [
+          -0.08112441865322491,
+          0.009308510638297872
+        ],
+        "ci95": [
+          -0.075,
+          0.005255214808675222
+        ],
+        "alert_ci975": [
+          -0.07519788918205805,
+          0.027793435013262705
+        ],
+        "gain": -0.03430079155672823,
+        "net_wins": -13.0,
+        "reg": -21,
+        "from_gold": 8.0,
+        "net_alerts": -8.5,
+        "improved": 22,
+        "worse": 36,
+        "gained_weight": 14.5,
+        "lost_weight": 27.5,
+        "new_alert_weight": 18.0,
+        "cleared_alert_weight": 26.5
+      }
+    }
+  },
+  "noise": {
+    "n": 383,
+    "arms": {
+      "whole": {
+        "wins": 219.0,
+        "ties": 3.5,
+        "losses": 160.5,
+        "win_rate": 0.5718015665796344,
+        "points": 0.5763707571801566,
+        "alerts": 94.0,
+        "events": [
+          168.5,
+          21.0,
+          0.0
+        ],
+        "reg_wins": 146,
+        "gold_calls": 143
+      },
+      "cart36": {
+        "wins": 221.5,
+        "ties": 2.5,
+        "losses": 159.0,
+        "win_rate": 0.5783289817232375,
+        "points": 0.5815926892950392,
+        "alerts": 96.5,
+        "events": [
+          168.5,
+          22.0,
+          0.0
+        ],
+        "reg_wins": 154,
+        "gold_calls": 133
+      },
+      "blind36": {
+        "wins": 230.5,
+        "ties": 3.0,
+        "losses": 149.5,
+        "win_rate": 0.6018276762402088,
+        "points": 0.6057441253263708,
+        "alerts": 91.0,
+        "events": [
+          170.0,
+          20.0,
+          0.0
+        ],
+        "reg_wins": 165,
+        "gold_calls": 126
+      }
+    },
+    "contrast": {
+      "cart36": {
+        "boards": 24,
+        "ci975": [
+          -0.015665796344647518,
+          0.03515625
+        ],
+        "ci95": [
+          -0.013054830287206266,
+          0.03125
+        ],
+        "alert_ci975": [
+          -0.0013089005235602095,
+          0.016927083333333332
+        ],
+        "gain": 0.006527415143603133,
+        "net_wins": 2.5,
+        "reg": 8,
+        "from_gold": -5.5,
+        "net_alerts": 2.5,
+        "improved": 12,
+        "worse": 10,
+        "gained_weight": 9.0,
+        "lost_weight": 6.5,
+        "new_alert_weight": 5.0,
+        "cleared_alert_weight": 2.5
+      },
+      "blind36": {
+        "boards": 24,
+        "ci975": [
+          -0.009138381201044387,
+          0.0731070496083551
+        ],
+        "ci95": [
+          -0.00395778364116095,
+          0.0668283897431668
+        ],
+        "alert_ci975": [
+          -0.05078125,
+          0.03427044134489693
+        ],
+        "gain": 0.030026109660574413,
+        "net_wins": 11.5,
+        "reg": 19,
+        "from_gold": -7.5,
+        "net_alerts": -3.0,
+        "improved": 32,
+        "worse": 20,
+        "gained_weight": 25.0,
+        "lost_weight": 13.5,
+        "new_alert_weight": 16.5,
+        "cleared_alert_weight": 19.5
+      }
+    }
+  },
+  "passes": {
+    "cart36": false,
+    "blind36": false
+  },
+  "protocol": "60184938e756128f3a03628df2546b326e0cd888305083c52c56371980862fcd",
+  "proof": {
+    "fixed": {
+      "peak": [
+        9206,
+        180,
+        0
+      ],
+      "valid": 2290,
+      "regulation": 2304,
+      "verified": 571,
+      "invalid_both": 5,
+      "raw_equal": 576,
+      "replay_by_policy": [
+        189,
+        191,
+        191
+      ],
+      "same_policy_pairs": 1082,
+      "gold_peak": [
+        [
+          6336,
+          140,
+          0
+        ],
+        [
+          6433,
+          124,
+          0
+        ]
+      ],
+      "gold_invalid": 0,
+      "seconds": 333.844,
+      "sources": [
+        "ea1dcdb33a1b8bd393563c6359bd13b3ff8ff1e277bb2a7476593c6df1586f2c",
+        "edfec3bb7639554bea2c7d1a17d20cd039983c81b2cf4f9f84ab939c3677b41c",
+        "db1981a98703b83f35d4dedb26cfbc0e9d1aa4781c2e5bd3302585d41b928707"
+      ],
+      "gold_calls_per_scenario": 468,
+      "prefix_signature": "8800396919f9bc74ba35ceb7c6b061284de45208a80473486a3dad51bb87aaad"
+    },
+    "noise": {
+      "peak": [
+        9104,
+        192,
+        0
+      ],
+      "valid": 2300,
+      "regulation": 2304,
+      "verified": 575,
+      "invalid_both": 1,
+      "raw_equal": 576,
+      "replay_by_policy": [
+        191,
+        192,
+        192
+      ],
+      "same_policy_pairs": 1275,
+      "gold_peak": [
+        [
+          5220,
+          140,
+          0
+        ],
+        [
+          6174,
+          140,
+          0
+        ]
+      ],
+      "gold_invalid": 0,
+      "seconds": 327.906,
+      "sources": [
+        "4675871b60b5633c1705c289a93626215d161e003fdfb12925a23daac164a786",
+        "f5397116f96109712e173839a2ca7b1ea7ad9962959cee967f1c396ac92f8e47",
+        "0889f5d1ff3a641157275b06ed357283709a153c3c94529a1dee62c5dda52d2f"
+      ],
+      "gold_calls_per_scenario": 402,
+      "prefix_signature": "4f2afa8c720d011ab0360be8ec521e9d97d5a48ab8125cdc4e169887b354c64a"
+    }
+  },
+  "evidence_sha": "100cf16f64de01c5df941fe979b1c172130238ee6e62fd0ba5da34522bf54644"
+}

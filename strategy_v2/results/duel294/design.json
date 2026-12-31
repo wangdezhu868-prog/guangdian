@@ -1,0 +1,19 @@
+{
+  "code": "8e1e995d026eaacee8ff90b2f2b4feed955682ab5e7540c9f0daacbc612f7551",
+  "data": "068bfa04dade6c4afe5627f9467af4aa5dfb2c2b49d55d86a6cb503285a8cffe",
+  "base": "54923c6faa5c62049f97e217b0f3966a27d869d323e8120376e07e9386892e68",
+  "seeds": [
+    7141,
+    12011,
+    4357
+  ],
+  "epochs": 22,
+  "train": 34,
+  "val": 6,
+  "hold": 24,
+  "variants": [
+    "dueling",
+    "blind"
+  ],
+  "objective": "Exploratory. Original holdout already reviewed. Compare same training cutoff, dates, scores, alert gate, horizons and ensemble seeds. Independent per-option output weights; no encouragement or penalty based on action frequency. Blind omits auxiliary opponent heads and their gradients in value estimation."
+}

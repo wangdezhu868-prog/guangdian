@@ -1,0 +1,128 @@
+{
+  "baseline": "ppo",
+  "gold_folder": null,
+  "gold_model": null,
+  "arms": {
+    "ppo": {
+      "valid": 192,
+      "wins": 112,
+      "losses": 80,
+      "ties": 0,
+      "pct": 58.33,
+      "contact_games": 10,
+      "contact_counts": [
+        32,
+        9,
+        0
+      ],
+      "own_score_sum": 549,
+      "own_scored": 112,
+      "win_median_s": 5.785,
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 48,
+            "wins": 29,
+            "losses": 19,
+            "ties": 0,
+            "pct": 60.42
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 48,
+            "wins": 31,
+            "losses": 17,
+            "ties": 0,
+            "pct": 64.58
+          }
+        },
+        "ppo": {
+          "period": {
+            "valid": 48,
+            "wins": 25,
+            "losses": 23,
+            "ties": 0,
+            "pct": 52.08
+          }
+        },
+        "raid": {
+          "period": {
+            "valid": 48,
+            "wins": 27,
+            "losses": 21,
+            "ties": 0,
+            "pct": 56.25
+          }
+        }
+      }
+    },
+    "fine": {
+      "valid": 192,
+      "wins": 108,
+      "losses": 84,
+      "ties": 0,
+      "pct": 56.25,
+      "contact_games": 8,
+      "contact_counts": [
+        28,
+        10,
+        0
+      ],
+      "own_score_sum": 543,
+      "own_scored": 108,
+      "win_median_s": 5.82,
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 48,
+            "wins": 26,
+            "losses": 22,
+            "ties": 0,
+            "pct": 54.17
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 48,
+            "wins": 33,
+            "losses": 15,
+            "ties": 0,
+            "pct": 68.75
+          }
+        },
+        "ppo": {
+          "period": {
+            "valid": 48,
+            "wins": 23,
+            "losses": 25,
+            "ties": 0,
+            "pct": 47.92
+          }
+        },
+        "raid": {
+          "period": {
+            "valid": 48,
+            "wins": 26,
+            "losses": 22,
+            "ties": 0,
+            "pct": 54.17
+          }
+        }
+      }
+    }
+  },
+  "paired_vs_baseline": {
+    "fine": {
+      "period": {
+        "common_games": 192,
+        "common_layouts": 24,
+        "diff_pp": -2.08,
+        "ci95": [
+          -4.17,
+          0.0
+        ]
+      }
+    }
+  }
+}

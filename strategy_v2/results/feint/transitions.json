@@ -1,0 +1,63 @@
+{
+  "order": [
+    "regulation win",
+    "gold needed",
+    "regulation loss"
+  ],
+  "rows": "bank",
+  "columns": "read",
+  "games": [
+    [
+      152,
+      101,
+      51
+    ],
+    [
+      73,
+      128,
+      44
+    ],
+    [
+      83,
+      77,
+      55
+    ]
+  ],
+  "wins_gain": [
+    [
+      0,
+      -42,
+      -51
+    ],
+    [
+      37,
+      0,
+      -29
+    ],
+    [
+      83,
+      36,
+      0
+    ]
+  ],
+  "domains": {
+    "test": {
+      "n": 380,
+      "gold_draws": {
+        "bank": 135,
+        "read": 167
+      },
+      "wins_gain": 12
+    },
+    "test_dr": {
+      "n": 384,
+      "gold_draws": {
+        "bank": 110,
+        "read": 139
+      },
+      "wins_gain": 22
+    }
+  },
+  "net_regulation_wins": 4,
+  "net_gold_wins": 30
+}

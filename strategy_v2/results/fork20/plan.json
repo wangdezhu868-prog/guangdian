@@ -1,0 +1,34 @@
+{
+  "boards": {
+    "standard": [
+      17100000,
+      false
+    ],
+    "dr": [
+      17110000,
+      true
+    ]
+  },
+  "layouts": 80,
+  "rivals": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender"
+  ],
+  "tick": 134,
+  "sources": {
+    "fork20.py": "25255945395d986a9b37aeb037a5694d6b58b8757409be321867d9d31a980afd",
+    "opening_trial.py": "ab29f6fd6071a29ac7aa38ae693f551163a4c45bf4d8fc445da54f6d2a763cfc",
+    "mind_arena.py": "9e5cdabb3c5e1c52611ae7a74ad58156f7521bf89ec8b6451bc64981952d5570",
+    "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+    "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae"
+  },
+  "first": "Balanced within board via random pass order by slot, same allocation for the two continuations except reversed choice. Snapshot before tick 134, no rerolled prefixes.",
+  "primary": "First read draw (proposal==1), valid in both branches. Final wins wait minus read, shared PPO tiebreak. Layout bootstrap within domain x 16384, positive lower 95% bound required, report invalid bounds.",
+  "secondary": "4.8 s score margin, regulation, contact alerts, same-decision negative controls. No peeking at later state to select subjects."
+}

@@ -1,0 +1,31 @@
+{
+  "protocol": "6f19cf83b6143bded3d22e7bbdac6428a40f0808fd280369e3acca446b6dedae",
+  "training": "5a210cb26659ec1f0fb47fc606fe7b3e680b1dba7f60f015df3d43ca3d8b72f9",
+  "choice": "forest",
+  "files": {
+    "g19_live.py": "d8dd253fe4b618524b805b6c621d704f482c6883c972546d0b06fd56801bed76",
+    "g19_gpu.py": "66c23cad407d1fa47d1c2dbd5b8bd6a0e4789e964fd993ad9271ffd173376d29",
+    "g19_run.py": "e55daf60fd48c253f93c3e9141c8e9ef0db7ef5d1e667b5e1b7f9a1e4505c798",
+    "g19_eval.py": "38d036c36a64c2b275cc12ddd77b749167d313e9d6ccd62d19eccf211c61dbd9",
+    "g19_data.py": "151e0c5aa4403da9e7d2168f3fdc4ea9da01f3a0d17c8f8273edf494502d98ae",
+    "g19_fit.py": "efdf19bf590f24b7d622f93294b4cbeb8c8fb6f614bd530e2869985e1fb46e0f",
+    "g19_net.py": "4b1469475439d6483a6ff22e2f1575fff0438c6fcd00d86dac3f4ccae3b1a993"
+  },
+  "weights": {
+    "joint.onnx": "abd4c1eb2edae18d995e251fee58241092a3702c0bd3f5d68172ba95646b65a4",
+    "plain.onnx": "973bf1c5a8f4686d48531b58561a44480b2177d36acfa2cdf108f2369ec7dde7",
+    "forest0.npz": "3aeb327e512ba7932e749900b8af670bfd9e5414915451f72048015b99312d40",
+    "forest1.npz": "1134665cac4778840b1f172d9343265a75b787317d2d27a83693a1766fcb345e",
+    "ridge0.npz": "0bee5a0ec60cbc39aecfcd5752c7f72343d5eb985b1f669b1716c78aaa076ae5",
+    "ridge1.npz": "b203abb7603298d51dce95e5dfb07d0a2dc09e95188cfd8f322ce680898b359e"
+  },
+  "seeds": [
+    51210000,
+    51220000
+  ],
+  "n": 1536,
+  "bootstrap": 16384,
+  "primary": "Chosen two-stage feedback vs G18 on all 1536 paired gold starts. First single-team goal only. Simultaneous/no goal is not a win. Keep passes and no-ops.",
+  "additional": "PPO vs candidate and G18, exposure, branch outcomes by domain, side, role and aggregate paired reaction diagnostic. Not primary.",
+  "gate": "No invalid worlds, model replay bit-identical, lower paired 95% above 0 vs both G18 and PPO, no more flag games than either baseline, positive win delta both domains and colors vs either. No auto deployment."
+}

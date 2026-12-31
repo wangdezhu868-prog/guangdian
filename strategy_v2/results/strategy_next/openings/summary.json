@@ -1,0 +1,638 @@
+{
+  "baseline": "base",
+  "gold_folder": null,
+  "gold_model": null,
+  "arms": {
+    "base": {
+      "valid": 48,
+      "wins": 3,
+      "losses": 2,
+      "ties": 43,
+      "pct": 51.04,
+      "contact_games": 17,
+      "contact_counts": [
+        30,
+        3,
+        0
+      ],
+      "own_score_sum": 11,
+      "own_scored": 3,
+      "held": 0,
+      "held_scored": 0,
+      "peak_then_zero": 44,
+      "margin5": {
+        "valid": 48,
+        "wins": 0,
+        "losses": 1,
+        "ties": 47,
+        "pct": 48.96
+      },
+      "margin10": {
+        "valid": 48,
+        "wins": 0,
+        "losses": 1,
+        "ties": 47,
+        "pct": 48.96
+      },
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 2,
+            "losses": 0,
+            "ties": 22,
+            "pct": 54.17
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24,
+            "pct": 50.0
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24,
+            "pct": 50.0
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 1,
+            "losses": 2,
+            "ties": 21,
+            "pct": 47.92
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 0,
+            "losses": 1,
+            "ties": 23,
+            "pct": 47.92
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 0,
+            "losses": 1,
+            "ties": 23,
+            "pct": 47.92
+          }
+        }
+      }
+    },
+    "guard": {
+      "valid": 48,
+      "wins": 18,
+      "losses": 26,
+      "ties": 4,
+      "pct": 41.67,
+      "contact_games": 2,
+      "contact_counts": [
+        2,
+        0,
+        0
+      ],
+      "own_score_sum": 423,
+      "own_scored": 44,
+      "held": 46,
+      "held_scored": 44,
+      "peak_then_zero": 2,
+      "hold_start_median_s": 9.45,
+      "margin5": {
+        "valid": 48,
+        "wins": 20,
+        "losses": 24,
+        "ties": 4,
+        "pct": 45.83
+      },
+      "margin10": {
+        "valid": 48,
+        "wins": 20,
+        "losses": 24,
+        "ties": 4,
+        "pct": 45.83
+      },
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 9,
+            "losses": 14,
+            "ties": 1,
+            "pct": 39.58
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 10,
+            "losses": 13,
+            "ties": 1,
+            "pct": 43.75
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 10,
+            "losses": 13,
+            "ties": 1,
+            "pct": 43.75
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 9,
+            "losses": 12,
+            "ties": 3,
+            "pct": 43.75
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 10,
+            "losses": 11,
+            "ties": 3,
+            "pct": 47.92
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 10,
+            "losses": 11,
+            "ties": 3,
+            "pct": 47.92
+          }
+        }
+      }
+    },
+    "rush_guard": {
+      "valid": 48,
+      "wins": 26,
+      "losses": 22,
+      "ties": 0,
+      "pct": 54.17,
+      "contact_games": 3,
+      "contact_counts": [
+        3,
+        0,
+        0
+      ],
+      "own_score_sum": 426,
+      "own_scored": 47,
+      "held": 48,
+      "held_scored": 47,
+      "peak_then_zero": 1,
+      "hold_start_median_s": 8.7,
+      "margin5": {
+        "valid": 48,
+        "wins": 29,
+        "losses": 18,
+        "ties": 1,
+        "pct": 61.46
+      },
+      "margin10": {
+        "valid": 48,
+        "wins": 29,
+        "losses": 18,
+        "ties": 1,
+        "pct": 61.46
+      },
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 13,
+            "losses": 11,
+            "ties": 0,
+            "pct": 54.17
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 14,
+            "losses": 10,
+            "ties": 0,
+            "pct": 58.33
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 14,
+            "losses": 10,
+            "ties": 0,
+            "pct": 58.33
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 13,
+            "losses": 11,
+            "ties": 0,
+            "pct": 54.17
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 15,
+            "losses": 8,
+            "ties": 1,
+            "pct": 64.58
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 15,
+            "losses": 8,
+            "ties": 1,
+            "pct": 64.58
+          }
+        }
+      }
+    },
+    "scatter_guard": {
+      "valid": 48,
+      "wins": 12,
+      "losses": 29,
+      "ties": 7,
+      "pct": 32.29,
+      "contact_games": 6,
+      "contact_counts": [
+        6,
+        2,
+        0
+      ],
+      "own_score_sum": 245,
+      "own_scored": 28,
+      "held": 46,
+      "held_scored": 28,
+      "peak_then_zero": 4,
+      "hold_start_median_s": 25.65,
+      "margin5": {
+        "valid": 48,
+        "wins": 15,
+        "losses": 26,
+        "ties": 7,
+        "pct": 38.54
+      },
+      "margin10": {
+        "valid": 48,
+        "wins": 14,
+        "losses": 27,
+        "ties": 7,
+        "pct": 36.46
+      },
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 7,
+            "losses": 13,
+            "ties": 4,
+            "pct": 37.5
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 10,
+            "losses": 10,
+            "ties": 4,
+            "pct": 50.0
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 9,
+            "losses": 11,
+            "ties": 4,
+            "pct": 45.83
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 5,
+            "losses": 16,
+            "ties": 3,
+            "pct": 27.08
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 5,
+            "losses": 16,
+            "ties": 3,
+            "pct": 27.08
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 5,
+            "losses": 16,
+            "ties": 3,
+            "pct": 27.08
+          }
+        }
+      }
+    },
+    "exile_guard": {
+      "valid": 48,
+      "wins": 12,
+      "losses": 19,
+      "ties": 17,
+      "pct": 42.71,
+      "contact_games": 9,
+      "contact_counts": [
+        12,
+        0,
+        0
+      ],
+      "own_score_sum": 185,
+      "own_scored": 27,
+      "held": 37,
+      "held_scored": 27,
+      "peak_then_zero": 4,
+      "hold_start_median_s": 26.25,
+      "margin5": {
+        "valid": 48,
+        "wins": 14,
+        "losses": 18,
+        "ties": 16,
+        "pct": 45.83
+      },
+      "margin10": {
+        "valid": 48,
+        "wins": 14,
+        "losses": 18,
+        "ties": 16,
+        "pct": 45.83
+      },
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 7,
+            "losses": 11,
+            "ties": 6,
+            "pct": 41.67
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 8,
+            "losses": 10,
+            "ties": 6,
+            "pct": 45.83
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 8,
+            "losses": 10,
+            "ties": 6,
+            "pct": 45.83
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 5,
+            "losses": 8,
+            "ties": 11,
+            "pct": 43.75
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 6,
+            "losses": 8,
+            "ties": 10,
+            "pct": 45.83
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 6,
+            "losses": 8,
+            "ties": 10,
+            "pct": 45.83
+          }
+        }
+      }
+    },
+    "rush": {
+      "valid": 48,
+      "wins": 3,
+      "losses": 3,
+      "ties": 42,
+      "pct": 50.0,
+      "contact_games": 18,
+      "contact_counts": [
+        24,
+        1,
+        0
+      ],
+      "own_score_sum": 27,
+      "own_scored": 3,
+      "held": 0,
+      "held_scored": 0,
+      "peak_then_zero": 45,
+      "margin5": {
+        "valid": 48,
+        "wins": 0,
+        "losses": 2,
+        "ties": 46,
+        "pct": 47.92
+      },
+      "margin10": {
+        "valid": 48,
+        "wins": 0,
+        "losses": 2,
+        "ties": 46,
+        "pct": 47.92
+      },
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 0,
+            "losses": 3,
+            "ties": 21,
+            "pct": 43.75
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 0,
+            "losses": 2,
+            "ties": 22,
+            "pct": 45.83
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 0,
+            "losses": 2,
+            "ties": 22,
+            "pct": 45.83
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 3,
+            "losses": 0,
+            "ties": 21,
+            "pct": 56.25
+          },
+          "margin5": {
+            "valid": 24,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24,
+            "pct": 50.0
+          },
+          "margin10": {
+            "valid": 24,
+            "wins": 0,
+            "losses": 0,
+            "ties": 24,
+            "pct": 50.0
+          }
+        }
+      }
+    }
+  },
+  "paired_vs_baseline": {
+    "guard": {
+      "period": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -9.38,
+        "ci95": [
+          -23.96,
+          3.12
+        ]
+      },
+      "margin5": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -3.12,
+        "ci95": [
+          -14.58,
+          5.21
+        ]
+      },
+      "margin10": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -3.12,
+        "ci95": [
+          -15.44,
+          7.29
+        ]
+      }
+    },
+    "rush_guard": {
+      "period": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": 3.12,
+        "ci95": [
+          -15.44,
+          18.75
+        ]
+      },
+      "margin5": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": 12.5,
+        "ci95": [
+          -1.04,
+          25.0
+        ]
+      },
+      "margin10": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": 12.5,
+        "ci95": [
+          -1.04,
+          25.0
+        ]
+      }
+    },
+    "scatter_guard": {
+      "period": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -18.75,
+        "ci95": [
+          -28.12,
+          -10.42
+        ]
+      },
+      "margin5": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -10.42,
+        "ci95": [
+          -20.83,
+          -1.04
+        ]
+      },
+      "margin10": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -12.5,
+        "ci95": [
+          -22.92,
+          -3.12
+        ]
+      }
+    },
+    "exile_guard": {
+      "period": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -8.33,
+        "ci95": [
+          -20.83,
+          4.17
+        ]
+      },
+      "margin5": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -3.12,
+        "ci95": [
+          -13.54,
+          8.33
+        ]
+      },
+      "margin10": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -3.12,
+        "ci95": [
+          -13.54,
+          8.33
+        ]
+      }
+    },
+    "rush": {
+      "period": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -1.04,
+        "ci95": [
+          -8.33,
+          6.25
+        ]
+      },
+      "margin5": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -1.04,
+        "ci95": [
+          -4.17,
+          2.08
+        ]
+      },
+      "margin10": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -1.04,
+        "ci95": [
+          -4.17,
+          2.08
+        ]
+      }
+    }
+  }
+}

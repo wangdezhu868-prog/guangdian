@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>金球 G13 · 第 4.20 秒要不要换线</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:26px 20px 70px;max-width:1140px;color:#193a3c;background:#f5f5f0;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+header{border-bottom:2px solid #194d50}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(24px,4vw,36px);letter-spacing:-1px}h2{font-size:20px}h3{font-size:16px}small,.note{font-size:13px;color:#426062}.tag{font-size:12px;color:#086757;font-weight:bold;letter-spacing:1px}#banner{font-size:15px;font-weight:bold;color:#a44a15}section{margin-top:24px}
+.controls{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin-bottom:12px}label{display:block;color:#395457;font-size:13px;max-width:100%}
+select,button{display:block;background:white;color:#193a3c;border:1px solid #b0c1c0;font:inherit;font-size:14px;max-width:100%;border-radius:7px;padding:7px 10px;cursor:pointer}
+button{background:#135955;color:#fff;border:1px solid #135955}button:disabled{opacity:.45;cursor:default}
+.metrics,.duel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+article{border:1px solid #d6dfdc;border-radius:10px;padding:12px 16px;background:#fff;min-width:0}
+b{font-variant-numeric:tabular-nums}.metrics b{font-size:clamp(20px,2.5vw,28px);display:block;line-height:1.45}#cascade{margin:10px 0;background:#dceee6;padding:10px 16px;border-radius:7px;line-height:1.9}#cascade span{white-space:nowrap}
+.scroll{overflow-x:auto}table{font-size:14px;font-variant-numeric:tabular-nums;border-collapse:collapse;width:100%;white-space:nowrap}td,th{text-align:right;padding:6px 12px;border-bottom:1px solid #d6dfdc}td:first-child,th:first-child{text-align:left;padding-left:0}
+.duel{grid-template-columns:repeat(2,minmax(0,1fr))}svg{width:100%;height:auto;display:block;margin:4px auto 8px}
+.timeline{display:flex;gap:9px;align-items:center;margin:12px 0}.timeline button{flex-shrink:0}input{min-width:0;flex:1;accent-color:#086757}output{min-width:66px;text-align:center;font-weight:700}
+#info{margin:10px 0;color:#375354}.note{margin:10px 0}#cases{flex:1;min-width:min(300px,100%)}#case{width:100%}details{margin-top:16px}summary{cursor:pointer;font-weight:600}
+@media(max-width:700px){body{padding:15px 12px 45px}.metrics{grid-template-columns:1fr 1fr}.duel{grid-template-columns:100%}article{padding:10px}.timeline{gap:4px}.timeline button{font-size:13px;padding:6px}}
+</style>
+<header><div class="tag">金球 G13　/　配对实验 · 未自动部署</div>
+<div id="banner"></div>
+<h1>第 4.20 秒，要不要横向解围？</h1>
+<p id="lead"></p>
+<p class="note">原 PPO 组为预先指定的主比较。G11 视觉次组可能在 3.00 秒或 3.60 秒已换过路线。两组开局成对，4.20 秒快照可不同。每组只在本组同一快照上比较三条分支。</p></header>
+<section><h2>胜负与风险</h2>
+<div class="controls">
+<label>策略起点<select id="base"><option value="ppo">原 PPO · 主组</option><option value="vision">G11 视觉 · 次组</option></select></label>
+<label>物理条件<select id="domain"><option value="">全域</option><option value="0">标准</option><option value="1">随机</option></select></label>
+<label>角色<select id="role"><option value="">全部</option><option value="0">A 红 ↔ B 白</option><option value="1">A 白 ↔ B 红</option></select></label>
+<label>对手<select id="rival"><option value="">全部</option></select></label>
+<button id="clear">还原筛选</button></div>
+<div class="metrics">
+<article><small>完整起点</small><b id="n"></b><small id="boards"></small></article>
+<article><small>原基线胜 → 策略胜</small><b id="wins"></b><small id="gain"></small></article>
+<article><small>配对胜率差</small><b id="pp"></b><small>百分点，按全部起点</small></article>
+<article><small>己方风险局数</small><b id="flags"></b><small>任一风险标记计一局</small></article>
+</div>
+<p id="cascade"></p>
+<div class="scroll"><table>
+<thead><tr><th>镜像与执方</th><th>起点</th><th>介入</th><th>基线胜</th><th>重放胜¹</th><th>策略胜</th><th>净增胜</th></tr></thead>
+<tbody id="strata"></tbody></table></div>
+<p class="note">¹ 重放列只在介入处用原样重放替代基线。其余起点三列都沿用首次基线。A 为原阵，B 为全场旋转 180° 后红白互换，A 红对应 B 白，A 白对应 B 红。筛选结果只用于排查差异。</p>
+</section>
+<section><h2>看同一开局的两条分支</h2>
+<div class="controls">
+<label>介入结果<select id="subset"><option value="all">全部介入</option><option value="rescue">基线未赢，解围赢</option><option value="loss">基线赢，解围未赢</option><option value="drift">重放胜负有变化</option><option value="stable">三支胜负相同</option></select></label>
+<label id="cases">棋阵与执方<select id="case"></select></label>
+<label>对照分支<select id="reference"><option value="0">首次基线</option><option value="1">原样重放</option></select></label></div>
+<div id="info"></div>
+<div id="view">
+<div class="timeline"><button id="prev">上一帧</button><input type="range" min="0" value="0" id="frame" aria-label="离散快照"><output id="time"></output><button id="next">下一帧</button><button id="end">终局</button></div>
+<div class="duel"><article id="left"></article><article id="right"></article></div></div>
+<p class="note">橙色边框标我车，红车向左、白车向右得分。画面展示仿真记录的位置，按毫米取整，未在帧间插值。己方和对方指令按场地 x 向右、y 向下显示。终局为各支实际结束时刻，得分后固定终局位置。此处的棋子颜色来自仿真复盘，不代表车载相机每拍可见。</p>
+<details><summary>怎样理解对手的变化</summary><p>横向解围只在告警、几何和规划器可行性同时通过，且原计划尚未执行或选择技能 11 时触发一次，再交还原控制器。第一拍命令差指速度向量差超过 50 mm/s。对手的后续动作可能受避障、碰撞和计算波动影响。切换至原样重放可检查自然波动。单局差异不足以说明成功诱导。</p></details>
+</section>
+<script>
+'use strict';
+const db=__ARCHIVE__;
+const $=s=>document.getElementById(s),v=s=>$(s).value,put=(s,t)=>{$(s).textContent=t};
+const labels=['A 红','A 白','B 红','B 白'],names=['首球胜','首球负','同时进球','超时未进'];
+const pair=x=>x.join(' → '), sign=x=>(x>0?'+':'')+x,dp=x=>sign(+x.toFixed(3));
+const head=db.headline.ppo,h=head.estimate;
+put('lead','主组 '+head.n+' 个起点，'+pair(head.wins)+' 胜。纯胜率差 '+dp(h.pp)+' 个百分点，按棋阵整簇重抽的 95% 区间为 ['+h.ci.map(dp).join(', ')+']。');
+if(db.test)put('banner','临时样例 · 仅测试交互，不是 G13 结果');
+db.rivals.forEach((name,i)=>$('rival').add(new Option(name,i)));
+$('frame').max=db.ticks.length;
+const win=(r,j)=>+(r[10][j][0]===0),req=r=>r[8][6],arm=r=>req(r)?2:0,role=r=>2*r[2]+r[3];
+let chosen=[],data;
+function total(a,fn){return a.reduce((s,r)=>s+Number(fn(r)),0)}
+function update(){
+ data=db.groups[v('base')];
+ chosen=data.rows.map((r,i)=>i).filter(i=>{const r=data.rows[i];return r[5]&&
+  (v('domain')===''||+v('domain')===r[1])&&(v('role')===''||+v('role')===(r[2]^r[3]))&&
+  (v('rival')===''||+v('rival')===r[4])});
+ const rows=chosen.map(i=>data.rows[i]),n=rows.length;
+ const count=fn=>total(rows,fn),a=count(r=>win(r,0)),b=count(r=>win(r,arm(r)));
+ put('n',n);put('boards',new Set(rows.map(r=>r[0])).size+' 个基准棋阵');
+ put('wins',pair([a,b]));put('pp',n?dp((b-a)*100/n):'—');
+ put('gain','救回 '+count(r=>win(r,arm(r))>win(r,0))+' · 牺牲 '+count(r=>win(r,arm(r))<win(r,0)));
+ put('flags',pair([count(r=>r[10][0][2]),count(r=>r[10][arm(r)][2])]));
+ $('cascade').innerHTML=[['4.20 秒仍在场',r=>r[7]],['距离告警',r=>r[8][1]],['同时满足几何',r=>r[8][3]],['技能可行',r=>r[8][3]&&r[8][4]],['实际介入',req]].map(([s,f])=>'<span>'+s+' <b>'+count(f)+'</b></span>').join(' → ');
+ $('strata').innerHTML=[0,3,1,2].map(j=>{
+  const sub=rows.filter(r=>role(r)===j);if(!sub.length)return '';
+  const k=f=>total(sub,f),first=k(r=>win(r,0)),policy=k(r=>win(r,arm(r)));
+  return '<tr>'+[labels[j],sub.length,k(req),first,k(r=>win(r,req(r)?1:0)),policy,sign(policy-first)].map(x=>'<td>'+x+'</td>').join('')+'</tr>'
+ }).join('');
+ cases();
+}
+function cases(){
+ const opts=$('case');opts.replaceChildren();
+ chosen.forEach(i=>{
+  const r=data.rows[i];if(!req(r))return;
+  const [a,b,c]=[0,1,2].map(j=>win(r,j));
+  if(!({all:true,rescue:c>a,loss:c<a,drift:b!==a,stable:a===b&&b===c}[v('subset')]))return;
+  opts.add(new Option(r[0]+' · '+['标准','随机'][r[1]]+' · '+labels[role(r)]+' · '+db.rivals[r[4]]+' · '+(c>a?'救回':c<a?'牺牲':'纯胜未变'),i));
+ });
+ opts.disabled=!opts.length;
+ $('view').hidden=!opts.length;
+ $('frame').value=0;
+ render();
+}
+function field(q,colors,side){
+ let g='<svg viewBox="-12 -12 3024 2024" role="img" aria-label="对局位置"><rect width="3000" height="2000" fill="#ecf2ee" stroke="#476d66" stroke-width="18"/><path d="M1500 0V2000" stroke="#cad8d3" stroke-width="9" stroke-dasharray="30 18"/>';
+ const paint=['#bb4033','#fff'];
+ for(let j=0;j<2;j++){
+  g+='<rect x="'+(j?2600:0)+'" y="700" width="400" height="600" fill="'+(j?'#fff':'#f4c7c1')+'" stroke="#9faeae" stroke-width="8"/>';
+  g+='<rect x="'+(q[2*j]-147)+'" y="'+(q[2*j+1]-147)+'" width="294" height="294" fill="'+paint[j]+'" stroke="'+(side===j?'#f68a05':'#30484c')+'" stroke-width="'+(side===j?28:10)+'"/>';
+ }
+ colors.forEach((c,i)=>{g+='<circle cx="'+q[4+2*i]+'" cy="'+q[5+2*i]+'" r="33.5" stroke="#335057" stroke-width="7" fill="'+paint[c-1]+'"/>'});
+ return g+'</svg>';
+}
+function render(){
+ if(!$('case').length){put('info','此筛选下没有符合条件的介入样本。');return}
+ const i=+v('case'),r=data.rows[i],[colors,arms,gap]=data.trace[i],n=+v('frame'),last=db.ticks.length;
+ $('prev').disabled=n===0;$('next').disabled=n===last;
+ put('time',n===last?'终局':(db.ticks[n]*.15).toFixed(2)+' 秒');
+ put('info','符合 '+$('case').length+' 局 · '+(r[6]?'已提前改线':'未提前改线')+' · 首拍命令差'+(r[9]?'超过':'未超过')+' 50 mm/s。4.20 秒相机估计最近同色棋距各自得分区，我方 '+gap[0]+' mm，对方 '+gap[1]+' mm。原本执行技能 '+r[11][2]+'，控制器拟选 '+r[11][3]+'。');
+ [ +v('reference'),2 ].forEach((j,col)=>{
+  const [event,t,flag]=r[10][j],p=arms[j],end=n===last||!p[n];
+  const [q,c,k]=p[end?last:n],label=['首次基线','原样重放','一次横向解围'][j];
+  let txt='<h3>'+label+' · '+names[event]+' · '+(t?t.toFixed(2):'60.00')+' 秒</h3>'+field(q,colors,r[3]);
+  const cmd=h=>(h?'对手':'我方')+'　技能 '+(k[h]<0?'—':k[h])+'　('+c[2*h]+', '+c[2*h+1]+') mm/s';
+  txt+=end?'<b>已结束，显示终局</b>':cmd(0)+'<br>'+cmd(1);
+  txt+='<div class="note">本局己方'+(flag?'有':'无')+'风险标记</div>';
+  $(col?'right':'left').innerHTML=txt;
+ });
+}
+['base','domain','role','rival'].forEach(k=>$(k).onchange=update);
+$('clear').onclick=()=>{['base','role','rival','domain','reference','subset'].forEach(k=>$(k).selectedIndex=0);update()};
+$('subset').onchange=cases;$('case').onchange=render;$('reference').onchange=render;$('frame').oninput=render;
+$('next').onclick=()=>{$('frame').stepUp();render()};$('prev').onclick=()=>{$('frame').stepDown();render()};
+$('end').onclick=()=>{$('frame').value=db.ticks.length;render()};
+update();
+</script></html>

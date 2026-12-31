@@ -1,0 +1,34 @@
+{
+  "status": "Retrospective after aggregate G8 results. No release or change to frozen policy.",
+  "scope": "Train layouts only, no test-based early stopping. Single snapshot vs recurrent; 3.60s rival command change.",
+  "seeds": [
+    77,
+    307,
+    491
+  ],
+  "epochs": 30,
+  "hidden": 24,
+  "weights": [
+    1.0,
+    0.6,
+    0.6,
+    0.3,
+    0.3
+  ],
+  "training": {
+    "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+    "plan.json": "3c0f74d08de89b9e1922f2e24c953b7fe761596173eabd624f0ed56ce505f3a9",
+    "train_main.npz": "7155b86aa96c867fa3397b604fdd5b81beaac425d452deb444393525cee64866",
+    "train_main.json": "105dacc7863469dcc2b9959bed52a822f4aa4e0e4866e0c13e4d30cada0b4205",
+    "train_dr.npz": "178e8f72bae2efc4f0303177ccb2715964800595e00697386af4cf16d546a555",
+    "train_dr.json": "850792f7c8713cbd5367153358d47c80e7e98efe444c00c736b8f49430b21406"
+  },
+  "main_results": "236e8d8ca950ec26a2e5ba0174df970222f06690d7da1bbd92a79d6ed58f2fb7",
+  "confirmation": "c56786f43e72350dbd8bbb09d8d8379847d4cf700bf7c567bee4fa9f5982b17b",
+  "code": {
+    "g8_gru.py": "df3cab11d73e7c7908f47f865743cf67a127cff3989979343e5d1a423c971b7c",
+    "g8_gru_fit.py": "88ee036fbe9785c9198630f1d9d035b2f168fc37794073864fcf3fe3ba88c9f1",
+    "g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "g8_data.py": "0435a23be8d3b27ad07b5fdcd146d6c7c75fc7eb96be61649219f39c8efa5a20"
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "train_n": 960,
+  "train_confirmed": 0,
+  "train_delta": {
+    "added": 112,
+    "lost": 167,
+    "delta_pp": -5.729
+  },
+  "raw": 640,
+  "invalid": 0,
+  "active": 640,
+  "rival_first": 402,
+  "metrics": {
+    "constant": {
+      "accuracy": 0.62813,
+      "brier": 0.23411,
+      "auc": 0.5
+    },
+    "opening": {
+      "accuracy": 0.60625,
+      "brier": 0.23896,
+      "auc": 0.50305
+    },
+    "history": {
+      "accuracy": 0.57188,
+      "brier": 0.24105,
+      "auc": 0.51957
+    },
+    "gain_mse": 0.285137,
+    "constant_gain_mse": 0.286437
+  },
+  "joint": {
+    "n": 640,
+    "original": {
+      "wins": 362,
+      "draws": 2,
+      "alerts": 57,
+      "confirmed": 0
+    },
+    "pair": {
+      "wins": 330,
+      "draws": 5,
+      "alerts": 49,
+      "confirmed": 0
+    },
+    "lag": {
+      "wins": 194,
+      "draws": 6,
+      "alerts": 55,
+      "confirmed": 0
+    },
+    "late": {
+      "wins": 161,
+      "draws": 6,
+      "alerts": 61,
+      "confirmed": 0
+    },
+    "alternate": {
+      "wins": 200,
+      "draws": 4,
+      "alerts": 50,
+      "confirmed": 0
+    },
+    "opening": {
+      "wins": 177,
+      "draws": 6,
+      "alerts": 60,
+      "confirmed": 0
+    },
+    "history": {
+      "wins": 171,
+      "draws": 7,
+      "alerts": 69,
+      "confirmed": 0
+    },
+    "gain": {
+      "wins": 200,
+      "draws": 6,
+      "alerts": 58,
+      "confirmed": 0
+    }
+  },
+  "switched": {
+    "opening": 560,
+    "history": 552,
+    "gain": 84
+  },
+  "by_role": {
+    "ppo": {
+      "n": 160,
+      "original": {
+        "wins": 86,
+        "draws": 0,
+        "alerts": 9,
+        "confirmed": 0
+      },
+      "pair": {
+        "wins": 83,
+        "draws": 1,
+        "alerts": 9,
+        "confirmed": 0
+      },
+      "lag": {
+        "wins": 53,
+        "draws": 0,
+        "alerts": 13,
+        "confirmed": 0
+      },
+      "late": {
+        "wins": 42,
+        "draws": 1,
+        "alerts": 18,
+        "confirmed": 0
+      },
+      "alternate": {
+        "wins": 52,
+        "draws": 2,
+        "alerts": 11,
+        "confirmed": 0
+      },
+      "opening": {
+        "wins": 46,
+        "draws": 1,
+        "alerts": 19,
+        "confirmed": 0
+      },
+      "history": {
+        "wins": 45,
+        "draws": 1,
+        "alerts": 21,
+        "confirmed": 0
+      },
+      "gain": {
+        "wins": 55,
+        "draws": 0,
+        "alerts": 14,
+        "confirmed": 0
+      }
+    },
+    "br2": {
+      "n": 160,
+      "original": {
+        "wins": 88,
+        "draws": 1,
+        "alerts": 14,
+        "confirmed": 0
+      },
+      "pair": {
+        "wins": 85,
+        "draws": 1,
+        "alerts": 10,
+        "confirmed": 0
+      },
+      "lag": {
+        "wins": 49,
+        "draws": 3,
+        "alerts": 11,
+        "confirmed": 0
+      },
+      "late": {
+        "wins": 43,
+        "draws": 1,
+        "alerts": 13,
+        "confirmed": 0
+      },
+      "alternate": {
+        "wins": 52,
+        "draws": 1,
+        "alerts": 11,
+        "confirmed": 0
+      },
+      "opening": {
+        "wins": 46,
+        "draws": 1,
+        "alerts": 13,
+        "confirmed": 0
+      },
+      "history": {
+        "wins": 44,
+        "draws": 2,
+        "alerts": 15,
+        "confirmed": 0
+      },
+      "gain": {
+        "wins": 50,
+        "draws": 2,
+        "alerts": 11,
+        "confirmed": 0
+      }
+    },
+    "br3": {
+      "n": 160,
+      "original": {
+        "wins": 95,
+        "draws": 1,
+        "alerts": 12,
+        "confirmed": 0
+      },
+      "pair": {
+        "wins": 85,
+        "draws": 1,
+        "alerts": 12,
+        "confirmed": 0
+      },
+      "lag": {
+        "wins": 50,
+        "draws": 2,
+        "alerts": 11,
+        "confirmed": 0
+      },
+      "late": {
+        "wins": 39,
+        "draws": 3,
+        "alerts": 13,
+        "confirmed": 0
+      },
+      "alternate": {
+        "wins": 54,
+        "draws": 1,
+        "alerts": 12,
+        "confirmed": 0
+      },
+      "opening": {
+        "wins": 43,
+        "draws": 3,
+        "alerts": 13,
+        "confirmed": 0
+      },
+      "history": {
+        "wins": 41,
+        "draws": 3,
+        "alerts": 16,
+        "confirmed": 0
+      },
+      "gain": {
+        "wins": 51,
+        "draws": 3,
+        "alerts": 12,
+        "confirmed": 0
+      }
+    },
+    "raid": {
+      "n": 160,
+      "original": {
+        "wins": 93,
+        "draws": 0,
+        "alerts": 22,
+        "confirmed": 0
+      },
+      "pair": {
+        "wins": 77,
+        "draws": 2,
+        "alerts": 18,
+        "confirmed": 0
+      },
+      "lag": {
+        "wins": 42,
+        "draws": 1,
+        "alerts": 20,
+        "confirmed": 0
+      },
+      "late": {
+        "wins": 37,
+        "draws": 1,
+        "alerts": 17,
+        "confirmed": 0
+      },
+      "alternate": {
+        "wins": 42,
+        "draws": 0,
+        "alerts": 16,
+        "confirmed": 0
+      },
+      "opening": {
+        "wins": 42,
+        "draws": 1,
+        "alerts": 15,
+        "confirmed": 0
+      },
+      "history": {
+        "wins": 41,
+        "draws": 1,
+        "alerts": 17,
+        "confirmed": 0
+      },
+      "gain": {
+        "wins": 44,
+        "draws": 1,
+        "alerts": 21,
+        "confirmed": 0
+      }
+    }
+  },
+  "by_domain": {
+    "fixed": {
+      "n": 320,
+      "original": {
+        "wins": 172,
+        "draws": 0,
+        "alerts": 23,
+        "confirmed": 0
+      },
+      "pair": {
+        "wins": 166,
+        "draws": 0,
+        "alerts": 11,
+        "confirmed": 0
+      },
+      "lag": {
+        "wins": 90,
+        "draws": 0,
+        "alerts": 25,
+        "confirmed": 0
+      },
+      "late": {
+        "wins": 73,
+        "draws": 1,
+        "alerts": 21,
+        "confirmed": 0
+      },
+      "alternate": {
+        "wins": 94,
+        "draws": 1,
+        "alerts": 25,
+        "confirmed": 0
+      },
+      "opening": {
+        "wins": 76,
+        "draws": 1,
+        "alerts": 19,
+        "confirmed": 0
+      },
+      "history": {
+        "wins": 72,
+        "draws": 1,
+        "alerts": 22,
+        "confirmed": 0
+      },
+      "gain": {
+        "wins": 90,
+        "draws": 1,
+        "alerts": 28,
+        "confirmed": 0
+      }
+    },
+    "noise": {
+      "n": 320,
+      "original": {
+        "wins": 190,
+        "draws": 2,
+        "alerts": 34,
+        "confirmed": 0
+      },
+      "pair": {
+        "wins": 164,
+        "draws": 5,
+        "alerts": 38,
+        "confirmed": 0
+      },
+      "lag": {
+        "wins": 104,
+        "draws": 6,
+        "alerts": 30,
+        "confirmed": 0
+      },
+      "late": {
+        "wins": 88,
+        "draws": 5,
+        "alerts": 40,
+        "confirmed": 0
+      },
+      "alternate": {
+        "wins": 106,
+        "draws": 3,
+        "alerts": 25,
+        "confirmed": 0
+      },
+      "opening": {
+        "wins": 101,
+        "draws": 5,
+        "alerts": 41,
+        "confirmed": 0
+      },
+      "history": {
+        "wins": 99,
+        "draws": 6,
+        "alerts": 47,
+        "confirmed": 0
+      },
+      "gain": {
+        "wins": 110,
+        "draws": 5,
+        "alerts": 30,
+        "confirmed": 0
+      }
+    }
+  },
+  "unseen": {
+    "n": 320,
+    "original": {
+      "wins": 183,
+      "draws": 2,
+      "alerts": 26,
+      "confirmed": 0
+    },
+    "pair": {
+      "wins": 170,
+      "draws": 2,
+      "alerts": 22,
+      "confirmed": 0
+    },
+    "lag": {
+      "wins": 99,
+      "draws": 5,
+      "alerts": 22,
+      "confirmed": 0
+    },
+    "late": {
+      "wins": 82,
+      "draws": 4,
+      "alerts": 26,
+      "confirmed": 0
+    },
+    "alternate": {
+      "wins": 106,
+      "draws": 2,
+      "alerts": 23,
+      "confirmed": 0
+    },
+    "opening": {
+      "wins": 89,
+      "draws": 4,
+      "alerts": 26,
+      "confirmed": 0
+    },
+    "history": {
+      "wins": 85,
+      "draws": 5,
+      "alerts": 31,
+      "confirmed": 0
+    },
+    "gain": {
+      "wins": 101,
+      "draws": 5,
+      "alerts": 23,
+      "confirmed": 0
+    }
+  },
+  "paired": {
+    "pair_vs_original": {
+      "added": 101,
+      "lost": 133,
+      "delta_pp": -5.0,
+      "interval95_pp": [
+        -12.5,
+        2.812
+      ]
+    },
+    "lag_vs_pair": {
+      "added": 68,
+      "lost": 204,
+      "delta_pp": -21.25,
+      "interval95_pp": [
+        -29.375,
+        -13.281
+      ]
+    },
+    "alternate_vs_lag": {
+      "added": 27,
+      "lost": 21,
+      "delta_pp": 0.938,
+      "interval95_pp": [
+        -1.406,
+        3.281
+      ]
+    },
+    "late_vs_lag": {
+      "added": 76,
+      "lost": 109,
+      "delta_pp": -5.156,
+      "interval95_pp": [
+        -11.406,
+        1.406
+      ]
+    },
+    "gain_vs_lag": {
+      "added": 18,
+      "lost": 12,
+      "delta_pp": 0.938,
+      "interval95_pp": [
+        -1.562,
+        3.438
+      ]
+    },
+    "history_vs_lag": {
+      "added": 71,
+      "lost": 94,
+      "delta_pp": -3.594,
+      "interval95_pp": [
+        -9.844,
+        2.812
+      ]
+    },
+    "opening_vs_lag": {
+      "added": 71,
+      "lost": 88,
+      "delta_pp": -2.656,
+      "interval95_pp": [
+        -8.594,
+        3.594
+      ]
+    }
+  }
+}

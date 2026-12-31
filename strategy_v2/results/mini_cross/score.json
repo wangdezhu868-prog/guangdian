@@ -1,0 +1,1496 @@
+{
+  "starts": 960,
+  "invalid": 0,
+  "boards": 120,
+  "totals": {
+    "n": 960,
+    "lag": {
+      "wins": 431,
+      "draws": 2,
+      "alerts": 43,
+      "ever": 926,
+      "by_cut": 0,
+      "by_2400": 466,
+      "before_either_plan": 579,
+      "first_fix_ms": 1800.0,
+      "wire": 0,
+      "actions": 0,
+      "held": 4025,
+      "triggered": 313,
+      "risk": 72,
+      "press600": 13,
+      "clean": 411
+    },
+    "late": {
+      "wins": 433,
+      "draws": 1,
+      "alerts": 34,
+      "ever": 926,
+      "by_cut": 0,
+      "by_2400": 466,
+      "before_either_plan": 579,
+      "first_fix_ms": 1800.0,
+      "wire": 159,
+      "actions": 366,
+      "held": 3949,
+      "triggered": 313,
+      "risk": 67,
+      "press600": 14,
+      "clean": 414
+    },
+    "clock": {
+      "wins": 431,
+      "draws": 1,
+      "alerts": 45,
+      "ever": 926,
+      "by_cut": 0,
+      "by_2400": 466,
+      "before_either_plan": 579,
+      "first_fix_ms": 1800.0,
+      "wire": 96,
+      "actions": 0,
+      "held": 3924,
+      "triggered": 304,
+      "risk": 68,
+      "press600": 12,
+      "clean": 413
+    },
+    "expire": {
+      "wins": 432,
+      "draws": 2,
+      "alerts": 46,
+      "ever": 926,
+      "by_cut": 0,
+      "by_2400": 466,
+      "before_either_plan": 579,
+      "first_fix_ms": 1800.0,
+      "wire": 92,
+      "actions": 212,
+      "held": 4050,
+      "triggered": 313,
+      "risk": 74,
+      "press600": 12,
+      "clean": 412
+    },
+    "latest": {
+      "wins": 429,
+      "draws": 1,
+      "alerts": 45,
+      "ever": 926,
+      "by_cut": 0,
+      "by_2400": 466,
+      "before_either_plan": 579,
+      "first_fix_ms": 1800.0,
+      "wire": 64,
+      "actions": 94,
+      "held": 4105,
+      "triggered": 313,
+      "risk": 70,
+      "press600": 13,
+      "clean": 408
+    },
+    "predict": {
+      "wins": 426,
+      "draws": 1,
+      "alerts": 47,
+      "ever": 926,
+      "by_cut": 0,
+      "by_2400": 466,
+      "before_either_plan": 579,
+      "first_fix_ms": 1800.0,
+      "wire": 83,
+      "actions": 116,
+      "held": 4202,
+      "triggered": 313,
+      "risk": 71,
+      "press600": 14,
+      "clean": 403
+    },
+    "relative": {
+      "wins": 431,
+      "draws": 1,
+      "alerts": 44,
+      "ever": 926,
+      "by_cut": 0,
+      "by_2400": 466,
+      "before_either_plan": 579,
+      "first_fix_ms": 1800.0,
+      "wire": 101,
+      "actions": 191,
+      "held": 4075,
+      "triggered": 313,
+      "risk": 69,
+      "press600": 15,
+      "clean": 409
+    },
+    "guard": {
+      "wins": 432,
+      "draws": 2,
+      "alerts": 43,
+      "ever": 926,
+      "by_cut": 0,
+      "by_2400": 466,
+      "before_either_plan": 579,
+      "first_fix_ms": 1800.0,
+      "wire": 32,
+      "actions": 46,
+      "held": 4038,
+      "triggered": 313,
+      "risk": 71,
+      "press600": 13,
+      "clean": 412
+    }
+  },
+  "domain": {
+    "fixed": {
+      "n": 480,
+      "lag": {
+        "wins": 209,
+        "draws": 0,
+        "alerts": 13,
+        "ever": 458,
+        "by_cut": 0,
+        "by_2400": 235,
+        "before_either_plan": 263,
+        "first_fix_ms": 1650.0,
+        "wire": 0,
+        "actions": 0,
+        "held": 1420,
+        "triggered": 156,
+        "risk": 32,
+        "press600": 1,
+        "clean": 202
+      },
+      "late": {
+        "wins": 210,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 458,
+        "by_cut": 0,
+        "by_2400": 235,
+        "before_either_plan": 263,
+        "first_fix_ms": 1650.0,
+        "wire": 79,
+        "actions": 178,
+        "held": 1355,
+        "triggered": 156,
+        "risk": 28,
+        "press600": 1,
+        "clean": 205
+      },
+      "clock": {
+        "wins": 211,
+        "draws": 0,
+        "alerts": 14,
+        "ever": 458,
+        "by_cut": 0,
+        "by_2400": 235,
+        "before_either_plan": 263,
+        "first_fix_ms": 1650.0,
+        "wire": 51,
+        "actions": 0,
+        "held": 1343,
+        "triggered": 150,
+        "risk": 29,
+        "press600": 3,
+        "clean": 204
+      },
+      "expire": {
+        "wins": 210,
+        "draws": 0,
+        "alerts": 17,
+        "ever": 458,
+        "by_cut": 0,
+        "by_2400": 235,
+        "before_either_plan": 263,
+        "first_fix_ms": 1650.0,
+        "wire": 53,
+        "actions": 114,
+        "held": 1404,
+        "triggered": 156,
+        "risk": 34,
+        "press600": 1,
+        "clean": 203
+      },
+      "latest": {
+        "wins": 206,
+        "draws": 0,
+        "alerts": 15,
+        "ever": 458,
+        "by_cut": 0,
+        "by_2400": 235,
+        "before_either_plan": 263,
+        "first_fix_ms": 1650.0,
+        "wire": 30,
+        "actions": 42,
+        "held": 1464,
+        "triggered": 156,
+        "risk": 30,
+        "press600": 1,
+        "clean": 199
+      },
+      "predict": {
+        "wins": 207,
+        "draws": 0,
+        "alerts": 14,
+        "ever": 458,
+        "by_cut": 0,
+        "by_2400": 235,
+        "before_either_plan": 263,
+        "first_fix_ms": 1650.0,
+        "wire": 37,
+        "actions": 52,
+        "held": 1475,
+        "triggered": 156,
+        "risk": 29,
+        "press600": 1,
+        "clean": 200
+      },
+      "relative": {
+        "wins": 210,
+        "draws": 0,
+        "alerts": 14,
+        "ever": 458,
+        "by_cut": 0,
+        "by_2400": 235,
+        "before_either_plan": 263,
+        "first_fix_ms": 1650.0,
+        "wire": 46,
+        "actions": 77,
+        "held": 1411,
+        "triggered": 156,
+        "risk": 27,
+        "press600": 1,
+        "clean": 202
+      },
+      "guard": {
+        "wins": 210,
+        "draws": 0,
+        "alerts": 13,
+        "ever": 458,
+        "by_cut": 0,
+        "by_2400": 235,
+        "before_either_plan": 263,
+        "first_fix_ms": 1650.0,
+        "wire": 14,
+        "actions": 17,
+        "held": 1418,
+        "triggered": 156,
+        "risk": 31,
+        "press600": 1,
+        "clean": 203
+      }
+    },
+    "noise": {
+      "n": 480,
+      "lag": {
+        "wins": 222,
+        "draws": 2,
+        "alerts": 30,
+        "ever": 468,
+        "by_cut": 0,
+        "by_2400": 231,
+        "before_either_plan": 316,
+        "first_fix_ms": 3450.0,
+        "wire": 0,
+        "actions": 0,
+        "held": 2605,
+        "triggered": 157,
+        "risk": 40,
+        "press600": 12,
+        "clean": 209
+      },
+      "late": {
+        "wins": 223,
+        "draws": 1,
+        "alerts": 24,
+        "ever": 468,
+        "by_cut": 0,
+        "by_2400": 231,
+        "before_either_plan": 316,
+        "first_fix_ms": 3450.0,
+        "wire": 80,
+        "actions": 188,
+        "held": 2594,
+        "triggered": 157,
+        "risk": 39,
+        "press600": 13,
+        "clean": 209
+      },
+      "clock": {
+        "wins": 220,
+        "draws": 1,
+        "alerts": 31,
+        "ever": 468,
+        "by_cut": 0,
+        "by_2400": 231,
+        "before_either_plan": 316,
+        "first_fix_ms": 3450.0,
+        "wire": 45,
+        "actions": 0,
+        "held": 2581,
+        "triggered": 154,
+        "risk": 39,
+        "press600": 9,
+        "clean": 209
+      },
+      "expire": {
+        "wins": 222,
+        "draws": 2,
+        "alerts": 29,
+        "ever": 468,
+        "by_cut": 0,
+        "by_2400": 231,
+        "before_either_plan": 316,
+        "first_fix_ms": 3450.0,
+        "wire": 39,
+        "actions": 98,
+        "held": 2646,
+        "triggered": 157,
+        "risk": 40,
+        "press600": 11,
+        "clean": 209
+      },
+      "latest": {
+        "wins": 223,
+        "draws": 1,
+        "alerts": 30,
+        "ever": 468,
+        "by_cut": 0,
+        "by_2400": 231,
+        "before_either_plan": 316,
+        "first_fix_ms": 3450.0,
+        "wire": 34,
+        "actions": 52,
+        "held": 2641,
+        "triggered": 157,
+        "risk": 40,
+        "press600": 12,
+        "clean": 209
+      },
+      "predict": {
+        "wins": 219,
+        "draws": 1,
+        "alerts": 33,
+        "ever": 468,
+        "by_cut": 0,
+        "by_2400": 231,
+        "before_either_plan": 316,
+        "first_fix_ms": 3450.0,
+        "wire": 46,
+        "actions": 64,
+        "held": 2727,
+        "triggered": 157,
+        "risk": 42,
+        "press600": 13,
+        "clean": 203
+      },
+      "relative": {
+        "wins": 221,
+        "draws": 1,
+        "alerts": 30,
+        "ever": 468,
+        "by_cut": 0,
+        "by_2400": 231,
+        "before_either_plan": 316,
+        "first_fix_ms": 3450.0,
+        "wire": 55,
+        "actions": 114,
+        "held": 2664,
+        "triggered": 157,
+        "risk": 42,
+        "press600": 14,
+        "clean": 207
+      },
+      "guard": {
+        "wins": 222,
+        "draws": 2,
+        "alerts": 30,
+        "ever": 468,
+        "by_cut": 0,
+        "by_2400": 231,
+        "before_either_plan": 316,
+        "first_fix_ms": 3450.0,
+        "wire": 18,
+        "actions": 29,
+        "held": 2620,
+        "triggered": 157,
+        "risk": 40,
+        "press600": 12,
+        "clean": 209
+      }
+    }
+  },
+  "role": {
+    "br2": {
+      "n": 240,
+      "lag": {
+        "wins": 115,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 230,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 132,
+        "first_fix_ms": 3450.0,
+        "wire": 0,
+        "actions": 0,
+        "held": 795,
+        "triggered": 62,
+        "risk": 16,
+        "press600": 3,
+        "clean": 109
+      },
+      "late": {
+        "wins": 115,
+        "draws": 0,
+        "alerts": 8,
+        "ever": 230,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 132,
+        "first_fix_ms": 3450.0,
+        "wire": 35,
+        "actions": 77,
+        "held": 784,
+        "triggered": 62,
+        "risk": 14,
+        "press600": 4,
+        "clean": 110
+      },
+      "clock": {
+        "wins": 114,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 230,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 132,
+        "first_fix_ms": 3450.0,
+        "wire": 16,
+        "actions": 0,
+        "held": 805,
+        "triggered": 61,
+        "risk": 15,
+        "press600": 2,
+        "clean": 110
+      },
+      "expire": {
+        "wins": 114,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 230,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 132,
+        "first_fix_ms": 3450.0,
+        "wire": 18,
+        "actions": 43,
+        "held": 825,
+        "triggered": 62,
+        "risk": 15,
+        "press600": 3,
+        "clean": 109
+      },
+      "latest": {
+        "wins": 116,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 230,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 132,
+        "first_fix_ms": 3450.0,
+        "wire": 12,
+        "actions": 18,
+        "held": 785,
+        "triggered": 62,
+        "risk": 15,
+        "press600": 3,
+        "clean": 110
+      },
+      "predict": {
+        "wins": 115,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 230,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 132,
+        "first_fix_ms": 3450.0,
+        "wire": 16,
+        "actions": 22,
+        "held": 819,
+        "triggered": 62,
+        "risk": 15,
+        "press600": 3,
+        "clean": 109
+      },
+      "relative": {
+        "wins": 116,
+        "draws": 0,
+        "alerts": 11,
+        "ever": 230,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 132,
+        "first_fix_ms": 3450.0,
+        "wire": 17,
+        "actions": 37,
+        "held": 808,
+        "triggered": 62,
+        "risk": 16,
+        "press600": 4,
+        "clean": 110
+      },
+      "guard": {
+        "wins": 116,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 230,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 132,
+        "first_fix_ms": 3450.0,
+        "wire": 7,
+        "actions": 10,
+        "held": 791,
+        "triggered": 62,
+        "risk": 16,
+        "press600": 3,
+        "clean": 110
+      }
+    },
+    "br3": {
+      "n": 240,
+      "lag": {
+        "wins": 113,
+        "draws": 1,
+        "alerts": 8,
+        "ever": 227,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 0,
+        "actions": 0,
+        "held": 805,
+        "triggered": 66,
+        "risk": 14,
+        "press600": 3,
+        "clean": 108
+      },
+      "late": {
+        "wins": 112,
+        "draws": 0,
+        "alerts": 6,
+        "ever": 227,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 38,
+        "actions": 89,
+        "held": 784,
+        "triggered": 66,
+        "risk": 12,
+        "press600": 3,
+        "clean": 108
+      },
+      "clock": {
+        "wins": 110,
+        "draws": 1,
+        "alerts": 7,
+        "ever": 227,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 16,
+        "actions": 0,
+        "held": 770,
+        "triggered": 65,
+        "risk": 11,
+        "press600": 2,
+        "clean": 107
+      },
+      "expire": {
+        "wins": 112,
+        "draws": 1,
+        "alerts": 8,
+        "ever": 227,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 23,
+        "actions": 51,
+        "held": 809,
+        "triggered": 66,
+        "risk": 13,
+        "press600": 2,
+        "clean": 108
+      },
+      "latest": {
+        "wins": 113,
+        "draws": 1,
+        "alerts": 9,
+        "ever": 227,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 12,
+        "actions": 17,
+        "held": 803,
+        "triggered": 66,
+        "risk": 15,
+        "press600": 3,
+        "clean": 108
+      },
+      "predict": {
+        "wins": 112,
+        "draws": 1,
+        "alerts": 9,
+        "ever": 227,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 16,
+        "actions": 21,
+        "held": 841,
+        "triggered": 66,
+        "risk": 15,
+        "press600": 3,
+        "clean": 107
+      },
+      "relative": {
+        "wins": 114,
+        "draws": 1,
+        "alerts": 10,
+        "ever": 227,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 19,
+        "actions": 38,
+        "held": 827,
+        "triggered": 66,
+        "risk": 16,
+        "press600": 4,
+        "clean": 109
+      },
+      "guard": {
+        "wins": 114,
+        "draws": 1,
+        "alerts": 8,
+        "ever": 227,
+        "by_cut": 0,
+        "by_2400": 114,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 7,
+        "actions": 10,
+        "held": 801,
+        "triggered": 66,
+        "risk": 14,
+        "press600": 3,
+        "clean": 109
+      }
+    },
+    "ppo": {
+      "n": 240,
+      "lag": {
+        "wins": 106,
+        "draws": 0,
+        "alerts": 9,
+        "ever": 234,
+        "by_cut": 0,
+        "by_2400": 120,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 0,
+        "actions": 0,
+        "held": 773,
+        "triggered": 54,
+        "risk": 13,
+        "press600": 3,
+        "clean": 101
+      },
+      "late": {
+        "wins": 106,
+        "draws": 1,
+        "alerts": 8,
+        "ever": 234,
+        "by_cut": 0,
+        "by_2400": 120,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 27,
+        "actions": 56,
+        "held": 719,
+        "triggered": 54,
+        "risk": 13,
+        "press600": 3,
+        "clean": 101
+      },
+      "clock": {
+        "wins": 108,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 234,
+        "by_cut": 0,
+        "by_2400": 120,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 16,
+        "actions": 0,
+        "held": 712,
+        "triggered": 52,
+        "risk": 13,
+        "press600": 2,
+        "clean": 103
+      },
+      "expire": {
+        "wins": 107,
+        "draws": 0,
+        "alerts": 9,
+        "ever": 234,
+        "by_cut": 0,
+        "by_2400": 120,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 16,
+        "actions": 42,
+        "held": 780,
+        "triggered": 54,
+        "risk": 14,
+        "press600": 3,
+        "clean": 102
+      },
+      "latest": {
+        "wins": 107,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 234,
+        "by_cut": 0,
+        "by_2400": 120,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 10,
+        "actions": 16,
+        "held": 822,
+        "triggered": 54,
+        "risk": 14,
+        "press600": 3,
+        "clean": 101
+      },
+      "predict": {
+        "wins": 106,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 234,
+        "by_cut": 0,
+        "by_2400": 120,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 12,
+        "actions": 19,
+        "held": 856,
+        "triggered": 54,
+        "risk": 14,
+        "press600": 3,
+        "clean": 100
+      },
+      "relative": {
+        "wins": 107,
+        "draws": 0,
+        "alerts": 10,
+        "ever": 234,
+        "by_cut": 0,
+        "by_2400": 120,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 12,
+        "actions": 24,
+        "held": 827,
+        "triggered": 54,
+        "risk": 14,
+        "press600": 3,
+        "clean": 101
+      },
+      "guard": {
+        "wins": 106,
+        "draws": 0,
+        "alerts": 9,
+        "ever": 234,
+        "by_cut": 0,
+        "by_2400": 120,
+        "before_either_plan": 135,
+        "first_fix_ms": 1800.0,
+        "wire": 5,
+        "actions": 7,
+        "held": 773,
+        "triggered": 54,
+        "risk": 13,
+        "press600": 3,
+        "clean": 101
+      }
+    },
+    "raid": {
+      "n": 240,
+      "lag": {
+        "wins": 97,
+        "draws": 1,
+        "alerts": 16,
+        "ever": 235,
+        "by_cut": 0,
+        "by_2400": 118,
+        "before_either_plan": 177,
+        "first_fix_ms": 1800.0,
+        "wire": 0,
+        "actions": 0,
+        "held": 1652,
+        "triggered": 131,
+        "risk": 29,
+        "press600": 4,
+        "clean": 93
+      },
+      "late": {
+        "wins": 100,
+        "draws": 0,
+        "alerts": 12,
+        "ever": 235,
+        "by_cut": 0,
+        "by_2400": 118,
+        "before_either_plan": 177,
+        "first_fix_ms": 1800.0,
+        "wire": 59,
+        "actions": 144,
+        "held": 1662,
+        "triggered": 131,
+        "risk": 28,
+        "press600": 4,
+        "clean": 95
+      },
+      "clock": {
+        "wins": 99,
+        "draws": 0,
+        "alerts": 18,
+        "ever": 235,
+        "by_cut": 0,
+        "by_2400": 118,
+        "before_either_plan": 177,
+        "first_fix_ms": 1800.0,
+        "wire": 48,
+        "actions": 0,
+        "held": 1637,
+        "triggered": 126,
+        "risk": 29,
+        "press600": 6,
+        "clean": 93
+      },
+      "expire": {
+        "wins": 99,
+        "draws": 1,
+        "alerts": 19,
+        "ever": 235,
+        "by_cut": 0,
+        "by_2400": 118,
+        "before_either_plan": 177,
+        "first_fix_ms": 1800.0,
+        "wire": 35,
+        "actions": 76,
+        "held": 1636,
+        "triggered": 131,
+        "risk": 32,
+        "press600": 4,
+        "clean": 93
+      },
+      "latest": {
+        "wins": 93,
+        "draws": 0,
+        "alerts": 16,
+        "ever": 235,
+        "by_cut": 0,
+        "by_2400": 118,
+        "before_either_plan": 177,
+        "first_fix_ms": 1800.0,
+        "wire": 30,
+        "actions": 43,
+        "held": 1695,
+        "triggered": 131,
+        "risk": 26,
+        "press600": 4,
+        "clean": 89
+      },
+      "predict": {
+        "wins": 93,
+        "draws": 0,
+        "alerts": 18,
+        "ever": 235,
+        "by_cut": 0,
+        "by_2400": 118,
+        "before_either_plan": 177,
+        "first_fix_ms": 1800.0,
+        "wire": 39,
+        "actions": 54,
+        "held": 1686,
+        "triggered": 131,
+        "risk": 27,
+        "press600": 5,
+        "clean": 87
+      },
+      "relative": {
+        "wins": 94,
+        "draws": 0,
+        "alerts": 13,
+        "ever": 235,
+        "by_cut": 0,
+        "by_2400": 118,
+        "before_either_plan": 177,
+        "first_fix_ms": 1800.0,
+        "wire": 53,
+        "actions": 92,
+        "held": 1613,
+        "triggered": 131,
+        "risk": 23,
+        "press600": 4,
+        "clean": 89
+      },
+      "guard": {
+        "wins": 96,
+        "draws": 1,
+        "alerts": 16,
+        "ever": 235,
+        "by_cut": 0,
+        "by_2400": 118,
+        "before_either_plan": 177,
+        "first_fix_ms": 1800.0,
+        "wire": 13,
+        "actions": 19,
+        "held": 1673,
+        "triggered": 131,
+        "risk": 28,
+        "press600": 4,
+        "clean": 92
+      }
+    }
+  },
+  "paired": {
+    "late": {
+      "added": 17,
+      "lost": 15,
+      "delta_pp": 0.208,
+      "interval95_pp": [
+        -1.458,
+        1.979
+      ]
+    },
+    "clock": {
+      "added": 13,
+      "lost": 13,
+      "delta_pp": 0.0,
+      "interval95_pp": [
+        -1.458,
+        1.354
+      ]
+    },
+    "expire": {
+      "added": 9,
+      "lost": 8,
+      "delta_pp": 0.104,
+      "interval95_pp": [
+        -1.25,
+        1.458
+      ]
+    },
+    "latest": {
+      "added": 6,
+      "lost": 8,
+      "delta_pp": -0.208,
+      "interval95_pp": [
+        -1.042,
+        0.625
+      ]
+    },
+    "predict": {
+      "added": 6,
+      "lost": 11,
+      "delta_pp": -0.521,
+      "interval95_pp": [
+        -1.562,
+        0.417
+      ]
+    },
+    "relative": {
+      "added": 13,
+      "lost": 13,
+      "delta_pp": 0.0,
+      "interval95_pp": [
+        -1.25,
+        1.146
+      ]
+    },
+    "guard": {
+      "added": 2,
+      "lost": 1,
+      "delta_pp": 0.104,
+      "interval95_pp": [
+        -0.312,
+        0.625
+      ]
+    }
+  },
+  "clean": {
+    "late": {
+      "added": 17,
+      "lost": 14,
+      "delta_pp": 0.312,
+      "interval95_pp": [
+        -1.25,
+        1.979
+      ]
+    },
+    "clock": {
+      "added": 13,
+      "lost": 11,
+      "delta_pp": 0.208,
+      "interval95_pp": [
+        -1.146,
+        1.562
+      ]
+    },
+    "expire": {
+      "added": 10,
+      "lost": 9,
+      "delta_pp": 0.104,
+      "interval95_pp": [
+        -1.25,
+        1.562
+      ]
+    },
+    "latest": {
+      "added": 5,
+      "lost": 8,
+      "delta_pp": -0.312,
+      "interval95_pp": [
+        -1.25,
+        0.521
+      ]
+    },
+    "predict": {
+      "added": 6,
+      "lost": 14,
+      "delta_pp": -0.833,
+      "interval95_pp": [
+        -2.083,
+        0.208
+      ]
+    },
+    "relative": {
+      "added": 12,
+      "lost": 14,
+      "delta_pp": -0.208,
+      "interval95_pp": [
+        -1.562,
+        1.042
+      ]
+    },
+    "guard": {
+      "added": 2,
+      "lost": 1,
+      "delta_pp": 0.104,
+      "interval95_pp": [
+        -0.312,
+        0.625
+      ]
+    }
+  },
+  "risk": {
+    "late": {
+      "added": 13,
+      "lost": 18,
+      "delta_pp": -0.521,
+      "interval95_pp": [
+        -2.396,
+        1.25
+      ]
+    },
+    "clock": {
+      "added": 4,
+      "lost": 8,
+      "delta_pp": -0.417,
+      "interval95_pp": [
+        -1.25,
+        0.312
+      ]
+    },
+    "expire": {
+      "added": 6,
+      "lost": 4,
+      "delta_pp": 0.208,
+      "interval95_pp": [
+        -0.625,
+        1.042
+      ]
+    },
+    "latest": {
+      "added": 2,
+      "lost": 4,
+      "delta_pp": -0.208,
+      "interval95_pp": [
+        -0.625,
+        0.208
+      ]
+    },
+    "predict": {
+      "added": 5,
+      "lost": 6,
+      "delta_pp": -0.104,
+      "interval95_pp": [
+        -0.729,
+        0.521
+      ]
+    },
+    "relative": {
+      "added": 6,
+      "lost": 9,
+      "delta_pp": -0.312,
+      "interval95_pp": [
+        -1.25,
+        0.625
+      ]
+    },
+    "guard": {
+      "added": 0,
+      "lost": 1,
+      "delta_pp": -0.104,
+      "interval95_pp": [
+        -0.312,
+        0.0
+      ]
+    }
+  },
+  "press600": {
+    "late": {
+      "added": 6,
+      "lost": 5,
+      "delta_pp": 0.104,
+      "interval95_pp": [
+        -0.938,
+        1.146
+      ]
+    },
+    "clock": {
+      "added": 4,
+      "lost": 5,
+      "delta_pp": -0.104,
+      "interval95_pp": [
+        -0.938,
+        0.625
+      ]
+    },
+    "expire": {
+      "added": 0,
+      "lost": 1,
+      "delta_pp": -0.104,
+      "interval95_pp": [
+        -0.312,
+        0.0
+      ]
+    },
+    "latest": {
+      "added": 0,
+      "lost": 0,
+      "delta_pp": 0.0,
+      "interval95_pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "predict": {
+      "added": 2,
+      "lost": 1,
+      "delta_pp": 0.104,
+      "interval95_pp": [
+        -0.208,
+        0.417
+      ]
+    },
+    "relative": {
+      "added": 3,
+      "lost": 1,
+      "delta_pp": 0.208,
+      "interval95_pp": [
+        -0.208,
+        0.729
+      ]
+    },
+    "guard": {
+      "added": 0,
+      "lost": 0,
+      "delta_pp": 0.0,
+      "interval95_pp": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "geometry": {
+    "all": {
+      "events": 1320,
+      "underaged": 417,
+      "clear_now": 221,
+      "vacated": 65,
+      "clear": 312,
+      "contact": 746,
+      "unknown": 12,
+      "vacated_clear": 64,
+      "clear_both": 191,
+      "return_risk": 9
+    },
+    "phase": {
+      "fresh": {
+        "events": 702,
+        "underaged": 0,
+        "clear_now": 105,
+        "vacated": 0,
+        "clear": 148,
+        "contact": 385,
+        "unknown": 11,
+        "vacated_clear": 0,
+        "clear_both": 80,
+        "return_risk": 5
+      },
+      "held": {
+        "events": 245,
+        "underaged": 245,
+        "clear_now": 59,
+        "vacated": 21,
+        "clear": 87,
+        "contact": 117,
+        "unknown": 1,
+        "vacated_clear": 20,
+        "clear_both": 54,
+        "return_risk": 4
+      },
+      "missing": {
+        "events": 373,
+        "underaged": 172,
+        "clear_now": 57,
+        "vacated": 44,
+        "clear": 77,
+        "contact": 244,
+        "unknown": 0,
+        "vacated_clear": 44,
+        "clear_both": 57,
+        "return_risk": 0
+      }
+    },
+    "initial": {
+      "fresh": {
+        "events": 255,
+        "underaged": 0,
+        "clear_now": 38,
+        "vacated": 0,
+        "clear": 46,
+        "contact": 152,
+        "unknown": 2,
+        "vacated_clear": 0,
+        "clear_both": 26,
+        "return_risk": 4
+      },
+      "held": {
+        "events": 9,
+        "underaged": 9,
+        "clear_now": 1,
+        "vacated": 1,
+        "clear": 1,
+        "contact": 3,
+        "unknown": 0,
+        "vacated_clear": 1,
+        "clear_both": 1,
+        "return_risk": 0
+      },
+      "missing": {
+        "events": 49,
+        "underaged": 32,
+        "clear_now": 7,
+        "vacated": 5,
+        "clear": 10,
+        "contact": 33,
+        "unknown": 0,
+        "vacated_clear": 5,
+        "clear_both": 7,
+        "return_risk": 0
+      }
+    },
+    "ages": {
+      "0": 702,
+      "1": 308,
+      "10": 8,
+      "11": 4,
+      "2": 123,
+      "3": 57,
+      "4": 54,
+      "5": 30,
+      "6": 19,
+      "7": 6,
+      "8": 4,
+      "9": 5
+    },
+    "eligible": {
+      "late": {
+        "events": 373,
+        "underaged": 172,
+        "clear_now": 57,
+        "vacated": 44,
+        "clear": 77,
+        "contact": 244,
+        "unknown": 0,
+        "vacated_clear": 44,
+        "clear_both": 57,
+        "return_risk": 0
+      },
+      "expire": {
+        "events": 187,
+        "underaged": 116,
+        "clear_now": 42,
+        "vacated": 35,
+        "clear": 55,
+        "contact": 100,
+        "unknown": 0,
+        "vacated_clear": 35,
+        "clear_both": 42,
+        "return_risk": 0
+      },
+      "latest": {
+        "events": 94,
+        "underaged": 18,
+        "clear_now": 79,
+        "vacated": 4,
+        "clear": 70,
+        "contact": 7,
+        "unknown": 8,
+        "vacated_clear": 4,
+        "clear_both": 62,
+        "return_risk": 3
+      },
+      "predict": {
+        "events": 117,
+        "underaged": 35,
+        "clear_now": 89,
+        "vacated": 12,
+        "clear": 82,
+        "contact": 16,
+        "unknown": 8,
+        "vacated_clear": 12,
+        "clear_both": 72,
+        "return_risk": 3
+      },
+      "relative": {
+        "events": 165,
+        "underaged": 49,
+        "clear_now": 102,
+        "vacated": 13,
+        "clear": 112,
+        "contact": 29,
+        "unknown": 8,
+        "vacated_clear": 13,
+        "clear_both": 83,
+        "return_risk": 4
+      },
+      "guard": {
+        "events": 46,
+        "underaged": 7,
+        "clear_now": 45,
+        "vacated": 2,
+        "clear": 32,
+        "contact": 3,
+        "unknown": 8,
+        "vacated_clear": 2,
+        "clear_both": 31,
+        "return_risk": 3
+      }
+    },
+    "first": {
+      "late": {
+        "events": 159,
+        "underaged": 80,
+        "clear_now": 16,
+        "vacated": 7,
+        "clear": 25,
+        "contact": 115,
+        "unknown": 0,
+        "vacated_clear": 7,
+        "clear_both": 16,
+        "return_risk": 0
+      },
+      "expire": {
+        "events": 92,
+        "underaged": 53,
+        "clear_now": 23,
+        "vacated": 19,
+        "clear": 28,
+        "contact": 52,
+        "unknown": 0,
+        "vacated_clear": 19,
+        "clear_both": 23,
+        "return_risk": 0
+      },
+      "latest": {
+        "events": 64,
+        "underaged": 1,
+        "clear_now": 53,
+        "vacated": 0,
+        "clear": 48,
+        "contact": 4,
+        "unknown": 4,
+        "vacated_clear": 0,
+        "clear_both": 43,
+        "return_risk": 0
+      },
+      "predict": {
+        "events": 83,
+        "underaged": 18,
+        "clear_now": 59,
+        "vacated": 6,
+        "clear": 56,
+        "contact": 13,
+        "unknown": 4,
+        "vacated_clear": 6,
+        "clear_both": 49,
+        "return_risk": 0
+      },
+      "relative": {
+        "events": 101,
+        "underaged": 15,
+        "clear_now": 56,
+        "vacated": 1,
+        "clear": 62,
+        "contact": 23,
+        "unknown": 4,
+        "vacated_clear": 1,
+        "clear_both": 44,
+        "return_risk": 1
+      },
+      "guard": {
+        "events": 32,
+        "underaged": 0,
+        "clear_now": 31,
+        "vacated": 0,
+        "clear": 25,
+        "contact": 0,
+        "unknown": 4,
+        "vacated_clear": 0,
+        "clear_both": 24,
+        "return_risk": 0
+      }
+    },
+    "vacated_games": 46,
+    "vacated_clear_games": 45
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "arms": [
+    "ppo",
+    "fine",
+    "g3"
+  ],
+  "sensors": [
+    "camera",
+    "tracker"
+  ],
+  "opponents": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid",
+    "buzzer"
+  ],
+  "seeds": [
+    15400000,
+    15410000
+  ],
+  "layouts": 16,
+  "dr_seed": 15412040,
+  "shared_localization": true,
+  "learner_lidar": false,
+  "mode": "gold only; primary g3 vs ppo, both cameras; tracker opponent separate",
+  "order": "arm, opponent sensor, opponent, layout, candidate red then white",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "sha256": {
+    "E:\\guangdian\\strategy_v2\\g3_eval.py": "205f9bbbefc63e9298863f2c4e1f79c2c55dd1177dc76e5cfbbcc20344bbe2af",
+    "E:\\guangdian\\strategy_v2\\g3_train.py": "f034e12600f34dace4401f6ab90587e23f3164b65314f364b7b451407847bdc1",
+    "E:\\guangdian\\strategy_v2\\arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "E:\\guangdian\\strategy_v2\\match_runner.py": "75e51aa4eba49fd231812520d5cc2a1ced8e08c8cc62b1f63bae513c0cecab26",
+    "E:\\guangdian\\strategy_v2\\policy_net.py": "f5df3835497bc2fc115517d035c79946e748e933b53ed8fdf11411c6d7ce2bd7",
+    "E:\\guangdian\\strategy_v2\\skills.py": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+    "E:\\guangdian\\strategy_v2\\belief.py": "117231b54c1f4ade032e9045545212c2a19b3092eefe92d9a90191d7c1558487",
+    "E:\\guangdian\\strategy_v2\\opponent_model.py": "78809f704b03df92c07008937e1b350ebff5b927d2e5539c70d779705f89fcc6",
+    "E:\\guangdian\\strategy_v2\\hysteresis_switcher.py": "46f689a1b69732b3721f18aef5d0b5b60196e03acfcdf3a0b12a19e7a52ce6ee",
+    "E:\\guangdian\\strategy_v2\\obs_builder.py": "10b67c81bebe6b2fccc40f16ab7794cf897b7a13b189951bd796aa01a2549cbd",
+    "E:\\guangdian\\strategy_v2\\strategy_trials.py": "78f6df74f1178c6e2a4150c9567324fdbba9219787b046bdd95819262f2c7510",
+    "E:\\guangdian\\win_lab\\device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+    "E:\\guangdian\\win_lab\\warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f",
+    "E:\\guangdian\\strategy_v2\\results\\ppo_generalist\\policy_best.pt": "09b0b5fb98c5ee1eca51222a60c955314e3bbb9d2a17f799e83a31a4ad5e1e72",
+    "E:\\guangdian\\strategy_v2\\results\\psro_league\\br_round_2\\policy_best.pt": "085d490322f26ab1460baccb7ffe89f8f9adc00f2abefa1bb373ca571aec2bc2",
+    "E:\\guangdian\\strategy_v2\\results\\psro_league\\br_round_3\\policy_best.pt": "a71d254ef79c3a94d718d18b5706a2e2096ebb1b9b27edf7a1ee5fd3903da48a",
+    "E:\\guangdian\\strategy_v2\\results\\strategy_next\\gold_train\\policy_final.pt": "78170e68dbb80dcb179e870e6dc065e677a585f2dd9c6251375ca916a256be30",
+    "E:\\guangdian\\strategy_v2\\results\\g3\\train\\candidate.pt": "c7a9560ce2c1cbec506b69e8e09a472897a89e45419d19980adb1429ecdc0731",
+    "E:\\guangdian\\strategy_v2\\results\\g3\\train\\candidate.onnx": "a6da07ef06ed33b1d3abbcb625df80142c91f8a08eda5c9a5864707223279abc"
+  }
+}

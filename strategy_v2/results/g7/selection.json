@@ -1,0 +1,28 @@
+{
+  "protocol": "1b60b91920af8094f046a405ad917b4bac1bc36a644e41fd746080c6c6579b33",
+  "code": {
+    "g7_fit.py": "2aab8fa7bd2251f67ba582c1e95e309407ca05987f125ba273e6d933a2aa9ce1",
+    "g7_data.py": "ccff9c782b65eebd927a24b34aea69059d50d3e4752ffa99d556af544f177e45",
+    "g7_live.py": "64b7cea1347936982d47d843cff5a4d6860eead3990d0a5a8470eba7846d1ab5",
+    "g7_options.py": "be3fa62f38a2db4ca462e1585d1be9fac9fb9f89da31d829713873df9c89d8f0"
+  },
+  "methods": [
+    "ridge",
+    "forest"
+  ],
+  "limits": [
+    0.025,
+    0.075,
+    0.15
+  ],
+  "seed": 7121,
+  "fold": "board mod 4",
+  "training": "win difference vs mean of paired PPO and its repeated simulation; full-action data on eligible cases",
+  "selection": "Best out-of-fold net wins vs mean of two PPO runs, minimum 20 requests. Ties prefer fewer risk events then fewer requests. Shadow even when negative. No promotion.",
+  "primary": "All complete new test pairs. Win difference vs first PPO. If no action, retain first PPO.",
+  "secondary": "Compare to replay, separate domains, risk, and opponent commands. Command label uses dominant velocity axis and speed floor 0.1 m/s. 5.70 s main response endpoint.",
+  "versions": {
+    "sklearn": "1.6.1",
+    "numpy": "2.1.3"
+  }
+}

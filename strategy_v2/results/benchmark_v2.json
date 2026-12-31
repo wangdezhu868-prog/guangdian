@@ -1,0 +1,2589 @@
+{
+  "seed_base": 7000000,
+  "layouts": 12,
+  "opponents": [
+    "legacy_direct",
+    "legacy_poach",
+    "legacy_intercept",
+    "legacy_sweep",
+    "legacy_raid",
+    "legacy_switch_gate_race",
+    "v2_exile_raider",
+    "v2_stage_buzzer"
+  ],
+  "wall_seconds": 2526.62,
+  "canonical_lidar": {
+    "legacy_switch_gate_race": {
+      "valid": 191,
+      "wins": 79,
+      "losses": 112,
+      "ties": 0,
+      "invalid": 1,
+      "points_rate": 0.4136,
+      "win_rate": 0.4136,
+      "gold_games": 112,
+      "fouls_total": 1034,
+      "fouls_per_game": 5.414,
+      "switches_per_game": 0.0,
+      "per_opponent_rate": {
+        "legacy_direct": 0.75,
+        "legacy_poach": 0.4167,
+        "legacy_intercept": 0.375,
+        "legacy_sweep": 0.5833,
+        "legacy_raid": 0.4583,
+        "legacy_switch_gate_race": 0.4783,
+        "v2_exile_raider": 0.0833,
+        "v2_stage_buzzer": 0.1667
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 18,
+          "losses": 6,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 4,
+          "fouls": 121
+        },
+        "legacy_poach": {
+          "wins": 10,
+          "losses": 14,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 20,
+          "fouls": 78
+        },
+        "legacy_intercept": {
+          "wins": 9,
+          "losses": 15,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 240
+        },
+        "legacy_sweep": {
+          "wins": 14,
+          "losses": 10,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 21,
+          "fouls": 75
+        },
+        "legacy_raid": {
+          "wins": 11,
+          "losses": 13,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 184
+        },
+        "legacy_switch_gate_race": {
+          "wins": 11,
+          "losses": 12,
+          "ties": 0,
+          "invalid": 1,
+          "gold": 13,
+          "fouls": 107
+        },
+        "v2_exile_raider": {
+          "wins": 2,
+          "losses": 22,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 17,
+          "fouls": 134
+        },
+        "v2_stage_buzzer": {
+          "wins": 4,
+          "losses": 20,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 14,
+          "fouls": 95
+        }
+      },
+      "worst_opponent_rate": 0.0833,
+      "skill_usage": {
+        "return_x": 0,
+        "wall_slide_return": 0,
+        "l_combo_score": 0,
+        "exile_clear": 0,
+        "king_exile": 0,
+        "stage_buzzer_beater": 0,
+        "tempo_intercept": 0,
+        "shadow_guard": 0,
+        "active_recon_raid": 0,
+        "scatter_split": 0,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "legacy_raid": {
+      "valid": 191,
+      "wins": 92,
+      "losses": 99,
+      "ties": 0,
+      "invalid": 1,
+      "points_rate": 0.4817,
+      "win_rate": 0.4817,
+      "gold_games": 109,
+      "fouls_total": 1130,
+      "fouls_per_game": 5.916,
+      "switches_per_game": 0.0,
+      "per_opponent_rate": {
+        "legacy_direct": 0.8333,
+        "legacy_poach": 0.5833,
+        "legacy_intercept": 0.625,
+        "legacy_sweep": 0.5417,
+        "legacy_raid": 0.625,
+        "legacy_switch_gate_race": 0.375,
+        "v2_exile_raider": 0.1739,
+        "v2_stage_buzzer": 0.0833
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 20,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 1,
+          "fouls": 80
+        },
+        "legacy_poach": {
+          "wins": 14,
+          "losses": 10,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 15,
+          "fouls": 134
+        },
+        "legacy_intercept": {
+          "wins": 15,
+          "losses": 9,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 161
+        },
+        "legacy_sweep": {
+          "wins": 13,
+          "losses": 11,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 21,
+          "fouls": 97
+        },
+        "legacy_raid": {
+          "wins": 15,
+          "losses": 9,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 19,
+          "fouls": 128
+        },
+        "legacy_switch_gate_race": {
+          "wins": 9,
+          "losses": 15,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 240
+        },
+        "v2_exile_raider": {
+          "wins": 4,
+          "losses": 19,
+          "ties": 0,
+          "invalid": 1,
+          "gold": 15,
+          "fouls": 238
+        },
+        "v2_stage_buzzer": {
+          "wins": 2,
+          "losses": 22,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 52
+        }
+      },
+      "worst_opponent_rate": 0.0833,
+      "skill_usage": {
+        "return_x": 0,
+        "wall_slide_return": 0,
+        "l_combo_score": 0,
+        "exile_clear": 0,
+        "king_exile": 0,
+        "stage_buzzer_beater": 0,
+        "tempo_intercept": 0,
+        "shadow_guard": 0,
+        "active_recon_raid": 0,
+        "scatter_split": 0,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "v2_hysteresis": {
+      "valid": 190,
+      "wins": 156,
+      "losses": 32,
+      "ties": 2,
+      "invalid": 2,
+      "points_rate": 0.8263,
+      "win_rate": 0.8211,
+      "gold_games": 128,
+      "fouls_total": 110,
+      "fouls_per_game": 0.579,
+      "switches_per_game": 26.79,
+      "per_opponent_rate": {
+        "legacy_direct": 0.9583,
+        "legacy_poach": 0.8333,
+        "legacy_intercept": 0.875,
+        "legacy_sweep": 0.9583,
+        "legacy_raid": 0.9167,
+        "legacy_switch_gate_race": 0.9583,
+        "v2_exile_raider": 0.5909,
+        "v2_stage_buzzer": 0.5
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 13
+        },
+        "legacy_poach": {
+          "wins": 20,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 11,
+          "fouls": 8
+        },
+        "legacy_intercept": {
+          "wins": 21,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 8
+        },
+        "legacy_sweep": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 22,
+          "fouls": 11
+        },
+        "legacy_raid": {
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 5
+        },
+        "legacy_switch_gate_race": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 21,
+          "fouls": 30
+        },
+        "v2_exile_raider": {
+          "wins": 12,
+          "losses": 8,
+          "ties": 2,
+          "invalid": 2,
+          "gold": 21,
+          "fouls": 16
+        },
+        "v2_stage_buzzer": {
+          "wins": 12,
+          "losses": 12,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 22,
+          "fouls": 19
+        }
+      },
+      "worst_opponent_rate": 0.5,
+      "skill_usage": {
+        "return_x": 938,
+        "wall_slide_return": 1073,
+        "l_combo_score": 563,
+        "exile_clear": 499,
+        "king_exile": 776,
+        "stage_buzzer_beater": 1014,
+        "tempo_intercept": 50,
+        "shadow_guard": 1480,
+        "active_recon_raid": 2727,
+        "scatter_split": 26,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "ppo_generalist": {
+      "valid": 190,
+      "wins": 165,
+      "losses": 25,
+      "ties": 0,
+      "invalid": 2,
+      "points_rate": 0.8684,
+      "win_rate": 0.8684,
+      "gold_games": 150,
+      "fouls_total": 129,
+      "fouls_per_game": 0.679,
+      "switches_per_game": 15.76,
+      "per_opponent_rate": {
+        "legacy_direct": 0.9167,
+        "legacy_poach": 0.9583,
+        "legacy_intercept": 1.0,
+        "legacy_sweep": 0.9583,
+        "legacy_raid": 1.0,
+        "legacy_switch_gate_race": 1.0,
+        "v2_exile_raider": 0.5417,
+        "v2_stage_buzzer": 0.5455
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 35
+        },
+        "legacy_poach": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 19,
+          "fouls": 7
+        },
+        "legacy_intercept": {
+          "wins": 24,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 16
+        },
+        "legacy_sweep": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 23,
+          "fouls": 21
+        },
+        "legacy_raid": {
+          "wins": 24,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 20,
+          "fouls": 11
+        },
+        "legacy_switch_gate_race": {
+          "wins": 24,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 19,
+          "fouls": 8
+        },
+        "v2_exile_raider": {
+          "wins": 13,
+          "losses": 11,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 24,
+          "fouls": 16
+        },
+        "v2_stage_buzzer": {
+          "wins": 12,
+          "losses": 10,
+          "ties": 0,
+          "invalid": 2,
+          "gold": 22,
+          "fouls": 15
+        }
+      },
+      "worst_opponent_rate": 0.5417,
+      "skill_usage": {
+        "return_x": 831,
+        "wall_slide_return": 543,
+        "l_combo_score": 398,
+        "exile_clear": 433,
+        "king_exile": 605,
+        "stage_buzzer_beater": 380,
+        "tempo_intercept": 24,
+        "shadow_guard": 1701,
+        "active_recon_raid": 2858,
+        "scatter_split": 20,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "psro_bpr_meta": {
+      "valid": 191,
+      "wins": 157,
+      "losses": 34,
+      "ties": 0,
+      "invalid": 1,
+      "points_rate": 0.822,
+      "win_rate": 0.822,
+      "gold_games": 161,
+      "fouls_total": 104,
+      "fouls_per_game": 0.545,
+      "switches_per_game": 16.24,
+      "per_opponent_rate": {
+        "legacy_direct": 0.9583,
+        "legacy_poach": 0.9583,
+        "legacy_intercept": 0.9167,
+        "legacy_sweep": 0.9583,
+        "legacy_raid": 0.9565,
+        "legacy_switch_gate_race": 0.9167,
+        "v2_exile_raider": 0.5,
+        "v2_stage_buzzer": 0.4167
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 7
+        },
+        "legacy_poach": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 22,
+          "fouls": 4
+        },
+        "legacy_intercept": {
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 15,
+          "fouls": 12
+        },
+        "legacy_sweep": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 22,
+          "fouls": 9
+        },
+        "legacy_raid": {
+          "wins": 22,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 1,
+          "gold": 21,
+          "fouls": 6
+        },
+        "legacy_switch_gate_race": {
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 22,
+          "fouls": 11
+        },
+        "v2_exile_raider": {
+          "wins": 12,
+          "losses": 12,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 24,
+          "fouls": 30
+        },
+        "v2_stage_buzzer": {
+          "wins": 10,
+          "losses": 14,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 22,
+          "fouls": 25
+        }
+      },
+      "worst_opponent_rate": 0.4167,
+      "skill_usage": {
+        "return_x": 842,
+        "wall_slide_return": 590,
+        "l_combo_score": 379,
+        "exile_clear": 412,
+        "king_exile": 655,
+        "stage_buzzer_beater": 460,
+        "tempo_intercept": 13,
+        "shadow_guard": 2070,
+        "active_recon_raid": 2790,
+        "scatter_split": 28,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "psro_robust(psro_br_2)": {
+      "valid": 191,
+      "wins": 159,
+      "losses": 32,
+      "ties": 0,
+      "invalid": 1,
+      "points_rate": 0.8325,
+      "win_rate": 0.8325,
+      "gold_games": 138,
+      "fouls_total": 118,
+      "fouls_per_game": 0.618,
+      "switches_per_game": 16.51,
+      "per_opponent_rate": {
+        "legacy_direct": 0.875,
+        "legacy_poach": 0.9167,
+        "legacy_intercept": 0.9583,
+        "legacy_sweep": 0.9583,
+        "legacy_raid": 0.9167,
+        "legacy_switch_gate_race": 0.9583,
+        "v2_exile_raider": 0.5,
+        "v2_stage_buzzer": 0.5652
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 21,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 14
+        },
+        "legacy_poach": {
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 15,
+          "fouls": 10
+        },
+        "legacy_intercept": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 11
+        },
+        "legacy_sweep": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 20,
+          "fouls": 12
+        },
+        "legacy_raid": {
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 19,
+          "fouls": 9
+        },
+        "legacy_switch_gate_race": {
+          "wins": 23,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 19,
+          "fouls": 10
+        },
+        "v2_exile_raider": {
+          "wins": 12,
+          "losses": 12,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 24,
+          "fouls": 27
+        },
+        "v2_stage_buzzer": {
+          "wins": 13,
+          "losses": 10,
+          "ties": 0,
+          "invalid": 1,
+          "gold": 18,
+          "fouls": 25
+        }
+      },
+      "worst_opponent_rate": 0.5,
+      "skill_usage": {
+        "return_x": 825,
+        "wall_slide_return": 602,
+        "l_combo_score": 374,
+        "exile_clear": 419,
+        "king_exile": 622,
+        "stage_buzzer_beater": 441,
+        "tempo_intercept": 22,
+        "shadow_guard": 1803,
+        "active_recon_raid": 2643,
+        "scatter_split": 31,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "psro_nash(psro_br_1)": {
+      "valid": 191,
+      "wins": 154,
+      "losses": 37,
+      "ties": 0,
+      "invalid": 1,
+      "points_rate": 0.8063,
+      "win_rate": 0.8063,
+      "gold_games": 149,
+      "fouls_total": 136,
+      "fouls_per_game": 0.712,
+      "switches_per_game": 15.41,
+      "per_opponent_rate": {
+        "legacy_direct": 0.9167,
+        "legacy_poach": 0.9565,
+        "legacy_intercept": 0.9167,
+        "legacy_sweep": 1.0,
+        "legacy_raid": 0.8333,
+        "legacy_switch_gate_race": 0.9167,
+        "v2_exile_raider": 0.4167,
+        "v2_stage_buzzer": 0.5
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 15,
+          "fouls": 18
+        },
+        "legacy_poach": {
+          "wins": 22,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 1,
+          "gold": 20,
+          "fouls": 6
+        },
+        "legacy_intercept": {
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 14,
+          "fouls": 24
+        },
+        "legacy_sweep": {
+          "wins": 24,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 23,
+          "fouls": 14
+        },
+        "legacy_raid": {
+          "wins": 20,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 17,
+          "fouls": 26
+        },
+        "legacy_switch_gate_race": {
+          "wins": 22,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 10
+        },
+        "v2_exile_raider": {
+          "wins": 10,
+          "losses": 14,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 21,
+          "fouls": 20
+        },
+        "v2_stage_buzzer": {
+          "wins": 12,
+          "losses": 12,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 23,
+          "fouls": 18
+        }
+      },
+      "worst_opponent_rate": 0.4167,
+      "skill_usage": {
+        "return_x": 833,
+        "wall_slide_return": 609,
+        "l_combo_score": 353,
+        "exile_clear": 390,
+        "king_exile": 628,
+        "stage_buzzer_beater": 437,
+        "tempo_intercept": 17,
+        "shadow_guard": 2120,
+        "active_recon_raid": 2942,
+        "scatter_split": 23,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    }
+  },
+  "canonical_lidar_vs_legacy_switch": {
+    "legacy_raid": {
+      "common_games": 190,
+      "diff_pp": 6.18,
+      "ci95": [
+        0.31,
+        11.98
+      ]
+    },
+    "v2_hysteresis": {
+      "common_games": 189,
+      "diff_pp": 41.01,
+      "ci95": [
+        31.81,
+        47.4
+      ]
+    },
+    "ppo_generalist": {
+      "common_games": 189,
+      "diff_pp": 44.79,
+      "ci95": [
+        36.67,
+        51.88
+      ]
+    },
+    "psro_bpr_meta": {
+      "common_games": 190,
+      "diff_pp": 40.28,
+      "ci95": [
+        28.47,
+        48.68
+      ]
+    },
+    "psro_robust(psro_br_2)": {
+      "common_games": 190,
+      "diff_pp": 41.35,
+      "ci95": [
+        31.15,
+        49.04
+      ]
+    },
+    "psro_nash(psro_br_1)": {
+      "common_games": 190,
+      "diff_pp": 38.72,
+      "ci95": [
+        28.51,
+        46.56
+      ]
+    }
+  },
+  "ablation_no_lidar": {
+    "legacy_switch_gate_race": {
+      "valid": 127,
+      "wins": 57,
+      "losses": 70,
+      "ties": 0,
+      "invalid": 1,
+      "points_rate": 0.4488,
+      "win_rate": 0.4488,
+      "gold_games": 73,
+      "fouls_total": 951,
+      "fouls_per_game": 7.488,
+      "switches_per_game": 0.0,
+      "per_opponent_rate": {
+        "legacy_direct": 0.75,
+        "legacy_poach": 0.5,
+        "legacy_intercept": 0.25,
+        "legacy_sweep": 0.6,
+        "legacy_raid": 0.4375,
+        "legacy_switch_gate_race": 0.5,
+        "v2_exile_raider": 0.3125,
+        "v2_stage_buzzer": 0.25
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 12,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 1,
+          "fouls": 137
+        },
+        "legacy_poach": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 166
+        },
+        "legacy_intercept": {
+          "wins": 4,
+          "losses": 12,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 150
+        },
+        "legacy_sweep": {
+          "wins": 9,
+          "losses": 6,
+          "ties": 0,
+          "invalid": 1,
+          "gold": 11,
+          "fouls": 100
+        },
+        "legacy_raid": {
+          "wins": 7,
+          "losses": 9,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 132
+        },
+        "legacy_switch_gate_race": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 58
+        },
+        "v2_exile_raider": {
+          "wins": 5,
+          "losses": 11,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 11,
+          "fouls": 116
+        },
+        "v2_stage_buzzer": {
+          "wins": 4,
+          "losses": 12,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 92
+        }
+      },
+      "worst_opponent_rate": 0.25,
+      "skill_usage": {
+        "return_x": 0,
+        "wall_slide_return": 0,
+        "l_combo_score": 0,
+        "exile_clear": 0,
+        "king_exile": 0,
+        "stage_buzzer_beater": 0,
+        "tempo_intercept": 0,
+        "shadow_guard": 0,
+        "active_recon_raid": 0,
+        "scatter_split": 0,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "legacy_raid": {
+      "valid": 127,
+      "wins": 55,
+      "losses": 71,
+      "ties": 1,
+      "invalid": 1,
+      "points_rate": 0.437,
+      "win_rate": 0.4331,
+      "gold_games": 68,
+      "fouls_total": 853,
+      "fouls_per_game": 6.717,
+      "switches_per_game": 0.0,
+      "per_opponent_rate": {
+        "legacy_direct": 0.9375,
+        "legacy_poach": 0.25,
+        "legacy_intercept": 0.6667,
+        "legacy_sweep": 0.625,
+        "legacy_raid": 0.4375,
+        "legacy_switch_gate_race": 0.4688,
+        "v2_exile_raider": 0.0,
+        "v2_stage_buzzer": 0.125
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 0,
+          "fouls": 172
+        },
+        "legacy_poach": {
+          "wins": 4,
+          "losses": 12,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 138
+        },
+        "legacy_intercept": {
+          "wins": 10,
+          "losses": 5,
+          "ties": 0,
+          "invalid": 1,
+          "gold": 5,
+          "fouls": 228
+        },
+        "legacy_sweep": {
+          "wins": 10,
+          "losses": 6,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 14,
+          "fouls": 38
+        },
+        "legacy_raid": {
+          "wins": 7,
+          "losses": 9,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 47
+        },
+        "legacy_switch_gate_race": {
+          "wins": 7,
+          "losses": 8,
+          "ties": 1,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 95
+        },
+        "v2_exile_raider": {
+          "wins": 0,
+          "losses": 16,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 70
+        },
+        "v2_stage_buzzer": {
+          "wins": 2,
+          "losses": 14,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 65
+        }
+      },
+      "worst_opponent_rate": 0.0,
+      "skill_usage": {
+        "return_x": 0,
+        "wall_slide_return": 0,
+        "l_combo_score": 0,
+        "exile_clear": 0,
+        "king_exile": 0,
+        "stage_buzzer_beater": 0,
+        "tempo_intercept": 0,
+        "shadow_guard": 0,
+        "active_recon_raid": 0,
+        "scatter_split": 0,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "v2_hysteresis": {
+      "valid": 128,
+      "wins": 95,
+      "losses": 32,
+      "ties": 1,
+      "invalid": 0,
+      "points_rate": 0.7461,
+      "win_rate": 0.7422,
+      "gold_games": 87,
+      "fouls_total": 947,
+      "fouls_per_game": 7.398,
+      "switches_per_game": 24.95,
+      "per_opponent_rate": {
+        "legacy_direct": 0.875,
+        "legacy_poach": 0.875,
+        "legacy_intercept": 0.75,
+        "legacy_sweep": 0.9375,
+        "legacy_raid": 0.8125,
+        "legacy_switch_gate_race": 0.8125,
+        "v2_exile_raider": 0.5312,
+        "v2_stage_buzzer": 0.375
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 2,
+          "fouls": 88
+        },
+        "legacy_poach": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 171
+        },
+        "legacy_intercept": {
+          "wins": 12,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 76
+        },
+        "legacy_sweep": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 14,
+          "fouls": 157
+        },
+        "legacy_raid": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 81
+        },
+        "legacy_switch_gate_race": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 51
+        },
+        "v2_exile_raider": {
+          "wins": 8,
+          "losses": 7,
+          "ties": 1,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 218
+        },
+        "v2_stage_buzzer": {
+          "wins": 6,
+          "losses": 10,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 105
+        }
+      },
+      "worst_opponent_rate": 0.375,
+      "skill_usage": {
+        "return_x": 700,
+        "wall_slide_return": 670,
+        "l_combo_score": 448,
+        "exile_clear": 308,
+        "king_exile": 570,
+        "stage_buzzer_beater": 681,
+        "tempo_intercept": 39,
+        "shadow_guard": 739,
+        "active_recon_raid": 1512,
+        "scatter_split": 17,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "ppo_generalist": {
+      "valid": 128,
+      "wins": 112,
+      "losses": 16,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.875,
+      "win_rate": 0.875,
+      "gold_games": 97,
+      "fouls_total": 835,
+      "fouls_per_game": 6.523,
+      "switches_per_game": 15.77,
+      "per_opponent_rate": {
+        "legacy_direct": 1.0,
+        "legacy_poach": 1.0,
+        "legacy_intercept": 1.0,
+        "legacy_sweep": 1.0,
+        "legacy_raid": 1.0,
+        "legacy_switch_gate_race": 0.9375,
+        "v2_exile_raider": 0.5625,
+        "v2_stage_buzzer": 0.5
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 5,
+          "fouls": 60
+        },
+        "legacy_poach": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 132
+        },
+        "legacy_intercept": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 67
+        },
+        "legacy_sweep": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 15,
+          "fouls": 63
+        },
+        "legacy_raid": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 98
+        },
+        "legacy_switch_gate_race": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 111
+        },
+        "v2_exile_raider": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 172
+        },
+        "v2_stage_buzzer": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 132
+        }
+      },
+      "worst_opponent_rate": 0.5,
+      "skill_usage": {
+        "return_x": 618,
+        "wall_slide_return": 503,
+        "l_combo_score": 280,
+        "exile_clear": 259,
+        "king_exile": 416,
+        "stage_buzzer_beater": 337,
+        "tempo_intercept": 14,
+        "shadow_guard": 1585,
+        "active_recon_raid": 1614,
+        "scatter_split": 12,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "psro_bpr_meta": {
+      "valid": 128,
+      "wins": 103,
+      "losses": 25,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.8047,
+      "win_rate": 0.8047,
+      "gold_games": 89,
+      "fouls_total": 960,
+      "fouls_per_game": 7.5,
+      "switches_per_game": 15.55,
+      "per_opponent_rate": {
+        "legacy_direct": 0.875,
+        "legacy_poach": 0.875,
+        "legacy_intercept": 0.9375,
+        "legacy_sweep": 1.0,
+        "legacy_raid": 0.875,
+        "legacy_switch_gate_race": 1.0,
+        "v2_exile_raider": 0.375,
+        "v2_stage_buzzer": 0.5
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 3,
+          "fouls": 185
+        },
+        "legacy_poach": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 53
+        },
+        "legacy_intercept": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 61
+        },
+        "legacy_sweep": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 52
+        },
+        "legacy_raid": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 265
+        },
+        "legacy_switch_gate_race": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 14,
+          "fouls": 84
+        },
+        "v2_exile_raider": {
+          "wins": 6,
+          "losses": 10,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 164
+        },
+        "v2_stage_buzzer": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 96
+        }
+      },
+      "worst_opponent_rate": 0.375,
+      "skill_usage": {
+        "return_x": 619,
+        "wall_slide_return": 483,
+        "l_combo_score": 267,
+        "exile_clear": 257,
+        "king_exile": 438,
+        "stage_buzzer_beater": 303,
+        "tempo_intercept": 18,
+        "shadow_guard": 1908,
+        "active_recon_raid": 1758,
+        "scatter_split": 18,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "psro_robust(psro_br_2)": {
+      "valid": 127,
+      "wins": 106,
+      "losses": 21,
+      "ties": 0,
+      "invalid": 1,
+      "points_rate": 0.8346,
+      "win_rate": 0.8346,
+      "gold_games": 91,
+      "fouls_total": 785,
+      "fouls_per_game": 6.181,
+      "switches_per_game": 15.9,
+      "per_opponent_rate": {
+        "legacy_direct": 0.9375,
+        "legacy_poach": 0.8125,
+        "legacy_intercept": 0.8125,
+        "legacy_sweep": 1.0,
+        "legacy_raid": 0.9375,
+        "legacy_switch_gate_race": 1.0,
+        "v2_exile_raider": 0.5625,
+        "v2_stage_buzzer": 0.625
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 104
+        },
+        "legacy_poach": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 11,
+          "fouls": 66
+        },
+        "legacy_intercept": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 107
+        },
+        "legacy_sweep": {
+          "wins": 15,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 1,
+          "gold": 15,
+          "fouls": 116
+        },
+        "legacy_raid": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 54
+        },
+        "legacy_switch_gate_race": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 11,
+          "fouls": 96
+        },
+        "v2_exile_raider": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 137
+        },
+        "v2_stage_buzzer": {
+          "wins": 10,
+          "losses": 6,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 15,
+          "fouls": 105
+        }
+      },
+      "worst_opponent_rate": 0.5625,
+      "skill_usage": {
+        "return_x": 646,
+        "wall_slide_return": 445,
+        "l_combo_score": 291,
+        "exile_clear": 264,
+        "king_exile": 402,
+        "stage_buzzer_beater": 288,
+        "tempo_intercept": 10,
+        "shadow_guard": 1300,
+        "active_recon_raid": 1733,
+        "scatter_split": 12,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "psro_nash(psro_br_1)": {
+      "valid": 128,
+      "wins": 106,
+      "losses": 21,
+      "ties": 1,
+      "invalid": 0,
+      "points_rate": 0.832,
+      "win_rate": 0.8281,
+      "gold_games": 88,
+      "fouls_total": 849,
+      "fouls_per_game": 6.633,
+      "switches_per_game": 15.63,
+      "per_opponent_rate": {
+        "legacy_direct": 0.9375,
+        "legacy_poach": 0.8125,
+        "legacy_intercept": 0.875,
+        "legacy_sweep": 1.0,
+        "legacy_raid": 0.9375,
+        "legacy_switch_gate_race": 1.0,
+        "v2_exile_raider": 0.5312,
+        "v2_stage_buzzer": 0.5625
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 111
+        },
+        "legacy_poach": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 45
+        },
+        "legacy_intercept": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 103
+        },
+        "legacy_sweep": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 14,
+          "fouls": 120
+        },
+        "legacy_raid": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 101
+        },
+        "legacy_switch_gate_race": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 96
+        },
+        "v2_exile_raider": {
+          "wins": 8,
+          "losses": 7,
+          "ties": 1,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 128
+        },
+        "v2_stage_buzzer": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 145
+        }
+      },
+      "worst_opponent_rate": 0.5312,
+      "skill_usage": {
+        "return_x": 620,
+        "wall_slide_return": 467,
+        "l_combo_score": 281,
+        "exile_clear": 295,
+        "king_exile": 389,
+        "stage_buzzer_beater": 265,
+        "tempo_intercept": 9,
+        "shadow_guard": 2008,
+        "active_recon_raid": 1748,
+        "scatter_split": 18,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    }
+  },
+  "ablation_no_lidar_vs_legacy_switch": {
+    "legacy_raid": {
+      "common_games": 126,
+      "diff_pp": -1.82,
+      "ci95": [
+        -8.12,
+        3.75
+      ]
+    },
+    "v2_hysteresis": {
+      "common_games": 127,
+      "diff_pp": 29.71,
+      "ci95": [
+        17.19,
+        40.68
+      ]
+    },
+    "ppo_generalist": {
+      "common_games": 127,
+      "diff_pp": 42.55,
+      "ci95": [
+        35.94,
+        48.8
+      ]
+    },
+    "psro_bpr_meta": {
+      "common_games": 127,
+      "diff_pp": 35.31,
+      "ci95": [
+        27.37,
+        42.97
+      ]
+    },
+    "psro_robust(psro_br_2)": {
+      "common_games": 126,
+      "diff_pp": 38.84,
+      "ci95": [
+        25.0,
+        50.0
+      ]
+    },
+    "psro_nash(psro_br_1)": {
+      "common_games": 127,
+      "diff_pp": 38.2,
+      "ci95": [
+        29.62,
+        46.48
+      ]
+    }
+  },
+  "golden_shootout": {
+    "legacy_raid": {
+      "valid": 48,
+      "wins": 24,
+      "losses": 24,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.5,
+      "median_win_time_s": 7.89
+    },
+    "v2_hysteresis": {
+      "valid": 48,
+      "wins": 47,
+      "losses": 1,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.9792,
+      "median_win_time_s": 5.73
+    },
+    "ppo_generalist": {
+      "valid": 48,
+      "wins": 46,
+      "losses": 2,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.9583,
+      "median_win_time_s": 5.02
+    },
+    "psro_bpr_meta": {
+      "valid": 48,
+      "wins": 45,
+      "losses": 3,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.9375,
+      "median_win_time_s": 5.18
+    },
+    "psro_robust(psro_br_2)": {
+      "valid": 48,
+      "wins": 45,
+      "losses": 3,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.9375,
+      "median_win_time_s": 5.18
+    },
+    "psro_nash(psro_br_1)": {
+      "valid": 48,
+      "wins": 46,
+      "losses": 2,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.9583,
+      "median_win_time_s": 5.06
+    }
+  },
+  "dr_stress": {
+    "legacy_switch_gate_race": {
+      "valid": 128,
+      "wins": 58,
+      "losses": 69,
+      "ties": 1,
+      "invalid": 0,
+      "points_rate": 0.457,
+      "win_rate": 0.4531,
+      "gold_games": 68,
+      "fouls_total": 539,
+      "fouls_per_game": 4.211,
+      "switches_per_game": 0.0,
+      "per_opponent_rate": {
+        "legacy_direct": 0.75,
+        "legacy_poach": 0.75,
+        "legacy_intercept": 0.5,
+        "legacy_sweep": 0.4062,
+        "legacy_raid": 0.4375,
+        "legacy_switch_gate_race": 0.5625,
+        "v2_exile_raider": 0.1875,
+        "v2_stage_buzzer": 0.0625
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 12,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 5,
+          "fouls": 71
+        },
+        "legacy_poach": {
+          "wins": 12,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 69
+        },
+        "legacy_intercept": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 87
+        },
+        "legacy_sweep": {
+          "wins": 6,
+          "losses": 9,
+          "ties": 1,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 47
+        },
+        "legacy_raid": {
+          "wins": 7,
+          "losses": 9,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 11,
+          "fouls": 86
+        },
+        "legacy_switch_gate_race": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 5,
+          "fouls": 109
+        },
+        "v2_exile_raider": {
+          "wins": 3,
+          "losses": 13,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 33
+        },
+        "v2_stage_buzzer": {
+          "wins": 1,
+          "losses": 15,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 37
+        }
+      },
+      "worst_opponent_rate": 0.0625,
+      "skill_usage": {
+        "return_x": 0,
+        "wall_slide_return": 0,
+        "l_combo_score": 0,
+        "exile_clear": 0,
+        "king_exile": 0,
+        "stage_buzzer_beater": 0,
+        "tempo_intercept": 0,
+        "shadow_guard": 0,
+        "active_recon_raid": 0,
+        "scatter_split": 0,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "legacy_raid": {
+      "valid": 128,
+      "wins": 66,
+      "losses": 62,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.5156,
+      "win_rate": 0.5156,
+      "gold_games": 58,
+      "fouls_total": 712,
+      "fouls_per_game": 5.562,
+      "switches_per_game": 0.0,
+      "per_opponent_rate": {
+        "legacy_direct": 0.8125,
+        "legacy_poach": 0.5625,
+        "legacy_intercept": 0.5,
+        "legacy_sweep": 0.5625,
+        "legacy_raid": 0.5625,
+        "legacy_switch_gate_race": 0.375,
+        "v2_exile_raider": 0.4375,
+        "v2_stage_buzzer": 0.3125
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 4,
+          "fouls": 81
+        },
+        "legacy_poach": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 160
+        },
+        "legacy_intercept": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 6,
+          "fouls": 109
+        },
+        "legacy_sweep": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 45
+        },
+        "legacy_raid": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 83
+        },
+        "legacy_switch_gate_race": {
+          "wins": 6,
+          "losses": 10,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 96
+        },
+        "v2_exile_raider": {
+          "wins": 7,
+          "losses": 9,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 105
+        },
+        "v2_stage_buzzer": {
+          "wins": 5,
+          "losses": 11,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 5,
+          "fouls": 33
+        }
+      },
+      "worst_opponent_rate": 0.3125,
+      "skill_usage": {
+        "return_x": 0,
+        "wall_slide_return": 0,
+        "l_combo_score": 0,
+        "exile_clear": 0,
+        "king_exile": 0,
+        "stage_buzzer_beater": 0,
+        "tempo_intercept": 0,
+        "shadow_guard": 0,
+        "active_recon_raid": 0,
+        "scatter_split": 0,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "v2_hysteresis": {
+      "valid": 128,
+      "wins": 98,
+      "losses": 30,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.7656,
+      "win_rate": 0.7656,
+      "gold_games": 62,
+      "fouls_total": 79,
+      "fouls_per_game": 0.617,
+      "switches_per_game": 29.25,
+      "per_opponent_rate": {
+        "legacy_direct": 0.8125,
+        "legacy_poach": 0.8125,
+        "legacy_intercept": 0.875,
+        "legacy_sweep": 1.0,
+        "legacy_raid": 0.8125,
+        "legacy_switch_gate_race": 0.875,
+        "v2_exile_raider": 0.4375,
+        "v2_stage_buzzer": 0.5
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 3,
+          "fouls": 8
+        },
+        "legacy_poach": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 4,
+          "fouls": 4
+        },
+        "legacy_intercept": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 5,
+          "fouls": 15
+        },
+        "legacy_sweep": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 15
+        },
+        "legacy_raid": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 11,
+          "fouls": 7
+        },
+        "legacy_switch_gate_race": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 6,
+          "fouls": 6
+        },
+        "v2_exile_raider": {
+          "wins": 7,
+          "losses": 9,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 11
+        },
+        "v2_stage_buzzer": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 13
+        }
+      },
+      "worst_opponent_rate": 0.4375,
+      "skill_usage": {
+        "return_x": 824,
+        "wall_slide_return": 550,
+        "l_combo_score": 491,
+        "exile_clear": 319,
+        "king_exile": 695,
+        "stage_buzzer_beater": 862,
+        "tempo_intercept": 60,
+        "shadow_guard": 652,
+        "active_recon_raid": 899,
+        "scatter_split": 15,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "ppo_generalist": {
+      "valid": 127,
+      "wins": 99,
+      "losses": 28,
+      "ties": 0,
+      "invalid": 1,
+      "points_rate": 0.7795,
+      "win_rate": 0.7795,
+      "gold_games": 69,
+      "fouls_total": 73,
+      "fouls_per_game": 0.575,
+      "switches_per_game": 14.28,
+      "per_opponent_rate": {
+        "legacy_direct": 0.6875,
+        "legacy_poach": 0.75,
+        "legacy_intercept": 1.0,
+        "legacy_sweep": 1.0,
+        "legacy_raid": 0.9375,
+        "legacy_switch_gate_race": 0.75,
+        "v2_exile_raider": 0.625,
+        "v2_stage_buzzer": 0.5
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 11,
+          "losses": 5,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 1,
+          "fouls": 6
+        },
+        "legacy_poach": {
+          "wins": 12,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 5
+        },
+        "legacy_intercept": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 8
+        },
+        "legacy_sweep": {
+          "wins": 15,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 1,
+          "gold": 10,
+          "fouls": 10
+        },
+        "legacy_raid": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 8
+        },
+        "legacy_switch_gate_race": {
+          "wins": 12,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 14
+        },
+        "v2_exile_raider": {
+          "wins": 10,
+          "losses": 6,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 11,
+          "fouls": 7
+        },
+        "v2_stage_buzzer": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 15
+        }
+      },
+      "worst_opponent_rate": 0.5,
+      "skill_usage": {
+        "return_x": 708,
+        "wall_slide_return": 362,
+        "l_combo_score": 288,
+        "exile_clear": 209,
+        "king_exile": 367,
+        "stage_buzzer_beater": 320,
+        "tempo_intercept": 20,
+        "shadow_guard": 822,
+        "active_recon_raid": 840,
+        "scatter_split": 15,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "psro_bpr_meta": {
+      "valid": 128,
+      "wins": 99,
+      "losses": 29,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.7734,
+      "win_rate": 0.7734,
+      "gold_games": 70,
+      "fouls_total": 79,
+      "fouls_per_game": 0.617,
+      "switches_per_game": 14.87,
+      "per_opponent_rate": {
+        "legacy_direct": 0.875,
+        "legacy_poach": 1.0,
+        "legacy_intercept": 0.8125,
+        "legacy_sweep": 0.9375,
+        "legacy_raid": 0.8125,
+        "legacy_switch_gate_race": 0.75,
+        "v2_exile_raider": 0.5625,
+        "v2_stage_buzzer": 0.4375
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 5,
+          "fouls": 8
+        },
+        "legacy_poach": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 14,
+          "fouls": 10
+        },
+        "legacy_intercept": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 2,
+          "fouls": 8
+        },
+        "legacy_sweep": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 11
+        },
+        "legacy_raid": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 6
+        },
+        "legacy_switch_gate_race": {
+          "wins": 12,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 13
+        },
+        "v2_exile_raider": {
+          "wins": 9,
+          "losses": 7,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 11
+        },
+        "v2_stage_buzzer": {
+          "wins": 7,
+          "losses": 9,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 13,
+          "fouls": 12
+        }
+      },
+      "worst_opponent_rate": 0.4375,
+      "skill_usage": {
+        "return_x": 656,
+        "wall_slide_return": 335,
+        "l_combo_score": 324,
+        "exile_clear": 247,
+        "king_exile": 415,
+        "stage_buzzer_beater": 292,
+        "tempo_intercept": 17,
+        "shadow_guard": 1045,
+        "active_recon_raid": 907,
+        "scatter_split": 17,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "psro_robust(psro_br_2)": {
+      "valid": 128,
+      "wins": 107,
+      "losses": 21,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.8359,
+      "win_rate": 0.8359,
+      "gold_games": 82,
+      "fouls_total": 103,
+      "fouls_per_game": 0.805,
+      "switches_per_game": 14.17,
+      "per_opponent_rate": {
+        "legacy_direct": 0.9375,
+        "legacy_poach": 1.0,
+        "legacy_intercept": 1.0,
+        "legacy_sweep": 0.9375,
+        "legacy_raid": 1.0,
+        "legacy_switch_gate_race": 0.8125,
+        "v2_exile_raider": 0.5,
+        "v2_stage_buzzer": 0.5
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 30
+        },
+        "legacy_poach": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 10,
+          "fouls": 9
+        },
+        "legacy_intercept": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 9
+        },
+        "legacy_sweep": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 10
+        },
+        "legacy_raid": {
+          "wins": 16,
+          "losses": 0,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 8
+        },
+        "legacy_switch_gate_race": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 8,
+          "fouls": 7
+        },
+        "v2_exile_raider": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 14,
+          "fouls": 9
+        },
+        "v2_stage_buzzer": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 15,
+          "fouls": 21
+        }
+      },
+      "worst_opponent_rate": 0.5,
+      "skill_usage": {
+        "return_x": 666,
+        "wall_slide_return": 318,
+        "l_combo_score": 316,
+        "exile_clear": 232,
+        "king_exile": 368,
+        "stage_buzzer_beater": 338,
+        "tempo_intercept": 15,
+        "shadow_guard": 648,
+        "active_recon_raid": 969,
+        "scatter_split": 20,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    },
+    "psro_nash(psro_br_1)": {
+      "valid": 128,
+      "wins": 100,
+      "losses": 28,
+      "ties": 0,
+      "invalid": 0,
+      "points_rate": 0.7812,
+      "win_rate": 0.7812,
+      "gold_games": 73,
+      "fouls_total": 107,
+      "fouls_per_game": 0.836,
+      "switches_per_game": 14.04,
+      "per_opponent_rate": {
+        "legacy_direct": 0.8125,
+        "legacy_poach": 0.9375,
+        "legacy_intercept": 0.8125,
+        "legacy_sweep": 0.875,
+        "legacy_raid": 0.75,
+        "legacy_switch_gate_race": 0.875,
+        "v2_exile_raider": 0.5,
+        "v2_stage_buzzer": 0.6875
+      },
+      "per_opponent_detail": {
+        "legacy_direct": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 4,
+          "fouls": 12
+        },
+        "legacy_poach": {
+          "wins": 15,
+          "losses": 1,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 9
+        },
+        "legacy_intercept": {
+          "wins": 13,
+          "losses": 3,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 4,
+          "fouls": 11
+        },
+        "legacy_sweep": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 9,
+          "fouls": 11
+        },
+        "legacy_raid": {
+          "wins": 12,
+          "losses": 4,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 6
+        },
+        "legacy_switch_gate_race": {
+          "wins": 14,
+          "losses": 2,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 7,
+          "fouls": 30
+        },
+        "v2_exile_raider": {
+          "wins": 8,
+          "losses": 8,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 16,
+          "fouls": 8
+        },
+        "v2_stage_buzzer": {
+          "wins": 11,
+          "losses": 5,
+          "ties": 0,
+          "invalid": 0,
+          "gold": 12,
+          "fouls": 20
+        }
+      },
+      "worst_opponent_rate": 0.5,
+      "skill_usage": {
+        "return_x": 647,
+        "wall_slide_return": 337,
+        "l_combo_score": 298,
+        "exile_clear": 215,
+        "king_exile": 374,
+        "stage_buzzer_beater": 305,
+        "tempo_intercept": 16,
+        "shadow_guard": 1052,
+        "active_recon_raid": 922,
+        "scatter_split": 16,
+        "gold_blitz": 0,
+        "gold_spoil": 0
+      }
+    }
+  },
+  "dr_stress_vs_legacy_switch": {
+    "legacy_raid": {
+      "common_games": 128,
+      "diff_pp": 5.86,
+      "ci95": [
+        -3.06,
+        14.78
+      ]
+    },
+    "v2_hysteresis": {
+      "common_games": 128,
+      "diff_pp": 30.86,
+      "ci95": [
+        13.35,
+        46.88
+      ]
+    },
+    "ppo_generalist": {
+      "common_games": 127,
+      "diff_pp": 32.06,
+      "ci95": [
+        20.31,
+        43.02
+      ]
+    },
+    "psro_bpr_meta": {
+      "common_games": 128,
+      "diff_pp": 31.64,
+      "ci95": [
+        26.17,
+        37.5
+      ]
+    },
+    "psro_robust(psro_br_2)": {
+      "common_games": 128,
+      "diff_pp": 37.89,
+      "ci95": [
+        31.64,
+        46.48
+      ]
+    },
+    "psro_nash(psro_br_1)": {
+      "common_games": 128,
+      "diff_pp": 32.42,
+      "ci95": [
+        20.31,
+        43.36
+      ]
+    }
+  },
+  "direct_duels": {
+    "legacy_switch_gate_race vs v2_hysteresis": {
+      "valid": 24,
+      "left_wins": 3,
+      "right_wins": 21,
+      "ties": 0,
+      "left_points_rate": 0.125,
+      "diff_pp_and_ci95": {
+        "common_games": 24,
+        "diff_pp": -75.0,
+        "ci95": [
+          -100.0,
+          -50.0
+        ]
+      }
+    },
+    "legacy_switch_gate_race vs ppo_generalist": {
+      "valid": 24,
+      "left_wins": 5,
+      "right_wins": 19,
+      "ties": 0,
+      "left_points_rate": 0.2083,
+      "diff_pp_and_ci95": {
+        "common_games": 24,
+        "diff_pp": -58.33,
+        "ci95": [
+          -91.67,
+          -16.67
+        ]
+      }
+    },
+    "legacy_switch_gate_race vs psro_bpr_meta": {
+      "valid": 24,
+      "left_wins": 2,
+      "right_wins": 22,
+      "ties": 0,
+      "left_points_rate": 0.0833,
+      "diff_pp_and_ci95": {
+        "common_games": 24,
+        "diff_pp": -83.33,
+        "ci95": [
+          -100.0,
+          -58.33
+        ]
+      }
+    },
+    "legacy_switch_gate_race vs psro_nash(psro_br_1)": {
+      "valid": 24,
+      "left_wins": 2,
+      "right_wins": 22,
+      "ties": 0,
+      "left_points_rate": 0.0833,
+      "diff_pp_and_ci95": {
+        "common_games": 24,
+        "diff_pp": -83.33,
+        "ci95": [
+          -100.0,
+          -58.33
+        ]
+      }
+    },
+    "v2_hysteresis vs ppo_generalist": {
+      "valid": 24,
+      "left_wins": 9,
+      "right_wins": 15,
+      "ties": 0,
+      "left_points_rate": 0.375,
+      "diff_pp_and_ci95": {
+        "common_games": 24,
+        "diff_pp": -25.0,
+        "ci95": [
+          -50.0,
+          -8.33
+        ]
+      }
+    },
+    "v2_hysteresis vs psro_bpr_meta": {
+      "valid": 24,
+      "left_wins": 10,
+      "right_wins": 14,
+      "ties": 0,
+      "left_points_rate": 0.4167,
+      "diff_pp_and_ci95": {
+        "common_games": 24,
+        "diff_pp": -16.67,
+        "ci95": [
+          -50.0,
+          16.67
+        ]
+      }
+    },
+    "v2_hysteresis vs psro_nash(psro_br_1)": {
+      "valid": 24,
+      "left_wins": 8,
+      "right_wins": 16,
+      "ties": 0,
+      "left_points_rate": 0.3333,
+      "diff_pp_and_ci95": {
+        "common_games": 24,
+        "diff_pp": -33.33,
+        "ci95": [
+          -66.67,
+          0.0
+        ]
+      }
+    },
+    "ppo_generalist vs psro_bpr_meta": {
+      "valid": 23,
+      "left_wins": 11,
+      "right_wins": 12,
+      "ties": 0,
+      "left_points_rate": 0.4783,
+      "diff_pp_and_ci95": {
+        "common_games": 23,
+        "diff_pp": 0.0,
+        "ci95": [
+          -25.0,
+          25.0
+        ]
+      }
+    },
+    "ppo_generalist vs psro_nash(psro_br_1)": {
+      "valid": 24,
+      "left_wins": 13,
+      "right_wins": 11,
+      "ties": 0,
+      "left_points_rate": 0.5417,
+      "diff_pp_and_ci95": {
+        "common_games": 24,
+        "diff_pp": 8.33,
+        "ci95": [
+          0.0,
+          25.0
+        ]
+      }
+    },
+    "psro_bpr_meta vs psro_nash(psro_br_1)": {
+      "valid": 24,
+      "left_wins": 13,
+      "right_wins": 11,
+      "ties": 0,
+      "left_points_rate": 0.5417,
+      "diff_pp_and_ci95": {
+        "common_games": 24,
+        "diff_pp": 8.33,
+        "ci95": [
+          -16.67,
+          33.33
+        ]
+      }
+    }
+  },
+  "cpu_latency": {
+    "v2_hysteresis": {
+      "model": "v2_hysteresis",
+      "iters": 300,
+      "p50_ms": 1.523,
+      "p95_ms": 1.834,
+      "p99_ms": 2.059,
+      "mean_ms": 1.563
+    },
+    "ppo_generalist.onnx": {
+      "model": "strategy_v2\\results\\ppo_generalist\\policy_best.onnx",
+      "iters": 300,
+      "p50_ms": 1.539,
+      "p95_ms": 1.881,
+      "p99_ms": 2.069,
+      "mean_ms": 0.989
+    },
+    "psro_bpr_bundle": {
+      "model": "strategy_v2\\results\\psro_league\\bpr_bundle.json",
+      "iters": 300,
+      "p50_ms": 1.732,
+      "p95_ms": 2.409,
+      "p99_ms": 3.133,
+      "mean_ms": 1.131
+    }
+  }
+}

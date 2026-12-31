@@ -1,0 +1,142 @@
+{
+  "primary": "cover",
+  "paired": {
+    "n": 506,
+    "gain": -2.5,
+    "better": 105,
+    "worse": 107,
+    "pp": -0.49,
+    "ci": [
+      -5.71,
+      5.0
+    ]
+  },
+  "behavior": {
+    "test": {
+      "plans": {
+        "free": 252,
+        "hold": 206,
+        "return": 83,
+        "scan": 2,
+        "raid": 192,
+        "deliver": 222
+      },
+      "valid": 252,
+      "raid_and_return": 91,
+      "reached_enemy_half_deep": 180,
+      "raid_interrupted": 48,
+      "scan_reached": 0,
+      "clear_committed": 168,
+      "visual_rows": 1143855,
+      "nonempty_frames": 102140
+    },
+    "test_dr": {
+      "plans": {
+        "free": 251,
+        "hold": 207,
+        "return": 90,
+        "scan": 3,
+        "raid": 188,
+        "deliver": 238
+      },
+      "valid": 254,
+      "raid_and_return": 91,
+      "reached_enemy_half_deep": 177,
+      "raid_interrupted": 35,
+      "scan_reached": 0,
+      "clear_committed": 166,
+      "visual_rows": 1202213,
+      "nonempty_frames": 102245
+    }
+  },
+  "opponents": {
+    "buzzer": {
+      "n": 64,
+      "gain": -5.0,
+      "better": 13,
+      "worse": 18,
+      "pp": -7.81,
+      "ci": [
+        -25.0,
+        9.38
+      ]
+    },
+    "br3": {
+      "n": 62,
+      "gain": -0.5,
+      "better": 13,
+      "worse": 13,
+      "pp": -0.81,
+      "ci": [
+        -17.19,
+        15.0
+      ]
+    },
+    "ppo": {
+      "n": 64,
+      "gain": -1.0,
+      "better": 11,
+      "worse": 12,
+      "pp": -1.56,
+      "ci": [
+        -14.06,
+        10.94
+      ]
+    },
+    "raid": {
+      "n": 60,
+      "gain": 3.0,
+      "better": 14,
+      "worse": 11,
+      "pp": 5.0,
+      "ci": [
+        -11.67,
+        21.67
+      ]
+    },
+    "br2": {
+      "n": 64,
+      "gain": 2.0,
+      "better": 14,
+      "worse": 12,
+      "pp": 3.12,
+      "ci": [
+        -12.5,
+        20.31
+      ]
+    },
+    "shadow": {
+      "n": 64,
+      "gain": -2.0,
+      "better": 13,
+      "worse": 15,
+      "pp": -3.12,
+      "ci": [
+        -18.75,
+        12.5
+      ]
+    },
+    "mirror": {
+      "n": 64,
+      "gain": -3.0,
+      "better": 10,
+      "worse": 13,
+      "pp": -4.69,
+      "ci": [
+        -15.62,
+        7.81
+      ]
+    },
+    "defender": {
+      "n": 64,
+      "gain": 4.0,
+      "better": 17,
+      "worse": 13,
+      "pp": 6.25,
+      "ci": [
+        -10.94,
+        21.88
+      ]
+    }
+  }
+}

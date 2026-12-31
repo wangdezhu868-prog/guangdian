@@ -1,0 +1,1033 @@
+{
+  "schema": 1,
+  "scope": "synthetic_feedback_only_fixed_decision_previews",
+  "transmitted": 0,
+  "input_sha256": "c9a71241bec652bd4786c540a744e20d719a5600fb94e6438d692e6d1e412c61",
+  "pose_ms": 50,
+  "phase_ms": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "runs": [
+    {
+      "golden": false,
+      "tests": {
+        "fixture": {
+          "period_ms": 150,
+          "omitted_ms": [
+            2100
+          ],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 28,
+                "ok": 22,
+                "old_feedback": 9,
+                "cancelled": 9
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  8,
+                  8
+                ],
+                "missed_zero_ticks": [
+                  69,
+                  70
+                ],
+                "different_target_ticks": [
+                  125,
+                  126
+                ],
+                "max_wheel_difference_mm_s": [
+                  298.0,
+                  298.0
+                ],
+                "different_physics_steps": [
+                  250,
+                  251
+                ]
+              },
+              "example_phase0": {
+                "origin": 1350000000,
+                "held_slot_ns": 1360000000,
+                "zero_slot_ns": 1440000000,
+                "reason": "old_feedback",
+                "sample_ns": 1450000000,
+                "physics_step": 90,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.08999998867511749,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 35,
+                "ok": 33,
+                "old_feedback": 9,
+                "cancelled": 9
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  8,
+                  8
+                ],
+                "missed_zero_ticks": [
+                  51,
+                  59
+                ],
+                "different_target_ticks": [
+                  121,
+                  123
+                ],
+                "max_wheel_difference_mm_s": [
+                  298.0,
+                  298.0
+                ],
+                "different_physics_steps": [
+                  242,
+                  245
+                ]
+              },
+              "example_phase0": {
+                "origin": 1350000000,
+                "held_slot_ns": 1353407601,
+                "zero_slot_ns": 1440000000,
+                "reason": "old_feedback",
+                "sample_ns": 1450000000,
+                "physics_step": 90,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.09999998658895493,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "slow": {
+          "period_ms": 150,
+          "omitted_ms": [],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 28,
+                "ok": 22,
+                "old_feedback": 8,
+                "cancelled": 10
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  8,
+                  8
+                ],
+                "missed_zero_ticks": [
+                  69,
+                  70
+                ],
+                "different_target_ticks": [
+                  125,
+                  126
+                ],
+                "max_wheel_difference_mm_s": [
+                  298.0,
+                  298.0
+                ],
+                "different_physics_steps": [
+                  250,
+                  251
+                ]
+              },
+              "example_phase0": {
+                "origin": 1350000000,
+                "held_slot_ns": 1360000000,
+                "zero_slot_ns": 1440000000,
+                "reason": "old_feedback",
+                "sample_ns": 1450000000,
+                "physics_step": 90,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.08999998867511749,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 35,
+                "ok": 33,
+                "old_feedback": 8,
+                "cancelled": 10
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  8,
+                  8
+                ],
+                "missed_zero_ticks": [
+                  51,
+                  59
+                ],
+                "different_target_ticks": [
+                  121,
+                  123
+                ],
+                "max_wheel_difference_mm_s": [
+                  298.0,
+                  298.0
+                ],
+                "different_physics_steps": [
+                  242,
+                  245
+                ]
+              },
+              "example_phase0": {
+                "origin": 1350000000,
+                "held_slot_ns": 1353407601,
+                "zero_slot_ns": 1440000000,
+                "reason": "old_feedback",
+                "sample_ns": 1450000000,
+                "physics_step": 90,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.09999998658895493,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "nominal": {
+          "period_ms": 50,
+          "omitted_ms": [],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 28,
+                "ok": 40
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  0,
+                  0
+                ],
+                "missed_zero_ticks": [
+                  0,
+                  0
+                ],
+                "different_target_ticks": [
+                  0,
+                  0
+                ],
+                "max_wheel_difference_mm_s": [
+                  0.0,
+                  0.0
+                ],
+                "different_physics_steps": [
+                  0,
+                  0
+                ]
+              },
+              "example_phase0": null
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 35,
+                "ok": 51
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  0,
+                  0
+                ],
+                "missed_zero_ticks": [
+                  0,
+                  0
+                ],
+                "different_target_ticks": [
+                  0,
+                  0
+                ],
+                "max_wheel_difference_mm_s": [
+                  0.0,
+                  0.0
+                ],
+                "different_physics_steps": [
+                  0,
+                  0
+                ]
+              },
+              "example_phase0": null
+            }
+          }
+        },
+        "drop_one": {
+          "period_ms": 50,
+          "omitted_ms": [
+            350
+          ],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 28,
+                "ok": 40
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  0,
+                  0
+                ],
+                "missed_zero_ticks": [
+                  0,
+                  0
+                ],
+                "different_target_ticks": [
+                  0,
+                  0
+                ],
+                "max_wheel_difference_mm_s": [
+                  0.0,
+                  0.0
+                ],
+                "different_physics_steps": [
+                  0,
+                  0
+                ]
+              },
+              "example_phase0": null
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 35,
+                "ok": 51
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  0,
+                  0
+                ],
+                "missed_zero_ticks": [
+                  0,
+                  0
+                ],
+                "different_target_ticks": [
+                  0,
+                  0
+                ],
+                "max_wheel_difference_mm_s": [
+                  0.0,
+                  0.0
+                ],
+                "different_physics_steps": [
+                  0,
+                  0
+                ]
+              },
+              "example_phase0": null
+            }
+          }
+        },
+        "drop_two": {
+          "period_ms": 50,
+          "omitted_ms": [
+            350,
+            400
+          ],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 28,
+                "ok": 38,
+                "old_feedback": 1,
+                "cancelled": 1
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  1,
+                  1
+                ],
+                "missed_zero_ticks": [
+                  8,
+                  8
+                ],
+                "different_target_ticks": [
+                  37,
+                  37
+                ],
+                "max_wheel_difference_mm_s": [
+                  160.0001,
+                  160.0001
+                ],
+                "different_physics_steps": [
+                  74,
+                  74
+                ]
+              },
+              "example_phase0": {
+                "origin": 1350000000,
+                "held_slot_ns": 1360000000,
+                "zero_slot_ns": 1440000000,
+                "reason": "old_feedback",
+                "sample_ns": 1450000000,
+                "physics_step": 90,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.08999998867511749,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 35,
+                "ok": 49,
+                "old_feedback": 1,
+                "cancelled": 1
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  1,
+                  1
+                ],
+                "missed_zero_ticks": [
+                  6,
+                  7
+                ],
+                "different_target_ticks": [
+                  35,
+                  36
+                ],
+                "max_wheel_difference_mm_s": [
+                  140.0,
+                  150.0001
+                ],
+                "different_physics_steps": [
+                  70,
+                  72
+                ]
+              },
+              "example_phase0": {
+                "origin": 1350000000,
+                "held_slot_ns": 1353407601,
+                "zero_slot_ns": 1440000000,
+                "reason": "old_feedback",
+                "sample_ns": 1450000000,
+                "physics_step": 90,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.09999998658895493,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "golden": true,
+      "tests": {
+        "fixture": {
+          "period_ms": 150,
+          "omitted_ms": [
+            2100
+          ],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 17,
+                "ok": 28,
+                "old_feedback": 11,
+                "cancelled": 12
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  10,
+                  10
+                ],
+                "missed_zero_ticks": [
+                  89,
+                  90
+                ],
+                "different_target_ticks": [
+                  157,
+                  158
+                ],
+                "max_wheel_difference_mm_s": [
+                  298.0,
+                  298.0
+                ],
+                "different_physics_steps": [
+                  314,
+                  315
+                ]
+              },
+              "example_phase0": {
+                "origin": 1200000000,
+                "held_slot_ns": 1240000000,
+                "zero_slot_ns": 1280000000,
+                "reason": "old_feedback",
+                "sample_ns": 1290000000,
+                "physics_step": 58,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.04999999701976776,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 21,
+                "ok": 42,
+                "old_feedback": 11,
+                "cancelled": 12
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  10,
+                  10
+                ],
+                "missed_zero_ticks": [
+                  66,
+                  76
+                ],
+                "different_target_ticks": [
+                  152,
+                  155
+                ],
+                "max_wheel_difference_mm_s": [
+                  298.0,
+                  298.0
+                ],
+                "different_physics_steps": [
+                  304,
+                  309
+                ]
+              },
+              "example_phase0": {
+                "origin": 1200000000,
+                "held_slot_ns": 1200565801,
+                "zero_slot_ns": 1280000000,
+                "reason": "old_feedback",
+                "sample_ns": 1290000000,
+                "physics_step": 58,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.08999998867511749,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "slow": {
+          "period_ms": 150,
+          "omitted_ms": [],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 17,
+                "ok": 28,
+                "old_feedback": 10,
+                "cancelled": 13
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  10,
+                  10
+                ],
+                "missed_zero_ticks": [
+                  89,
+                  90
+                ],
+                "different_target_ticks": [
+                  157,
+                  158
+                ],
+                "max_wheel_difference_mm_s": [
+                  298.0,
+                  298.0
+                ],
+                "different_physics_steps": [
+                  314,
+                  315
+                ]
+              },
+              "example_phase0": {
+                "origin": 1200000000,
+                "held_slot_ns": 1240000000,
+                "zero_slot_ns": 1280000000,
+                "reason": "old_feedback",
+                "sample_ns": 1290000000,
+                "physics_step": 58,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.04999999701976776,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 21,
+                "ok": 42,
+                "old_feedback": 10,
+                "cancelled": 13
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  10,
+                  10
+                ],
+                "missed_zero_ticks": [
+                  66,
+                  76
+                ],
+                "different_target_ticks": [
+                  152,
+                  155
+                ],
+                "max_wheel_difference_mm_s": [
+                  298.0,
+                  298.0
+                ],
+                "different_physics_steps": [
+                  304,
+                  309
+                ]
+              },
+              "example_phase0": {
+                "origin": 1200000000,
+                "held_slot_ns": 1200565801,
+                "zero_slot_ns": 1280000000,
+                "reason": "old_feedback",
+                "sample_ns": 1290000000,
+                "physics_step": 58,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.08999998867511749,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "nominal": {
+          "period_ms": 50,
+          "omitted_ms": [],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 17,
+                "ok": 51
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  0,
+                  0
+                ],
+                "missed_zero_ticks": [
+                  0,
+                  0
+                ],
+                "different_target_ticks": [
+                  0,
+                  0
+                ],
+                "max_wheel_difference_mm_s": [
+                  0.0,
+                  0.0
+                ],
+                "different_physics_steps": [
+                  0,
+                  0
+                ]
+              },
+              "example_phase0": null
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 21,
+                "ok": 65
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  0,
+                  0
+                ],
+                "missed_zero_ticks": [
+                  0,
+                  0
+                ],
+                "different_target_ticks": [
+                  0,
+                  0
+                ],
+                "max_wheel_difference_mm_s": [
+                  0.0,
+                  0.0
+                ],
+                "different_physics_steps": [
+                  0,
+                  0
+                ]
+              },
+              "example_phase0": null
+            }
+          }
+        },
+        "drop_one": {
+          "period_ms": 50,
+          "omitted_ms": [
+            350
+          ],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 17,
+                "ok": 51
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  0,
+                  0
+                ],
+                "missed_zero_ticks": [
+                  0,
+                  0
+                ],
+                "different_target_ticks": [
+                  0,
+                  0
+                ],
+                "max_wheel_difference_mm_s": [
+                  0.0,
+                  0.0
+                ],
+                "different_physics_steps": [
+                  0,
+                  0
+                ]
+              },
+              "example_phase0": null
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 21,
+                "ok": 65
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  0,
+                  0
+                ],
+                "missed_zero_ticks": [
+                  0,
+                  0
+                ],
+                "different_target_ticks": [
+                  0,
+                  0
+                ],
+                "max_wheel_difference_mm_s": [
+                  0.0,
+                  0.0
+                ],
+                "different_physics_steps": [
+                  0,
+                  0
+                ]
+              },
+              "example_phase0": null
+            }
+          }
+        },
+        "drop_two": {
+          "period_ms": 50,
+          "omitted_ms": [
+            350,
+            400
+          ],
+          "gates": {
+            "heartbeat": {
+              "status": {
+                "no_valid_decision": 17,
+                "ok": 49,
+                "old_feedback": 1,
+                "cancelled": 1
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  1,
+                  1
+                ],
+                "missed_zero_ticks": [
+                  8,
+                  8
+                ],
+                "different_target_ticks": [
+                  37,
+                  37
+                ],
+                "max_wheel_difference_mm_s": [
+                  280.0,
+                  280.0
+                ],
+                "different_physics_steps": [
+                  74,
+                  74
+                ]
+              },
+              "example_phase0": {
+                "origin": 1350000000,
+                "held_slot_ns": 1360000000,
+                "zero_slot_ns": 1440000000,
+                "reason": "old_feedback",
+                "sample_ns": 1450000000,
+                "physics_step": 90,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.21000002324581146,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "heartbeat_ready": {
+              "status": {
+                "no_valid_decision": 21,
+                "ok": 63,
+                "old_feedback": 1,
+                "cancelled": 1
+              },
+              "phase_ranges": {
+                "missed_zero_origins": [
+                  1,
+                  1
+                ],
+                "missed_zero_ticks": [
+                  6,
+                  7
+                ],
+                "different_target_ticks": [
+                  35,
+                  36
+                ],
+                "max_wheel_difference_mm_s": [
+                  298.0,
+                  298.0
+                ],
+                "different_physics_steps": [
+                  70,
+                  72
+                ]
+              },
+              "example_phase0": {
+                "origin": 1350000000,
+                "held_slot_ns": 1350263700,
+                "zero_slot_ns": 1440000000,
+                "reason": "old_feedback",
+                "sample_ns": 1450000000,
+                "physics_step": 90,
+                "first_only_mm_s_mrad_s": [
+                  298,
+                  0,
+                  0
+                ],
+                "actual_preview_mm_s_mrad_s": [
+                  0,
+                  0,
+                  0
+                ],
+                "first_only_target": [
+                  0.2500000298023224,
+                  0.0,
+                  0.0
+                ],
+                "full_target": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

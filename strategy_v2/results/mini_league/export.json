@@ -1,0 +1,23 @@
+{
+  "model_sha256": "2be1f020d06e53c18ececa707e8444758dde15de85c7ebe528171535c17f5529",
+  "trace_sha256": "7a9db5157feaca984ebd5b41cac1bf31d9b8b35275393ac625573ddb4779cf98",
+  "n_sequences": 192,
+  "max_macro_ticks": 40,
+  "n_decisions": 4647,
+  "skill_mismatches": 0,
+  "switch_mismatches": 0,
+  "max_error": {
+    "skill_logits": 1.6689300537109375e-06,
+    "term_logit": 1.430511474609375e-06,
+    "value": 3.337860107421875e-06,
+    "h_out": 2.734363079071045e-06
+  },
+  "cpu_step_ms": {
+    "p50": 0.033,
+    "p95": 0.03877,
+    "p99": 0.06792
+  },
+  "torch": "2.13.0+cu126",
+  "ort": "1.32.0",
+  "scope": "CPU single-step network, no downstream control"
+}

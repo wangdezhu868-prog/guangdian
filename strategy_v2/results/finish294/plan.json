@@ -1,0 +1,61 @@
+{
+  "source": {
+    "finish294.py": "703c3bb780822683478fefbc4f46788c78ed7c65dbd19d7598a35b27096969a5",
+    "finish294_data.py": "0855f42feb09357c57c2edacb4d61e59a47a8d0fef4ee02d85e9afcedb29184c",
+    "finish294_fit.py": "ae3085e1a3c7e6875399d8952a4cd84e7e79bd5c4e6396f0849ee93f48f0a3d0",
+    "finish294_report.py": "0ab9806752ac49f71da619065a2b3a52fb2e7a34838a9ce2a565ae667f4e9e39",
+    "finish294_transfer.py": "31599f80ee4508e2ad61accd14a86bb8906e8ae07007fc855b2093d3bc57242c",
+    "finish294_check.py": "af2df6c2fc33397409ee44de067950092bcc4d21d8a9a9c13eae801dbb155a86"
+  },
+  "study": {
+    "seal.json": "efc41dd727609884a7be31b5560003d34b08aeda7e500b96a3daafb2e3d96f4f",
+    "summary.json": "47e810f551e202bb654c304f350a126bcb18f14d305e7b1149cca198ea807a86",
+    "fixed/play.json": "e5ed06e0ea0693f6b6811b792a53a51507d2735b99187aaedcfd8253bfe0fc8e",
+    "fixed/gold.json": "c1bb254994b0e0cce518d994b79bc493b1b3d7e8f50ea951d2b4b344adf6577e",
+    "noise/play.json": "426c05921acc7d96204e3a16029d8d2d067cd853364c8cb8cfecae7837d9e04d",
+    "noise/gold.json": "4b04c4dd5a69c13346c398f20531b4fdde095ff4bb5c16d3fdd541fd4e569295"
+  },
+  "sklearn": "1.6.1",
+  "numpy": "2.1.3",
+  "controllers": [
+    "whole",
+    "early_tree",
+    "anticipate"
+  ],
+  "parameters": {
+    "forest": {
+      "n_estimators": 128,
+      "min_samples_leaf": 20,
+      "max_features": "sqrt",
+      "max_depth": 8,
+      "random_state": 29401,
+      "n_jobs": 2
+    },
+    "cart": {
+      "max_depth": 3,
+      "min_samples_leaf": 48,
+      "random_state": 29401
+    },
+    "stump_min": 64
+  },
+  "folds": 6,
+  "split": "Domain-specific fixed seeded partitions of 24 whole boards into 6 groups of 4. Each outer test has 8 boards, preserving roles, sides, repetitions and gold. Exclude both held folds from every inner fit. No role or domain feature.",
+  "primary": "Full-match paired wins with shared gold. Select once at 36s from whole, early_tree or anticipate. Train on jointly valid external shift294 trajectories only. A learned route must have strictly positive predicted win delta and nonpositive alert delta. Inner held decisions choose the method by wins among methods with no net extra alert games, ties favor fewer alerts then fewer departures. Include always-whole fallback. Outer-fold estimate evaluates the entire routing procedure.",
+  "methods": [
+    "whole",
+    "stump",
+    "cart",
+    "extra",
+    "joint",
+    "forest"
+  ],
+  "ablations": [
+    "snapshot",
+    "reg",
+    "short"
+  ],
+  "reaction": "Joint ExtraTrees uses measured paired command changes and gate occupancy differences at +1.2/3/6s as additional training targets only, scaled by 1/sqrt(3). ExtraTrees removes the auxiliary labels. Same raw local observations for both.",
+  "time": "Compare same ExtraTrees with regulation-only wins and alerts or 9.6s net margin and incremental warnings. Never train on a future score as an input.",
+  "transfer": "Only after freezing all models, evaluate common actions on duel294. Recompute shift policies along recorded local histories. Match every action up to each horizon, report support and worst/best bounds for unmatched rows. No tuning.",
+  "inference": "Cluster intervals descriptive only. Old results were previously examined. No independent confirmatory test and no promotion from existing data."
+}

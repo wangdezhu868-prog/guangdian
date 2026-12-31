@@ -1,0 +1,742 @@
+{
+  "n": 3058,
+  "valid_checksum": "fb29d77df6cd1e254208fee26ddd9d9940c000c552bbc6fbcb72cb12dedcb1ce",
+  "model": "8faa5e2fef8b5887fb6a5fc0f97ad9a0e080974941d1cdf921e803392dd7be05",
+  "primary": "Exploratory held-out diagnosis only. Calibration and rates for the intervention-only event among all usable external board pairs. First three arms are read, probe, direct.",
+  "recall": {
+    "all": [
+      {
+        "n": 3058,
+        "counts": [
+          2756,
+          6,
+          11,
+          285
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.002002876251935959,
+        "prior_brier": 0.001959210042993357,
+        "auc": 0.8765290519877675,
+        "all_classes": {
+          "n": 3058,
+          "acc": 0.9244604316546763,
+          "brier": 0.10993508272972519
+        },
+        "probability": 0.004439783748239279,
+        "prior": 0.0029585798816568047,
+        "during": {
+          "n": 6,
+          "events": 6,
+          "extra_wins": 0
+        },
+        "outside": {
+          "n": 3052,
+          "events": 0,
+          "extra_wins": -89
+        },
+        "highest_quarter": {
+          "n": 764,
+          "events": 5,
+          "extra_wins": -21
+        },
+        "rest": {
+          "n": 2294,
+          "events": 1,
+          "extra_wins": -68
+        }
+      },
+      {
+        "n": 3058,
+        "counts": [
+          2446,
+          67,
+          79,
+          466
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.02122718282043934,
+        "prior_brier": 0.021432801716903975,
+        "auc": 0.7637389781284151,
+        "all_classes": {
+          "n": 3058,
+          "acc": 0.8191628515369522,
+          "brier": 0.2596566942661698
+        },
+        "probability": 0.025989428162574768,
+        "prior": 0.023668639053254437,
+        "during": {
+          "n": 67,
+          "events": 67,
+          "extra_wins": 8
+        },
+        "outside": {
+          "n": 2991,
+          "events": 0,
+          "extra_wins": -97
+        },
+        "highest_quarter": {
+          "n": 764,
+          "events": 40,
+          "extra_wins": -7
+        },
+        "rest": {
+          "n": 2294,
+          "events": 27,
+          "extra_wins": -82
+        }
+      },
+      {
+        "n": 3058,
+        "counts": [
+          2198,
+          193,
+          180,
+          487
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.05743371322751045,
+        "prior_brier": 0.05920859818506383,
+        "auc": 0.7197026829069799,
+        "all_classes": {
+          "n": 3058,
+          "acc": 0.7573577501635056,
+          "brier": 0.34793819611209054
+        },
+        "probability": 0.059802036732435226,
+        "prior": 0.054240631163708086,
+        "during": {
+          "n": 193,
+          "events": 193,
+          "extra_wins": 12
+        },
+        "outside": {
+          "n": 2865,
+          "events": 0,
+          "extra_wins": -101
+        },
+        "highest_quarter": {
+          "n": 764,
+          "events": 91,
+          "extra_wins": 3
+        },
+        "rest": {
+          "n": 2294,
+          "events": 102,
+          "extra_wins": -92
+        }
+      }
+    ],
+    "applicable": [
+      {
+        "n": 1585,
+        "counts": [
+          1365,
+          4,
+          7,
+          209
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.002601749962195754,
+        "prior_brier": 0.0025174796056080966,
+        "auc": 0.8850411132194813,
+        "all_classes": {
+          "n": 1585,
+          "acc": 0.8990536277602523,
+          "brier": 0.14498086206058752
+        },
+        "probability": 0.007318306714296341,
+        "prior": 0.0029585798816568047,
+        "during": {
+          "n": 4,
+          "events": 4,
+          "extra_wins": 0
+        },
+        "outside": {
+          "n": 1581,
+          "events": 0,
+          "extra_wins": -51
+        },
+        "highest_quarter": {
+          "n": 396,
+          "events": 4,
+          "extra_wins": -11
+        },
+        "rest": {
+          "n": 1189,
+          "events": 0,
+          "extra_wins": -40
+        }
+      },
+      {
+        "n": 1585,
+        "counts": [
+          1074,
+          54,
+          64,
+          393
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.03313957154750824,
+        "prior_brier": 0.03301685241296038,
+        "auc": 0.63786680213852,
+        "all_classes": {
+          "n": 1585,
+          "acc": 0.7129337539432177,
+          "brier": 0.40171570540092516
+        },
+        "probability": 0.0423412062227726,
+        "prior": 0.023668639053254437,
+        "during": {
+          "n": 54,
+          "events": 54,
+          "extra_wins": 6
+        },
+        "outside": {
+          "n": 1531,
+          "events": 0,
+          "extra_wins": -57
+        },
+        "highest_quarter": {
+          "n": 396,
+          "events": 21,
+          "extra_wins": -5
+        },
+        "rest": {
+          "n": 1189,
+          "events": 33,
+          "extra_wins": -46
+        }
+      },
+      {
+        "n": 1585,
+        "counts": [
+          837,
+          160,
+          147,
+          441
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.09094712883234024,
+        "prior_brier": 0.09293762842084402,
+        "auc": 0.5669254385964912,
+        "all_classes": {
+          "n": 1585,
+          "acc": 0.6018927444794953,
+          "brier": 0.5494781888151797
+        },
+        "probability": 0.09406139701604843,
+        "prior": 0.054240631163708086,
+        "during": {
+          "n": 160,
+          "events": 160,
+          "extra_wins": 7
+        },
+        "outside": {
+          "n": 1425,
+          "events": 0,
+          "extra_wins": -58
+        },
+        "highest_quarter": {
+          "n": 396,
+          "events": 45,
+          "extra_wins": 3
+        },
+        "rest": {
+          "n": 1189,
+          "events": 115,
+          "extra_wins": -54
+        }
+      }
+    ],
+    "triggered": [
+      {
+        "n": 125,
+        "counts": [
+          104,
+          1,
+          0,
+          20
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.007768113631755114,
+        "prior_brier": 0.007961415916809633,
+        "auc": 0.9112903225806451,
+        "all_classes": {
+          "n": 125,
+          "acc": 0.888,
+          "brier": 0.18023504203800397
+        },
+        "probability": 0.014457356184720993,
+        "prior": 0.0029585798816568047,
+        "during": {
+          "n": 1,
+          "events": 1,
+          "extra_wins": 1
+        },
+        "outside": {
+          "n": 124,
+          "events": 0,
+          "extra_wins": 20
+        },
+        "highest_quarter": {
+          "n": 31,
+          "events": 1,
+          "extra_wins": 1
+        },
+        "rest": {
+          "n": 94,
+          "events": 0,
+          "extra_wins": 20
+        }
+      },
+      {
+        "n": 125,
+        "counts": [
+          79,
+          11,
+          7,
+          28
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.08242885023355484,
+        "prior_brier": 0.08439452400126045,
+        "auc": 0.5119617224880383,
+        "all_classes": {
+          "n": 125,
+          "acc": 0.576,
+          "brier": 0.547574499798095
+        },
+        "probability": 0.06668093055486679,
+        "prior": 0.023668639053254437,
+        "during": {
+          "n": 11,
+          "events": 11,
+          "extra_wins": 3
+        },
+        "outside": {
+          "n": 114,
+          "events": 0,
+          "extra_wins": 18
+        },
+        "highest_quarter": {
+          "n": 31,
+          "events": 2,
+          "extra_wins": 5
+        },
+        "rest": {
+          "n": 94,
+          "events": 9,
+          "extra_wins": 16
+        }
+      },
+      {
+        "n": 125,
+        "counts": [
+          61,
+          24,
+          18,
+          22
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.16698606312274933,
+        "prior_brier": 0.17411364370217355,
+        "auc": 0.459983498349835,
+        "all_classes": {
+          "n": 125,
+          "acc": 0.44,
+          "brier": 0.7302535772916094
+        },
+        "probability": 0.09540671110153198,
+        "prior": 0.054240631163708086,
+        "during": {
+          "n": 24,
+          "events": 24,
+          "extra_wins": 6
+        },
+        "outside": {
+          "n": 101,
+          "events": 0,
+          "extra_wins": 15
+        },
+        "highest_quarter": {
+          "n": 31,
+          "events": 5,
+          "extra_wins": 7
+        },
+        "rest": {
+          "n": 94,
+          "events": 19,
+          "extra_wins": 14
+        }
+      }
+    ]
+  },
+  "draw": {
+    "all": [
+      {
+        "n": 3058,
+        "counts": [
+          2009,
+          49,
+          28,
+          972
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.015659954398870468,
+        "prior_brier": 0.015811075957883412,
+        "auc": 0.7209120936510197,
+        "all_classes": {
+          "n": 3058,
+          "acc": 0.7361020274689339,
+          "brier": 0.34147015570821904
+        },
+        "probability": 0.011203905567526817,
+        "prior": 0.009368836291913214,
+        "during": {
+          "n": 49,
+          "events": 49,
+          "extra_wins": -5
+        },
+        "outside": {
+          "n": 3009,
+          "events": 0,
+          "extra_wins": -84
+        },
+        "highest_quarter": {
+          "n": 764,
+          "events": 25,
+          "extra_wins": -11
+        },
+        "rest": {
+          "n": 2294,
+          "events": 24,
+          "extra_wins": -78
+        }
+      },
+      {
+        "n": 3058,
+        "counts": [
+          1506,
+          202,
+          156,
+          1194
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.06017320603132248,
+        "prior_brier": 0.06169678273315346,
+        "auc": 0.6887358903957622,
+        "all_classes": {
+          "n": 3058,
+          "acc": 0.6788750817527796,
+          "brier": 0.43371295312501634
+        },
+        "probability": 0.07253026217222214,
+        "prior": 0.06804733727810651,
+        "during": {
+          "n": 202,
+          "events": 202,
+          "extra_wins": -11
+        },
+        "outside": {
+          "n": 2856,
+          "events": 0,
+          "extra_wins": -78
+        },
+        "highest_quarter": {
+          "n": 764,
+          "events": 92,
+          "extra_wins": -12
+        },
+        "rest": {
+          "n": 2294,
+          "events": 110,
+          "extra_wins": -77
+        }
+      },
+      {
+        "n": 3058,
+        "counts": [
+          1211,
+          350,
+          254,
+          1243
+        ],
+        "repeat_only": 1,
+        "event_brier": 0.09692733734846115,
+        "prior_brier": 0.1013583103679802,
+        "auc": 0.6838752901456003,
+        "all_classes": {
+          "n": 3058,
+          "acc": 0.6383257030739045,
+          "brier": 0.4867833776075689
+        },
+        "probability": 0.11753857880830765,
+        "prior": 0.11242603550295859,
+        "during": {
+          "n": 350,
+          "events": 350,
+          "extra_wins": -21
+        },
+        "outside": {
+          "n": 2708,
+          "events": 0,
+          "extra_wins": -68
+        },
+        "highest_quarter": {
+          "n": 764,
+          "events": 145,
+          "extra_wins": -23
+        },
+        "rest": {
+          "n": 2294,
+          "events": 205,
+          "extra_wins": -66
+        }
+      }
+    ],
+    "applicable": [
+      {
+        "n": 1022,
+        "counts": [
+          853,
+          7,
+          4,
+          158
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.0067506697960197926,
+        "prior_brier": 0.006808749938780929,
+        "auc": 0.8686840253342717,
+        "all_classes": {
+          "n": 1022,
+          "acc": 0.837573385518591,
+          "brier": 0.1995313565673229
+        },
+        "probability": 0.003761830972507596,
+        "prior": 0.009368836291913214,
+        "during": {
+          "n": 7,
+          "events": 7,
+          "extra_wins": -1
+        },
+        "outside": {
+          "n": 1015,
+          "events": 0,
+          "extra_wins": -10
+        },
+        "highest_quarter": {
+          "n": 255,
+          "events": 6,
+          "extra_wins": 2
+        },
+        "rest": {
+          "n": 767,
+          "events": 1,
+          "extra_wins": -13
+        }
+      },
+      {
+        "n": 1022,
+        "counts": [
+          706,
+          35,
+          27,
+          254
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.03138928860425949,
+        "prior_brier": 0.03421623892720843,
+        "auc": 0.827008250108554,
+        "all_classes": {
+          "n": 1022,
+          "acc": 0.8424657534246576,
+          "brier": 0.2223517064134099
+        },
+        "probability": 0.029813075438141823,
+        "prior": 0.06804733727810651,
+        "during": {
+          "n": 35,
+          "events": 35,
+          "extra_wins": -6
+        },
+        "outside": {
+          "n": 987,
+          "events": 0,
+          "extra_wins": -5
+        },
+        "highest_quarter": {
+          "n": 255,
+          "events": 24,
+          "extra_wins": -11
+        },
+        "rest": {
+          "n": 767,
+          "events": 11,
+          "extra_wins": 0
+        }
+      },
+      {
+        "n": 1022,
+        "counts": [
+          665,
+          35,
+          35,
+          287
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.03234744444489479,
+        "prior_brier": 0.03918577541076466,
+        "auc": 0.8053553336228109,
+        "all_classes": {
+          "n": 1022,
+          "acc": 0.8747553816046967,
+          "brier": 0.19492169335069398
+        },
+        "probability": 0.049267277121543884,
+        "prior": 0.11242603550295859,
+        "during": {
+          "n": 35,
+          "events": 35,
+          "extra_wins": -4
+        },
+        "outside": {
+          "n": 987,
+          "events": 0,
+          "extra_wins": -7
+        },
+        "highest_quarter": {
+          "n": 255,
+          "events": 23,
+          "extra_wins": -7
+        },
+        "rest": {
+          "n": 767,
+          "events": 12,
+          "extra_wins": -4
+        }
+      }
+    ],
+    "triggered": [
+      {
+        "n": 93,
+        "counts": [
+          71,
+          0,
+          0,
+          22
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.00014807921252213418,
+        "prior_brier": 8.777509346467015e-05,
+        "auc": null,
+        "all_classes": {
+          "n": 93,
+          "acc": 0.7526881720430108,
+          "brier": 0.2628154427274619
+        },
+        "probability": 0.006938427221029997,
+        "prior": 0.009368836291913214,
+        "during": {
+          "n": 0,
+          "events": 0,
+          "extra_wins": 0
+        },
+        "outside": {
+          "n": 93,
+          "events": 0,
+          "extra_wins": 3
+        },
+        "highest_quarter": {
+          "n": 23,
+          "events": 0,
+          "extra_wins": 2
+        },
+        "rest": {
+          "n": 70,
+          "events": 0,
+          "extra_wins": 1
+        }
+      },
+      {
+        "n": 93,
+        "counts": [
+          59,
+          6,
+          2,
+          26
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.056490324437618256,
+        "prior_brier": 0.060366267558626625,
+        "auc": 0.8237547892720306,
+        "all_classes": {
+          "n": 93,
+          "acc": 0.7956989247311828,
+          "brier": 0.2900764762775871
+        },
+        "probability": 0.04644329845905304,
+        "prior": 0.06804733727810651,
+        "during": {
+          "n": 6,
+          "events": 6,
+          "extra_wins": -2
+        },
+        "outside": {
+          "n": 87,
+          "events": 0,
+          "extra_wins": 5
+        },
+        "highest_quarter": {
+          "n": 23,
+          "events": 3,
+          "extra_wins": 3
+        },
+        "rest": {
+          "n": 70,
+          "events": 3,
+          "extra_wins": 0
+        }
+      },
+      {
+        "n": 93,
+        "counts": [
+          58,
+          1,
+          4,
+          30
+        ],
+        "repeat_only": 0,
+        "event_brier": 0.020731773227453232,
+        "prior_brier": 0.02097453742659081,
+        "auc": 0.5760869565217391,
+        "all_classes": {
+          "n": 93,
+          "acc": 0.8494623655913979,
+          "brier": 0.249722604783097
+        },
+        "probability": 0.07605760544538498,
+        "prior": 0.11242603550295859,
+        "during": {
+          "n": 1,
+          "events": 1,
+          "extra_wins": 1
+        },
+        "outside": {
+          "n": 92,
+          "events": 0,
+          "extra_wins": 2
+        },
+        "highest_quarter": {
+          "n": 23,
+          "events": 0,
+          "extra_wins": -2
+        },
+        "rest": {
+          "n": 70,
+          "events": 1,
+          "extra_wins": 5
+        }
+      }
+    ]
+  }
+}

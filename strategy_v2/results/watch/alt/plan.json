@@ -1,0 +1,52 @@
+{
+  "scripts": {
+    "watch_alt.py": "2ab13bc4e60a8857dd9f23a6c63254da09099912b05a1beb352931d1927d7638",
+    "watch_alt_data.py": "df2abe50dda58d24072beb6338e9cea008787826b930a3388d9cc48593b306f7",
+    "watch_alt_metric.py": "d8d3a92c1d1d8d036a0e859df6baff989a58e9eca3fbb7a0608d9f9e64875475",
+    "watch_alt_fit.py": "514e853a66951ec1a0fdb0d54ba95778df8fe234bbce47c5ef5a38c95977be7c",
+    "watch_metric.py": "c6d6411227858a1d4d265cee1c73adfa4823df5ecf9c8ced92d79eef8c1b126a",
+    "watch_alt_check.py": "db7a7acd5af3963c55b0d2537d51f1feb335882b27cadf23f2337ed00a613556"
+  },
+  "parent": "a1ebe59a41da2964728214589f36755537bdd7218677aef425356b88daf4e2f7",
+  "inputs": {
+    "train": "8296b291b105d5f6fca285c634c61b4967e9ccf72b60ff265d0883238ccdc607",
+    "random": "daba55c67451e57a1fe81c6e4a78a56495e95f51f7ebe7a5a5012ac4d7841e65"
+  },
+  "partition": "Exactly watch_data. Four complete alternatives, board % 5 == 0 validation. No validation refit.",
+  "input": "x only. Phase and eligibility serve the original guard exclusively.",
+  "prefix_indices": [
+    100,
+    120,
+    140,
+    150,
+    160,
+    170
+  ],
+  "sample_weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    4
+  ],
+  "models": "HistGradientBoostingClassifier 84 iterations + regularized multinomial logit. Mean probability for scores.",
+  "threshold": "Both models require p(behind)-p(ahead)>cut. Among validation eligible histories keep >=75% of true behind, minimize requests when ahead, then maximize true-behind kept, minimize tied requests, then largest cut. Fallback cut=0 if infeasible.",
+  "cuts": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6
+  ],
+  "primary": "verify + dr, external 8, eligible at 102 s, complete first four including necessary shared PPO tiebreaks. Final win percentage point difference stat minus old probe. Paired 16384 board bootstrap by domain. Positive only if 95% lower bound > 0.",
+  "secondary": "All external and each domain. Brier vs flow and GRU, held and attempted status mix, GRU comparisons, false releases when ahead, risk, repeat controls. No threshold selection from terminal wins."
+}

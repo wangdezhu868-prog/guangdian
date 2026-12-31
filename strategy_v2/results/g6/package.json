@@ -1,0 +1,39 @@
+{
+  "host": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "python": "3.12.13",
+  "numpy": "2.4.4",
+  "isolated": "G6 CPU OK 2.4.4 8 observed prefixes, 2 choices, optional bench disabled",
+  "iterations": 300,
+  "median_p95_p99_ms": {
+    "1": [
+      0.1366,
+      0.2656,
+      0.3023
+    ],
+    "2": [
+      0.241,
+      0.4033,
+      0.5111
+    ],
+    "3": [
+      0.3521,
+      0.5206,
+      0.7411
+    ],
+    "4": [
+      0.4634,
+      0.7204,
+      0.9243
+    ]
+  },
+  "bytes": 111971,
+  "sha256": "0b48ccdc2cc16531a5ffb1a80a8389e3854f03a1cba1f192e1de19f4aa4dad41",
+  "files": {
+    "check.py": "52fe967778ebd10b6cb497978f08b1441c9e93ff75e34360af2ef855c311bb79",
+    "strategy_v2/g6_live.py": "ac4955ad8187372f909a8c989ef9c71197c41a05d547eed4e0534b5063a760dc",
+    "strategy_v2/g6_route.py": "25db53ea10e5b636bce9de49bd01bd73b5230477fa84c710a07471d34663bfb0",
+    "strategy_v2/g5_option.py": "1f82cd4a4d15a4ac94a9a112bb26e609592ed3e2a82d44263161f06a585ed36f",
+    "strategy_v2/results/g6/gru.npz": "23dbf5442b74dd59f499c08c4e71f174ac50345e9e22d0d1625f73018efa1358",
+    "strategy_v2/results/g6/fixture.json": "68f9d6841913b2543f7f577e1ed84885f7b9f5ccd3d0293f1dd7a40c5616c5de"
+  }
+}

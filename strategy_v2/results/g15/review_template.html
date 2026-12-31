@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>金球 G15 · 早改线还是继续推</title>
+<style>
+:root{font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#1d3442;background:#f5f6f3;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 20px 70px;max-width:1130px}
+header{border-top:5px solid #184f61;border-bottom:1px solid #b2c3c5;padding:14px 0 8px}
+.tag,small,.muted{color:#47616d;font-size:13px}.tag{font-weight:700;letter-spacing:1px}
+#test{color:#a7431d;font-weight:800}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(24px,3.5vw,36px)}h2{font-size:21px}h3{font-size:16px}#headline{font-size:17px;color:#164857}
+section{margin-top:23px}button,select{display:block;background:#fff;color:#194459;border:1px solid #b4c5ca;border-radius:7px;font-size:14px;line-height:1.5;cursor:pointer;padding:7px 10px;max-width:100%}button{background:#164e5c;color:white;border-color:#164e5c}button:disabled{opacity:.48;cursor:default}
+.ctrl{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:13px}label{display:block;font-size:13px;max-width:100%}
+.grid,.duel{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+article{min-width:0;background:#fff;padding:12px 14px;border:1px solid #d7e1e5;border-radius:11px}
+.grid strong{font-size:clamp(21px,2.7vw,28px);font-weight:650;display:block;color:#1c4957}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;margin:8px 0}td,th{text-align:right;border-bottom:1px solid #d7e1e5;padding:6px 13px;font-size:14px}td:first-child,th:first-child{text-align:left;padding-left:0}
+#band{display:flex;height:11px;overflow:hidden;margin:14px 0 6px;background:#e2e7e6;border-radius:6px}
+#gains{background:#158377}#losses{background:#c06738}#neutral{background:#bccacc}
+.good{color:#0b7469}.bad{color:#a44a1d}.legend{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:14px}
+.wide{flex:1;min-width:min(320px,100%)}#sample{width:100%}
+#explain{background:#e5eff1;border-radius:8px;padding:12px 14px}
+.clock{display:flex;gap:8px;align-items:center;margin:14px 0}.clock button{flex-shrink:0}.clock input{flex:1;min-width:0;accent-color:#175467}.clock output{font-weight:bold;min-width:62px;text-align:center}
+.duel{grid-template-columns:1fr 1fr;margin-bottom:12px}svg{width:100%;height:auto;display:block;margin:5px auto}details{margin-top:14px}summary{cursor:pointer;color:#165466;font-weight:bold}
+@media(max-width:700px){body{padding:12px 11px 45px}.grid{grid-template-columns:1fr 1fr}.duel{grid-template-columns:100%}.clock{gap:4px}.clock button{font-size:13px;padding:6px}article{padding:10px}.ctrl{gap:8px}}
+</style>
+<header>
+<div class="tag">金球 G15　/　双车同局对照 · 仿真研究</div>
+<div id="test"></div>
+<h1>第 3 秒，是否值得改变路线？</h1>
+<p id="headline"></p>
+<p class="muted">主候选只会推迟原视觉的早改线提议。扩展候选也可以主动提前。两者若选择等待，继续原 PPO 至 3.60 秒，随后仅保留原视觉的一次选择。每场最多介入一次，控制器默认设置未改动。</p>
+</header>
+<section><h2>本组胜负与风险</h2>
+<div class="ctrl">
+<label>对照对象<select id="candidate"><option value="keep">主候选 · 只推迟</option><option value="extra">扩展候选 · 双向判断</option></select></label>
+<label>物理环境<select id="domain"><option value="">全部</option><option value="main">标准</option><option value="random">随机</option></select></label>
+<label>执方<select id="side"><option value="">全部</option><option value="red">红</option><option value="white">白</option></select></label>
+<label>阵形<select id="variant"><option value="">全部</option><option value="A">原阵 A</option><option value="B">镜像 B</option></select></label>
+<label>对手<select id="opponent"><option value="">全部</option><option value="strong">raid + buzzer</option></select></label>
+<button id="clear">还原</button></div>
+<div class="grid">
+<article><small>起点 / 改变路线</small><strong id="n"></strong><small id="nboard"></small></article>
+<article><small>原视觉胜 → 候选胜</small><strong id="wins"></strong><small id="against"></small></article>
+<article><small>配对胜率差</small><strong id="pp"></strong><small>百分点，按全部起点</small></article>
+<article><small>己方风险局</small><strong id="risk"></strong><small>任一仿真标记计一局</small></article></div>
+<div id="band"><div id="gains"></div><div id="neutral"></div><div id="losses"></div></div>
+<div class="legend"><span class="good" id="plus"></span><span id="same"></span><span class="bad" id="minus"></span></div>
+<div class="scroll"><table><thead><tr><th>路线选择</th><th>胜</th><th>负</th><th>未决</th><th>风险局</th><th>早改 / 晚改</th></tr></thead><tbody id="table"></tbody></table></div>
+<p class="muted" id="repeat"></p>
+</section>
+<section><h2>对比路线分歧的现场</h2>
+<div class="ctrl">
+<label>与原视觉相比<select id="effect"><option value="all">全部分歧</option><option value="gain">救回</option><option value="loss">牺牲</option><option value="neutral">纯胜未变</option><option value="defer">推迟早改</option><option value="added">提前干预</option></select></label>
+<label class="wide">起点与结果<select id="sample"></select></label>
+<label>左侧参照<select id="leftarm"><option value="vision">原视觉</option><option value="ppo">原 PPO</option><option value="repeat">重放 PPO</option></select></label>
+</div>
+<p id="explain"></p>
+<div id="view">
+<div class="clock"><button id="prev">上一帧</button><input type="range" min="0" value="0" id="frame" aria-label="离散记录时间"><output id="time"></output><button id="next">下一帧</button><button id="end">终局</button></div>
+<div class="duel"><article id="left"></article><article id="right"></article></div>
+</div>
+<p class="muted">橙色轮廓为我车。红方得分区在左，白方在右。指令分量为场地 x 向右、y 向下。每帧显示实际记录的仿真位置，按毫米取整，不插值。首球之后显示该支的终局位置，两支可能在不同时间结束。复盘中的全场棋子真值没有作为训练输入。</p>
+<details><summary>如何解读对照</summary>
+<p>同一基准棋阵的两物理环境、五对手、两执方及 A/B 朝向合为一个统计簇。B 是场地旋转 180° 再交换红白，A 红对应 B 白。主比较按基准棋阵整簇重抽 16,384 次，分层筛选不提供新的独立证据。</p>
+<p>原视觉沿用 G11 提议与己棋保护，不加 G12 的 100 mm 限制。每个起点使用相同的早改、晚改、原路、重放四条轨迹。不同策略若选中同一条轨迹，直接共享这一局结果。重放对照只在原路处替换 PPO，能显示部分数值波动。对手指令变化也可能来自避障或碰撞。</p>
+</details>
+</section>
+<script>
+'use strict';
+const db=__DATA__;
+const $=id=>document.getElementById(id),v=id=>$(id).value,put=(id,x)=>{$(id).textContent=x};
+const fmt=x=>(x>0?'+':'')+x.toFixed(3),pair=(a,b)=>a+' → '+b;
+const names={ppo:'原 PPO',repeat:'重放 PPO',vision:'原视觉',keep:'主候选',extra:'扩展候选'};
+const actions=['原路','原路重放','早改','晚改'],endings=['首球胜','首球负','同时得分','未进球'];
+const m=db.summary.keep,h=m.estimate;
+if(db.fixture)put('test','旧 G12 回放样例 · 不可用于评价 G15 胜率');
+put('headline','预注册主比较 · '+m.n+' 个起点，原视觉 '+m.wins[0]+' 胜，主候选 '+m.wins[1]+' 胜。差值 '+fmt(h.pp)+' 个百分点，95% 区间 ['+h.ci.map(fmt).join(', ')+']。');
+db.rivals.forEach(r=>$('opponent').add(new Option(r,r)));
+$('frame').max=db.ticks.length;
+let rows=[],key='keep';
+const win=(r,k,re=false)=>+(r.result[re&&r.arm[k]===0?1:r.arm[k]][0]===0);
+const delta=r=>win(r,key)-win(r,'vision'),diff=r=>r.arm[key]!==r.arm.vision;
+const sum=fn=>rows.reduce((s,r)=>s+Number(fn(r)),0);
+function update(){
+ key=v('candidate');
+ rows=db.rows.filter(r=>['side','variant','domain'].every(k=>!v(k)||r[k]===v(k))&&
+ (!v('opponent')||(v('opponent')==='strong'?['raid','buzzer'].includes(r.opponent):v('opponent')===r.opponent)));
+ const n=rows.length,nc=sum(diff),g=sum(r=>delta(r)>0),l=sum(r=>delta(r)<0),neutral=nc-g-l;
+ put('n',n+' / '+nc);put('nboard',new Set(rows.map(r=>r.board)).size+' 个基准棋阵');
+ put('wins',pair(sum(r=>win(r,'vision')),sum(r=>win(r,key))));put('against','候选相比 PPO 净增 '+sum(r=>win(r,key)-win(r,'ppo'))+' 胜');
+ put('pp',n?fmt(100*(g-l)/n):'—');put('risk',pair(sum(r=>r.result[r.arm.vision][2]),sum(r=>r.result[r.arm[key]][2])));
+ [['gains',g],['neutral',neutral],['losses',l]].forEach(([id,val])=>$(id).style.width=(nc?val*100/nc:0)+'%');
+ put('plus','改线决定不同的 '+nc+' 局中，救回 '+g+' 局');put('same','纯胜未变 '+neutral+' 局');put('minus','牺牲 '+l+' 局');
+ put('repeat','以重放替代两策略中的原路，候选相对视觉净增 '+sum(r=>win(r,key,true)-win(r,'vision',true))+' 胜。筛选分组仅供诊断。');
+ $('table').innerHTML=['ppo','repeat','vision',key].map(k=>{
+ const event=(r)=>r.result[r.arm[k]][0];
+ const cells=[names[k],sum(r=>event(r)===0),sum(r=>event(r)===1),sum(r=>event(r)>1),sum(r=>r.result[r.arm[k]][2]),
+ (k==='ppo'||k==='repeat')?'—':sum(r=>r.arm[k]===2)+' / '+sum(r=>r.arm[k]===3)];
+ return '<tr>'+cells.map(x=>'<td>'+x+'</td>').join('')+'</tr>'}).join('');
+ choices();
+}
+function choices(){
+ const s=$('sample');s.replaceChildren();
+ for(const r of rows){
+  if(!diff(r))continue;
+  const d=delta(r);
+  if(!({all:true,gain:d>0,loss:d<0,neutral:d===0,defer:r.arm.vision===2,added:r.arm[key]===2}[v('effect')]))continue;
+  const label=[r.board,r.variant+(r.side==='red'?' 红':' 白'),r.domain==='main'?'标准':'随机',r.opponent,d>0?'救回':d<0?'牺牲':'纯胜未变'].join(' · ');
+  s.add(new Option(label,r.id));
+ }
+ s.disabled=!s.length;$('view').hidden=!s.length;$('frame').value=0;render();
+}
+function field(p,colors,side){
+ let g='<svg role="img" aria-label="场地位置" viewBox="-12 -12 3024 2024"><rect width="3000" height="2000" fill="#eaf1f0" stroke="#446378" stroke-width="17"/><path d="M1500 0V2000" stroke="#c7d8d7" stroke-width="9" stroke-dasharray="38 22"/>';
+ const paint=['#b44030','#fff'];
+ for(let i=0;i<2;i++){
+  g+='<rect x="'+(i?2600:0)+'" y="700" width="400" height="600" fill="'+(i?'#fff':'#f3c0b9')+'" stroke="#91abaa" stroke-width="8"/>';
+  g+='<rect x="'+(p[2*i]-147)+'" y="'+(p[2*i+1]-147)+'" width="294" height="294" fill="'+paint[i]+'" stroke="'+(i===side?'#f29606':'#294f62')+'" stroke-width="'+(i===side?29:10)+'"/>';
+ }
+ colors.forEach((c,i)=>{g+='<circle cx="'+p[4+i*2]+'" cy="'+p[5+i*2]+'" r="33.5" fill="'+paint[c-1]+'" stroke="#254967" stroke-width="7"/>'});
+ return g+'</svg>';
+}
+function render(){
+ if(!$('sample').length){put('explain','当前筛选下没有路线分歧，请换一个分组。');return}
+ const r=db.rows[+v('sample')],[colors,branches]=db.trace[r.id],n=+v('frame'),last=db.ticks.length;
+ const threshold=key==='keep'?0.025:0.020;
+ put('explain','符合 '+$('sample').length+' 局。原视觉到'+names[key]+'，'+pair(actions[r.arm.vision],actions[r.arm[key]])+'。第 3 秒预估收益 '+r[key].toFixed(4)+'，阈值 '+threshold.toFixed(3)+'。早改候选技能 '+r.fast[0]+'，相对 PPO 首拍命令差'+(r.movement?'超过':'未超过')+' 50 mm/s。');
+ put('time',n===last?'终局':(db.ticks[n]*.15).toFixed(2)+' 秒');
+ $('prev').disabled=n===0;$('next').disabled=n===last;
+ [v('leftarm'),key].forEach((name,i)=>{
+  const a=r.arm[name],states=branches[a],[evt,t,risk]=r.result[a],terminal=n===last||!states[n];
+  const [p,c,k]=states[terminal?last:n],which=j=>(j?'对方':'我车')+'　技能 '+(k[j]<0?'—':k[j])+'　('+c[2*j]+', '+c[2*j+1]+') mm/s';
+  $(i?'right':'left').innerHTML='<h3>'+names[name]+' · '+actions[a]+' · '+endings[evt]+'</h3>'+
+    field(p,colors,r.side==='red'?0:1)+(terminal?'<b>终局位置</b>':which(0)+'<br>'+which(1))+
+    '<div class="muted">结束于 '+(t||60).toFixed(2)+' 秒 · 己方'+(risk?'有':'无')+'风险标记</div>';
+ });
+}
+['candidate','domain','side','variant','opponent'].forEach(k=>$(k).onchange=update);
+$('clear').onclick=()=>{['candidate','domain','side','variant','opponent','effect','leftarm'].forEach(k=>$(k).selectedIndex=0);update()};
+$('effect').onchange=choices;$('sample').onchange=render;$('leftarm').onchange=render;$('frame').oninput=render;
+$('next').onclick=()=>{$('frame').stepUp();render()};$('prev').onclick=()=>{$('frame').stepDown();render()};
+$('end').onclick=()=>{$('frame').value=db.ticks.length;render()};
+update();
+</script></html>

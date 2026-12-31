@@ -1,0 +1,70 @@
+{
+  "sha": "a4cf972324ae703610a7f8b88de64f345b8920ee656d1dcc85ea42e224d5e207",
+  "test": "post hoc conditioning on observed gold pool; rotations are dependent, no p-value",
+  "n": 764,
+  "schedules": 576,
+  "cart36": {
+    "actual": 11,
+    "regular": 2,
+    "gold": 9,
+    "equally_weighted": [
+      434.8333333333329,
+      439.49999999999955
+    ],
+    "conditional": {
+      "boards": 48,
+      "ci95": [
+        -0.0037701225563547677,
+        0.01710239651416122
+      ],
+      "ci975": [
+        -0.005066768363104404,
+        0.019130888715470282
+      ],
+      "gain": 0.006108202443280978,
+      "plus": 18,
+      "minus": 16
+    },
+    "expected_gain": 4.666666666666667,
+    "min": -4,
+    "max": 15,
+    "negative": 25,
+    "equal": 25,
+    "positive": 526,
+    "alerts_mean": -2.9166666666666665,
+    "alerts_more": 25,
+    "as_good_as_actual": 35
+  },
+  "blind36": {
+    "actual": 12,
+    "regular": 0,
+    "gold": 12,
+    "equally_weighted": [
+      434.8333333333329,
+      437.95833333333286
+    ],
+    "conditional": {
+      "boards": 48,
+      "ci95": [
+        -0.01628002025462963,
+        0.024649637738642975
+      ],
+      "ci975": [
+        -0.019097992819843347,
+        0.027440271089930295
+      ],
+      "gain": 0.004090314136125654,
+      "plus": 60,
+      "minus": 68
+    },
+    "expected_gain": 3.125,
+    "min": -9,
+    "max": 21,
+    "negative": 142,
+    "equal": 45,
+    "positive": 389,
+    "alerts_mean": 3.2083333333333335,
+    "alerts_more": 482,
+    "as_good_as_actual": 37
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "flow": {
+    "both": {
+      "n": 1118,
+      "valid": 1118,
+      "changed": 247,
+      "plus": 61,
+      "minus": 50,
+      "delta": 11
+    },
+    "whole_only": {
+      "n": 22,
+      "valid": 22,
+      "changed": 8,
+      "plus": 1,
+      "minus": 3,
+      "delta": -2
+    },
+    "safe_net_only": {
+      "n": 20,
+      "valid": 20,
+      "changed": 4,
+      "plus": 1,
+      "minus": 0,
+      "delta": 1
+    },
+    "neither": {
+      "n": 1902,
+      "valid": 1902,
+      "changed": 446,
+      "plus": 140,
+      "minus": 94,
+      "delta": 46
+    },
+    "missing": {
+      "n": 10,
+      "valid": 10,
+      "changed": 2,
+      "plus": 0,
+      "minus": 2,
+      "delta": -2
+    }
+  },
+  "layout": {
+    "whole": {
+      "positive": 27,
+      "negative": 18,
+      "zero": 147,
+      "largest_positive": 6,
+      "largest_negative": -7
+    },
+    "safe_net": {
+      "positive": 26,
+      "negative": 15,
+      "zero": 151,
+      "largest_positive": 6,
+      "largest_negative": -7
+    }
+  },
+  "exploratory": {
+    "roles": [
+      "buzzer",
+      "br3",
+      "ppo",
+      "br2"
+    ],
+    "n": 1536,
+    "wins": [
+      834,
+      858
+    ],
+    "flags": [
+      126,
+      128
+    ],
+    "delta": 24,
+    "pp": 1.5625,
+    "ci": [
+      -1.5625,
+      4.6224
+    ]
+  }
+}

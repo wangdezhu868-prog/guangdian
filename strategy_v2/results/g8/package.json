@@ -1,0 +1,32 @@
+{
+  "isolated": "G8 CPU verified 3 traces 7 moments, NumPy 2.4.4",
+  "host": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "python": "3.12.13",
+  "bytes": 1002711,
+  "sha256": "3976813b835d49759a0d3bc20dde5e6aad446f411cc07283a7813a26da1ea33f",
+  "files": {
+    "strategy_v2/g5_option.py": "1f82cd4a4d15a4ac94a9a112bb26e609592ed3e2a82d44263161f06a585ed36f",
+    "strategy_v2/g7_options.py": "be3fa62f38a2db4ca462e1585d1be9fac9fb9f89da31d829713873df9c89d8f0",
+    "strategy_v2/g8_watch.py": "b39c72e8d3004d74d1d50fb56b569b9bd4fc350a6796ab30c97112bef13c3c26",
+    "strategy_v2/g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "strategy_v2/g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8",
+    "strategy_v2/results/g8/gate.npz": "2d14f94b23ef9f16a61e5324db92179a124f026daaad2cbbaba2e1a49b46b260",
+    "strategy_v2/results/g8/rival.npz": "ab4fe2a0e187d25d3180d9ae4894a2b3baf2488e210d92e03bc94e1ff8a4fb56",
+    "strategy_v2/results/g8/touch.npz": "25a53b6098524a21d57f6da828f068958f5a7b322a2e0597e7058b8ebd99fcdd",
+    "strategy_v2/results/g8/fixture.json": "aa7b1805067221d02f856e4c4de97f8c6aea77c25618ec1b79e029fe768dd0c4",
+    "check.py": "e431577923f251eddd1a6333806676273344dea2a0934078938bd47ccf92b328"
+  },
+  "observations": 300,
+  "p50_p95_p99_ms": {
+    "20": [
+      0.3586,
+      0.5771,
+      0.6779
+    ],
+    "36": [
+      0.1016,
+      0.1687,
+      0.225
+    ]
+  }
+}

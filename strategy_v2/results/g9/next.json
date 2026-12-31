@@ -1,0 +1,82 @@
+{
+  "origin": "Hypothesis fixed AFTER seeing all G9 results. No new evaluation data or promotion.",
+  "setup": "294 mm rigid fixed-yaw boxes, camera-only rivals, shared localization, first goal up to 60s, paired colors.",
+  "batch": [
+    {
+      "standard": 27190000,
+      "random": 27195000,
+      "layouts": 48
+    },
+    {
+      "standard": 27200000,
+      "random": 27205000,
+      "layouts": 48
+    },
+    {
+      "standard": 27210000,
+      "random": 27215000,
+      "layouts": 48
+    },
+    {
+      "standard": 27220000,
+      "random": 27225000,
+      "layouts": 48
+    },
+    {
+      "standard": 27230000,
+      "random": 27235000,
+      "layouts": 48
+    },
+    {
+      "standard": 27240000,
+      "random": 27245000,
+      "layouts": 48
+    },
+    {
+      "standard": 27250000,
+      "random": 27255000,
+      "layouts": 48
+    },
+    {
+      "standard": 27260000,
+      "random": 27265000,
+      "layouts": 48
+    },
+    {
+      "standard": 27270000,
+      "random": 27275000,
+      "layouts": 48
+    },
+    {
+      "standard": 27280000,
+      "random": 27285000,
+      "layouts": 48
+    }
+  ],
+  "dr_seed": 27399401,
+  "opponents": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid",
+    "buzzer"
+  ],
+  "n_layouts": 960,
+  "n_starts": 9600,
+  "action": "Original PPO through tick 19. At tick 20 use request() once. Eligible G8 >0.08 AND all four switches released AND valid. Force fastest legal 0/2/10 once. No later intervention.",
+  "sensor": "Final substep normal projection per face. 0.06/0.03 N on/off. Start at t=12 and use reading through t=19, delivered at t=20. Any expired/invalid sensor -> PPO.",
+  "design": "Reuse exact t20 state for all three arms: PPO, repeat, race. Nonrequests inherit PPO. Reverse branch order in randomized batches. Exclude incomplete colors or invalid health for any arm.",
+  "outcome": "All complete paired pure wins vs first PPO. Ties and unresolved count zero. 8192 board bootstrap draws, stratify by domain. Report both domains, risks and repeat.",
+  "guard": "Require paired 95% lower bound >0, positive gain in both domains, no increased raw foul-flag rate and no reversal vs requested repeat. Sim evidence only.",
+  "secondary": "Compare vs unmasked G8 and report veto count. Identical actions provide no evidence that switches help. No threshold changes or early stopping.",
+  "hashes": {
+    "strategy_v2/g9_next.py": "4c76137eae73de40b31883aae95b50a5eb014dc166e4789eb77c54a563b45439",
+    "strategy_v2/g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "strategy_v2/g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8",
+    "strategy_v2/g9_inputs.py": "856e7f8ad305bb0eaee989d378b0180557991d689f6d37f01a8c9e7659bbf743",
+    "strategy_v2/g9_gpu.py": "99dafb6587b6534d5c3d12fc74612bd8c5851f232fe99be3fb249fb4313e8128",
+    "strategy_v2/results/g8/gate.npz": "2d14f94b23ef9f16a61e5324db92179a124f026daaad2cbbaba2e1a49b46b260",
+    "strategy_v2/results/g9/selection.json": "232fc2f7eec38f0231279ac91a5448b1e7ec286bb25d5297f9327526428013e6",
+    "strategy_v2/results/g9/plan.json": "c062d48e3ea763a0ddff2ceec723f9860186ecc9aa409336a359c368c1d7b792"
+  }
+}

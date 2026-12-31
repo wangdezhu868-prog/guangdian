@@ -1,0 +1,400 @@
+{
+  "base": "2984e2cd638849aae9d3d3965ba6d448c407ff2ad988d0f00cb2b0b9878adae7",
+  "files": 1483,
+  "links": 171,
+  "sha256": "aabc151c27db40a4ad4bf5e1816e167d2b6eb573109266be08b8b3f60d329a78",
+  "bytes": 390362911,
+  "tests": {
+    "red": "3 [] 0",
+    "white": "3 [] 0",
+    "cpu": {
+      "tests": [
+        {
+          "team": "red",
+          "pairs": 207,
+          "windows": [
+            102.04,
+            105.04,
+            111.04
+          ],
+          "methods": {
+            "7": 5,
+            "4": 25,
+            "6": 28,
+            "2": 28,
+            "0": 28,
+            "5": 17,
+            "3": 28,
+            "1": 28,
+            "8": 20
+          },
+          "shadow_equal": 800,
+          "ms_p50_p95_p99": [
+            [
+              1.4405999972950667,
+              1.4165000029606745,
+              1.346500008367002
+            ],
+            [
+              1.859649999823887,
+              1.9339799939189104,
+              1.7803299968363717
+            ],
+            [
+              2.0824639961938374,
+              2.0340039979782887,
+              2.160338007670361
+            ]
+          ]
+        },
+        {
+          "team": "white",
+          "pairs": 208,
+          "windows": [
+            102.04,
+            105.04,
+            111.04
+          ],
+          "methods": {
+            "4": 24,
+            "6": 28,
+            "1": 28,
+            "2": 28,
+            "0": 28,
+            "3": 28,
+            "5": 17,
+            "8": 20,
+            "7": 7
+          },
+          "shadow_equal": 800,
+          "ms_p50_p95_p99": [
+            [
+              1.4541499986080453,
+              1.438849991245661,
+              1.3742999944952317
+            ],
+            [
+              1.772605003498029,
+              1.9039050013816445,
+              1.7969699933018994
+            ],
+            [
+              2.0057130025816154,
+              2.1995169995352635,
+              2.068335996882525
+            ]
+          ]
+        }
+      ],
+      "stops": {
+        "red_pose": [
+          [
+            103.69,
+            "pose_timeout"
+          ],
+          [
+            103.84,
+            "pose_timeout"
+          ],
+          [
+            103.99000000000001,
+            "pose_timeout"
+          ],
+          [
+            104.14,
+            "pose_timeout"
+          ]
+        ],
+        "red_camera": [
+          [
+            103.99000000000001,
+            "camera_timeout"
+          ],
+          [
+            104.14,
+            "camera_timeout"
+          ]
+        ],
+        "red_radar": [
+          [
+            103.84,
+            "radar_timeout"
+          ],
+          [
+            103.99000000000001,
+            "radar_timeout"
+          ],
+          [
+            104.14,
+            "radar_timeout"
+          ]
+        ],
+        "white_pose": [
+          [
+            103.69,
+            "pose_timeout"
+          ],
+          [
+            103.84,
+            "pose_timeout"
+          ],
+          [
+            103.99000000000001,
+            "pose_timeout"
+          ],
+          [
+            104.14,
+            "pose_timeout"
+          ]
+        ],
+        "white_camera": [
+          [
+            103.99000000000001,
+            "camera_timeout"
+          ],
+          [
+            104.14,
+            "camera_timeout"
+          ]
+        ],
+        "white_radar": [
+          [
+            103.84,
+            "radar_timeout"
+          ],
+          [
+            103.99000000000001,
+            "radar_timeout"
+          ],
+          [
+            104.14,
+            "radar_timeout"
+          ]
+        ]
+      },
+      "networks": {
+        "full": {
+          "error": 2.6226043701171875e-06,
+          "prior_unchanged": true,
+          "direct_change": 0.21393263339996338
+        },
+        "blind": {
+          "error": 1.1920928955078125e-06,
+          "prior_unchanged": true,
+          "direct_change": 0.0
+        }
+      },
+      "samples": "552ad5579caf993bffcff23e8beb762846b8918128cee6c9ce1cd9df649bdb3f",
+      "code": "70633b407f310cf5a621f6a675022c6d2a810b346372abf4e5ff67fc9c8d27cb",
+      "controller": "a2e25569cc715aae609abd78e4e3ddad7e1985886843513296c5132a2a32205d"
+    },
+    "games": {
+      "external": 3066,
+      "family": 1535,
+      "passed": false,
+      "main": {
+        "net": -3.0,
+        "pp": -0.09784735812133072,
+        "ci": [
+          -0.5880431231623653,
+          0.3917727717923604
+        ]
+      },
+      "review": "bd882144720a3d425900415a7ea0d6df33d2f3d01e7216a6ff032a7180c5d23e"
+    },
+    "precision": [
+      "mid 3025 changed x and radius [(2, 0), (1, 0)]",
+      "late 3056 changed x and radius [(1, 0), (1, 0)]"
+    ],
+    "duel": {
+      "complete": 768,
+      "valid": 7680,
+      "primary": {
+        "n": 1536,
+        "win": 661,
+        "draw": 265,
+        "loss": 610,
+        "red": 52.1484375,
+        "white": 51.171875,
+        "rate": {
+          "points": 793.5,
+          "pp": 51.66015625,
+          "ci": [
+            49.44661458333333,
+            53.80859375
+          ]
+        },
+        "vs_control": {
+          "points": -8.5,
+          "pp": -0.5533854166666667,
+          "ci": [
+            -1.3346354166666665,
+            0.1953125
+          ]
+        },
+        "improved": 27,
+        "worse": 36,
+        "ours_changed": 277,
+        "theirs_changed": 32,
+        "warnings": 33,
+        "alert_vs_control": {
+          "points": 3.0,
+          "pp": 0.1953125,
+          "ci": [
+            -0.06510416666666666,
+            0.5208333333333333
+          ]
+        },
+        "all_warnings": 302
+      }
+    },
+    "flip": {
+      "archive": "7ad4aef2aa773709f1a4cd196c1d8b988ccf272e946455862feaea94aed424f2",
+      "plan": "ab75429529b5a3b4059164cfba82169bfc01a9807c01a1a4591591aadddd7f86",
+      "seconds": 116.5,
+      "layouts": 384,
+      "states": 768,
+      "total": 3072,
+      "valid": 3072,
+      "direct_games": 1536,
+      "win": 637,
+      "draw": 274,
+      "loss": 625,
+      "credit": {
+        "points": 387.0,
+        "pp": 50.390625,
+        "ci": [
+          49.609375,
+          51.171875
+        ]
+      },
+      "delta": {
+        "points": 3.0,
+        "pp": 0.390625,
+        "ci": [
+          -0.390625,
+          1.171875
+        ]
+      },
+      "same_state_up": 39,
+      "same_state_down": 27,
+      "duplicate_credit": {
+        "points": 385.5,
+        "pp": 50.1953125,
+        "ci": [
+          50.0,
+          50.423177083333336
+        ]
+      },
+      "different_old_outcomes": 6,
+      "reply_alert": 29,
+      "whole_alert": 28,
+      "risk_delta": {
+        "points": 0.5,
+        "pp": 0.06510416666666666,
+        "ci": [
+          -0.32552083333333337,
+          0.4557291666666667
+        ]
+      },
+      "changed": 269,
+      "rival_changed": 35,
+      "both_changed": 35,
+      "csv": "0b06e5ac244e159ec6dbbdd71abb3af061a0c06ccc8ba3a65795ecaf6638858b",
+      "note": "Red and white receive reply separately at the same 105s state. Points W1 D0.5 L0 averaged over both assignments per state. Bootstrap draws paired layouts, including both snapshots together. No selection by score or post-105 outcomes."
+    },
+    "worth": {
+      "personal_whole": {
+        "moved": 33,
+        "plus": 1,
+        "minus": 2,
+        "added": 1,
+        "cleared": 1
+      },
+      "prior_whole": {
+        "moved": 36,
+        "plus": 2,
+        "minus": 2,
+        "added": 1,
+        "cleared": 2
+      },
+      "personal_prior": {
+        "moved": 5,
+        "plus": 0,
+        "minus": 1,
+        "added": 1,
+        "cleared": 0
+      }
+    },
+    "drift": {
+      "n": 168,
+      "pos_start": {
+        "n": 168,
+        "earliest": 25,
+        "median": 28.0,
+        "by24": 0,
+        "by25": 45,
+        "by46": 165
+      },
+      "cmd_start": {
+        "n": 168,
+        "earliest": 26,
+        "median": 31.0,
+        "by24": 0,
+        "by25": 0,
+        "by46": 157
+      },
+      "pos_1mm": {
+        "n": 167,
+        "earliest": 26,
+        "median": 38.0,
+        "by24": 0,
+        "by25": 0,
+        "by46": 118
+      },
+      "cmd_50": {
+        "n": 150,
+        "earliest": 32,
+        "median": 60.0,
+        "by24": 0,
+        "by25": 0,
+        "by46": 35
+      },
+      "skill": {
+        "n": 118,
+        "earliest": 33,
+        "median": 62.0,
+        "by24": 0,
+        "by25": 0,
+        "by46": 18
+      },
+      "live_gap": {
+        "n": 77,
+        "earliest": 43,
+        "median": 80.0,
+        "by24": 0,
+        "by25": 0,
+        "by46": 1
+      },
+      "first_obs": [
+        153,
+        0,
+        15,
+        0
+      ]
+    },
+    "bounds": {
+      "n": 1920,
+      "original": 7,
+      "repeat": 13,
+      "worst": 1,
+      "best": 19,
+      "either": 18,
+      "always_improve": 19,
+      "always_lose": 12,
+      "mean_over_two": 10.0
+    },
+    "g15_cpu": "Verified G15 CPU routes: 32\r\n",
+    "g15_offline": "G15 verified 1920 paired starts\r\n"
+  }
+}

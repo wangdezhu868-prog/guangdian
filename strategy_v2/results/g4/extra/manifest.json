@@ -1,0 +1,45 @@
+{
+  "arms": [
+    "ppo",
+    "lane",
+    "progress"
+  ],
+  "opponents": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid",
+    "buzzer"
+  ],
+  "seeds": [
+    17600000,
+    17610000
+  ],
+  "layouts": 48,
+  "order": "arm, opponent, layout, candidate red then white",
+  "mode": "gold first event, both camera only, shared localization",
+  "criterion": "Select among names after lane by max pooled pure wins, then fewer risky games, then list order. Confirm vs PPO primary; G3 secondary.",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "dr_seed": 17617381,
+  "sha256": {
+    "strategy_v2\\g4_eval.py": "da530b859632295048911729c1b0921e6509f8058426ef6e381700e36e821365",
+    "strategy_v2\\g4_lane.py": "b6ca445c74f1fc98618d5e404826fb87b82e95c24bc8fc1213cd9f9a223028e1",
+    "strategy_v2\\g3_race.py": "33411ac783893aed3ac19ad3a785eb207de5fac019ac6f53ffefc395c2cf2db2",
+    "strategy_v2\\skills.py": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+    "strategy_v2\\arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "strategy_v2\\match_runner.py": "75e51aa4eba49fd231812520d5cc2a1ced8e08c8cc62b1f63bae513c0cecab26",
+    "strategy_v2\\strategy_trials.py": "78f6df74f1178c6e2a4150c9567324fdbba9219787b046bdd95819262f2c7510",
+    "strategy_v2\\policy_net.py": "f5df3835497bc2fc115517d035c79946e748e933b53ed8fdf11411c6d7ce2bd7",
+    "strategy_v2\\obs_builder.py": "10b67c81bebe6b2fccc40f16ab7794cf897b7a13b189951bd796aa01a2549cbd",
+    "strategy_v2\\belief.py": "117231b54c1f4ade032e9045545212c2a19b3092eefe92d9a90191d7c1558487",
+    "strategy_v2\\opponent_model.py": "78809f704b03df92c07008937e1b350ebff5b927d2e5539c70d779705f89fcc6",
+    "strategy_v2\\hysteresis_switcher.py": "46f689a1b69732b3721f18aef5d0b5b60196e03acfcdf3a0b12a19e7a52ce6ee",
+    "win_lab\\warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f",
+    "win_lab\\device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+    "strategy_v2\\results\\ppo_generalist\\policy_best.pt": "09b0b5fb98c5ee1eca51222a60c955314e3bbb9d2a17f799e83a31a4ad5e1e72",
+    "strategy_v2\\results\\psro_league\\br_round_2\\policy_best.pt": "085d490322f26ab1460baccb7ffe89f8f9adc00f2abefa1bb373ca571aec2bc2",
+    "strategy_v2\\results\\psro_league\\br_round_3\\policy_best.pt": "a71d254ef79c3a94d718d18b5706a2e2096ebb1b9b27edf7a1ee5fd3903da48a",
+    "strategy_v2\\results\\g4\\selection.json": "8684243297c62f1364132f1159c319ce50538abc3025086c2b8c5bda681c6412",
+    "strategy_v2\\g4_report.py": "18b1a1ca05c3153475405bd360dae7db04f36d96e8f466964f2731dfde0d580a"
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "n": 96,
+  "seed": 252000,
+  "scope": "Known homographies, synthetic tops only. No CAD obstruction or real camera.",
+  "hash": "90d738d5193f2406c80a56b583ab155a2e23dbf4db8ba3fe047d2bd657ad8a48",
+  "weights": "09eeb56b5416068dada392eb3fecc4d19ca9daacf0c388b03ff20a2117ad751a",
+  "frame_wh": [
+    640,
+    360
+  ],
+  "windows": {
+    "front": [
+      [
+        235.0,
+        -180.0
+      ],
+      [
+        235.0,
+        180.0
+      ],
+      [
+        930.0,
+        425.0
+      ],
+      [
+        930.0,
+        -425.0
+      ]
+    ],
+    "n45": [
+      [
+        175.0,
+        -100.0
+      ],
+      [
+        175.0,
+        100.0
+      ],
+      [
+        935.0,
+        445.0
+      ],
+      [
+        935.0,
+        -445.0
+      ]
+    ],
+    "near": [
+      [
+        165.0,
+        -155.0
+      ],
+      [
+        165.0,
+        155.0
+      ],
+      [
+        615.0,
+        440.0
+      ],
+      [
+        615.0,
+        -360.0
+      ]
+    ]
+  },
+  "arms": {
+    "front": {
+      "all": {
+        "n": 812,
+        "centers": 537,
+        "correct": 444,
+        "wrong": 56,
+        "unknown": 37,
+        "p95_mm": 8.874899174507226
+      },
+      "contact": {
+        "n": 100,
+        "centers": 0,
+        "correct": 0,
+        "wrong": 0,
+        "unknown": 0,
+        "p95_mm": null
+      },
+      "gaps": {
+        "0": {
+          "n": 100,
+          "centers": 0,
+          "correct": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "p95_mm": null
+        },
+        "14": {
+          "n": 100,
+          "centers": 0,
+          "correct": 0,
+          "wrong": 0,
+          "unknown": 0,
+          "p95_mm": null
+        },
+        "43": {
+          "n": 100,
+          "centers": 25,
+          "correct": 0,
+          "wrong": 0,
+          "unknown": 25,
+          "p95_mm": 23.630378981086338
+        },
+        "110": {
+          "n": 120,
+          "centers": 120,
+          "correct": 106,
+          "wrong": 13,
+          "unknown": 1,
+          "p95_mm": 0.5385164807134672
+        }
+      },
+      "extra": 0,
+      "empty_extra": 0
+    },
+    "n45": {
+      "all": {
+        "n": 812,
+        "centers": 614,
+        "correct": 516,
+        "wrong": 67,
+        "unknown": 31,
+        "p95_mm": 7.398918727618178
+      },
+      "contact": {
+        "n": 100,
+        "centers": 17,
+        "correct": 8,
+        "wrong": 6,
+        "unknown": 3,
+        "p95_mm": 14.666847307978328
+      },
+      "gaps": {
+        "0": {
+          "n": 100,
+          "centers": 17,
+          "correct": 8,
+          "wrong": 6,
+          "unknown": 3,
+          "p95_mm": 14.666847307978328
+        },
+        "14": {
+          "n": 100,
+          "centers": 60,
+          "correct": 46,
+          "wrong": 8,
+          "unknown": 6,
+          "p95_mm": 7.616774954838615
+        },
+        "43": {
+          "n": 100,
+          "centers": 60,
+          "correct": 52,
+          "wrong": 7,
+          "unknown": 1,
+          "p95_mm": 0.5099019513592618
+        },
+        "110": {
+          "n": 120,
+          "centers": 120,
+          "correct": 96,
+          "wrong": 18,
+          "unknown": 6,
+          "p95_mm": 0.5000000000000454
+        }
+      },
+      "extra": 0,
+      "empty_extra": 0
+    },
+    "near": {
+      "all": {
+        "n": 812,
+        "centers": 812,
+        "correct": 719,
+        "wrong": 63,
+        "unknown": 30,
+        "p95_mm": 9.30335951217842
+      },
+      "contact": {
+        "n": 100,
+        "centers": 100,
+        "correct": 76,
+        "wrong": 15,
+        "unknown": 9,
+        "p95_mm": 9.513437781015702
+      },
+      "gaps": {
+        "0": {
+          "n": 100,
+          "centers": 100,
+          "correct": 76,
+          "wrong": 15,
+          "unknown": 9,
+          "p95_mm": 9.513437781015702
+        },
+        "14": {
+          "n": 100,
+          "centers": 100,
+          "correct": 87,
+          "wrong": 8,
+          "unknown": 5,
+          "p95_mm": 2.4186773244895368
+        },
+        "43": {
+          "n": 100,
+          "centers": 100,
+          "correct": 93,
+          "wrong": 4,
+          "unknown": 3,
+          "p95_mm": 0.5398749279252542
+        },
+        "110": {
+          "n": 120,
+          "centers": 120,
+          "correct": 106,
+          "wrong": 13,
+          "unknown": 1,
+          "p95_mm": 0.6082762530298295
+        }
+      },
+      "extra": 0,
+      "empty_extra": 0
+    },
+    "dual": {
+      "all": {
+        "n": 812,
+        "centers": 812,
+        "correct": 695,
+        "wrong": 48,
+        "unknown": 69,
+        "p95_mm": 9.304837451562447
+      },
+      "contact": {
+        "n": 100,
+        "centers": 100,
+        "correct": 76,
+        "wrong": 15,
+        "unknown": 9,
+        "p95_mm": 9.513437781015702
+      },
+      "gaps": {
+        "0": {
+          "n": 100,
+          "centers": 100,
+          "correct": 76,
+          "wrong": 15,
+          "unknown": 9,
+          "p95_mm": 9.513437781015702
+        },
+        "14": {
+          "n": 100,
+          "centers": 100,
+          "correct": 87,
+          "wrong": 8,
+          "unknown": 5,
+          "p95_mm": 2.4186773244895368
+        },
+        "43": {
+          "n": 100,
+          "centers": 100,
+          "correct": 93,
+          "wrong": 4,
+          "unknown": 3,
+          "p95_mm": 0.5665559131759709
+        },
+        "110": {
+          "n": 120,
+          "centers": 120,
+          "correct": 101,
+          "wrong": 7,
+          "unknown": 12,
+          "p95_mm": 0.5830951894845067
+        }
+      },
+      "extra": 0,
+      "empty_extra": 0
+    }
+  }
+}

@@ -1,0 +1,681 @@
+{
+  "code": "42f11c49cd9c964ab3b7fd84cd220d8ce0ab0047b1073611f9315df9dfa441d6",
+  "source": {
+    "fixed": "7226dc6fbc4978d120c6a4e4c2727b41a7111d22175778bc90f411f70415b941",
+    "noise": "67366412b97e543379d45c6c5523fafe856ca835ae51f1336cff59f943f1752b"
+  },
+  "stats": {
+    "clean": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 170,
+          "net": 7,
+          "rescued": 17,
+          "lost": 10,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 328,
+          "net": 12,
+          "rescued": 28,
+          "lost": 16,
+          "alert": 0
+        }
+      }
+    },
+    "cam_x20": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 25,
+          "net": 0,
+          "rescued": 1,
+          "lost": 1,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 27,
+          "net": -1,
+          "rescued": 1,
+          "lost": 2,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 167,
+          "net": 6,
+          "rescued": 16,
+          "lost": 10,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 40,
+          "net": -1,
+          "rescued": 1,
+          "lost": 2,
+          "alert": -1
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 323,
+          "net": 11,
+          "rescued": 27,
+          "lost": 16,
+          "alert": -1
+        }
+      }
+    },
+    "cam_x-20": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 21,
+          "net": 6,
+          "rescued": 6,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 31,
+          "net": 8,
+          "rescued": 8,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 171,
+          "net": 9,
+          "rescued": 18,
+          "lost": 9,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 38,
+          "net": 7,
+          "rescued": 7,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 339,
+          "net": 13,
+          "rescued": 29,
+          "lost": 16,
+          "alert": 0
+        }
+      }
+    },
+    "cam_y20": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 19,
+          "net": -1,
+          "rescued": 0,
+          "lost": 1,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 20,
+          "net": -3,
+          "rescued": 0,
+          "lost": 3,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 174,
+          "net": 5,
+          "rescued": 16,
+          "lost": 11,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 14,
+          "net": -1,
+          "rescued": 1,
+          "lost": 2,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 327,
+          "net": 12,
+          "rescued": 28,
+          "lost": 16,
+          "alert": 0
+        }
+      }
+    },
+    "cam_y-20": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 13,
+          "net": -1,
+          "rescued": 0,
+          "lost": 1,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 15,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 173,
+          "net": 8,
+          "rescued": 17,
+          "lost": 9,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 20,
+          "net": -3,
+          "rescued": 0,
+          "lost": 3,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 326,
+          "net": 10,
+          "rescued": 28,
+          "lost": 18,
+          "alert": 0
+        }
+      }
+    },
+    "cam_x5": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 12,
+          "net": -1,
+          "rescued": 0,
+          "lost": 1,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 15,
+          "net": -2,
+          "rescued": 0,
+          "lost": 2,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 170,
+          "net": 6,
+          "rescued": 16,
+          "lost": 10,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 26,
+          "net": -1,
+          "rescued": 1,
+          "lost": 2,
+          "alert": -1
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 327,
+          "net": 12,
+          "rescued": 27,
+          "lost": 15,
+          "alert": -1
+        }
+      }
+    },
+    "cam_x-5": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 12,
+          "net": 5,
+          "rescued": 5,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 15,
+          "net": 6,
+          "rescued": 6,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 172,
+          "net": 8,
+          "rescued": 17,
+          "lost": 9,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 21,
+          "net": 5,
+          "rescued": 5,
+          "lost": 0,
+          "alert": 1
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 336,
+          "net": 12,
+          "rescued": 28,
+          "lost": 16,
+          "alert": 1
+        }
+      }
+    },
+    "rad_x50": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 17,
+          "net": 1,
+          "rescued": 1,
+          "lost": 0,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 17,
+          "net": 0,
+          "rescued": 1,
+          "lost": 1,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 169,
+          "net": 6,
+          "rescued": 16,
+          "lost": 10,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 21,
+          "net": 0,
+          "rescued": 2,
+          "lost": 2,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 330,
+          "net": 11,
+          "rescued": 27,
+          "lost": 16,
+          "alert": 0
+        }
+      }
+    },
+    "rad_x-50": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 37,
+          "net": -2,
+          "rescued": 0,
+          "lost": 2,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 39,
+          "net": -2,
+          "rescued": 0,
+          "lost": 2,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 172,
+          "net": 7,
+          "rescued": 17,
+          "lost": 10,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 39,
+          "net": -3,
+          "rescued": 0,
+          "lost": 3,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 323,
+          "net": 11,
+          "rescued": 27,
+          "lost": 16,
+          "alert": 0
+        }
+      }
+    },
+    "rad_y50": {
+      "whole": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 69,
+          "net": 0,
+          "rescued": 3,
+          "lost": 3,
+          "alert": -2
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 72,
+          "net": 1,
+          "rescued": 4,
+          "lost": 3,
+          "alert": -2
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 172,
+          "net": 8,
+          "rescued": 18,
+          "lost": 10,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3062,
+          "changed": 75,
+          "net": -3,
+          "rescued": 2,
+          "lost": 5,
+          "alert": -2
+        },
+        "versus_control": {
+          "n": 3062,
+          "changed": 320,
+          "net": 9,
+          "rescued": 27,
+          "lost": 18,
+          "alert": 0
+        }
+      }
+    },
+    "rad_y-50": {
+      "whole": {
+        "versus_clean": {
+          "n": 3061,
+          "changed": 52,
+          "net": -1,
+          "rescued": 1,
+          "lost": 2,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3061,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3061,
+          "changed": 58,
+          "net": -2,
+          "rescued": 1,
+          "lost": 3,
+          "alert": 0
+        },
+        "versus_control": {
+          "n": 3061,
+          "changed": 174,
+          "net": 6,
+          "rescued": 17,
+          "lost": 11,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3061,
+          "changed": 51,
+          "net": 0,
+          "rescued": 3,
+          "lost": 3,
+          "alert": 1
+        },
+        "versus_control": {
+          "n": 3061,
+          "changed": 331,
+          "net": 13,
+          "rescued": 28,
+          "lost": 15,
+          "alert": 1
+        }
+      }
+    },
+    "blind": {
+      "whole": {
+        "versus_clean": {
+          "n": 3061,
+          "changed": 886,
+          "net": -13,
+          "rescued": 45,
+          "lost": 58,
+          "alert": -16
+        },
+        "versus_control": {
+          "n": 3063,
+          "changed": 0,
+          "net": 0,
+          "rescued": 0,
+          "lost": 0,
+          "alert": 0
+        }
+      },
+      "safe": {
+        "versus_clean": {
+          "n": 3061,
+          "changed": 881,
+          "net": -4,
+          "rescued": 50,
+          "lost": 54,
+          "alert": -16
+        },
+        "versus_control": {
+          "n": 3063,
+          "changed": 144,
+          "net": 16,
+          "rescued": 22,
+          "lost": 6,
+          "alert": -1
+        }
+      },
+      "mean": {
+        "versus_clean": {
+          "n": 3061,
+          "changed": 812,
+          "net": -9,
+          "rescued": 45,
+          "lost": 54,
+          "alert": -20
+        },
+        "versus_control": {
+          "n": 3063,
+          "changed": 229,
+          "net": 16,
+          "rescued": 28,
+          "lost": 12,
+          "alert": -4
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,584 @@
+{
+  "boards": 120,
+  "starts": 960,
+  "worlds": 15360,
+  "comparisons_per_arm": 960,
+  "unique_arms": 14,
+  "primary": "brake_all",
+  "arms": {
+    "nominal": {
+      "counts": {
+        "lag": {
+          "wins": 479,
+          "clean": 462,
+          "alert": 44,
+          "risk": 82,
+          "press600": 10,
+          "clipped": 0,
+          "axis_samples": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "vs_nominal": {
+            "added": 0,
+            "lost": 0,
+            "delta_pp": 0.0,
+            "interval95_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "zero": {
+          "wins": 549,
+          "clean": 530,
+          "alert": 33,
+          "risk": 73,
+          "press600": 4,
+          "clipped": 0,
+          "axis_samples": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "vs_nominal": {
+            "added": 0,
+            "lost": 0,
+            "delta_pp": 0.0,
+            "interval95_pp": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "added": 131,
+      "lost": 61,
+      "fixed_noise": {
+        "fixed": 29,
+        "noise": 41
+      },
+      "by_opponent": {
+        "br2": 21,
+        "br3": 26,
+        "ppo": 16,
+        "raid": 7
+      },
+      "by_seat": {
+        "0": 29,
+        "1": 41
+      },
+      "paired": {
+        "delta_pp": 7.2917,
+        "interval95_pp": [
+          3.3333,
+          11.25
+        ]
+      },
+      "interaction": {
+        "delta_pp": 0.0,
+        "interval95_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "changes_on_same_side": 192,
+      "opposite": 0
+    },
+    "brake_F": {
+      "counts": {
+        "brake_F": {
+          "wins": 492,
+          "clean": 465,
+          "alert": 39,
+          "risk": 81,
+          "press600": 7,
+          "clipped": 643,
+          "axis_samples": [
+            39138,
+            0,
+            0,
+            0
+          ],
+          "vs_nominal": {
+            "added": 53,
+            "lost": 40,
+            "delta_pp": 1.3542,
+            "interval95_pp": [
+              -1.3542,
+              3.9583
+            ]
+          }
+        },
+        "brake_F_zero": {
+          "wins": 540,
+          "clean": 529,
+          "alert": 30,
+          "risk": 64,
+          "press600": 2,
+          "clipped": 684,
+          "axis_samples": [
+            47982,
+            0,
+            0,
+            0
+          ],
+          "vs_nominal": {
+            "added": 46,
+            "lost": 55,
+            "delta_pp": -0.9375,
+            "interval95_pp": [
+              -4.0625,
+              2.0833
+            ]
+          }
+        }
+      },
+      "added": 123,
+      "lost": 75,
+      "fixed_noise": {
+        "fixed": 21,
+        "noise": 27
+      },
+      "by_opponent": {
+        "br2": 14,
+        "br3": 17,
+        "ppo": 12,
+        "raid": 5
+      },
+      "by_seat": {
+        "0": 18,
+        "1": 30
+      },
+      "paired": {
+        "delta_pp": 5.0,
+        "interval95_pp": [
+          0.5208,
+          9.5833
+        ]
+      },
+      "interaction": {
+        "delta_pp": -2.2917,
+        "interval95_pp": [
+          -5.9375,
+          1.4583
+        ]
+      },
+      "changes_on_same_side": 107,
+      "opposite": 6
+    },
+    "brake_B": {
+      "counts": {
+        "brake_B": {
+          "wins": 472,
+          "clean": 457,
+          "alert": 28,
+          "risk": 69,
+          "press600": 2,
+          "clipped": 934,
+          "axis_samples": [
+            0,
+            75562,
+            0,
+            0
+          ],
+          "vs_nominal": {
+            "added": 73,
+            "lost": 80,
+            "delta_pp": -0.7292,
+            "interval95_pp": [
+              -4.5833,
+              3.2292
+            ]
+          }
+        },
+        "brake_B_zero": {
+          "wins": 512,
+          "clean": 491,
+          "alert": 28,
+          "risk": 59,
+          "press600": 3,
+          "clipped": 958,
+          "axis_samples": [
+            0,
+            97078,
+            0,
+            0
+          ],
+          "vs_nominal": {
+            "added": 60,
+            "lost": 97,
+            "delta_pp": -3.8542,
+            "interval95_pp": [
+              -7.7083,
+              0.0
+            ]
+          }
+        }
+      },
+      "added": 98,
+      "lost": 58,
+      "fixed_noise": {
+        "fixed": 19,
+        "noise": 21
+      },
+      "by_opponent": {
+        "br2": 3,
+        "br3": 11,
+        "ppo": 3,
+        "raid": 23
+      },
+      "by_seat": {
+        "0": 37,
+        "1": 3
+      },
+      "paired": {
+        "delta_pp": 4.1667,
+        "interval95_pp": [
+          0.4167,
+          7.8125
+        ]
+      },
+      "interaction": {
+        "delta_pp": -3.125,
+        "interval95_pp": [
+          -7.6042,
+          1.25
+        ]
+      },
+      "changes_on_same_side": 62,
+      "opposite": 14
+    },
+    "brake_L": {
+      "counts": {
+        "brake_L": {
+          "wins": 492,
+          "clean": 468,
+          "alert": 29,
+          "risk": 79,
+          "press600": 10,
+          "clipped": 732,
+          "axis_samples": [
+            0,
+            0,
+            61910,
+            0
+          ],
+          "vs_nominal": {
+            "added": 62,
+            "lost": 49,
+            "delta_pp": 1.3542,
+            "interval95_pp": [
+              -2.0833,
+              4.6875
+            ]
+          }
+        },
+        "brake_L_zero": {
+          "wins": 537,
+          "clean": 519,
+          "alert": 34,
+          "risk": 74,
+          "press600": 5,
+          "clipped": 700,
+          "axis_samples": [
+            0,
+            0,
+            64774,
+            0
+          ],
+          "vs_nominal": {
+            "added": 47,
+            "lost": 59,
+            "delta_pp": -1.25,
+            "interval95_pp": [
+              -3.9583,
+              1.3542
+            ]
+          }
+        }
+      },
+      "added": 124,
+      "lost": 79,
+      "fixed_noise": {
+        "fixed": 26,
+        "noise": 19
+      },
+      "by_opponent": {
+        "br2": 10,
+        "br3": 17,
+        "ppo": 9,
+        "raid": 9
+      },
+      "by_seat": {
+        "0": 32,
+        "1": 13
+      },
+      "paired": {
+        "delta_pp": 4.6875,
+        "interval95_pp": [
+          0.2083,
+          9.1667
+        ]
+      },
+      "interaction": {
+        "delta_pp": -2.6042,
+        "interval95_pp": [
+          -6.6667,
+          1.5625
+        ]
+      },
+      "changes_on_same_side": 105,
+      "opposite": 16
+    },
+    "brake_R": {
+      "counts": {
+        "brake_R": {
+          "wins": 474,
+          "clean": 457,
+          "alert": 34,
+          "risk": 72,
+          "press600": 3,
+          "clipped": 892,
+          "axis_samples": [
+            0,
+            0,
+            0,
+            51216
+          ],
+          "vs_nominal": {
+            "added": 61,
+            "lost": 66,
+            "delta_pp": -0.5208,
+            "interval95_pp": [
+              -4.0625,
+              2.8125
+            ]
+          }
+        },
+        "brake_R_zero": {
+          "wins": 538,
+          "clean": 517,
+          "alert": 41,
+          "risk": 74,
+          "press600": 9,
+          "clipped": 919,
+          "axis_samples": [
+            0,
+            0,
+            0,
+            70060
+          ],
+          "vs_nominal": {
+            "added": 50,
+            "lost": 61,
+            "delta_pp": -1.1458,
+            "interval95_pp": [
+              -4.0625,
+              1.6667
+            ]
+          }
+        }
+      },
+      "added": 132,
+      "lost": 68,
+      "fixed_noise": {
+        "fixed": 31,
+        "noise": 33
+      },
+      "by_opponent": {
+        "br2": 16,
+        "br3": 15,
+        "ppo": 13,
+        "raid": 20
+      },
+      "by_seat": {
+        "0": 24,
+        "1": 40
+      },
+      "paired": {
+        "delta_pp": 6.6667,
+        "interval95_pp": [
+          2.3958,
+          10.9375
+        ]
+      },
+      "interaction": {
+        "delta_pp": -0.625,
+        "interval95_pp": [
+          -4.7917,
+          3.75
+        ]
+      },
+      "changes_on_same_side": 93,
+      "opposite": 19
+    },
+    "brake_all": {
+      "counts": {
+        "brake_all": {
+          "wins": 458,
+          "clean": 445,
+          "alert": 33,
+          "risk": 61,
+          "press600": 6,
+          "clipped": 960,
+          "axis_samples": [
+            43825,
+            75678,
+            58163,
+            51628
+          ],
+          "vs_nominal": {
+            "added": 79,
+            "lost": 100,
+            "delta_pp": -2.1875,
+            "interval95_pp": [
+              -6.4583,
+              2.0833
+            ]
+          }
+        },
+        "brake_all_zero": {
+          "wins": 479,
+          "clean": 456,
+          "alert": 42,
+          "risk": 58,
+          "press600": 9,
+          "clipped": 960,
+          "axis_samples": [
+            56931,
+            102664,
+            68730,
+            65948
+          ],
+          "vs_nominal": {
+            "added": 57,
+            "lost": 127,
+            "delta_pp": -7.2917,
+            "interval95_pp": [
+              -11.4583,
+              -3.2292
+            ]
+          }
+        }
+      },
+      "added": 96,
+      "lost": 75,
+      "fixed_noise": {
+        "fixed": 27,
+        "noise": -6
+      },
+      "by_opponent": {
+        "br2": 2,
+        "br3": 3,
+        "ppo": 7,
+        "raid": 9
+      },
+      "by_seat": {
+        "0": 29,
+        "1": -8
+      },
+      "paired": {
+        "delta_pp": 2.1875,
+        "interval95_pp": [
+          -1.6667,
+          6.1458
+        ]
+      },
+      "interaction": {
+        "delta_pp": -5.1042,
+        "interval95_pp": [
+          -9.7917,
+          -0.5208
+        ]
+      },
+      "changes_on_same_side": 57,
+      "opposite": 21
+    },
+    "drive_all": {
+      "counts": {
+        "drive_all": {
+          "wins": 453,
+          "clean": 433,
+          "alert": 27,
+          "risk": 53,
+          "press600": 1,
+          "clipped": 941,
+          "axis_samples": [
+            9729,
+            63820,
+            116197,
+            13861
+          ],
+          "vs_nominal": {
+            "added": 59,
+            "lost": 85,
+            "delta_pp": -2.7083,
+            "interval95_pp": [
+              -6.4583,
+              0.9375
+            ]
+          }
+        },
+        "drive_all_zero": {
+          "wins": 506,
+          "clean": 487,
+          "alert": 38,
+          "risk": 80,
+          "press600": 8,
+          "clipped": 960,
+          "axis_samples": [
+            26002,
+            103713,
+            147297,
+            32918
+          ],
+          "vs_nominal": {
+            "added": 60,
+            "lost": 103,
+            "delta_pp": -4.4792,
+            "interval95_pp": [
+              -8.0208,
+              -1.0417
+            ]
+          }
+        }
+      },
+      "added": 121,
+      "lost": 68,
+      "fixed_noise": {
+        "fixed": 17,
+        "noise": 36
+      },
+      "by_opponent": {
+        "br2": 16,
+        "br3": 10,
+        "ppo": 15,
+        "raid": 12
+      },
+      "by_seat": {
+        "0": 29,
+        "1": 24
+      },
+      "paired": {
+        "delta_pp": 5.5208,
+        "interval95_pp": [
+          1.0417,
+          10.0
+        ]
+      },
+      "interaction": {
+        "delta_pp": -1.7708,
+        "interval95_pp": [
+          -6.25,
+          2.7083
+        ]
+      },
+      "changes_on_same_side": 71,
+      "opposite": 23
+    }
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "protocol": {
+    "engine": {
+      "mask": 2,
+      "options": [
+        "CONSTRAINT"
+      ],
+      "versions": {
+        "warp-lang": "1.17.0",
+        "mujoco-warp": "4.0.1",
+        "mujoco": "4.0.1"
+      },
+      "source": "1673e66f20c0813963f61f2d22672b706707213c6abfaad11ee03a42fdb142d7",
+      "arena": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+      "flags": 11,
+      "solver": "5e03972d7934d1077f75ac36df6f2528f0b3927e8984beae0d50a9576b2db922",
+      "constraint": "5157e4f58c072f81db3a6c96e70c589fbb3a303922f5fc1db84451e43c45538c",
+      "modules": {
+        "stable294_engine": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+        "stable294_sparse": "7e7a1eda54bd78f8df3f2cc384cffc93575646ac009cdfacb0a89dd90d5238ed",
+        "stable294_rows": "59080493607503a5cfb31b3b0ef1170aa4a637bc01b25c287fb407e81202acab",
+        "stable294_capacity": "1f642b482e7ad8b310599cbfb6f9c1a728eb34c610e1511ba4c2ca493dbec9aa",
+        "stable294_guarded": "7e435509442a08fb54e65c276bc942a8e5f2c21a4115bb9c966fb1f342e077e2"
+      },
+      "method": "Standard Newton reassembly; per-world sparse contact row rank by geom and contact coordinates. One contact lane and one Hessian group per world. Raw contact list is not sorted. Bounded force loop min(nefc, allocated rows). Reject capacity flags.",
+      "guarded_version": 1,
+      "guarded_layout": {
+        "xml_sha256": "4de4cfe95a9eb4f129e563bff8eaa3cc52c5a0c1c7722cbfb69533ea211ba2bd",
+        "nv": 100,
+        "geom": 38,
+        "condim": 3,
+        "rows_per_contact": 4,
+        "njmax_per_world": 768,
+        "naconmax_per_batch": "192*nworld",
+        "max_columns": 6,
+        "njmax_nnz_per_world": 4608
+      },
+      "warp_util_sha256": "ad5c10d7bfac46b930faff03a860adeef86a5b588ac0733db09d8d1e9931d142",
+      "geometry": {
+        "full_width_mm": [
+          294,
+          294
+        ],
+        "shape": "box294",
+        "xml": "4de4cfe95a9eb4f129e563bff8eaa3cc52c5a0c1c7722cbfb69533ea211ba2bd",
+        "sources": {
+          "strategy_v2/mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+          "strategy_v2/mini_kernels.py": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89",
+          "strategy_v2/arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+          "win_lab/device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+          "hardware_v3/contact_fit/width.py": "0109fd603b6434a2654be56e9d5ffdbcbb1cdc5b3d95196031c5cb33fadf9861",
+          "win_lab/warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f"
+        },
+        "clamp_min_mm": 147,
+        "near_mm": 309,
+        "touch_mm": 296,
+        "policy_prior_mm": 150
+      }
+    },
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "variants": {
+      "original": [
+        0,
+        0,
+        0
+      ],
+      "pair": [
+        1,
+        0,
+        0
+      ],
+      "lag": [
+        1,
+        1,
+        0
+      ],
+      "late": [
+        1,
+        1,
+        1
+      ],
+      "alternate": [
+        2,
+        1,
+        0
+      ],
+      "repeat": [
+        1,
+        1,
+        0
+      ]
+    },
+    "plans": {
+      "check": [
+        71100000,
+        24,
+        1,
+        [
+          "ppo",
+          "br2",
+          "br3",
+          "raid"
+        ],
+        [
+          "original",
+          "lag",
+          "late",
+          "alternate",
+          "repeat"
+        ]
+      ],
+      "fit": [
+        72100000,
+        120,
+        1,
+        [
+          "ppo",
+          "raid"
+        ],
+        [
+          "lag",
+          "late"
+        ]
+      ],
+      "test": [
+        73100000,
+        20,
+        2,
+        [
+          "ppo",
+          "br2",
+          "br3",
+          "raid"
+        ],
+        [
+          "original",
+          "pair",
+          "lag",
+          "late",
+          "alternate",
+          "repeat"
+        ]
+      ]
+    },
+    "dr_seed": 384737,
+    "cut": 8,
+    "horizon": 20,
+    "planes": {
+      "front": {
+        "frame": "robot",
+        "image_size_px": [
+          320,
+          192
+        ],
+        "image_points": [
+          [
+            0.0,
+            44.524893976242865
+          ],
+          [
+            319.0,
+            44.524893976242865
+          ],
+          [
+            319.0,
+            191.0
+          ],
+          [
+            0.0,
+            191.0
+          ]
+        ],
+        "plane_points_mm": [
+          [
+            1216.0000000000007,
+            -1306.1970576327094
+          ],
+          [
+            1216.0000000000007,
+            1298.0333260225032
+          ],
+          [
+            223.68510937941628,
+            254.21952213918007
+          ],
+          [
+            223.68510937941628,
+            -255.81838705829566
+          ]
+        ],
+        "plane_z_mm": 17.0,
+        "pixels_per_mm": 1.0
+      },
+      "rear": {
+        "frame": "robot",
+        "image_size_px": [
+          320,
+          192
+        ],
+        "image_points": [
+          [
+            0.0,
+            44.524893976242865
+          ],
+          [
+            319.0,
+            44.524893976242865
+          ],
+          [
+            319.0,
+            191.0
+          ],
+          [
+            0.0,
+            191.0
+          ]
+        ],
+        "plane_points_mm": [
+          [
+            -1216.0000000000007,
+            1306.1970576327096
+          ],
+          [
+            -1216.000000000001,
+            -1298.0333260225034
+          ],
+          [
+            -223.68510937941633,
+            -254.21952213918013
+          ],
+          [
+            -223.68510937941628,
+            255.8183870582957
+          ]
+        ],
+        "plane_z_mm": 17.0,
+        "pixels_per_mm": 1.0
+      }
+    },
+    "sha256": {
+      "strategy_v2/mini_optics.py": "daa3e517d46d81ec61250431aaecc5e4a5ca54778537d9ba487f65d946e45c4a",
+      "strategy_v2/mini_optics_warp.py": "66c142853862fe347d2608f23ace512a378c548f65a87303a67e9fe00e8923a2",
+      "strategy_v2/mini_race_gpu.py": "afbdcf07460a392c4b13a44545fccfcde8d4e86ed7819ecb433196d2e56c6dd7",
+      "strategy_v2/mini_motion.py": "fbacab6449314aed958133457a291c2a34c1628232ad94ecbc0028b566fc9470",
+      "strategy_v2/mini_kernels.py": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89",
+      "strategy_v2/match_runner.py": "75e51aa4eba49fd231812520d5cc2a1ced8e08c8cc62b1f63bae513c0cecab26",
+      "strategy_v2/strategy_trials.py": "78f6df74f1178c6e2a4150c9567324fdbba9219787b046bdd95819262f2c7510",
+      "strategy_v2/skills.py": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+      "strategy_v2/belief.py": "117231b54c1f4ade032e9045545212c2a19b3092eefe92d9a90191d7c1558487",
+      "strategy_v2/obs_builder.py": "10b67c81bebe6b2fccc40f16ab7794cf897b7a13b189951bd796aa01a2549cbd",
+      "strategy_v2/opponent_model.py": "78809f704b03df92c07008937e1b350ebff5b927d2e5539c70d779705f89fcc6",
+      "strategy_v2/results/ppo_generalist/policy_best.pt": "09b0b5fb98c5ee1eca51222a60c955314e3bbb9d2a17f799e83a31a4ad5e1e72",
+      "strategy_v2/results/psro_league/br_round_2/policy_best.pt": "085d490322f26ab1460baccb7ffe89f8f9adc00f2abefa1bb373ca571aec2bc2",
+      "strategy_v2/results/psro_league/br_round_3/policy_best.pt": "a71d254ef79c3a94d718d18b5706a2e2096ebb1b9b27edf7a1ee5fd3903da48a"
+    }
+  },
+  "part": "test",
+  "model": "e58f709cc1b463cd1efadb3f6b187464247e35298a86100b850c21a4d3a23819",
+  "reproduced": 0,
+  "files": {
+    "fixed_73100000.csv": "089e642554aa6210ce1db37f27f7ec7736c4fbf5c932832b0a8a62b4d143c260",
+    "fixed_73100000.npz": "745b5bfb1622ca52700ff0d3e5198a7946e153b76b47298881ab28e180905578",
+    "fixed_73100020.csv": "d22e5be37383ebe2a4252250d22303390d8e124a24f758b888c5931e753f129a",
+    "fixed_73100020.npz": "c1112a6dab74f2b84b1d492b7c88dff72feb95df48fc90daeaef18ff63b46de9",
+    "noise_73200000.csv": "5aeb162bae283408c16e8e762772a62a7018e02ff547a2725d27a844010d3b02",
+    "noise_73200000.npz": "1d9c7d8ea582afe03e664405fa9b01dbe8d99f39c0a9672433d6bf9adb046c33",
+    "noise_73200020.csv": "c8872a16a639235bf570d36bc7f48555a07ef314ffa3f1e58690c243660edd90",
+    "noise_73200020.npz": "d5ebca50c65986a1b62b62d8ded36a83b977fa475f881666780925b18c54849f"
+  }
+}

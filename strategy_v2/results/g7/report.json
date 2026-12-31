@@ -1,0 +1,1816 @@
+{
+  "fit": "8e05bf7fa1c32be222ae76658c518c705e97d22d49829619ee989bbfe96a5f68",
+  "source": "50691cffd2454134834626f918f88cf01a5176d5e281e398e9c8a521831187aa",
+  "test": {
+    "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+    "plan.json": "1b60b91920af8094f046a405ad917b4bac1bc36a644e41fd746080c6c6579b33",
+    "test_main.npz": "e63f416de254a371636ba5087b3eceb0d7bc20d82520c69be38abe64a726c313",
+    "test_main.json": "f5e95886c28be631250eece6d8695dae9f85bff5c5fb8f0072129a960f5fed23",
+    "test_dr.npz": "6a5d52232bb808bf7fb410b4f9866175ce4287a239155d6050a8d2b8365f89fb",
+    "test_dr.json": "e1fc6cca56f108287adab933b09259f42a66ac14838cf32c51e88f3cda948243"
+  },
+  "selected": {
+    "method": "ridge",
+    "limit": 0.15,
+    "used": 26,
+    "counts": [
+      787,
+      0,
+      12,
+      14
+    ],
+    "net": 1.0,
+    "risk": 1.0
+  },
+  "policy": {
+    "ppo": {
+      "n": 960,
+      "requests": 0,
+      "request_counts": [
+        960,
+        0,
+        0,
+        0
+      ],
+      "own_first_command_changed": 0,
+      "wins": 485,
+      "losses": 471,
+      "undecided": 4,
+      "win_rate_pct": 50.521,
+      "risk_games": 71,
+      "paired": {
+        "metric": "pure_wins",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "risk_vs_ref": {
+        "metric": "risk",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "requested_before_after": [
+        0,
+        0
+      ],
+      "by_domain": {
+        "main": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "by_rival": {
+        "ppo": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "repeat": {
+      "n": 960,
+      "requests": 960,
+      "request_counts": [
+        0,
+        960,
+        0,
+        0
+      ],
+      "own_first_command_changed": 0,
+      "wins": 481,
+      "losses": 469,
+      "undecided": 10,
+      "win_rate_pct": 50.104,
+      "risk_games": 81,
+      "paired": {
+        "metric": "pure_wins",
+        "n": 960,
+        "better": 26,
+        "worse": 30,
+        "gain": -4.0,
+        "delta_pp": -0.42,
+        "ci_pp": [
+          -1.98,
+          1.04
+        ]
+      },
+      "risk_vs_ref": {
+        "metric": "risk",
+        "n": 960,
+        "better": 16,
+        "worse": 6,
+        "gain": 10.0,
+        "delta_pp": 1.04,
+        "ci_pp": [
+          0.1,
+          2.08
+        ]
+      },
+      "requested_before_after": [
+        485,
+        481
+      ],
+      "by_domain": {
+        "main": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 8,
+          "worse": 10,
+          "gain": -2.0,
+          "delta_pp": -0.42,
+          "ci_pp": [
+            -2.5,
+            1.46
+          ]
+        },
+        "dr": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 18,
+          "worse": 20,
+          "gain": -2.0,
+          "delta_pp": -0.42,
+          "ci_pp": [
+            -2.71,
+            2.08
+          ]
+        }
+      },
+      "by_rival": {
+        "ppo": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 3,
+          "worse": 4,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -3.12,
+            2.08
+          ]
+        },
+        "br2": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 4,
+          "worse": 5,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -3.65,
+            3.12
+          ]
+        },
+        "br3": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 5,
+          "worse": 4,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -2.6,
+            3.65
+          ]
+        },
+        "raid": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 6,
+          "worse": 9,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -5.73,
+            2.08
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 8,
+          "worse": 8,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -3.65,
+            3.65
+          ]
+        }
+      }
+    },
+    "escape": {
+      "n": 960,
+      "requests": 798,
+      "request_counts": [
+        162,
+        0,
+        798,
+        0
+      ],
+      "own_first_command_changed": 793,
+      "wins": 332,
+      "losses": 621,
+      "undecided": 7,
+      "win_rate_pct": 34.583,
+      "risk_games": 124,
+      "paired": {
+        "metric": "pure_wins",
+        "n": 960,
+        "better": 59,
+        "worse": 212,
+        "gain": -153.0,
+        "delta_pp": -15.94,
+        "ci_pp": [
+          -20.42,
+          -11.46
+        ]
+      },
+      "risk_vs_ref": {
+        "metric": "risk",
+        "n": 960,
+        "better": 78,
+        "worse": 25,
+        "gain": 53.0,
+        "delta_pp": 5.52,
+        "ci_pp": [
+          2.71,
+          8.54
+        ]
+      },
+      "requested_before_after": [
+        383,
+        230
+      ],
+      "by_domain": {
+        "main": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 23,
+          "worse": 88,
+          "gain": -65.0,
+          "delta_pp": -13.54,
+          "ci_pp": [
+            -19.38,
+            -7.92
+          ]
+        },
+        "dr": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 36,
+          "worse": 124,
+          "gain": -88.0,
+          "delta_pp": -18.33,
+          "ci_pp": [
+            -25.21,
+            -11.88
+          ]
+        }
+      },
+      "by_rival": {
+        "ppo": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 5,
+          "worse": 40,
+          "gain": -35.0,
+          "delta_pp": -18.23,
+          "ci_pp": [
+            -23.44,
+            -13.02
+          ]
+        },
+        "br2": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 8,
+          "worse": 40,
+          "gain": -32.0,
+          "delta_pp": -16.67,
+          "ci_pp": [
+            -23.44,
+            -10.42
+          ]
+        },
+        "br3": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 12,
+          "worse": 46,
+          "gain": -34.0,
+          "delta_pp": -17.71,
+          "ci_pp": [
+            -25.0,
+            -10.94
+          ]
+        },
+        "raid": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 19,
+          "worse": 44,
+          "gain": -25.0,
+          "delta_pp": -13.02,
+          "ci_pp": [
+            -21.35,
+            -5.21
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 15,
+          "worse": 42,
+          "gain": -27.0,
+          "delta_pp": -14.06,
+          "ci_pp": [
+            -21.35,
+            -6.77
+          ]
+        }
+      }
+    },
+    "relane": {
+      "n": 960,
+      "requests": 798,
+      "request_counts": [
+        162,
+        0,
+        0,
+        798
+      ],
+      "own_first_command_changed": 793,
+      "wins": 318,
+      "losses": 635,
+      "undecided": 7,
+      "win_rate_pct": 33.125,
+      "risk_games": 98,
+      "paired": {
+        "metric": "pure_wins",
+        "n": 960,
+        "better": 56,
+        "worse": 223,
+        "gain": -167.0,
+        "delta_pp": -17.4,
+        "ci_pp": [
+          -22.81,
+          -12.08
+        ]
+      },
+      "risk_vs_ref": {
+        "metric": "risk",
+        "n": 960,
+        "better": 52,
+        "worse": 25,
+        "gain": 27.0,
+        "delta_pp": 2.81,
+        "ci_pp": [
+          0.73,
+          5.1
+        ]
+      },
+      "requested_before_after": [
+        383,
+        216
+      ],
+      "by_domain": {
+        "main": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 20,
+          "worse": 97,
+          "gain": -77.0,
+          "delta_pp": -16.04,
+          "ci_pp": [
+            -22.92,
+            -9.17
+          ]
+        },
+        "dr": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 36,
+          "worse": 126,
+          "gain": -90.0,
+          "delta_pp": -18.75,
+          "ci_pp": [
+            -27.08,
+            -10.42
+          ]
+        }
+      },
+      "by_rival": {
+        "ppo": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 9,
+          "worse": 43,
+          "gain": -34.0,
+          "delta_pp": -17.71,
+          "ci_pp": [
+            -23.96,
+            -11.46
+          ]
+        },
+        "br2": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 8,
+          "worse": 46,
+          "gain": -38.0,
+          "delta_pp": -19.79,
+          "ci_pp": [
+            -26.04,
+            -13.54
+          ]
+        },
+        "br3": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 10,
+          "worse": 43,
+          "gain": -33.0,
+          "delta_pp": -17.19,
+          "ci_pp": [
+            -24.48,
+            -9.9
+          ]
+        },
+        "raid": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 14,
+          "worse": 48,
+          "gain": -34.0,
+          "delta_pp": -17.71,
+          "ci_pp": [
+            -26.04,
+            -9.38
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 15,
+          "worse": 43,
+          "gain": -28.0,
+          "delta_pp": -14.58,
+          "ci_pp": [
+            -21.88,
+            -7.29
+          ]
+        }
+      }
+    },
+    "selected": {
+      "n": 960,
+      "requests": 9,
+      "request_counts": [
+        951,
+        0,
+        9,
+        0
+      ],
+      "own_first_command_changed": 9,
+      "wins": 485,
+      "losses": 471,
+      "undecided": 4,
+      "win_rate_pct": 50.521,
+      "risk_games": 73,
+      "paired": {
+        "metric": "pure_wins",
+        "n": 960,
+        "better": 2,
+        "worse": 2,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          -0.42,
+          0.52
+        ]
+      },
+      "risk_vs_ref": {
+        "metric": "risk",
+        "n": 960,
+        "better": 2,
+        "worse": 0,
+        "gain": 2.0,
+        "delta_pp": 0.21,
+        "ci_pp": [
+          0.0,
+          0.62
+        ]
+      },
+      "requested_before_after": [
+        3,
+        3
+      ],
+      "by_domain": {
+        "main": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 2,
+          "worse": 1,
+          "gain": 1.0,
+          "delta_pp": 0.21,
+          "ci_pp": [
+            -0.62,
+            1.25
+          ]
+        },
+        "dr": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 0,
+          "worse": 1,
+          "gain": -1.0,
+          "delta_pp": -0.21,
+          "ci_pp": [
+            -0.62,
+            0.0
+          ]
+        }
+      },
+      "by_rival": {
+        "ppo": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 1,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -1.56,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 1,
+          "worse": 1,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -1.56,
+            1.56
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 1,
+          "worse": 0,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            0.0,
+            1.56
+          ]
+        }
+      },
+      "expected_net_wins": 1.81
+    },
+    "replay_ref": {
+      "n": 960,
+      "requests": 9,
+      "request_counts": [
+        951,
+        0,
+        9,
+        0
+      ],
+      "own_first_command_changed": 9,
+      "wins": 482,
+      "losses": 468,
+      "undecided": 10,
+      "win_rate_pct": 50.208,
+      "risk_games": 83,
+      "paired": {
+        "metric": "pure_wins",
+        "n": 960,
+        "better": 2,
+        "worse": 1,
+        "gain": 1.0,
+        "delta_pp": 0.1,
+        "ci_pp": [
+          -0.31,
+          0.62
+        ]
+      },
+      "risk_vs_ref": {
+        "metric": "risk",
+        "n": 960,
+        "better": 2,
+        "worse": 0,
+        "gain": 2.0,
+        "delta_pp": 0.21,
+        "ci_pp": [
+          0.0,
+          0.62
+        ]
+      },
+      "requested_before_after": [
+        2,
+        3
+      ],
+      "by_domain": {
+        "main": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 2,
+          "worse": 0,
+          "gain": 2.0,
+          "delta_pp": 0.42,
+          "ci_pp": [
+            0.0,
+            1.25
+          ]
+        },
+        "dr": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 0,
+          "worse": 1,
+          "gain": -1.0,
+          "delta_pp": -0.21,
+          "ci_pp": [
+            -0.62,
+            0.0
+          ]
+        }
+      },
+      "by_rival": {
+        "ppo": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 1,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -1.56,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 1,
+          "worse": 0,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            0.0,
+            1.56
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 1,
+          "worse": 0,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            0.0,
+            1.56
+          ]
+        }
+      }
+    },
+    "drift_on_requests": {
+      "n": 960,
+      "requests": 9,
+      "request_counts": [
+        951,
+        9,
+        0,
+        0
+      ],
+      "own_first_command_changed": 0,
+      "wins": 484,
+      "losses": 472,
+      "undecided": 4,
+      "win_rate_pct": 50.417,
+      "risk_games": 71,
+      "paired": {
+        "metric": "pure_wins",
+        "n": 960,
+        "better": 0,
+        "worse": 1,
+        "gain": -1.0,
+        "delta_pp": -0.1,
+        "ci_pp": [
+          -0.31,
+          0.0
+        ]
+      },
+      "risk_vs_ref": {
+        "metric": "risk",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "requested_before_after": [
+        3,
+        2
+      ],
+      "by_domain": {
+        "main": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 0,
+          "worse": 1,
+          "gain": -1.0,
+          "delta_pp": -0.21,
+          "ci_pp": [
+            -0.62,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_wins",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "by_rival": {
+        "ppo": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 1,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -1.56,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_wins",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "raw_full": {
+      "ppo": {
+        "wins": 485,
+        "risk": 71,
+        "pending": 4
+      },
+      "repeat": {
+        "wins": 481,
+        "risk": 81,
+        "pending": 10
+      },
+      "escape": {
+        "wins": 332,
+        "risk": 124,
+        "pending": 7
+      },
+      "relane": {
+        "wins": 318,
+        "risk": 98,
+        "pending": 7
+      }
+    },
+    "counts": {
+      "retained": 960,
+      "alive": 798,
+      "eligible": 798,
+      "layouts": 96
+    },
+    "descriptive": {
+      "slow": {
+        "n": 519,
+        "selected": 7,
+        "wins": [
+          186,
+          181,
+          131,
+          145
+        ],
+        "selected_policy_wins": 184,
+        "risks": [
+          45,
+          56,
+          80,
+          69
+        ]
+      },
+      "slow_push": {
+        "n": 92,
+        "selected": 1,
+        "wins": [
+          50,
+          52,
+          31,
+          32
+        ],
+        "selected_policy_wins": 49,
+        "risks": [
+          6,
+          10,
+          15,
+          12
+        ]
+      },
+      "slow_near": {
+        "n": 226,
+        "selected": 0,
+        "wins": [
+          87,
+          84,
+          63,
+          55
+        ],
+        "selected_policy_wins": 87,
+        "risks": [
+          22,
+          27,
+          40,
+          28
+        ]
+      },
+      "slow_push_near": {
+        "n": 70,
+        "selected": 0,
+        "wins": [
+          41,
+          39,
+          24,
+          25
+        ],
+        "selected_policy_wins": 41,
+        "risks": [
+          4,
+          7,
+          6,
+          6
+        ]
+      },
+      "slow_no_strip": {
+        "n": 127,
+        "selected": 0,
+        "wins": [
+          39,
+          38,
+          21,
+          29
+        ],
+        "selected_policy_wins": 39,
+        "risks": [
+          1,
+          5,
+          4,
+          17
+        ]
+      },
+      "advancing": {
+        "n": 279,
+        "selected": 2,
+        "wins": [
+          197,
+          198,
+          99,
+          71
+        ],
+        "selected_policy_wins": 199,
+        "risks": [
+          25,
+          24,
+          43,
+          28
+        ]
+      },
+      "side_target": {
+        "n": 400,
+        "selected": 9,
+        "wins": [
+          161,
+          157,
+          113,
+          139
+        ],
+        "selected_policy_wins": 161,
+        "risks": [
+          31,
+          39,
+          53,
+          42
+        ]
+      },
+      "no_side_target": {
+        "n": 398,
+        "selected": 0,
+        "wins": [
+          222,
+          222,
+          117,
+          77
+        ],
+        "selected_policy_wins": 222,
+        "risks": [
+          39,
+          41,
+          70,
+          55
+        ]
+      }
+    }
+  },
+  "response": {
+    "5.40": {
+      "ppo": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.57519,
+            "brier": 0.56927
+          },
+          "frequency": {
+            "accuracy": 0.51253,
+            "brier": 0.66992
+          }
+        },
+        "live_command": {
+          "n": 772,
+          "model": {
+            "accuracy": 0.57513,
+            "brier": 0.55809
+          },
+          "frequency": {
+            "accuracy": 0.52979,
+            "brier": 0.64735
+          }
+        }
+      },
+      "repeat": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.57519,
+            "brier": 0.56927
+          },
+          "frequency": {
+            "accuracy": 0.51253,
+            "brier": 0.66992
+          }
+        },
+        "live_command": {
+          "n": 772,
+          "model": {
+            "accuracy": 0.57513,
+            "brier": 0.55809
+          },
+          "frequency": {
+            "accuracy": 0.52979,
+            "brier": 0.64735
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.9787,
+            "brier": 0.03841
+          },
+          "frequency": {
+            "accuracy": 0.96742,
+            "brier": 0.06359
+          }
+        },
+        "both_playing": {
+          "n": 772,
+          "command_changed": 0,
+          "skill_changed": 0,
+          "change_pct": 0.0,
+          "auc": null,
+          "change_brier": 0.0,
+          "frequency_brier": 0.0,
+          "net_if_changed": 0,
+          "net_if_same": -4
+        }
+      },
+      "escape": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.5614,
+            "brier": 0.56955
+          },
+          "frequency": {
+            "accuracy": 0.53008,
+            "brier": 0.65623
+          }
+        },
+        "live_command": {
+          "n": 780,
+          "model": {
+            "accuracy": 0.57949,
+            "brier": 0.55301
+          },
+          "frequency": {
+            "accuracy": 0.54231,
+            "brier": 0.63968
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.94236,
+            "brier": 0.10573
+          },
+          "frequency": {
+            "accuracy": 0.93108,
+            "brier": 0.13116
+          }
+        },
+        "both_playing": {
+          "n": 772,
+          "command_changed": 29,
+          "skill_changed": 3,
+          "change_pct": 3.756,
+          "auc": 0.68383,
+          "change_brier": 0.035578,
+          "frequency_brier": 0.036169,
+          "net_if_changed": -8,
+          "net_if_same": -143
+        }
+      },
+      "relane": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.55764,
+            "brier": 0.56851
+          },
+          "frequency": {
+            "accuracy": 0.53008,
+            "brier": 0.6553
+          }
+        },
+        "live_command": {
+          "n": 780,
+          "model": {
+            "accuracy": 0.57564,
+            "brier": 0.55194
+          },
+          "frequency": {
+            "accuracy": 0.54231,
+            "brier": 0.63868
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.9411,
+            "brier": 0.10788
+          },
+          "frequency": {
+            "accuracy": 0.92982,
+            "brier": 0.13342
+          }
+        },
+        "both_playing": {
+          "n": 772,
+          "command_changed": 30,
+          "skill_changed": 5,
+          "change_pct": 3.886,
+          "auc": 0.70083,
+          "change_brier": 0.036681,
+          "frequency_brier": 0.037357,
+          "net_if_changed": -10,
+          "net_if_same": -151
+        }
+      },
+      "requested": {
+        "n": 9,
+        "all_alive": 9,
+        "policy_different": 1,
+        "repeat_different": 0
+      }
+    },
+    "5.70": {
+      "ppo": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.57018,
+            "brier": 0.58279
+          },
+          "frequency": {
+            "accuracy": 0.47619,
+            "brier": 0.71161
+          }
+        },
+        "live_command": {
+          "n": 693,
+          "model": {
+            "accuracy": 0.55556,
+            "brier": 0.58277
+          },
+          "frequency": {
+            "accuracy": 0.54834,
+            "brier": 0.62958
+          }
+        }
+      },
+      "repeat": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.57018,
+            "brier": 0.58279
+          },
+          "frequency": {
+            "accuracy": 0.47619,
+            "brier": 0.71161
+          }
+        },
+        "live_command": {
+          "n": 693,
+          "model": {
+            "accuracy": 0.55556,
+            "brier": 0.58277
+          },
+          "frequency": {
+            "accuracy": 0.54834,
+            "brier": 0.62958
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.94486,
+            "brier": 0.08789
+          },
+          "frequency": {
+            "accuracy": 0.86842,
+            "brier": 0.22883
+          }
+        },
+        "both_playing": {
+          "n": 693,
+          "command_changed": 0,
+          "skill_changed": 0,
+          "change_pct": 0.0,
+          "auc": null,
+          "change_brier": 0.0,
+          "frequency_brier": 0.0,
+          "net_if_changed": 0,
+          "net_if_same": -4
+        }
+      },
+      "escape": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.53509,
+            "brier": 0.60419
+          },
+          "frequency": {
+            "accuracy": 0.51629,
+            "brier": 0.67488
+          }
+        },
+        "live_command": {
+          "n": 739,
+          "model": {
+            "accuracy": 0.54939,
+            "brier": 0.58509
+          },
+          "frequency": {
+            "accuracy": 0.55751,
+            "brier": 0.62464
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.85088,
+            "brier": 0.25658
+          },
+          "frequency": {
+            "accuracy": 0.76817,
+            "brier": 0.38284
+          }
+        },
+        "both_playing": {
+          "n": 693,
+          "command_changed": 80,
+          "skill_changed": 35,
+          "change_pct": 11.544,
+          "auc": 0.68106,
+          "change_brier": 0.099975,
+          "frequency_brier": 0.10225,
+          "net_if_changed": -15,
+          "net_if_same": -120
+        }
+      },
+      "relane": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.5213,
+            "brier": 0.60948
+          },
+          "frequency": {
+            "accuracy": 0.51003,
+            "brier": 0.68053
+          }
+        },
+        "live_command": {
+          "n": 743,
+          "model": {
+            "accuracy": 0.5424,
+            "brier": 0.58921
+          },
+          "frequency": {
+            "accuracy": 0.54778,
+            "brier": 0.63476
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.84461,
+            "brier": 0.26704
+          },
+          "frequency": {
+            "accuracy": 0.7619,
+            "brier": 0.39209
+          }
+        },
+        "both_playing": {
+          "n": 693,
+          "command_changed": 85,
+          "skill_changed": 29,
+          "change_pct": 12.266,
+          "auc": 0.67529,
+          "change_brier": 0.107687,
+          "frequency_brier": 0.10857,
+          "net_if_changed": -25,
+          "net_if_same": -116
+        }
+      },
+      "requested": {
+        "n": 9,
+        "all_alive": 9,
+        "policy_different": 3,
+        "repeat_different": 0
+      }
+    },
+    "6.00": {
+      "ppo": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.53885,
+            "brier": 0.58304
+          },
+          "frequency": {
+            "accuracy": 0.38972,
+            "brier": 0.77034
+          }
+        },
+        "live_command": {
+          "n": 605,
+          "model": {
+            "accuracy": 0.50909,
+            "brier": 0.61113
+          },
+          "frequency": {
+            "accuracy": 0.51405,
+            "brier": 0.65281
+          }
+        }
+      },
+      "repeat": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.53885,
+            "brier": 0.58304
+          },
+          "frequency": {
+            "accuracy": 0.38972,
+            "brier": 0.77034
+          }
+        },
+        "live_command": {
+          "n": 605,
+          "model": {
+            "accuracy": 0.50909,
+            "brier": 0.61113
+          },
+          "frequency": {
+            "accuracy": 0.51405,
+            "brier": 0.65281
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.93233,
+            "brier": 0.12887
+          },
+          "frequency": {
+            "accuracy": 0.75815,
+            "brier": 0.36728
+          }
+        },
+        "both_playing": {
+          "n": 605,
+          "command_changed": 0,
+          "skill_changed": 0,
+          "change_pct": 0.0,
+          "auc": null,
+          "change_brier": 0.0,
+          "frequency_brier": 0.0,
+          "net_if_changed": 0,
+          "net_if_same": -4
+        }
+      },
+      "escape": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.50251,
+            "brier": 0.64519
+          },
+          "frequency": {
+            "accuracy": 0.44737,
+            "brier": 0.73255
+          }
+        },
+        "live_command": {
+          "n": 681,
+          "model": {
+            "accuracy": 0.51982,
+            "brier": 0.62487
+          },
+          "frequency": {
+            "accuracy": 0.52423,
+            "brier": 0.64903
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.76692,
+            "brier": 0.34398
+          },
+          "frequency": {
+            "accuracy": 0.60902,
+            "brier": 0.54889
+          }
+        },
+        "both_playing": {
+          "n": 605,
+          "command_changed": 119,
+          "skill_changed": 49,
+          "change_pct": 19.669,
+          "auc": 0.67138,
+          "change_brier": 0.151955,
+          "frequency_brier": 0.158262,
+          "net_if_changed": -28,
+          "net_if_same": -73
+        }
+      },
+      "relane": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.48747,
+            "brier": 0.63833
+          },
+          "frequency": {
+            "accuracy": 0.45489,
+            "brier": 0.72048
+          }
+        },
+        "live_command": {
+          "n": 700,
+          "model": {
+            "accuracy": 0.5,
+            "brier": 0.62636
+          },
+          "frequency": {
+            "accuracy": 0.51857,
+            "brier": 0.65146
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.77193,
+            "brier": 0.34769
+          },
+          "frequency": {
+            "accuracy": 0.61153,
+            "brier": 0.54755
+          }
+        },
+        "both_playing": {
+          "n": 605,
+          "command_changed": 117,
+          "skill_changed": 50,
+          "change_pct": 19.339,
+          "auc": 0.61036,
+          "change_brier": 0.161935,
+          "frequency_brier": 0.157341,
+          "net_if_changed": -26,
+          "net_if_same": -77
+        }
+      },
+      "requested": {
+        "n": 9,
+        "all_alive": 9,
+        "policy_different": 6,
+        "repeat_different": 0
+      }
+    },
+    "6.30": {
+      "ppo": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.56391,
+            "brier": 0.5628
+          },
+          "frequency": {
+            "accuracy": 0.32206,
+            "brier": 0.80344
+          }
+        },
+        "live_command": {
+          "n": 530,
+          "model": {
+            "accuracy": 0.49057,
+            "brier": 0.65259
+          },
+          "frequency": {
+            "accuracy": 0.48491,
+            "brier": 0.68471
+          }
+        }
+      },
+      "repeat": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.56266,
+            "brier": 0.56329
+          },
+          "frequency": {
+            "accuracy": 0.3208,
+            "brier": 0.80384
+          }
+        },
+        "live_command": {
+          "n": 530,
+          "model": {
+            "accuracy": 0.48868,
+            "brier": 0.6534
+          },
+          "frequency": {
+            "accuracy": 0.48302,
+            "brier": 0.68558
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.92607,
+            "brier": 0.13026
+          },
+          "frequency": {
+            "accuracy": 0.66291,
+            "brier": 0.44923
+          }
+        },
+        "both_playing": {
+          "n": 530,
+          "command_changed": 1,
+          "skill_changed": 0,
+          "change_pct": 0.189,
+          "auc": 0.42722,
+          "change_brier": 0.001886,
+          "frequency_brier": 0.001883,
+          "net_if_changed": 0,
+          "net_if_same": -4
+        }
+      },
+      "escape": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.46115,
+            "brier": 0.65526
+          },
+          "frequency": {
+            "accuracy": 0.37218,
+            "brier": 0.77616
+          }
+        },
+        "live_command": {
+          "n": 637,
+          "model": {
+            "accuracy": 0.46154,
+            "brier": 0.6582
+          },
+          "frequency": {
+            "accuracy": 0.46625,
+            "brier": 0.68777
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.72807,
+            "brier": 0.37604
+          },
+          "frequency": {
+            "accuracy": 0.46491,
+            "brier": 0.63833
+          }
+        },
+        "both_playing": {
+          "n": 530,
+          "command_changed": 159,
+          "skill_changed": 71,
+          "change_pct": 30.0,
+          "auc": 0.65412,
+          "change_brier": 0.210079,
+          "frequency_brier": 0.214965,
+          "net_if_changed": -30,
+          "net_if_same": -36
+        }
+      },
+      "relane": {
+        "command": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.50376,
+            "brier": 0.64633
+          },
+          "frequency": {
+            "accuracy": 0.3985,
+            "brier": 0.76596
+          }
+        },
+        "live_command": {
+          "n": 629,
+          "model": {
+            "accuracy": 0.52146,
+            "brier": 0.64768
+          },
+          "frequency": {
+            "accuracy": 0.50556,
+            "brier": 0.66807
+          }
+        },
+        "response": {
+          "n": 798,
+          "model": {
+            "accuracy": 0.72431,
+            "brier": 0.37285
+          },
+          "frequency": {
+            "accuracy": 0.45739,
+            "brier": 0.63659
+          }
+        },
+        "both_playing": {
+          "n": 530,
+          "command_changed": 165,
+          "skill_changed": 80,
+          "change_pct": 31.132,
+          "auc": 0.66914,
+          "change_brier": 0.212821,
+          "frequency_brier": 0.214938,
+          "net_if_changed": -35,
+          "net_if_same": -30
+        }
+      },
+      "requested": {
+        "n": 9,
+        "all_alive": 9,
+        "policy_different": 3,
+        "repeat_different": 1
+      }
+    }
+  },
+  "command_labels": [
+    "stop",
+    "to_our_end",
+    "to_their_end",
+    "minus_y",
+    "plus_y",
+    "own_first",
+    "rival_first",
+    "unresolved"
+  ],
+  "response_labels": [
+    "same",
+    "different",
+    "ended_in_either"
+  ],
+  "predictions": "8c98f5405c0ea4e73a4843d26a0c753f4e51cf5ebedabc8b720ee7fc602af97b"
+}

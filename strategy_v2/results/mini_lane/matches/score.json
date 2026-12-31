@@ -1,0 +1,557 @@
+{
+  "games": 5760,
+  "boards": 120,
+  "starts": 960,
+  "common": 954,
+  "health": {
+    "0": 5741,
+    "16": 19
+  },
+  "valid_each": {
+    "whole": 956,
+    "center": 957,
+    "signed": 956,
+    "own": 957,
+    "strip": 958,
+    "repeat": 957
+  },
+  "excluded": [
+    [
+      "fixed",
+      92164042,
+      "ppo",
+      0
+    ],
+    [
+      "noise",
+      92264005,
+      "ppo",
+      0
+    ],
+    [
+      "noise",
+      92264005,
+      "br2",
+      0
+    ],
+    [
+      "noise",
+      92264038,
+      "br3",
+      0
+    ],
+    [
+      "noise",
+      92264020,
+      "raid",
+      0
+    ],
+    [
+      "noise",
+      92264050,
+      "br2",
+      1
+    ]
+  ],
+  "arms": {
+    "whole": {
+      "win": 264,
+      "draw": 491,
+      "loss": 199,
+      "own": 3670,
+      "against": 3345,
+      "margin": 325,
+      "alerts": 213,
+      "clean": 214,
+      "risk": 469,
+      "press600": 6,
+      "triggered": 678,
+      "changed": 0,
+      "returned": 430,
+      "early_own": 3469,
+      "early_against": 1841,
+      "exits": {
+        "pass": 678,
+        "none": 276
+      },
+      "lanes": {
+        "pass": 954
+      }
+    },
+    "center": {
+      "win": 299,
+      "draw": 484,
+      "loss": 171,
+      "own": 3589,
+      "against": 2697,
+      "margin": 892,
+      "alerts": 222,
+      "clean": 251,
+      "risk": 455,
+      "press600": 19,
+      "triggered": 678,
+      "changed": 652,
+      "returned": 437,
+      "early_own": 2690,
+      "early_against": 1261,
+      "exits": {
+        "done": 254,
+        "none": 276,
+        "rival": 415,
+        "timeout": 9
+      },
+      "lanes": {
+        "0": 678,
+        "pass": 276
+      }
+    },
+    "signed": {
+      "win": 288,
+      "draw": 489,
+      "loss": 177,
+      "own": 3970,
+      "against": 3061,
+      "margin": 909,
+      "alerts": 223,
+      "clean": 242,
+      "risk": 452,
+      "press600": 10,
+      "triggered": 678,
+      "changed": 563,
+      "returned": 454,
+      "early_own": 3563,
+      "early_against": 1448,
+      "exits": {
+        "done": 261,
+        "none": 276,
+        "rival": 322,
+        "pass": 93,
+        "timeout": 2
+      },
+      "lanes": {
+        "-2": 118,
+        "pass": 369,
+        "2": 98,
+        "0": 228,
+        "-4": 35,
+        "6": 35,
+        "4": 30,
+        "-6": 34,
+        "8": 7
+      }
+    },
+    "own": {
+      "win": 288,
+      "draw": 491,
+      "loss": 175,
+      "own": 3777,
+      "against": 2949,
+      "margin": 828,
+      "alerts": 221,
+      "clean": 241,
+      "risk": 448,
+      "press600": 18,
+      "triggered": 678,
+      "changed": 652,
+      "returned": 457,
+      "early_own": 3552,
+      "early_against": 1167,
+      "exits": {
+        "done": 284,
+        "none": 276,
+        "rival": 392,
+        "timeout": 2
+      },
+      "lanes": {
+        "0": 377,
+        "pass": 276,
+        "2": 126,
+        "-2": 127,
+        "-4": 18,
+        "4": 30
+      }
+    },
+    "strip": {
+      "win": 259,
+      "draw": 504,
+      "loss": 191,
+      "own": 3673,
+      "against": 3134,
+      "margin": 539,
+      "alerts": 233,
+      "clean": 210,
+      "risk": 464,
+      "press600": 11,
+      "triggered": 678,
+      "changed": 668,
+      "returned": 461,
+      "early_own": 3924,
+      "early_against": 1493,
+      "exits": {
+        "done": 299,
+        "none": 276,
+        "rival": 379
+      },
+      "lanes": {
+        "4": 147,
+        "pass": 276,
+        "0": 229,
+        "2": 95,
+        "-4": 118,
+        "-2": 89
+      }
+    }
+  },
+  "compare": {
+    "own-whole": {
+      "added": 140,
+      "lost": 116,
+      "net": 24,
+      "by_domain": {
+        "fixed": 7,
+        "noise": 17
+      },
+      "by_rival": {
+        "br2": 16,
+        "br3": 1,
+        "ppo": 13,
+        "raid": -6
+      },
+      "by_side": {
+        "0": 15,
+        "1": 9
+      },
+      "win_pp": {
+        "mean": 2.5157,
+        "ci95": [
+          -1.369,
+          6.4854
+        ]
+      },
+      "score_diff": {
+        "mean": 0.5273,
+        "ci95": [
+          -0.0021,
+          1.0806
+        ]
+      },
+      "clean_pp": {
+        "mean": 2.8302,
+        "ci95": [
+          -0.9464,
+          6.7016
+        ]
+      },
+      "early_diff": {
+        "mean": 0.7935,
+        "ci95": [
+          0.1243,
+          1.4736
+        ]
+      },
+      "early_positive": 291,
+      "early_reversed": 84,
+      "different_lane": 678
+    },
+    "own-signed": {
+      "added": 51,
+      "lost": 51,
+      "net": 0,
+      "by_domain": {
+        "fixed": -6,
+        "noise": 6
+      },
+      "by_rival": {
+        "br2": 6,
+        "br3": -8,
+        "ppo": 0,
+        "raid": 2
+      },
+      "by_side": {
+        "0": 4,
+        "1": -4
+      },
+      "win_pp": {
+        "mean": 0.0,
+        "ci95": [
+          -2.4134,
+          2.5078
+        ]
+      },
+      "score_diff": {
+        "mean": -0.0849,
+        "ci95": [
+          -0.4745,
+          0.3008
+        ]
+      },
+      "clean_pp": {
+        "mean": -0.1048,
+        "ci95": [
+          -2.5131,
+          2.3061
+        ]
+      },
+      "early_diff": {
+        "mean": 0.283,
+        "ci95": [
+          -0.1378,
+          0.7277
+        ]
+      },
+      "early_positive": 109,
+      "early_reversed": 37,
+      "different_lane": 277
+    },
+    "own-center": {
+      "added": 44,
+      "lost": 55,
+      "net": -11,
+      "by_domain": {
+        "fixed": 7,
+        "noise": -18
+      },
+      "by_rival": {
+        "br2": -6,
+        "br3": -6,
+        "ppo": 5,
+        "raid": -4
+      },
+      "by_side": {
+        "0": -11,
+        "1": 0
+      },
+      "win_pp": {
+        "mean": -1.153,
+        "ci95": [
+          -3.4627,
+          1.1494
+        ]
+      },
+      "score_diff": {
+        "mean": -0.0671,
+        "ci95": [
+          -0.3572,
+          0.2206
+        ]
+      },
+      "clean_pp": {
+        "mean": -1.0482,
+        "ci95": [
+          -3.2359,
+          1.1482
+        ]
+      },
+      "early_diff": {
+        "mean": 1.0021,
+        "ci95": [
+          0.5961,
+          1.4394
+        ]
+      },
+      "early_positive": 140,
+      "early_reversed": 40,
+      "different_lane": 301
+    },
+    "own-strip": {
+      "added": 84,
+      "lost": 55,
+      "net": 29,
+      "by_domain": {
+        "fixed": 19,
+        "noise": 10
+      },
+      "by_rival": {
+        "br2": 11,
+        "br3": 3,
+        "ppo": 8,
+        "raid": 7
+      },
+      "by_side": {
+        "0": 21,
+        "1": 8
+      },
+      "win_pp": {
+        "mean": 3.0398,
+        "ci95": [
+          0.1047,
+          5.8824
+        ]
+      },
+      "score_diff": {
+        "mean": 0.3029,
+        "ci95": [
+          -0.0701,
+          0.6723
+        ]
+      },
+      "clean_pp": {
+        "mean": 3.2495,
+        "ci95": [
+          0.5222,
+          5.9686
+        ]
+      },
+      "early_diff": {
+        "mean": -0.0482,
+        "ci95": [
+          -0.5516,
+          0.4939
+        ]
+      },
+      "early_positive": 124,
+      "early_reversed": 32,
+      "different_lane": 357
+    },
+    "strip-whole": {
+      "added": 132,
+      "lost": 137,
+      "net": -5,
+      "by_domain": {
+        "fixed": -12,
+        "noise": 7
+      },
+      "by_rival": {
+        "br2": 5,
+        "br3": -2,
+        "ppo": 5,
+        "raid": -13
+      },
+      "by_side": {
+        "0": -6,
+        "1": 1
+      },
+      "win_pp": {
+        "mean": -0.5241,
+        "ci95": [
+          -4.2977,
+          3.3438
+        ]
+      },
+      "score_diff": {
+        "mean": 0.2243,
+        "ci95": [
+          -0.3419,
+          0.8144
+        ]
+      },
+      "clean_pp": {
+        "mean": -0.4193,
+        "ci95": [
+          -3.8947,
+          3.1513
+        ]
+      },
+      "early_diff": {
+        "mean": 0.8417,
+        "ci95": [
+          0.1773,
+          1.5032
+        ]
+      },
+      "early_positive": 290,
+      "early_reversed": 93,
+      "different_lane": 678
+    },
+    "signed-whole": {
+      "added": 128,
+      "lost": 104,
+      "net": 24,
+      "by_domain": {
+        "fixed": 13,
+        "noise": 11
+      },
+      "by_rival": {
+        "br2": 10,
+        "br3": 9,
+        "ppo": 13,
+        "raid": -8
+      },
+      "by_side": {
+        "0": 11,
+        "1": 13
+      },
+      "win_pp": {
+        "mean": 2.5157,
+        "ci95": [
+          -1.2552,
+          6.204
+        ]
+      },
+      "score_diff": {
+        "mean": 0.6122,
+        "ci95": [
+          0.1183,
+          1.1056
+        ]
+      },
+      "clean_pp": {
+        "mean": 2.935,
+        "ci95": [
+          -0.6309,
+          6.499
+        ]
+      },
+      "early_diff": {
+        "mean": 0.5105,
+        "ci95": [
+          -0.2209,
+          1.2358
+        ]
+      },
+      "early_positive": 264,
+      "early_reversed": 73,
+      "different_lane": 585
+    },
+    "center-whole": {
+      "added": 157,
+      "lost": 122,
+      "net": 35,
+      "by_domain": {
+        "fixed": 0,
+        "noise": 35
+      },
+      "by_rival": {
+        "br2": 22,
+        "br3": 7,
+        "ppo": 8,
+        "raid": -2
+      },
+      "by_side": {
+        "0": 26,
+        "1": 9
+      },
+      "win_pp": {
+        "mean": 3.6688,
+        "ci95": [
+          -0.3163,
+          7.7731
+        ]
+      },
+      "score_diff": {
+        "mean": 0.5943,
+        "ci95": [
+          0.0896,
+          1.1175
+        ]
+      },
+      "clean_pp": {
+        "mean": 3.8784,
+        "ci95": [
+          0.0,
+          7.765
+        ]
+      },
+      "early_diff": {
+        "mean": -0.2086,
+        "ci95": [
+          -0.9329,
+          0.5175
+        ]
+      },
+      "early_positive": 255,
+      "early_reversed": 67,
+      "different_lane": 678
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "pairs": {
+    "raw": "ab11a5018be4cd7b835c2c3b26d0559419edf8d5f04229168d13f884d89e057d",
+    "count": 1152,
+    "examples": 24,
+    "generated": [
+      826,
+      0,
+      0,
+      326,
+      0
+    ],
+    "ms_p50_p95_p99": [
+      0.7408999954350293,
+      1.1557449819520116,
+      1.4227559790015223
+    ]
+  },
+  "error": 2.0265579223632812e-06,
+  "source": "09fd0f62b551f11dd6275687f36df536c09e6d37ac62c09365602c541b65af52",
+  "streams": {
+    "red": [
+      {
+        "mode": "clean",
+        "times": [
+          36.04,
+          60.04,
+          90.04
+        ],
+        "stops": []
+      },
+      {
+        "mode": "camera",
+        "times": [
+          36.04,
+          60.04,
+          90.04
+        ],
+        "stops": [
+          [
+            103.99000000000001,
+            "camera_timeout"
+          ],
+          [
+            104.14,
+            "camera_timeout"
+          ]
+        ]
+      },
+      {
+        "mode": "radar",
+        "times": [
+          36.04,
+          60.04,
+          90.04
+        ],
+        "stops": [
+          [
+            103.84,
+            "radar_timeout"
+          ],
+          [
+            103.99000000000001,
+            "radar_timeout"
+          ],
+          [
+            104.14,
+            "radar_timeout"
+          ]
+        ]
+      },
+      {
+        "mode": "pose",
+        "times": [
+          36.04,
+          60.04,
+          90.04
+        ],
+        "stops": [
+          [
+            103.69,
+            "pose_timeout"
+          ],
+          [
+            103.84,
+            "pose_timeout"
+          ],
+          [
+            103.99000000000001,
+            "pose_timeout"
+          ],
+          [
+            104.14,
+            "pose_timeout"
+          ]
+        ]
+      }
+    ],
+    "white": [
+      {
+        "mode": "clean",
+        "times": [
+          36.04,
+          60.04,
+          90.04
+        ],
+        "stops": []
+      },
+      {
+        "mode": "camera",
+        "times": [
+          36.04,
+          60.04,
+          90.04
+        ],
+        "stops": [
+          [
+            103.99000000000001,
+            "camera_timeout"
+          ],
+          [
+            104.14,
+            "camera_timeout"
+          ]
+        ]
+      },
+      {
+        "mode": "radar",
+        "times": [
+          36.04,
+          60.04,
+          90.04
+        ],
+        "stops": [
+          [
+            103.84,
+            "radar_timeout"
+          ],
+          [
+            103.99000000000001,
+            "radar_timeout"
+          ],
+          [
+            104.14,
+            "radar_timeout"
+          ]
+        ]
+      },
+      {
+        "mode": "pose",
+        "times": [
+          36.04,
+          60.04,
+          90.04
+        ],
+        "stops": [
+          [
+            103.69,
+            "pose_timeout"
+          ],
+          [
+            103.84,
+            "pose_timeout"
+          ],
+          [
+            103.99000000000001,
+            "pose_timeout"
+          ],
+          [
+            104.14,
+            "pose_timeout"
+          ]
+        ]
+      }
+    ]
+  }
+}

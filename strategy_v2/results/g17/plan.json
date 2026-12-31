@@ -1,0 +1,131 @@
+{
+  "seed": 32710000,
+  "layouts": 48,
+  "dr": 32719003,
+  "batches": [
+    "main_A",
+    "main_B",
+    "random_A",
+    "random_B"
+  ],
+  "batch": 480,
+  "opponents": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid",
+    "buzzer"
+  ],
+  "arms": [
+    "ppo",
+    "ppo_repeat",
+    "vision",
+    "vision_repeat"
+  ],
+  "source": {
+    "g17_run.py": "ec1f984ebadf3940a2894698a098af84fed43df1049d9ee7c43fca869226878a",
+    "g17_gpu.py": "cae67dceb032906f50d63e4dcb71664a489fe02522d92825ab9ef7c5e1afcff9",
+    "g17_eval.py": "d5e71fe9853722b525e5221259fba70bcb5477806e658cf495335603aeb6e1a1",
+    "g17_check.py": "cfe1d797bed096f719559189c3617b34f929014f2065c584393417e5463dc06c",
+    "g16_stability.py": "02bec5c8aa8c03ced88a5e3a7bdad855cbb135425183e7bf0b3a3ad654ed5d50",
+    "g15_live.py": "46ec70be6d9017f02dc7b5936d892b36001214e36a310c665f8ab74ce1dba9c1",
+    "g13_gpu.py": "29800a02825e707a3e978e455c15fae27a6cadcb0bbc12558000f9bcefb5c1c6",
+    "g13_policy.py": "60545c750a6b87b1eb0011a11a72f87ee5662418921237de9507034f250bb38f",
+    "g12_audit.py": "a90666e508aba3272ac6406b7b5812b8b6fe5607110e38bb7e9b459a470ba00d",
+    "g12_report.py": "52d7eab759b5a97efe54b53d6ea19568060e4ae5bed2c4a2ef9473854a0c03da",
+    "g11_data.py": "123f9001695d3e026b4cd6934c9f1c3b2727079241001e350ffea5561bfe47ec",
+    "g11_report.py": "bbb0f5e7795c524b1cabff12b0198c1dae0b88b87a94c372b30012b4e3cb296a",
+    "g11_policy.py": "f2833b08925bde614b7be348f6d71e1e94e1455fbaf823e980a4e1d74d3f5169",
+    "g10_inputs.py": "3a68e6628d74c3e774f30f414b290fa9db1ea490b571a675510b6e6608bd2b34",
+    "g10_lane.py": "a7ebb413da8bb750517d188c770f7fdee6d65109ac22a833a7898142ebfb3e17",
+    "g10_data.py": "184b5eca1764d9b2a139360226602ea70f9f6bf7c3087168e0cc182c76bf6af0",
+    "g10_window.py": "1307ab576720ff57823342babc3962eacf45c74aca94dc400e8fa2260b91b9be",
+    "g9_gpu.py": "99dafb6587b6534d5c3d12fc74612bd8c5851f232fe99be3fb249fb4313e8128",
+    "g9_design.py": "ba564b8414c2d5ee20584a933f70a2b45e2bd41b53da9ee06a2a635c98c47f00",
+    "g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8",
+    "g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "g7_options.py": "be3fa62f38a2db4ca462e1585d1be9fac9fb9f89da31d829713873df9c89d8f0",
+    "g5_option.py": "1f82cd4a4d15a4ac94a9a112bb26e609592ed3e2a82d44263161f06a585ed36f",
+    "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+    "mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+    "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "stable294.py": "1673e66f20c0813963f61f2d22672b706707213c6abfaad11ee03a42fdb142d7",
+    "stable294_engine.py": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+    "stable294_sparse.py": "7e7a1eda54bd78f8df3f2cc384cffc93575646ac009cdfacb0a89dd90d5238ed",
+    "stable294_rows.py": "59080493607503a5cfb31b3b0ef1170aa4a637bc01b25c287fb407e81202acab",
+    "results/g11_audit/mirror.py": "3eeaaf102b6d01c153e0b2c924dffa19095a698d850784370313aefab6ab38f8"
+  },
+  "weighted": {
+    "g10/window_vision.npz": "c2287c1047196dccee1ecf71615e7572a15e319ffe047e56aa666ce33746f6b0",
+    "g10/lane.npz": "1eb65a9be27724e3d96e765c8461253c4e2dc02917d37a0c340704c19f94b715",
+    "g10/event.npz": "fca12c5d52485d25545f8c34fcbda7b88af8a309adf1a3438bb7cb1971ace4f0",
+    "g10/window.json": "155d14795ab7f604b9089c28e4d410e9c7d1d56a20062fcc40ff30f351dfe95b",
+    "g11/vision_20.npz": "b138b552cc7c59ca35457d05a0bf53c394c9c9c398abb98363ded9f64eaae773",
+    "g11/vision_24.npz": "be0b8d5d4121047bf529182070c824db38f43181a3a16fd97f27667306419925"
+  },
+  "registry": {
+    "g5/repeat/plan.json": "8408773e91342f774bc25698ea69cdcf66e937c5510e5b9c0f8c8990ae7c0cd5",
+    "g6/plan.json": "f393a84c8d56a52b8c04c6b24ede883d62ad0d28fd02090a99cf15b8892ff27c",
+    "g6/trial/plan.json": "dfa116b886f2c90190e989261e4aad25fda0681d55b689b1e7255e966ab5e161",
+    "g6/fit.json": "c49d7ed0c0da1a6064cf77114a9cfc88de2a541acba9d04c92e3e23f04240504",
+    "g7/plan.json": "1b60b91920af8094f046a405ad917b4bac1bc36a644e41fd746080c6c6579b33",
+    "g7/fit.json": "8e05bf7fa1c32be222ae76658c518c705e97d22d49829619ee989bbfe96a5f68",
+    "g8/confirm/plan.json": "cb6967630093707feec43370c31cfa31f50a2d4224d7e93c627db8d40a57853c",
+    "g8/plan.json": "3c0f74d08de89b9e1922f2e24c953b7fe761596173eabd624f0ed56ce505f3a9",
+    "g8/fit.json": "f3b54dbe94e4f3e255bebeb5f29bd221b659d8dfd00ea8b59ea81e9fbb134b9f",
+    "g9/plan.json": "c062d48e3ea763a0ddff2ceec723f9860186ecc9aa409336a359c368c1d7b792",
+    "g9/fit.json": "265e4931188f909bef5a43034dd2144a5336bc228d735c39b502472bfee4da28",
+    "g10/plan.json": "1f790f1fd3d16fa90183ceb168b4c5c823e6cfb361c8928fa14269f2e930f156",
+    "g10/fit.json": "efb0ce34af3a31c1964f09e9a179c5ce056e5d198dec85a93ba89093ff5e2d9f",
+    "g11/plan.json": "63d3db30a6507cdec6aae2598fc298883d78f04a5e1d0fc113330ef414f98b03",
+    "g11/fit.json": "3d546ccea785972cc18d3648ca54ad36959e0600565f8ef4089ad1fdf8fc19dc",
+    "g11/training.json": "59f13902f0a3e2259ebde6168c3e2ae35ccb7bda686414ddd89b185c0a1ecaf6",
+    "g12/plan.json": "4d6eea026bec0d91c6d9881da62247182f407246176d38257e21d1672462db67",
+    "g13/plan.json": "14f7ed3f15c4bdbd1c7faa6e1ecd927694f679a1b6051842f5b10b2128703c7b",
+    "g14/plan.json": "40cac1d77c8cb38d75f5dee422eecca9e7b9c14c739763511bd7ab1b6757dc9a",
+    "g15/plan.json": "fc78d39109d5041cefc28e56b77b1704bee4c2708117753e32457f8a4cf42389",
+    "g15/fit.json": "dd1473a39b328540be936eea7ff3014d3213f66cbeed4ef5bb05c2aa90429b96",
+    "g15/training.json": "b88d28f588561670ba63cf760ac8faf3f2c2205a825e41748894cdf3e4467679",
+    "g16/plan.json": "8fabca33bd35c28db842e1e846b869f4be044e2de25a6e9dd69d41d1efe35274",
+    "g16/fit.json": "1b9ff4aa64749722cf3614e0b444421944ff7c2749f07d09f27b5d2ca18dd482",
+    "g16/training.json": "337ffbb9cba8da573b175d48e6c942ea4764c80fa60471014bd7508adf94b72e"
+  },
+  "confirm_after": "688350dfcf22df7fc4dc83464e29e24f84a54dabbe22b50661180719c5915c96",
+  "engine": {
+    "mask": 2,
+    "options": [
+      "CONSTRAINT"
+    ],
+    "versions": {
+      "warp-lang": "1.17.0",
+      "mujoco-warp": "4.0.1",
+      "mujoco": "4.0.1"
+    },
+    "source": "1673e66f20c0813963f61f2d22672b706707213c6abfaad11ee03a42fdb142d7",
+    "arena": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "flags": 11,
+    "solver": "5e03972d7934d1077f75ac36df6f2528f0b3927e8984beae0d50a9576b2db922",
+    "constraint": "5157e4f58c072f81db3a6c96e70c589fbb3a303922f5fc1db84451e43c45538c",
+    "modules": {
+      "stable294_engine": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+      "stable294_sparse": "7e7a1eda54bd78f8df3f2cc384cffc93575646ac009cdfacb0a89dd90d5238ed",
+      "stable294_rows": "59080493607503a5cfb31b3b0ef1170aa4a637bc01b25c287fb407e81202acab"
+    },
+    "method": "Standard Newton reassembly; per-world sparse contact row rank by geom and contact coordinates. One contact lane and one Hessian group per world. Raw contact list is not sorted."
+  },
+  "entry": "strategy_v2.stable294_engine:install",
+  "candidate": "Exactly G16 vision = G11 frozen vision, no G12 100mm screen. Active, eligible and no estimated own contact. G11 advantage >.08, fastest available skill 0,2,10. Query only t20 and, if no early intervention, t24. No other change. Reuse VisionPrefix, never invoke a spoil action. No fitting or threshold sweep.",
+  "primary": "Only first vision vs first PPO, within-start difference in pure first-goal wins by 60s. One denominator of all eligible intact base boards, including no-ops. Any own simulated foul flag counts once. Simultaneous or unscored are nonwins. G16 was discovery and is never pooled.",
+  "integrity": "Two independent executions of each controller from exactly the same t20 restored snapshot. Same bidirectional plate size 294mm, shared localization, camera rival. Paired within layout, domain, color, opponent and mirror. Interleave ABBA executions, reversed in random domain. Audit both pairs and no-action agreement. Auxiliary pressure is not observed by the selector.",
+  "bootstrap": {
+    "seed": 240129,
+    "draws": 16384,
+    "cluster": "Base layout. Drop whole cluster on any bad arm. 40 correlated starts per cluster.",
+    "quantiles": [
+      0.025,
+      0.975
+    ]
+  },
+  "review": "Shadow only. For review require 48 intact layouts, 95% lower bound >0 on the single primary, positive points in main, random, red, white, A, B and raid+buzzer combined, no increase in flags, both controllers repeat with identical sampled physical bits, outcomes and risks, identical control endpoints on passes. No promotion by a subgroup or repeat.",
+  "secondary": "Matched repeat executions, flag difference, intervention transitions, per-opponent, timing and mirror strata are diagnostic. No auto-deployment."
+}

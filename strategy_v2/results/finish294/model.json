@@ -1,0 +1,417 @@
+{
+  "selected": "cart",
+  "weights": {
+    "stump.npz": "a8326cc45c81cdc5e89e10513acb949f720a79b0e2550ff9fa663e7c7c56760d",
+    "cart.npz": "1bd9d10b3cd3c4dc7b80ef1f79ad37da5a509ace9b45258eee080864ca2dc066",
+    "extra.npz": "dc87091c3189787da18851c3333a713f7e686d117de6464ad1709fe45ad06e70",
+    "joint.npz": "b5c67b98a37b85068da5e1af4b5bba77283f15d61557f98cd83b3d477615d082",
+    "forest.npz": "f405167c1952aad9971b365afd3aa90a235c489e8e2bb60f3799c324b4084180"
+  },
+  "roundtrip_error": {
+    "stump": 0.0,
+    "cart": 0.0,
+    "extra": 0.0,
+    "joint": 0.0,
+    "forest": 0.0
+  },
+  "controllers": [
+    "whole",
+    "early_tree",
+    "anticipate"
+  ],
+  "heads": [
+    "win_delta_tree",
+    "win_delta_gru",
+    "alert_delta_tree",
+    "alert_delta_gru",
+    "win_whole",
+    "alert_whole"
+  ],
+  "version": 1,
+  "input": "one time at t=36, local x[n,11,58], own plan[n,16]",
+  "fallback": "insufficient confirmation: shadow only, do not replace whole",
+  "plan": "c6ea384de2e8b22bd2bf52ca523ec78d853819e5c194f7b445562aa6e1b96a08",
+  "oof": "0ec2fe4c84b8584dc15d51f5bc6ffeb498a8212a36d7ee8eefc7f47ace0b80b7",
+  "selection": {
+    "method": "cart",
+    "n": 766,
+    "inner": {
+      "whole": {
+        "extra_wins": 0,
+        "extra_alerts": 0,
+        "switched": 0
+      },
+      "stump": {
+        "extra_wins": -12,
+        "extra_alerts": -5,
+        "switched": 411
+      },
+      "cart": {
+        "extra_wins": 11,
+        "extra_alerts": 0,
+        "switched": 158
+      },
+      "extra": {
+        "extra_wins": -7,
+        "extra_alerts": -4,
+        "switched": 153
+      },
+      "joint": {
+        "extra_wins": -10,
+        "extra_alerts": -6,
+        "switched": 148
+      },
+      "forest": {
+        "extra_wins": -14,
+        "extra_alerts": 1,
+        "switched": 127
+      }
+    }
+  },
+  "outer": [
+    {
+      "method": "whole",
+      "n": 639,
+      "inner": {
+        "whole": {
+          "extra_wins": 0,
+          "extra_alerts": 0,
+          "switched": 0
+        },
+        "stump": {
+          "extra_wins": -16,
+          "extra_alerts": 0,
+          "switched": 276
+        },
+        "cart": {
+          "extra_wins": 5,
+          "extra_alerts": 2,
+          "switched": 148
+        },
+        "extra": {
+          "extra_wins": -16,
+          "extra_alerts": -4,
+          "switched": 124
+        },
+        "joint": {
+          "extra_wins": -12,
+          "extra_alerts": -3,
+          "switched": 121
+        },
+        "forest": {
+          "extra_wins": -11,
+          "extra_alerts": -2,
+          "switched": 118
+        }
+      },
+      "fold": 0,
+      "held_boards": [
+        47000003,
+        47000004,
+        47000013,
+        47000015,
+        47010003,
+        47010005,
+        47010013,
+        47010021
+      ]
+    },
+    {
+      "method": "whole",
+      "n": 638,
+      "inner": {
+        "whole": {
+          "extra_wins": 0,
+          "extra_alerts": 0,
+          "switched": 0
+        },
+        "stump": {
+          "extra_wins": -9,
+          "extra_alerts": -4,
+          "switched": 237
+        },
+        "cart": {
+          "extra_wins": -4,
+          "extra_alerts": -14,
+          "switched": 257
+        },
+        "extra": {
+          "extra_wins": -11,
+          "extra_alerts": -2,
+          "switched": 167
+        },
+        "joint": {
+          "extra_wins": -13,
+          "extra_alerts": -4,
+          "switched": 169
+        },
+        "forest": {
+          "extra_wins": -6,
+          "extra_alerts": 1,
+          "switched": 156
+        }
+      },
+      "fold": 1,
+      "held_boards": [
+        47000002,
+        47000009,
+        47000018,
+        47000021,
+        47010001,
+        47010006,
+        47010011,
+        47010014
+      ]
+    },
+    {
+      "method": "cart",
+      "n": 639,
+      "inner": {
+        "whole": {
+          "extra_wins": 0,
+          "extra_alerts": 0,
+          "switched": 0
+        },
+        "stump": {
+          "extra_wins": -20,
+          "extra_alerts": -2,
+          "switched": 303
+        },
+        "cart": {
+          "extra_wins": 3,
+          "extra_alerts": -2,
+          "switched": 86
+        },
+        "extra": {
+          "extra_wins": -4,
+          "extra_alerts": -7,
+          "switched": 77
+        },
+        "joint": {
+          "extra_wins": -5,
+          "extra_alerts": -6,
+          "switched": 68
+        },
+        "forest": {
+          "extra_wins": -12,
+          "extra_alerts": -2,
+          "switched": 71
+        }
+      },
+      "fold": 2,
+      "held_boards": [
+        47000000,
+        47000005,
+        47000006,
+        47000007,
+        47010002,
+        47010004,
+        47010016,
+        47010023
+      ]
+    },
+    {
+      "method": "whole",
+      "n": 638,
+      "inner": {
+        "whole": {
+          "extra_wins": 0,
+          "extra_alerts": 0,
+          "switched": 0
+        },
+        "stump": {
+          "extra_wins": -6,
+          "extra_alerts": -8,
+          "switched": 229
+        },
+        "cart": {
+          "extra_wins": -11,
+          "extra_alerts": 1,
+          "switched": 161
+        },
+        "extra": {
+          "extra_wins": -3,
+          "extra_alerts": 2,
+          "switched": 98
+        },
+        "joint": {
+          "extra_wins": -4,
+          "extra_alerts": 1,
+          "switched": 76
+        },
+        "forest": {
+          "extra_wins": -5,
+          "extra_alerts": 5,
+          "switched": 83
+        }
+      },
+      "fold": 3,
+      "held_boards": [
+        47000001,
+        47000011,
+        47000014,
+        47000023,
+        47010007,
+        47010008,
+        47010010,
+        47010015
+      ]
+    },
+    {
+      "method": "whole",
+      "n": 638,
+      "inner": {
+        "whole": {
+          "extra_wins": 0,
+          "extra_alerts": 0,
+          "switched": 0
+        },
+        "stump": {
+          "extra_wins": -11,
+          "extra_alerts": -5,
+          "switched": 388
+        },
+        "cart": {
+          "extra_wins": -4,
+          "extra_alerts": 3,
+          "switched": 168
+        },
+        "extra": {
+          "extra_wins": -9,
+          "extra_alerts": 3,
+          "switched": 138
+        },
+        "joint": {
+          "extra_wins": -7,
+          "extra_alerts": -3,
+          "switched": 141
+        },
+        "forest": {
+          "extra_wins": -11,
+          "extra_alerts": 5,
+          "switched": 113
+        }
+      },
+      "fold": 4,
+      "held_boards": [
+        47000008,
+        47000016,
+        47000019,
+        47000022,
+        47010009,
+        47010017,
+        47010018,
+        47010022
+      ]
+    },
+    {
+      "method": "joint",
+      "n": 638,
+      "inner": {
+        "whole": {
+          "extra_wins": 0,
+          "extra_alerts": 0,
+          "switched": 0
+        },
+        "stump": {
+          "extra_wins": -5,
+          "extra_alerts": -10,
+          "switched": 390
+        },
+        "cart": {
+          "extra_wins": -11,
+          "extra_alerts": -5,
+          "switched": 166
+        },
+        "extra": {
+          "extra_wins": -8,
+          "extra_alerts": -1,
+          "switched": 237
+        },
+        "joint": {
+          "extra_wins": 0,
+          "extra_alerts": -4,
+          "switched": 233
+        },
+        "forest": {
+          "extra_wins": -10,
+          "extra_alerts": -9,
+          "switched": 183
+        }
+      },
+      "fold": 5,
+      "held_boards": [
+        47000010,
+        47000012,
+        47000017,
+        47000020,
+        47010000,
+        47010012,
+        47010019,
+        47010020
+      ]
+    }
+  ],
+  "training_boards": [
+    47000000,
+    47000001,
+    47000002,
+    47000003,
+    47000004,
+    47000005,
+    47000006,
+    47000007,
+    47000008,
+    47000009,
+    47000010,
+    47000011,
+    47000012,
+    47000013,
+    47000014,
+    47000015,
+    47000016,
+    47000017,
+    47000018,
+    47000019,
+    47000020,
+    47000021,
+    47000022,
+    47000023,
+    47010000,
+    47010001,
+    47010002,
+    47010003,
+    47010004,
+    47010005,
+    47010006,
+    47010007,
+    47010008,
+    47010009,
+    47010010,
+    47010011,
+    47010012,
+    47010013,
+    47010014,
+    47010015,
+    47010016,
+    47010017,
+    47010018,
+    47010019,
+    47010020,
+    47010021,
+    47010022,
+    47010023
+  ],
+  "times": [
+    37.2,
+    39.0,
+    42.0,
+    45.6,
+    60.0,
+    69.6,
+    90.0,
+    99.6,
+    102.0,
+    120.0
+  ]
+}

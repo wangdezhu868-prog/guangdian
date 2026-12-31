@@ -1,0 +1,29 @@
+{
+  "parent": "aa61ab87a1bf76937fe6ea28b670cb161c909d44ca1cf289cef40a506ef5f92e",
+  "source": "fe708d5e776a304359096516874b00c6adf906ba3da9987fe756bdfbc1264176",
+  "motivation": "07061611e838651426cb4c1ad6d8f3ef40fe4fd46f323c8eee997f075b12a262",
+  "weights": "fda034d6c75ced23bb790947e138ffb6a294177053ea881142746ceb41ca69a7",
+  "arms": [
+    "hold",
+    "old",
+    "tree",
+    "tree_replay"
+  ],
+  "seed": 21130000,
+  "dr": true,
+  "layouts": 160,
+  "opponents": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender"
+  ],
+  "total": 2560,
+  "rule": "One 102 s intervention from 171 local rows and fresh own guard state. Tree uses sign of max predicted regular advantage, old uses prior -.14 rule, then feedback and velocity sampling. No tuning.",
+  "primary": "Tree vs old, complete pairs across four branches + matched gold. Stratified 16384 board bootstrap, lower 95% win > 0 and no increase in games with additional warning since 102 s.",
+  "secondary": "Repeat tree vs old, hold vs tree, replay drift, per role, regulation and alerts. Include invalid sensitivity. No winner selection on outcomes."
+}

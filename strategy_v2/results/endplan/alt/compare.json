@@ -1,0 +1,77 @@
+{
+  "source": "9560d51bb7091d4a8151989d25a4370f8103344ccdba5e5234e06023a4bb1eb7",
+  "program": "b1dc21d4a42844ca797b50121a8737130f25b004eb5dd4573579cca61a102ff1",
+  "audit": {
+    "extra": {
+      "heldout_roots_flipped": 752,
+      "changed_actions": 0,
+      "changed_predictions": 0,
+      "fold0_roots_flipped": 591,
+      "changed_fold0_oof_actions": 0
+    },
+    "ridge": {
+      "heldout_roots_flipped": 752,
+      "changed_actions": 0,
+      "changed_predictions": 0,
+      "fold0_roots_flipped": 591,
+      "changed_fold0_oof_actions": 0
+    }
+  },
+  "layouts_tested": 32,
+  "cohort": 507,
+  "model": "308fe833fedb0dfde276ea2a1ed4dfd9d754a23d00df2451cd229065837b3307",
+  "exploratory_vs_neural": {
+    "read": {
+      "n": 507,
+      "net": -6,
+      "pp": -1.183431952662722,
+      "ci": [
+        -3.5502958579881656,
+        0.9803921568627451
+      ]
+    },
+    "fixed": {
+      "n": 507,
+      "net": -6,
+      "pp": -1.183431952662722,
+      "ci": [
+        -3.5502958579881656,
+        0.9803921568627451
+      ]
+    },
+    "extra": {
+      "n": 507,
+      "net": 0,
+      "pp": 0.0,
+      "ci": [
+        -1.792828685258964,
+        1.9723865877712032
+      ]
+    },
+    "ridge": {
+      "n": 507,
+      "net": 1,
+      "pp": 0.19723865877712032,
+      "ci": [
+        -1.3806706114398422,
+        1.7751479289940828
+      ]
+    },
+    "neural": {
+      "n": 507,
+      "net": 0,
+      "pp": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "wins": {
+    "read": 286,
+    "fixed": 286,
+    "extra": 292,
+    "ridge": 293,
+    "neural": 292
+  }
+}

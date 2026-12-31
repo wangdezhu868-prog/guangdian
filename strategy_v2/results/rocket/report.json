@@ -1,0 +1,432 @@
+{
+  "boards": [
+    16700007,
+    16700015,
+    16700023,
+    16700031,
+    16710007,
+    16710015,
+    16710023,
+    16710031
+  ],
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender"
+  ],
+  "prior_payoff": [
+    0.021739130434782608,
+    -0.020833333333333332,
+    0.0,
+    0.07777777777777778,
+    -0.11702127659574468,
+    0.0851063829787234,
+    0.07291666666666667,
+    0.15625
+  ],
+  "source": "c7732f183b5ce67aca8858ab7e7afecb429a1059e0af2f76eeb8d85751a95ce0",
+  "report": "d0a09559d3fcd581e2c88b9c28d900bbe485eea4f56b608c98b918fe6a11270e",
+  "old_hash": "65a5ff59bbaa84084bc4e64017992d4be1bf799ad926de3ac92edb9f1893c2c9",
+  "rocket": {
+    "total": 896,
+    "correct": 300,
+    "accuracy": 0.33482142857142855,
+    "top2": 0.5100446428571429,
+    "nll": 1.7737178319628286,
+    "brier": 0.7739190187989483,
+    "confusion": [
+      [
+        65,
+        10,
+        4,
+        17,
+        2,
+        13,
+        0,
+        1
+      ],
+      [
+        33,
+        13,
+        16,
+        14,
+        18,
+        11,
+        3,
+        4
+      ],
+      [
+        26,
+        19,
+        12,
+        15,
+        19,
+        15,
+        0,
+        6
+      ],
+      [
+        27,
+        11,
+        8,
+        35,
+        13,
+        12,
+        3,
+        3
+      ],
+      [
+        24,
+        25,
+        9,
+        14,
+        17,
+        14,
+        1,
+        8
+      ],
+      [
+        32,
+        16,
+        7,
+        10,
+        11,
+        31,
+        2,
+        3
+      ],
+      [
+        7,
+        0,
+        0,
+        2,
+        2,
+        0,
+        92,
+        9
+      ],
+      [
+        14,
+        10,
+        3,
+        2,
+        7,
+        3,
+        38,
+        35
+      ]
+    ],
+    "by_time_s": {
+      "20.1": {
+        "accuracy": 0.3125,
+        "read": 1,
+        "gain": 127,
+        "mean_expected_gain_minus_read": 0.035759714666220487
+      },
+      "26.4": {
+        "accuracy": 0.2734375,
+        "read": 1,
+        "gain": 127,
+        "mean_expected_gain_minus_read": 0.03682775059506811
+      },
+      "33.6": {
+        "accuracy": 0.296875,
+        "read": 3,
+        "gain": 125,
+        "mean_expected_gain_minus_read": 0.03728827917914547
+      },
+      "44.4": {
+        "accuracy": 0.328125,
+        "read": 1,
+        "gain": 127,
+        "mean_expected_gain_minus_read": 0.03811567194129428
+      },
+      "56.4": {
+        "accuracy": 0.375,
+        "read": 3,
+        "gain": 125,
+        "mean_expected_gain_minus_read": 0.037750225533979824
+      },
+      "70.8": {
+        "accuracy": 0.3984375,
+        "read": 3,
+        "gain": 125,
+        "mean_expected_gain_minus_read": 0.038015865460555506
+      },
+      "94.8": {
+        "accuracy": 0.359375,
+        "read": 3,
+        "gain": 125,
+        "mean_expected_gain_minus_read": 0.03723992639677712
+      }
+    },
+    "switch": {
+      "gain": 881,
+      "read": 15,
+      "read_distinct_games": 11,
+      "read_among_fresh": 15,
+      "fresh": 896,
+      "read_counts_by_actual_role": [
+        2,
+        4,
+        4,
+        2,
+        2,
+        0,
+        0,
+        1
+      ],
+      "read_when_true_payoff_negative": 6,
+      "negative_count": 224,
+      "mean_predicted_margin": 0.03728534768186297,
+      "margin_quantiles": [
+        -0.0223606274583249,
+        0.007815031379777604,
+        0.023289513903495932,
+        0.032891211777475865,
+        0.04584523647062308,
+        0.0806309677319908,
+        0.1137284904215945
+      ],
+      "predicted_selected_over_read": 0.03741024556269993,
+      "predicted_selected_over_gain": 0.00012489788083695267,
+      "proxy_true_role_over_read": 0.03444961053363105,
+      "proxy_true_role_over_gain": -4.230795747801125e-05
+    }
+  },
+  "adapt": {
+    "total": 896,
+    "correct": 232,
+    "accuracy": 0.25892857142857145,
+    "top2": 0.45424107142857145,
+    "nll": 1.7103909676018354,
+    "brier": 0.7808759926272012,
+    "confusion": [
+      [
+        20,
+        7,
+        22,
+        8,
+        21,
+        34,
+        0,
+        0
+      ],
+      [
+        15,
+        9,
+        19,
+        8,
+        29,
+        30,
+        0,
+        2
+      ],
+      [
+        18,
+        8,
+        24,
+        9,
+        27,
+        26,
+        0,
+        0
+      ],
+      [
+        13,
+        9,
+        28,
+        7,
+        30,
+        25,
+        0,
+        0
+      ],
+      [
+        12,
+        10,
+        22,
+        5,
+        32,
+        30,
+        0,
+        1
+      ],
+      [
+        14,
+        7,
+        20,
+        11,
+        23,
+        37,
+        0,
+        0
+      ],
+      [
+        1,
+        5,
+        0,
+        1,
+        6,
+        0,
+        98,
+        1
+      ],
+      [
+        11,
+        8,
+        1,
+        3,
+        18,
+        4,
+        62,
+        5
+      ]
+    ],
+    "by_time_s": {
+      "20.1": {
+        "accuracy": 0.265625,
+        "read": 0,
+        "gain": 128,
+        "mean_expected_gain_minus_read": 0.03383984262711242
+      },
+      "26.4": {
+        "accuracy": 0.2578125,
+        "read": 0,
+        "gain": 128,
+        "mean_expected_gain_minus_read": 0.03368004626428852
+      },
+      "33.6": {
+        "accuracy": 0.265625,
+        "read": 0,
+        "gain": 128,
+        "mean_expected_gain_minus_read": 0.036135850899400884
+      },
+      "44.4": {
+        "accuracy": 0.265625,
+        "read": 0,
+        "gain": 128,
+        "mean_expected_gain_minus_read": 0.03707668600094107
+      },
+      "56.4": {
+        "accuracy": 0.28125,
+        "read": 0,
+        "gain": 128,
+        "mean_expected_gain_minus_read": 0.03524509540617995
+      },
+      "70.8": {
+        "accuracy": 0.21875,
+        "read": 0,
+        "gain": 128,
+        "mean_expected_gain_minus_read": 0.03524732071894625
+      },
+      "94.8": {
+        "accuracy": 0.2578125,
+        "read": 0,
+        "gain": 128,
+        "mean_expected_gain_minus_read": 0.03514906556696634
+      }
+    },
+    "switch": {
+      "gain": 896,
+      "read": 0,
+      "read_distinct_games": 0,
+      "read_among_fresh": 0,
+      "fresh": 896,
+      "read_counts_by_actual_role": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "read_when_true_payoff_negative": 0,
+      "negative_count": 224,
+      "mean_predicted_margin": 0.03519627249769078,
+      "margin_quantiles": [
+        0.008392969026126507,
+        0.01120147454728555,
+        0.016092475503283132,
+        0.020895891248988233,
+        0.028524727432971495,
+        0.10489952200342383,
+        0.11410661551634296
+      ],
+      "predicted_selected_over_read": 0.03519627249769078,
+      "predicted_selected_over_gain": 0.0,
+      "proxy_true_role_over_read": 0.03449191849110906,
+      "proxy_true_role_over_gain": 0.0
+    }
+  },
+  "inference_ms": [
+    4.491200001211837,
+    8.877075004420476,
+    9.410084997944068
+  ],
+  "parameters_bytes": 2382893,
+  "delta": {
+    "accuracy": 0.07589285714285714,
+    "ci": [
+      0.0390625,
+      0.11272321428571427
+    ],
+    "rocket_only": 169,
+    "adapt_only": 101,
+    "payoff_proxy": -4.230795747801125e-05,
+    "payoff_ci": [
+      -0.000662128245772947,
+      0.0006715457078799757
+    ]
+  },
+  "per_board": [
+    {
+      "seed": 16700007,
+      "rocket_correct": 46,
+      "lstm_correct": 29
+    },
+    {
+      "seed": 16700015,
+      "rocket_correct": 36,
+      "lstm_correct": 24
+    },
+    {
+      "seed": 16700023,
+      "rocket_correct": 32,
+      "lstm_correct": 34
+    },
+    {
+      "seed": 16700031,
+      "rocket_correct": 35,
+      "lstm_correct": 30
+    },
+    {
+      "seed": 16710007,
+      "rocket_correct": 30,
+      "lstm_correct": 27
+    },
+    {
+      "seed": 16710015,
+      "rocket_correct": 44,
+      "lstm_correct": 32
+    },
+    {
+      "seed": 16710023,
+      "rocket_correct": 30,
+      "lstm_correct": 23
+    },
+    {
+      "seed": 16710031,
+      "rocket_correct": 47,
+      "lstm_correct": 33
+    }
+  ],
+  "limits": "Read counts are offline switch profile selections at 7 observed checkpoints. No executor boundary state or closed-loop matches. Historical payoff proxies do not equal new game wins."
+}

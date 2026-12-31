@@ -1,0 +1,30 @@
+{
+  "source": "9560d51bb7091d4a8151989d25a4370f8103344ccdba5e5234e06023a4bb1eb7",
+  "script": "c15a102ac19c0967f38f2950d6aed77a795541f739ff5cc79735646d3f09286d",
+  "inference": "eadfcaa13bc02d36f4f65e1e3f2e6c231d333a77f980d848bfb0ab93cafbb218",
+  "weights": "c9a73cabb8b26334ebc096cbc15e189fed7688538fd1b60365e9b39f8fe53a37",
+  "size_bytes": 7877,
+  "params": 1080,
+  "training_rows": 1750,
+  "cut": 0.015,
+  "steps": [
+    {
+      "stage": 0,
+      "raw_inputs": 2560,
+      "max_abs_error": 4.996003610813204e-16,
+      "numpy_mismatch": 0,
+      "numpy_single_mismatch": 0,
+      "torch_cpu_mismatch": 0,
+      "local_single_us": 30.0207
+    },
+    {
+      "stage": 1,
+      "raw_inputs": 7680,
+      "max_abs_error": 3.3306690738754696e-16,
+      "numpy_mismatch": 0,
+      "numpy_single_mismatch": 0,
+      "torch_cpu_mismatch": 0,
+      "local_single_us": 31.2175
+    }
+  ]
+}

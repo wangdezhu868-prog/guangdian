@@ -1,0 +1,31 @@
+{
+  "primary": "empty",
+  "reference": "lag",
+  "metric": "won",
+  "unit": "board",
+  "safety": [
+    "risk",
+    "press600",
+    "alerts",
+    "clean"
+  ],
+  "seeds": {
+    "fixed": 85100000,
+    "noise": 85200000
+  },
+  "kernel": "9cc3070b9b1e6ee621419217b8884f9ff81fa3586d0da796122f7129c0d93abb",
+  "source": "919f67651551625400635c4db47f0e8b35b107e303a98bef777815746da40be3",
+  "score_source": "9b700fd2f325a5cacdc8ab93f9f9cd28aa2f95cb37c13a5d244d9cd300bf02cc",
+  "discovery": "a4ff0c76ad8140d7ac7321dfb8b67ff9f1491222cc30a3f130169ecb558e64e0",
+  "score": "26f3bbf1424c6528e320a7e0dabd79c3c7873b9cf5e2143f626000e391b3d945",
+  "arms": [
+    "lag",
+    "late",
+    "now",
+    "empty",
+    "recent",
+    "glide",
+    "rescue",
+    "occupied"
+  ]
+}

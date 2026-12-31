@@ -1,0 +1,1520 @@
+{
+  "input_sha256": "d1c62b91e874bffb99b99c830a721da01196cae35934da968af5056cf4751ae6",
+  "runs": [
+    {
+      "source": "synthetic",
+      "team": "red",
+      "golden": false,
+      "timed_gold": false,
+      "scope": "hypothetical_gates",
+      "session_sha256": "06d2f2dc30c31ab03bb6f8ee23621b0ad2fb91c3b85a9436561cd68585253415",
+      "run_id": null,
+      "sent_frames": 0,
+      "reference": null,
+      "counts": {
+        "confirmed": 10,
+        "cached_seen": 0,
+        "active_segments": 13,
+        "local_detours": 0,
+        "detours_without_pair_confirmation": 0,
+        "no_new_pair": 2,
+        "unconfirmed": 1
+      },
+      "delivered": 10,
+      "used": 10,
+      "calls": [
+        {
+          "tick_ns": 1300000000,
+          "epoch": 3,
+          "call": 0,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "committed",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 1285000000,
+            "delivered_ns": 1300000000,
+            "exposure_ns": 1180000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1288.9532343355636,
+            871.3939532112432
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1288.9532470703125,
+            871.3939819335938
+          ],
+          "estimate_v_mm_s": [
+            -26.488407135009766,
+            48.09175491333008
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": [
+            1.0,
+            0.27965107560157776,
+            -0.06430301070213318,
+            -0.040751393884420395,
+            0.07398731261491776
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                838.9532470703125,
+                -128.60601806640625
+              ],
+              "along_mm": 838.9532470703125,
+              "cross_mm": -128.60601806640625,
+              "segment_distance_mm": 554.084930683492
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 1450000000,
+          "epoch": 3,
+          "call": 1,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 1435000000,
+            "delivered_ns": 1450000000,
+            "exposure_ns": 1330000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1257.4952536162386,
+            888.6490835576036
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1268.5054931640625,
+            882.6098022460938
+          ],
+          "estimate_v_mm_s": [
+            -123.67385864257812,
+            85.1749038696289
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                818.5054931640625,
+                -117.39019775390625
+              ],
+              "along_mm": 818.5054931640625,
+              "cross_mm": -117.39019775390625,
+              "segment_distance_mm": 531.6280701486791
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 1600000000,
+          "epoch": 3,
+          "call": 2,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 1585000000,
+            "delivered_ns": 1600000000,
+            "exposure_ns": 1480000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1251.4408258277979,
+            897.663486128585
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1257.4134521484375,
+            892.3947143554688
+          ],
+          "estimate_v_mm_s": [
+            -77.85285949707031,
+            70.29068756103516
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": [
+            1.0,
+            0.26913782954216003,
+            -0.05380264297127724,
+            -0.11977362632751465,
+            0.1081395223736763
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                807.4134521484375,
+                -107.60528564453125
+              ],
+              "along_mm": 807.4134521484375,
+              "cross_mm": -107.60528564453125,
+              "segment_distance_mm": 518.6977047566683
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 1750000000,
+          "epoch": 3,
+          "call": 3,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 1735000000,
+            "delivered_ns": 1750000000,
+            "exposure_ns": 1630000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1249.850339260746,
+            905.198315606948
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1252.4974365234375,
+            900.717041015625
+          ],
+          "estimate_v_mm_s": [
+            -40.80055236816406,
+            59.126686096191406
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                802.4974365234375,
+                -99.282958984375
+              ],
+              "along_mm": 802.4974365234375,
+              "cross_mm": -99.282958984375,
+              "segment_distance_mm": 512.2116551361548
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 1900000000,
+          "epoch": 3,
+          "call": 4,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 1885000000,
+            "delivered_ns": 1900000000,
+            "exposure_ns": 1780000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1243.3502639963413,
+            912.3309888350084
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1246.5517578125,
+            908.26611328125
+          ],
+          "estimate_v_mm_s": [
+            -42.40990447998047,
+            52.48943328857422
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": [
+            1.0,
+            0.2655172646045685,
+            -0.0458669438958168,
+            -0.06524600833654404,
+            0.08075297623872757
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                796.5517578125,
+                -91.73388671875
+              ],
+              "along_mm": 796.5517578125,
+              "cross_mm": -91.73388671875,
+              "segment_distance_mm": 504.95420996285605
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2050000000,
+          "epoch": 3,
+          "call": 5,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "no_new_pair",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 1885000000,
+            "delivered_ns": 1900000000,
+            "exposure_ns": 1780000000
+          },
+          "fix_age_ms": 270.0,
+          "fix_xy_mm": [
+            1243.3502639963413,
+            912.3309888350084
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1246.5517578125,
+            908.26611328125
+          ],
+          "estimate_v_mm_s": [
+            -42.40990447998047,
+            52.48943328857422
+          ],
+          "model_age_ms": 150.00000596046448,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                796.5517578125,
+                -91.73388671875
+              ],
+              "along_mm": 796.5517578125,
+              "cross_mm": -91.73388671875,
+              "segment_distance_mm": 504.95420996285605
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2200000000,
+          "epoch": 3,
+          "call": 6,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "no_new_pair",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 1885000000,
+            "delivered_ns": 1900000000,
+            "exposure_ns": 1780000000
+          },
+          "fix_age_ms": 420.0,
+          "fix_xy_mm": [
+            1243.3502639963413,
+            912.3309888350084
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1246.5517578125,
+            908.26611328125
+          ],
+          "estimate_v_mm_s": [
+            -42.40990447998047,
+            52.48943328857422
+          ],
+          "model_age_ms": 300.00001192092896,
+          "actor_obs": [
+            1.0,
+            0.2655172646045685,
+            -0.0458669438958168,
+            -0.06524600833654404,
+            0.08075297623872757
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                796.5517578125,
+                -91.73388671875
+              ],
+              "along_mm": 796.5517578125,
+              "cross_mm": -91.73388671875,
+              "segment_distance_mm": 504.95420996285605
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2800000000,
+          "epoch": 4,
+          "call": 0,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "committed",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 2785000000,
+            "delivered_ns": 2800000000,
+            "exposure_ns": 2680000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1200.3979601865599,
+            966.9996339723294
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1200.39794921875,
+            966.9996337890625
+          ],
+          "estimate_v_mm_s": [
+            -55.24736022949219,
+            36.206024169921875
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": [
+            1.0,
+            0.25013265013694763,
+            -0.016500182449817657,
+            -0.08499594032764435,
+            0.05570157617330551
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                750.39794921875,
+                -33.0003662109375
+              ],
+              "along_mm": 750.39794921875,
+              "cross_mm": -33.0003662109375,
+              "segment_distance_mm": 451.60528875392026
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2950000000,
+          "epoch": 4,
+          "call": 1,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 2935000000,
+            "delivered_ns": 2950000000,
+            "exposure_ns": 2830000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1199.5268039243122,
+            977.0994131840091
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1199.831787109375,
+            973.5645141601562
+          ],
+          "estimate_v_mm_s": [
+            -27.371883392333984,
+            54.7368049621582
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                749.831787109375,
+                -26.43548583984375
+              ],
+              "along_mm": 749.831787109375,
+              "cross_mm": -26.43548583984375,
+              "segment_distance_mm": 450.6078911932221
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 3100000000,
+          "epoch": 4,
+          "call": 2,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 3085000000,
+            "delivered_ns": 3100000000,
+            "exposure_ns": 2980000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1201.4244346816936,
+            999.7015340686482
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1200.8670654296875,
+            990.5535888671875
+          ],
+          "estimate_v_mm_s": [
+            -5.1367011070251465,
+            111.1896743774414
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": [
+            1.0,
+            0.25028902292251587,
+            -0.0047232056967914104,
+            -0.007902616634964943,
+            0.17106103897094727
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                750.8670654296875,
+                -9.4464111328125
+              ],
+              "along_mm": 750.8670654296875,
+              "cross_mm": -9.4464111328125,
+              "segment_distance_mm": 450.96601354477724
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 3250000000,
+          "epoch": 4,
+          "call": 3,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 3235000000,
+            "delivered_ns": 3250000000,
+            "exposure_ns": 3130000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1193.0247610308277,
+            1006.0291651503455
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1195.76953125,
+            1000.6127319335938
+          ],
+          "estimate_v_mm_s": [
+            -30.1101016998291,
+            69.73351287841797
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                745.76953125,
+                0.61273193359375
+              ],
+              "along_mm": 745.76953125,
+              "cross_mm": 0.61273193359375,
+              "segment_distance_mm": 445.76995236474517
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 3400000000,
+          "epoch": 4,
+          "call": 4,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "confirmed",
+          "new_fix": true,
+          "executor_seen": true,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 3385000000,
+            "delivered_ns": 3400000000,
+            "exposure_ns": 3280000000
+          },
+          "fix_age_ms": 120.0,
+          "fix_xy_mm": [
+            1180.8046581418623,
+            1011.155845364772
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1186.0423583984375,
+            1007.4657592773438
+          ],
+          "estimate_v_mm_s": [
+            -59.5549430847168,
+            50.095149993896484
+          ],
+          "model_age_ms": 0.0,
+          "actor_obs": [
+            1.0,
+            0.24534745514392853,
+            0.0037328796461224556,
+            -0.0916229858994484,
+            0.07706946134567261
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                736.0423583984375,
+                7.46575927734375
+              ],
+              "along_mm": 736.0423583984375,
+              "cross_mm": 7.46575927734375,
+              "segment_distance_mm": 436.10626672779955
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 3550000000,
+          "epoch": 4,
+          "call": 5,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": true,
+          "last_fix": {
+            "ready_ns": 3385000000,
+            "delivered_ns": 3400000000,
+            "exposure_ns": 3280000000
+          },
+          "fix_age_ms": 270.0,
+          "fix_xy_mm": [
+            1180.8046581418623,
+            1011.155845364772
+          ],
+          "fix_views": [
+            "front"
+          ],
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": [
+            1186.0423583984375,
+            1007.4657592773438
+          ],
+          "estimate_v_mm_s": [
+            -59.5549430847168,
+            50.095149993896484
+          ],
+          "model_age_ms": 150.00000596046448,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": {
+              "delta_mm": [
+                736.0423583984375,
+                7.46575927734375
+              ],
+              "along_mm": 736.0423583984375,
+              "cross_mm": 7.46575927734375,
+              "segment_distance_mm": 436.10626672779955
+            },
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        }
+      ]
+    },
+    {
+      "source": "synthetic",
+      "team": "red",
+      "golden": true,
+      "timed_gold": false,
+      "scope": "hypothetical_gates",
+      "session_sha256": "06d2f2dc30c31ab03bb6f8ee23621b0ad2fb91c3b85a9436561cd68585253415",
+      "run_id": null,
+      "sent_frames": 0,
+      "reference": null,
+      "counts": {
+        "unconfirmed": 13,
+        "cached_seen": 0,
+        "active_segments": 16,
+        "local_detours": 0,
+        "detours_without_pair_confirmation": 0,
+        "no_new_pair": 3
+      },
+      "delivered": 0,
+      "used": 0,
+      "calls": [
+        {
+          "tick_ns": 1150000000,
+          "epoch": 3,
+          "call": 0,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "committed",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 1300000000,
+          "epoch": 3,
+          "call": 1,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 1450000000,
+          "epoch": 3,
+          "call": 2,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 1600000000,
+          "epoch": 3,
+          "call": 3,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 1750000000,
+          "epoch": 3,
+          "call": 4,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 1900000000,
+          "epoch": 3,
+          "call": 5,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2050000000,
+          "epoch": 3,
+          "call": 6,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "no_new_pair",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2200000000,
+          "epoch": 3,
+          "call": 7,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "no_new_pair",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2350000000,
+          "epoch": 3,
+          "call": 8,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "no_new_pair",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2650000000,
+          "epoch": 4,
+          "call": 0,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "committed",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2800000000,
+          "epoch": 4,
+          "call": 1,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 2950000000,
+          "epoch": 4,
+          "call": 2,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 3100000000,
+          "epoch": 4,
+          "call": 3,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 3250000000,
+          "epoch": 4,
+          "call": 4,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 3400000000,
+          "epoch": 4,
+          "call": 5,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": null,
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        },
+        {
+          "tick_ns": 3550000000,
+          "epoch": 4,
+          "call": 6,
+          "late": false,
+          "active_skill": 8,
+          "route_status": "continued",
+          "visual_evidence": "unconfirmed",
+          "new_fix": false,
+          "executor_seen": false,
+          "cached_seen": false,
+          "local_memory_valid": false,
+          "last_fix": null,
+          "fix_age_ms": null,
+          "fix_xy_mm": null,
+          "fix_views": null,
+          "own_mm": [
+            450.0,
+            1000.0
+          ],
+          "estimate_xy_mm": null,
+          "estimate_v_mm_s": null,
+          "model_age_ms": null,
+          "actor_obs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "segment": {
+            "phase": 0,
+            "target_mm": [
+              750.0,
+              1000.0
+            ],
+            "push_phase": 5,
+            "relative": null,
+            "local_detour": false,
+            "reference": null,
+            "request_matches_local": true
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "base": "7af1892e20f6217499f732e4eb04fb099a9c39f0d73a5edd17aec616b610d59e",
+  "files": 776,
+  "size": 134895288,
+  "sha256": "d12cb6cff05b93c01aa0169fea4e5718743afad75fa0f2deb3da18358af27e73",
+  "tests": {
+    "strategy_v2.pulse_verify": {
+      "model": {
+        "131": {
+          "max_error": 5.3882598876953125e-05,
+          "p50_95_99_ms": [
+            1.1698500093189068,
+            1.532425005279947,
+            1.689805991627509
+          ]
+        },
+        "171": {
+          "max_error": 7.006525993347168e-05,
+          "p50_95_99_ms": [
+            1.3984500037622638,
+            1.8900350092735607,
+            1.970264995325124
+          ]
+        }
+      },
+      "loop": [
+        {
+          "side": "red",
+          "frames": 800,
+          "forced_test_update": {
+            "observed_s": 103.24000000000001,
+            "target_s": 105.0,
+            "direction": [
+              0.2960502239901911,
+              0.31745022364277875,
+              0.22831911233009333,
+              0.07920188136059847,
+              0.0789785586763383
+            ],
+            "shift": 0.09860878977135262,
+            "back_only": 0.00561417748917749,
+            "leave_only": 0.029731783188753965
+          },
+          "windows": [
+            78.04,
+            102.04
+          ]
+        },
+        {
+          "side": "white",
+          "frames": 800,
+          "forced_test_update": {
+            "observed_s": 103.24000000000001,
+            "target_s": 105.0,
+            "direction": [
+              0.31767269873766585,
+              0.33452160712041223,
+              0.2056262236215797,
+              0.07093337035771247,
+              0.07124610016262979
+            ],
+            "shift": 0.08683029049285335,
+            "back_only": 0.00561417748917749,
+            "leave_only": 0.028159982593515872
+          },
+          "windows": [
+            78.04,
+            102.04
+          ]
+        }
+      ]
+    },
+    "strategy_v2.lanes_verify": {
+      "network": {
+        "max_delta": [
+          2.244114875793457e-05,
+          9.316205978393555e-05,
+          0.00011050701141357422,
+          7.838010787963867e-05,
+          1.887977123260498e-05,
+          8.67992639541626e-06
+        ],
+        "rows": 80,
+        "latency_ms": [
+          0.8910499964258634,
+          1.1419949965784326,
+          1.4338010030041914
+        ]
+      },
+      "loop": [
+        {
+          "team": "red",
+          "regular": 800,
+          "style_samples": 5,
+          "route_views": 2,
+          "golden": 46,
+          "original_mm": {
+            "1.2": [
+              2110.4462146759033,
+              968.2975299656391
+            ],
+            "3.0": [
+              2022.489070892334,
+              959.5114216208458
+            ]
+          },
+          "logged": 171
+        },
+        {
+          "team": "white",
+          "regular": 800,
+          "style_samples": 5,
+          "route_views": 2,
+          "golden": 46,
+          "original_mm": {
+            "1.2": [
+              889.5535469055176,
+              968.2975113391876
+            ],
+            "3.0": [
+              977.510929107666,
+              959.5113806426525
+            ]
+          },
+          "logged": 171
+        }
+      ]
+    },
+    "strategy_v2.watch_verify": {
+      "cases": [
+        {
+          "team": "red",
+          "ticks": 746,
+          "observations": 171,
+          "mode": "observe",
+          "gold_ticks": 46,
+          "recorded": true
+        },
+        {
+          "team": "white",
+          "ticks": 746,
+          "observations": 171,
+          "mode": "observe",
+          "gold_ticks": 46,
+          "recorded": true
+        }
+      ],
+      "fixture_actions": {
+        "eligible": 29,
+        "veto": 21,
+        "swing": 21
+      },
+      "probability_error": 0.0,
+      "latency_ms_p50_p95": [
+        0.8105000015348196,
+        1.0657200095010921
+      ]
+    },
+    "hardware_v3.stop.dryrun": {
+      "exit": 0
+    },
+    "rival_vision.verify": {
+      "runs": [
+        {
+          "team": "red",
+          "policy": "read",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "red",
+          "policy": "gain",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "red",
+          "policy": "strike",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "red",
+          "policy": "read",
+          "golden": true,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 18,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "white",
+          "policy": "read",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "white",
+          "policy": "gain",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "white",
+          "policy": "strike",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "white",
+          "policy": "read",
+          "golden": true,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 18,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        }
+      ],
+      "clock": "virtual, 75ms nominal delay per exposure",
+      "two_camera_ms": [
+        76.16,
+        83.49,
+        92.49
+      ],
+      "policy_ms": [
+        1.33,
+        2.83,
+        3.15
+      ]
+    },
+    "hardware_v3.verify_stack": [
+      {
+        "team": "red",
+        "golden": false,
+        "cycles": 42,
+        "nonzero": 42
+      },
+      {
+        "team": "red",
+        "golden": true,
+        "cycles": 42,
+        "nonzero": 42
+      },
+      {
+        "team": "white",
+        "golden": false,
+        "cycles": 42,
+        "nonzero": 42
+      },
+      {
+        "team": "white",
+        "golden": true,
+        "cycles": 42,
+        "nonzero": 42
+      }
+    ],
+    "g8_cpu": {
+      "exit": 0
+    },
+    "g9_cpu": {
+      "exit": 0
+    },
+    "example": {
+      "exit": 0
+    },
+    "tree": {
+      "rows": 36,
+      "tests": 500,
+      "p50_95_99": [
+        0.29925000853836536,
+        0.4312199947889894,
+        0.5278549881768413
+      ],
+      "numpy": "2.4.4"
+    },
+    "weigh": {
+      "exit": 0
+    }
+  }
+}

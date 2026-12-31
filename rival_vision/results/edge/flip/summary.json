@@ -1,0 +1,1518 @@
+{
+  "source": "3f699f2c14e47610b76e5fb8072d68bfa97d0ac77421533901bc03a71cd505e2",
+  "script": "a8066324bf1c0c3b052f7def08ad62a5303f0c7569d6edd6c4f727e4e1bbab77",
+  "rule": "only sampled sign change, each translation axis separately, no wire changes",
+  "files": {
+    "flip_8130000_415_continue_watch_fixed.json.gz": "d890b8a2fb047d91369558c230b8a8fdd3081e8a7af4f3dd238a6a39e29b29c2",
+    "flip_8130000_415_return_watch_fixed.json.gz": "82e3238878ad5b7dd49808efc05c4338a2f00e07183ac6e54bd215f9ec8fcbf5",
+    "flip_8130009_445_continue_watch_fixed.json.gz": "f78203d351d34c0a39c5697313d7fdb0bfd1ccfc4e3c34b4c20ff32bf13168ab",
+    "flip_8130009_445_return_watch_fixed.json.gz": "4d1460bb13d04d0b6035fa150f647fcc9029c6e8fb2c29e8fa6e110202aa2f0a",
+    "flip_8130011_510_continue_watch_fixed.json.gz": "e946eb9de21339ecfdaedc678ddebaad8cbb7611725baf7e67810251f3fed8be",
+    "flip_8130011_510_return_watch_fixed.json.gz": "bc4173058b9fd1e91fc50c2190539e551b4a207728b9fa26fd4aa7d55140b930",
+    "flip_8240002_510_continue_watch_fixed.json.gz": "2c4215a067d27a8c6f0243db21df5348f5e119eb24196e98d9d75bebdf18cf86",
+    "flip_8240002_510_return_watch_fixed.json.gz": "6894f7535793762454e5b0d7eec057084c534bd34bc1917bd565f25b7cdbb7a3",
+    "flip_8240005_510_continue_watch_fixed.json.gz": "5774ce45766005644e2568f45d20b77f897feea211c95dda8c338432f72f8809",
+    "flip_8240005_510_return_watch_fixed.json.gz": "e153f07d49a463337724471b416a5fc8a99311bdb36675c95be397f8cc0dcd2a",
+    "flip_8240006_415_continue_watch_fixed.json.gz": "72dd964d902a5c0776cd3bfde10957eed78c8e4e16b3054c4344a0fbde975908",
+    "flip_8240006_415_return_watch_fixed.json.gz": "2a4ffe4489db160633b9cc53caaaf2c8b16e57a416e782b94254537eb26b14eb",
+    "flip_8130000_415_continue_watch_weak.json.gz": "2a2224e78e1a0e1a785fa38e4a50955ffdc0ba01d841630c20a25a867162464c",
+    "flip_8130000_415_return_watch_weak.json.gz": "846b09b53663f5b4d154bc43c974e18d46a1736e9a22ea4b307c86ed4e7f3bbc"
+  },
+  "table": {
+    "8130000_415_continue_watch_fixed": {
+      "group": "reference",
+      "original": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 65.012,
+        "contact": false,
+        "clear": true,
+        "progress": -36.613,
+        "end_xy": [
+          413.3867,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 74.805,
+        "contact": false,
+        "clear": true,
+        "progress": -89.889,
+        "end_xy": [
+          360.1107,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8130000_415_return_watch_fixed": {
+      "group": "reference",
+      "original": {
+        "edge_in": 1650,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 0.554,
+        "contact": false,
+        "clear": true,
+        "progress": -36.613,
+        "end_xy": [
+          413.3867,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": 1500,
+        "flow_in": 1650,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 51.357,
+        "contact": false,
+        "clear": true,
+        "progress": -87.482,
+        "end_xy": [
+          362.5832,
+          992.8803
+        ],
+        "fixes": [
+          300,
+          1800
+        ]
+      }
+    },
+    "8130009_445_continue_watch_fixed": {
+      "group": "reference",
+      "original": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          },
+          "750": {
+            "action": "clear",
+            "age_ms": 400,
+            "candidate": false
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 95.012,
+        "contact": false,
+        "clear": true,
+        "progress": -36.613,
+        "end_xy": [
+          413.3867,
+          1000.0
+        ],
+        "fixes": [
+          300,
+          450
+        ]
+      },
+      "reset": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          },
+          "750": {
+            "action": "clear",
+            "age_ms": 400,
+            "candidate": false
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 104.805,
+        "contact": false,
+        "clear": true,
+        "progress": -89.889,
+        "end_xy": [
+          360.1107,
+          1000.0
+        ],
+        "fixes": [
+          300,
+          450
+        ]
+      }
+    },
+    "8130009_445_return_watch_fixed": {
+      "group": "reference",
+      "original": {
+        "edge_in": 1650,
+        "flow_in": 1650,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          },
+          "750": {
+            "action": "clear",
+            "age_ms": 400,
+            "candidate": false
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 25.254,
+        "contact": false,
+        "clear": true,
+        "progress": -40.293,
+        "end_xy": [
+          418.6867,
+          922.3429
+        ],
+        "fixes": [
+          300,
+          450,
+          1500
+        ]
+      },
+      "reset": {
+        "edge_in": 1500,
+        "flow_in": 1650,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          },
+          "750": {
+            "action": "clear",
+            "age_ms": 400,
+            "candidate": false
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 77.59,
+        "contact": false,
+        "clear": true,
+        "progress": -91.378,
+        "end_xy": [
+          366.3507,
+          922.6034
+        ],
+        "fixes": [
+          300,
+          450,
+          1500
+        ]
+      }
+    },
+    "8130011_510_continue_watch_fixed": {
+      "group": "reference",
+      "original": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          },
+          "750": {
+            "action": "clear",
+            "age_ms": 250,
+            "candidate": false
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.735,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 160.012,
+        "contact": false,
+        "clear": true,
+        "progress": -36.872,
+        "end_xy": [
+          413.3847,
+          986.8597
+        ],
+        "fixes": [
+          300,
+          600
+        ]
+      },
+      "reset": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 169.805,
+        "contact": false,
+        "clear": true,
+        "progress": -89.889,
+        "end_xy": [
+          360.1107,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8130011_510_return_watch_fixed": {
+      "group": "reference",
+      "original": {
+        "edge_in": 1500,
+        "flow_in": 1650,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          },
+          "750": {
+            "action": "clear",
+            "age_ms": 250,
+            "candidate": false
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.735,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 95.296,
+        "contact": false,
+        "clear": true,
+        "progress": -39.873,
+        "end_xy": [
+          413.6447,
+          951.2291
+        ],
+        "fixes": [
+          300,
+          600,
+          1650,
+          1800
+        ]
+      },
+      "reset": {
+        "edge_in": 1500,
+        "flow_in": 1650,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 89.874,
+        "contact": false,
+        "clear": true,
+        "progress": -30.962,
+        "end_xy": [
+          419.0667,
+          995.6586
+        ],
+        "fixes": [
+          300,
+          1500,
+          1650,
+          1800
+        ]
+      }
+    },
+    "8240002_510_continue_watch_fixed": {
+      "group": "new",
+      "original": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 160.012,
+        "contact": false,
+        "clear": true,
+        "progress": -36.613,
+        "end_xy": [
+          413.3867,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 169.805,
+        "contact": false,
+        "clear": true,
+        "progress": -89.889,
+        "end_xy": [
+          360.1107,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240002_510_return_watch_fixed": {
+      "group": "new",
+      "original": {
+        "edge_in": 1350,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 95.554,
+        "contact": false,
+        "clear": true,
+        "progress": -36.613,
+        "end_xy": [
+          413.3867,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": 1350,
+        "flow_in": 1650,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 144.84,
+        "contact": false,
+        "clear": true,
+        "progress": -93.735,
+        "end_xy": [
+          364.1003,
+          1078.1581
+        ],
+        "fixes": [
+          300,
+          1500,
+          1650,
+          1800
+        ]
+      }
+    },
+    "8240005_510_continue_watch_fixed": {
+      "group": "new",
+      "original": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 160.012,
+        "contact": false,
+        "clear": true,
+        "progress": -36.613,
+        "end_xy": [
+          413.3867,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 169.805,
+        "contact": false,
+        "clear": true,
+        "progress": -89.889,
+        "end_xy": [
+          360.1107,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240005_510_return_watch_fixed": {
+      "group": "new",
+      "original": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 95.554,
+        "contact": false,
+        "clear": true,
+        "progress": -36.613,
+        "end_xy": [
+          413.3867,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": 1500,
+        "flow_in": 1500,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 97.009,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 142.44,
+        "contact": false,
+        "clear": true,
+        "progress": -91.228,
+        "end_xy": [
+          366.5003,
+          922.6232
+        ],
+        "fixes": [
+          300,
+          1500
+        ]
+      }
+    },
+    "8240006_415_continue_watch_fixed": {
+      "group": "new",
+      "original": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 65.012,
+        "contact": false,
+        "clear": true,
+        "progress": -36.613,
+        "end_xy": [
+          413.3867,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "brake",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450
+        ],
+        "brake": [
+          600
+        ],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 47.959,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 74.805,
+        "contact": false,
+        "clear": true,
+        "progress": -40.839,
+        "end_xy": [
+          409.1609,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240006_415_return_watch_fixed": {
+      "group": "new",
+      "original": {
+        "edge_in": 1650,
+        "flow_in": 1650,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 43.733,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 0.554,
+        "contact": false,
+        "clear": true,
+        "progress": -36.613,
+        "end_xy": [
+          413.3867,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": 1650,
+        "flow_in": 1650,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "brake",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450
+        ],
+        "brake": [
+          600
+        ],
+        "reverse_latency_ms": 85,
+        "retreat_mm": 47.959,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 4.78,
+        "contact": false,
+        "clear": true,
+        "progress": -40.839,
+        "end_xy": [
+          409.1609,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8130000_415_continue_watch_weak": {
+      "group": "weak",
+      "original": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 48.673,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 65.012,
+        "contact": false,
+        "clear": true,
+        "progress": -41.553,
+        "end_xy": [
+          408.4466,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 100,
+        "retreat_mm": 100.33,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.766,
+        "contact": false,
+        "clear": true,
+        "progress": -93.211,
+        "end_xy": [
+          356.789,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8130000_415_return_watch_weak": {
+      "group": "weak",
+      "original": {
+        "edge_in": 1650,
+        "flow_in": 1650,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 195,
+        "retreat_mm": 48.673,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 5.494,
+        "contact": false,
+        "clear": true,
+        "progress": -41.553,
+        "end_xy": [
+          408.4466,
+          1000.0
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reset": {
+        "edge_in": 1500,
+        "flow_in": 1500,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "room",
+            "age_ms": 100,
+            "candidate": false,
+            "evidence_ms": 200,
+            "rear": "open"
+          },
+          "450": {
+            "action": "room",
+            "age_ms": 250,
+            "candidate": false,
+            "evidence_ms": 350,
+            "rear": "open"
+          },
+          "600": {
+            "action": "room",
+            "age_ms": 400,
+            "candidate": false,
+            "evidence_ms": 500,
+            "rear": "open"
+          }
+        },
+        "room": [
+          300,
+          450,
+          600
+        ],
+        "brake": [],
+        "reverse_latency_ms": 100,
+        "retreat_mm": 100.33,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 46.172,
+        "contact": false,
+        "clear": true,
+        "progress": -89.686,
+        "end_xy": [
+          367.7686,
+          924.145
+        ],
+        "fixes": [
+          300,
+          1500,
+          1650
+        ]
+      }
+    }
+  },
+  "sent_frames": 0
+}

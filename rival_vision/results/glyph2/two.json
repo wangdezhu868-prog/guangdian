@@ -1,0 +1,285 @@
+{
+  "seed": 470000,
+  "sha256": {
+    "two_eval.py": "eca77b2d89ba4e40725712d6413c431f922affb3ff4e2df2d2283b540b08942c",
+    "two_views.py": "7a82665f149edba7177713e6582d896e49b95a54f5e39be6520c2df9b25a4d89",
+    "glyph.onnx": "fa00fd66ea6e8ee660c784d1cd99becce06886c6eb397ba912b5165af1e6ee6c"
+  },
+  "scope": "Frozen two-view stack, apply same glyph on near only or on both. Signed totals for all visible pieces. Unknown scores zero for this diagnostic only. Synthetic images.",
+  "strips": {
+    "near_only": {
+      "n": 1827,
+      "right": 1517,
+      "wrong": 96,
+      "unknown": 214,
+      "miss": 0,
+      "king_false": 3,
+      "king_miss": 45,
+      "signed_value_correct": 1521,
+      "point_abs": 1154,
+      "net_abs": 652,
+      "extra": 0
+    },
+    "both": {
+      "n": 1827,
+      "right": 1636,
+      "wrong": 98,
+      "unknown": 93,
+      "miss": 0,
+      "king_false": 2,
+      "king_miss": 27,
+      "signed_value_correct": 1640,
+      "point_abs": 659,
+      "net_abs": 385,
+      "extra": 0
+    },
+    "frames": 216,
+    "paired_ci": {
+      "right": [
+        5.199781061850027,
+        7.8817733990147785
+      ],
+      "wrong": [
+        -0.43787629994526545,
+        0.7115489874110563
+      ],
+      "signed_value_correct": [
+        5.199781061850027,
+        7.8817733990147785
+      ],
+      "net_abs": [
+        -1.6759259259259258,
+        -0.7962962962962963
+      ]
+    },
+    "by_font": {
+      "simfang.ttf": [
+        [
+          609,
+          546,
+          21,
+          42,
+          0,
+          0,
+          11,
+          546,
+          231,
+          175,
+          0
+        ],
+        [
+          609,
+          571,
+          18,
+          20,
+          0,
+          0,
+          3,
+          571,
+          108,
+          82,
+          0
+        ]
+      ],
+      "SIMYOU.TTF": [
+        [
+          609,
+          406,
+          69,
+          134,
+          0,
+          3,
+          29,
+          410,
+          748,
+          340,
+          0
+        ],
+        [
+          609,
+          474,
+          75,
+          60,
+          0,
+          2,
+          23,
+          478,
+          494,
+          248,
+          0
+        ]
+      ],
+      "STXIHEI.TTF": [
+        [
+          609,
+          565,
+          6,
+          38,
+          0,
+          0,
+          5,
+          565,
+          175,
+          137,
+          0
+        ],
+        [
+          609,
+          591,
+          5,
+          13,
+          0,
+          0,
+          1,
+          591,
+          57,
+          55,
+          0
+        ]
+      ]
+    },
+    "extra_front_ms": [
+      0.5264000064926222,
+      1.1614600050961599,
+      1.6819999873405322
+    ]
+  },
+  "crowd": {
+    "near_only": {
+      "n": 2304,
+      "right": 1719,
+      "wrong": 126,
+      "unknown": 459,
+      "miss": 0,
+      "king_false": 18,
+      "king_miss": 38,
+      "signed_value_correct": 1725,
+      "point_abs": 1810,
+      "net_abs": 480,
+      "extra": 0
+    },
+    "both": {
+      "n": 2304,
+      "right": 1890,
+      "wrong": 118,
+      "unknown": 296,
+      "miss": 0,
+      "king_false": 15,
+      "king_miss": 33,
+      "signed_value_correct": 1892,
+      "point_abs": 1361,
+      "net_abs": 445,
+      "extra": 0
+    },
+    "frames": 72,
+    "paired_ci": {
+      "right": [
+        6.327039930555555,
+        8.506944444444445
+      ],
+      "wrong": [
+        -0.9982638888888888,
+        0.3038194444444444
+      ],
+      "signed_value_correct": [
+        6.076388888888889,
+        8.37673611111111
+      ],
+      "net_abs": [
+        -1.7361111111111112,
+        0.7638888888888888
+      ]
+    },
+    "by_font": {
+      "simfang.ttf": [
+        [
+          768,
+          583,
+          34,
+          151,
+          0,
+          6,
+          14,
+          584,
+          581,
+          181,
+          0
+        ],
+        [
+          768,
+          616,
+          40,
+          112,
+          0,
+          6,
+          12,
+          617,
+          486,
+          152,
+          0
+        ]
+      ],
+      "SIMYOU.TTF": [
+        [
+          768,
+          492,
+          77,
+          199,
+          0,
+          9,
+          19,
+          497,
+          850,
+          180,
+          0
+        ],
+        [
+          768,
+          575,
+          64,
+          129,
+          0,
+          7,
+          17,
+          576,
+          650,
+          182,
+          0
+        ]
+      ],
+      "STXIHEI.TTF": [
+        [
+          768,
+          644,
+          15,
+          109,
+          0,
+          3,
+          5,
+          644,
+          379,
+          119,
+          0
+        ],
+        [
+          768,
+          699,
+          14,
+          55,
+          0,
+          2,
+          4,
+          699,
+          225,
+          111,
+          0
+        ]
+      ]
+    },
+    "extra_front_ms": [
+      2.1683000086341053,
+      2.6170000011916272,
+      3.4146000107284635
+    ]
+  }
+}

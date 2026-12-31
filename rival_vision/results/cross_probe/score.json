@@ -1,0 +1,6155 @@
+{
+  "source": "synthetic",
+  "sent_frames": 0,
+  "manifest": "706adfab376f190cf0e4d65bf87d1a645d28fc25cabb4879405aa771389107dd",
+  "totals": {
+    "reference": {
+      "native": {
+        "n": 2,
+        "end_reasons": {
+          "camera_depth": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 0,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 79.271,
+        "med_clear_end_mm": null,
+        "extra_frames": 0
+      },
+      "wait": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 79.271,
+        "med_clear_end_mm": 107.075,
+        "extra_frames": 0
+      },
+      "early": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 20.259,
+        "med_clear_end_mm": 26.281,
+        "extra_frames": 0
+      },
+      "once": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 2,
+        "by450": 2,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 2,
+        "total_fixes": 2,
+        "clipped": 0,
+        "med_err_mm": 10.618,
+        "med_speed_err": 457.731,
+        "med_600_mm": 11.054,
+        "med_clear_end_mm": -222.396,
+        "extra_frames": 22
+      },
+      "burst": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 2,
+        "by450": 2,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 2,
+        "total_fixes": 2,
+        "clipped": 0,
+        "med_err_mm": 10.618,
+        "med_speed_err": 457.731,
+        "med_600_mm": 11.054,
+        "med_clear_end_mm": -222.396,
+        "extra_frames": 44
+      },
+      "watch": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 2,
+        "by450": 2,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 2,
+        "total_fixes": 2,
+        "clipped": 0,
+        "med_err_mm": 10.618,
+        "med_speed_err": 457.731,
+        "med_600_mm": 11.054,
+        "med_clear_end_mm": -6.031,
+        "extra_frames": 44
+      },
+      "back": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 79.271,
+        "med_clear_end_mm": 74.21,
+        "extra_frames": 0
+      },
+      "recover": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 2,
+        "by450": 2,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 2,
+        "total_fixes": 2,
+        "clipped": 0,
+        "med_err_mm": 10.618,
+        "med_speed_err": 457.731,
+        "med_600_mm": 11.054,
+        "med_clear_end_mm": -55.075,
+        "extra_frames": 44
+      }
+    },
+    "new": {
+      "native": {
+        "n": 14,
+        "end_reasons": {
+          "camera_depth": 8,
+          "contact": 1,
+          "horizon": 5
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 1,
+        "touch": 1,
+        "complete_clear": 5,
+        "clear_with_fix": 5,
+        "total_fixes": 10,
+        "clipped": 8,
+        "med_err_mm": 27.968,
+        "med_speed_err": 157.368,
+        "med_600_mm": 58.917,
+        "med_clear_end_mm": -156.611,
+        "extra_frames": 0
+      },
+      "wait": {
+        "n": 14,
+        "end_reasons": {
+          "horizon": 13,
+          "camera_depth": 1
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 12,
+        "clear_with_fix": 5,
+        "total_fixes": 10,
+        "clipped": 8,
+        "med_err_mm": 27.968,
+        "med_speed_err": 157.368,
+        "med_600_mm": 58.917,
+        "med_clear_end_mm": -18.536,
+        "extra_frames": 0
+      },
+      "early": {
+        "n": 14,
+        "end_reasons": {
+          "horizon": 14
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 0,
+        "released": 6,
+        "moved_after": 6,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 13,
+        "clear_with_fix": 6,
+        "total_fixes": 10,
+        "clipped": 6,
+        "med_err_mm": 22.178,
+        "med_speed_err": 206.082,
+        "med_600_mm": 13.051,
+        "med_clear_end_mm": -18.536,
+        "extra_frames": 0
+      },
+      "once": {
+        "n": 14,
+        "end_reasons": {
+          "camera_depth": 8,
+          "contact": 1,
+          "horizon": 5
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 1,
+        "touch": 1,
+        "complete_clear": 5,
+        "clear_with_fix": 5,
+        "total_fixes": 10,
+        "clipped": 8,
+        "med_err_mm": 26.693,
+        "med_speed_err": 173.323,
+        "med_600_mm": 58.917,
+        "med_clear_end_mm": -156.611,
+        "extra_frames": 113
+      },
+      "burst": {
+        "n": 14,
+        "end_reasons": {
+          "camera_depth": 8,
+          "contact": 1,
+          "horizon": 5
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 1,
+        "touch": 1,
+        "complete_clear": 5,
+        "clear_with_fix": 5,
+        "total_fixes": 10,
+        "clipped": 8,
+        "med_err_mm": 27.531,
+        "med_speed_err": 196.141,
+        "med_600_mm": 58.917,
+        "med_clear_end_mm": -156.611,
+        "extra_frames": 226
+      },
+      "watch": {
+        "n": 14,
+        "end_reasons": {
+          "horizon": 14
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 2,
+        "released": 2,
+        "moved_after": 2,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 13,
+        "clear_with_fix": 6,
+        "total_fixes": 12,
+        "clipped": 9,
+        "med_err_mm": 27.531,
+        "med_speed_err": 196.141,
+        "med_600_mm": 58.917,
+        "med_clear_end_mm": 38.921,
+        "extra_frames": 308
+      },
+      "back": {
+        "n": 14,
+        "end_reasons": {
+          "horizon": 13,
+          "camera_depth": 1
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 12,
+        "clear_with_fix": 6,
+        "total_fixes": 10,
+        "clipped": 8,
+        "med_err_mm": 27.968,
+        "med_speed_err": 157.368,
+        "med_600_mm": 58.917,
+        "med_clear_end_mm": 10.192,
+        "extra_frames": 0
+      },
+      "recover": {
+        "n": 14,
+        "end_reasons": {
+          "horizon": 13,
+          "camera_depth": 1
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 2,
+        "released": 2,
+        "moved_after": 2,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 12,
+        "clear_with_fix": 6,
+        "total_fixes": 12,
+        "clipped": 9,
+        "med_err_mm": 27.531,
+        "med_speed_err": 196.141,
+        "med_600_mm": 58.917,
+        "med_clear_end_mm": 10.192,
+        "extra_frames": 296
+      }
+    },
+    "weak": {
+      "native": {
+        "n": 4,
+        "end_reasons": {
+          "camera_depth": 4
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 0,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 79.271,
+        "med_clear_end_mm": null,
+        "extra_frames": 0
+      },
+      "wait": {
+        "n": 4,
+        "end_reasons": {
+          "horizon": 4
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 3,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 79.271,
+        "med_clear_end_mm": 113.045,
+        "extra_frames": 0
+      },
+      "watch": {
+        "n": 4,
+        "end_reasons": {
+          "horizon": 4
+        },
+        "confirmed": 2,
+        "by450": 2,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 3,
+        "clear_with_fix": 2,
+        "total_fixes": 2,
+        "clipped": 0,
+        "med_err_mm": 10.618,
+        "med_speed_err": 457.731,
+        "med_600_mm": 45.543,
+        "med_clear_end_mm": -7.433,
+        "extra_frames": 88
+      },
+      "recover": {
+        "n": 4,
+        "end_reasons": {
+          "horizon": 3,
+          "camera_depth": 1
+        },
+        "confirmed": 2,
+        "by450": 2,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 2,
+        "total_fixes": 2,
+        "clipped": 0,
+        "med_err_mm": 10.618,
+        "med_speed_err": 457.731,
+        "med_600_mm": 45.543,
+        "med_clear_end_mm": -58.233,
+        "extra_frames": 76
+      }
+    },
+    "empty": {
+      "native": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 34.487,
+        "med_clear_end_mm": 31.597,
+        "extra_frames": 0
+      },
+      "wait": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 34.487,
+        "med_clear_end_mm": 44.27,
+        "extra_frames": 0
+      },
+      "early": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 34.487,
+        "med_clear_end_mm": 44.27,
+        "extra_frames": 0
+      },
+      "once": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 34.487,
+        "med_clear_end_mm": 31.597,
+        "extra_frames": 22
+      },
+      "burst": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 34.487,
+        "med_clear_end_mm": 31.597,
+        "extra_frames": 44
+      },
+      "watch": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 34.487,
+        "med_clear_end_mm": 44.27,
+        "extra_frames": 44
+      },
+      "back": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 34.487,
+        "med_clear_end_mm": 27.837,
+        "extra_frames": 0
+      },
+      "recover": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 34.487,
+        "med_clear_end_mm": 27.837,
+        "extra_frames": 44
+      }
+    }
+  },
+  "table": {
+    "726161_475_continue_native_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.327,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.5,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 120.789,
+      "complete_clear": true,
+      "progress_600_mm": 20.259,
+      "progress_end_mm": 26.281,
+      "end_offset_mm": [
+        26.281,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "candidate": [
+          300
+        ],
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_once_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 11,
+      "extra_hits": 1,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_burst_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -6.031,
+      "end_offset_mm": [
+        13.234,
+        -106.864
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.5,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 74.21,
+      "end_offset_mm": [
+        74.21,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750,
+          900,
+          1050
+        ],
+        "no_fix": [
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -6.031,
+      "end_offset_mm": [
+        13.234,
+        -106.864
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_return_native_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 44.84,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "726161_475_return_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 39.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_return_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 120.719,
+      "complete_clear": true,
+      "progress_600_mm": 20.259,
+      "progress_end_mm": 26.281,
+      "end_offset_mm": [
+        26.281,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 2,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "candidate": [
+          300
+        ],
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_return_once_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 11,
+      "extra_hits": 1,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "726161_475_return_burst_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "726161_475_return_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -6.031,
+      "end_offset_mm": [
+        13.234,
+        -106.864
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_return_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 26.549,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 74.21,
+      "end_offset_mm": [
+        74.21,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750,
+          900,
+          1050
+        ],
+        "no_fix": [
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_return_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -104.118,
+      "end_offset_mm": [
+        -89.301,
+        -108.424
+      ],
+      "extra_frames": 22,
+      "extra_hits": 3,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          750,
+          900,
+          1050
+        ],
+        "stale": [
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_continue_native_fixed": {
+      "end_ms": 1620,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 129.009,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.701,
+        144.832
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738901_475_continue_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_continue_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_continue_once_fixed": {
+      "end_ms": 1620,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 129.009,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.701,
+        144.832
+      ],
+      "extra_frames": 9,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738901_475_continue_burst_fixed": {
+      "end_ms": 1620,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 129.009,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.701,
+        144.832
+      ],
+      "extra_frames": 18,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738901_475_continue_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_continue_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_continue_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_return_native_fixed": {
+      "end_ms": 1570,
+      "reason": "contact",
+      "first_328_ms": 1460,
+      "first_294_ms": null,
+      "buffer_mm": -31.451,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        178.451,
+        145.482
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738901_475_return_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_return_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_return_once_fixed": {
+      "end_ms": 1570,
+      "reason": "contact",
+      "first_328_ms": 1460,
+      "first_294_ms": null,
+      "buffer_mm": -31.451,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        178.451,
+        145.482
+      ],
+      "extra_frames": 9,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738901_475_return_burst_fixed": {
+      "end_ms": 1570,
+      "reason": "contact",
+      "first_328_ms": 1460,
+      "first_294_ms": null,
+      "buffer_mm": -31.451,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        178.451,
+        145.482
+      ],
+      "extra_frames": 18,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738901_475_return_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_return_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738901_475_return_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        107.075
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738902_475_continue_native_fixed": {
+      "end_ms": 1760,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        191.701,
+        -190.891
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.968,
+          "velocity_error_mm_s": 157.368,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.424,
+          "velocity_error_mm_s": 767.361,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738902_475_continue_wait_fixed": {
+      "end_ms": 1760,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        191.701,
+        -190.891
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.968,
+          "velocity_error_mm_s": 157.368,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.424,
+          "velocity_error_mm_s": 767.361,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738902_475_continue_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -2.108,
+      "progress_end_mm": 24.566,
+      "end_offset_mm": [
+        161.038,
+        -237.809
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.652,
+          "velocity_error_mm_s": 156.902,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 16.705,
+          "velocity_error_mm_s": 255.261,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [
+        300
+      ],
+      "overrides": {
+        "candidate": [
+          150
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738902_475_continue_once_fixed": {
+      "end_ms": 1760,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        191.701,
+        -190.891
+      ],
+      "extra_frames": 10,
+      "extra_hits": 2,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 26.693,
+          "velocity_error_mm_s": 173.323,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 59.024,
+          "velocity_error_mm_s": 632.058,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738902_475_continue_burst_fixed": {
+      "end_ms": 1760,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": false,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        191.701,
+        -190.891
+      ],
+      "extra_frames": 20,
+      "extra_hits": 4,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.531,
+          "velocity_error_mm_s": 196.141,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 52.624,
+          "velocity_error_mm_s": 545.29,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738902_475_continue_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -58.631,
+      "end_offset_mm": [
+        0.0,
+        -196.51
+      ],
+      "extra_frames": 22,
+      "extra_hits": 4,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.531,
+          "velocity_error_mm_s": 196.141,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 52.624,
+          "velocity_error_mm_s": 545.29,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738902_475_continue_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -148.618,
+      "end_offset_mm": [
+        -102.524,
+        -198.073
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.968,
+          "velocity_error_mm_s": 157.368,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.424,
+          "velocity_error_mm_s": 767.361,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          900,
+          1050,
+          1200
+        ],
+        "stale": [
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738902_475_continue_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -148.618,
+      "end_offset_mm": [
+        -102.524,
+        -198.073
+      ],
+      "extra_frames": 22,
+      "extra_hits": 4,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.531,
+          "velocity_error_mm_s": 196.141,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 52.624,
+          "velocity_error_mm_s": 545.29,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          900,
+          1050,
+          1200
+        ],
+        "stale": [
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738902_475_return_native_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 51.946,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -66.184,
+      "end_offset_mm": [
+        71.998,
+        -286.541
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.968,
+          "velocity_error_mm_s": 157.368,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.424,
+          "velocity_error_mm_s": 767.361,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738902_475_return_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 51.946,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -66.184,
+      "end_offset_mm": [
+        71.998,
+        -286.541
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.968,
+          "velocity_error_mm_s": 157.368,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.424,
+          "velocity_error_mm_s": 767.361,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738902_475_return_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 96.456,
+      "complete_clear": true,
+      "progress_600_mm": -2.108,
+      "progress_end_mm": -95.116,
+      "end_offset_mm": [
+        41.079,
+        -298.457
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.652,
+          "velocity_error_mm_s": 156.902,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 16.705,
+          "velocity_error_mm_s": 255.261,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [
+        300
+      ],
+      "overrides": {
+        "candidate": [
+          150
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738902_475_return_once_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 51.946,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -66.184,
+      "end_offset_mm": [
+        71.998,
+        -286.541
+      ],
+      "extra_frames": 11,
+      "extra_hits": 2,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 26.693,
+          "velocity_error_mm_s": 173.323,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 59.024,
+          "velocity_error_mm_s": 632.058,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738902_475_return_burst_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 51.946,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -66.184,
+      "end_offset_mm": [
+        71.998,
+        -286.541
+      ],
+      "extra_frames": 22,
+      "extra_hits": 4,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.531,
+          "velocity_error_mm_s": 196.141,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 52.624,
+          "velocity_error_mm_s": 545.29,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738902_475_return_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -62.581,
+      "end_offset_mm": [
+        0.0,
+        -203.63
+      ],
+      "extra_frames": 22,
+      "extra_hits": 6,
+      "pair_hits": 4,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.531,
+          "velocity_error_mm_s": 196.141,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 52.624,
+          "velocity_error_mm_s": 545.29,
+          "complete": false
+        },
+        {
+          "at_ms": 1800,
+          "exposure_ms": 1700,
+          "position_error_mm": 37.013,
+          "velocity_error_mm_s": 571.832,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [
+        1800
+      ],
+      "released_ms": [
+        1800
+      ],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738902_475_return_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -58.631,
+      "end_offset_mm": [
+        0.0,
+        -196.51
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 4,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.968,
+          "velocity_error_mm_s": 157.368,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.424,
+          "velocity_error_mm_s": 767.361,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738902_475_return_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -62.581,
+      "end_offset_mm": [
+        0.0,
+        -203.63
+      ],
+      "extra_frames": 22,
+      "extra_hits": 6,
+      "pair_hits": 4,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.531,
+          "velocity_error_mm_s": 196.141,
+          "complete": true
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 52.624,
+          "velocity_error_mm_s": 545.29,
+          "complete": false
+        },
+        {
+          "at_ms": 1800,
+          "exposure_ms": 1700,
+          "position_error_mm": 37.013,
+          "velocity_error_mm_s": 571.832,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [
+        1800
+      ],
+      "released_ms": [
+        1800
+      ],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738903_475_continue_native_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 28.129,
+          "velocity_error_mm_s": 125.189,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 54.882,
+          "velocity_error_mm_s": 425.316,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738903_475_continue_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 28.129,
+          "velocity_error_mm_s": 125.189,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 54.882,
+          "velocity_error_mm_s": 425.316,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738903_475_continue_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -2.108,
+      "progress_end_mm": -229.95,
+      "end_offset_mm": [
+        0.0,
+        -436.86
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 28.741,
+          "velocity_error_mm_s": 126.731,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 23.837,
+          "velocity_error_mm_s": 310.128,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [
+        300
+      ],
+      "overrides": {
+        "candidate": [
+          150
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738903_475_continue_once_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 11,
+      "extra_hits": 2,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.281,
+          "velocity_error_mm_s": 18.404,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 46.503,
+          "velocity_error_mm_s": 348.945,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738903_475_continue_burst_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 22,
+      "extra_hits": 5,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.155,
+          "velocity_error_mm_s": 10.292,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 45.707,
+          "velocity_error_mm_s": 301.861,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738903_475_continue_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -24.372,
+      "end_offset_mm": [
+        13.234,
+        -151.598
+      ],
+      "extra_frames": 22,
+      "extra_hits": 5,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.155,
+          "velocity_error_mm_s": 10.292,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 45.707,
+          "velocity_error_mm_s": 301.861,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738903_475_continue_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -24.372,
+      "end_offset_mm": [
+        13.234,
+        -151.598
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 28.129,
+          "velocity_error_mm_s": 125.189,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 54.882,
+          "velocity_error_mm_s": 425.316,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738903_475_continue_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -24.372,
+      "end_offset_mm": [
+        13.234,
+        -151.598
+      ],
+      "extra_frames": 22,
+      "extra_hits": 5,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.155,
+          "velocity_error_mm_s": 10.292,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 45.707,
+          "velocity_error_mm_s": 301.861,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738903_475_return_native_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 28.129,
+          "velocity_error_mm_s": 125.189,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 54.882,
+          "velocity_error_mm_s": 425.316,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738903_475_return_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 28.129,
+          "velocity_error_mm_s": 125.189,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 54.882,
+          "velocity_error_mm_s": 425.316,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738903_475_return_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 147.0,
+      "complete_clear": true,
+      "progress_600_mm": -2.108,
+      "progress_end_mm": -229.95,
+      "end_offset_mm": [
+        0.0,
+        -436.86
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 28.741,
+          "velocity_error_mm_s": 126.731,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 23.837,
+          "velocity_error_mm_s": 310.128,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [
+        300
+      ],
+      "overrides": {
+        "candidate": [
+          150
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738903_475_return_once_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 11,
+      "extra_hits": 2,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.281,
+          "velocity_error_mm_s": 18.404,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 46.503,
+          "velocity_error_mm_s": 348.945,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738903_475_return_burst_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -222.396,
+      "end_offset_mm": [
+        13.234,
+        -436.649
+      ],
+      "extra_frames": 22,
+      "extra_hits": 5,
+      "pair_hits": 3,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.155,
+          "velocity_error_mm_s": 10.292,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 45.707,
+          "velocity_error_mm_s": 301.861,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738903_475_return_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -27.76,
+      "end_offset_mm": [
+        13.234,
+        -158.718
+      ],
+      "extra_frames": 22,
+      "extra_hits": 7,
+      "pair_hits": 4,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.155,
+          "velocity_error_mm_s": 10.292,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 45.707,
+          "velocity_error_mm_s": 301.861,
+          "complete": false
+        },
+        {
+          "at_ms": 1800,
+          "exposure_ms": 1700,
+          "position_error_mm": 37.411,
+          "velocity_error_mm_s": 77.91,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [
+        1800
+      ],
+      "released_ms": [
+        1800
+      ],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738903_475_return_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -24.372,
+      "end_offset_mm": [
+        13.234,
+        -151.598
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 4,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 28.129,
+          "velocity_error_mm_s": 125.189,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 54.882,
+          "velocity_error_mm_s": 425.316,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738903_475_return_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.766,
+      "complete_clear": true,
+      "progress_600_mm": 11.054,
+      "progress_end_mm": -27.76,
+      "end_offset_mm": [
+        13.234,
+        -158.718
+      ],
+      "extra_frames": 22,
+      "extra_hits": 7,
+      "pair_hits": 4,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 27.155,
+          "velocity_error_mm_s": 10.292,
+          "complete": false
+        },
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 45.707,
+          "velocity_error_mm_s": 301.861,
+          "complete": false
+        },
+        {
+          "at_ms": 1800,
+          "exposure_ms": 1700,
+          "position_error_mm": 37.411,
+          "velocity_error_mm_s": 77.91,
+          "complete": false
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [
+        1800
+      ],
+      "released_ms": [
+        1800
+      ],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738904_475_continue_native_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.791,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": -156.611,
+      "end_offset_mm": [
+        60.346,
+        -388.665
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 95.446,
+          "velocity_error_mm_s": 896.909,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738904_475_continue_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.791,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": -156.611,
+      "end_offset_mm": [
+        60.346,
+        -388.665
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 95.446,
+          "velocity_error_mm_s": 896.909,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738904_475_continue_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.86,
+      "complete_clear": true,
+      "progress_600_mm": 13.051,
+      "progress_end_mm": -185.879,
+      "end_offset_mm": [
+        13.14,
+        -392.16
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 93.718,
+          "velocity_error_mm_s": 879.965,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [
+        450
+      ],
+      "overrides": {
+        "candidate": [
+          300
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738904_475_continue_once_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.791,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": -156.611,
+      "end_offset_mm": [
+        60.346,
+        -388.665
+      ],
+      "extra_frames": 11,
+      "extra_hits": 1,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 75.814,
+          "velocity_error_mm_s": 703.805,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738904_475_continue_burst_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.791,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": -156.611,
+      "end_offset_mm": [
+        60.346,
+        -388.665
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.042,
+          "velocity_error_mm_s": 596.596,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738904_475_continue_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.791,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": 38.921,
+      "end_offset_mm": [
+        60.347,
+        -103.58
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.042,
+          "velocity_error_mm_s": 596.596,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738904_475_continue_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.791,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": 38.921,
+      "end_offset_mm": [
+        60.347,
+        -103.58
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 95.446,
+          "velocity_error_mm_s": 896.909,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738904_475_continue_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.791,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": 38.921,
+      "end_offset_mm": [
+        60.347,
+        -103.58
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.042,
+          "velocity_error_mm_s": 596.596,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738904_475_return_native_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.654,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": -156.611,
+      "end_offset_mm": [
+        60.346,
+        -388.665
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 95.446,
+          "velocity_error_mm_s": 896.909,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738904_475_return_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.654,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": -156.611,
+      "end_offset_mm": [
+        60.346,
+        -388.665
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 95.446,
+          "velocity_error_mm_s": 896.909,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738904_475_return_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.86,
+      "complete_clear": true,
+      "progress_600_mm": 13.051,
+      "progress_end_mm": -185.879,
+      "end_offset_mm": [
+        13.14,
+        -392.16
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 93.718,
+          "velocity_error_mm_s": 879.965,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [
+        450
+      ],
+      "overrides": {
+        "candidate": [
+          300
+        ]
+      },
+      "nonzero_after_release": true
+    },
+    "738904_475_return_once_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.654,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": -156.611,
+      "end_offset_mm": [
+        60.346,
+        -388.665
+      ],
+      "extra_frames": 11,
+      "extra_hits": 1,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 75.814,
+          "velocity_error_mm_s": 703.805,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738904_475_return_burst_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.654,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": -156.611,
+      "end_offset_mm": [
+        60.346,
+        -388.665
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.042,
+          "velocity_error_mm_s": 596.596,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738904_475_return_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.653,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": 38.921,
+      "end_offset_mm": [
+        60.347,
+        -103.58
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.042,
+          "velocity_error_mm_s": 596.596,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738904_475_return_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.653,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": 38.921,
+      "end_offset_mm": [
+        60.347,
+        -103.58
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 95.446,
+          "velocity_error_mm_s": 896.909,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738904_475_return_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 86.653,
+      "complete_clear": true,
+      "progress_600_mm": 58.917,
+      "progress_end_mm": 38.921,
+      "end_offset_mm": [
+        60.347,
+        -103.58
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 450,
+          "exposure_ms": 350,
+          "position_error_mm": 72.042,
+          "velocity_error_mm_s": 596.596,
+          "complete": false
+        }
+      ],
+      "first_ms": 450,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_continue_native_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.327,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738905_475_continue_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.5,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_continue_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.5,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_continue_once_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.327,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 5,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738905_475_continue_burst_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.327,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 10,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738905_475_continue_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.5,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_continue_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.5,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_continue_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.5,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_return_native_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 44.84,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738905_475_return_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 39.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_return_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 39.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_return_once_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 44.84,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 5,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738905_475_return_burst_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 44.84,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 10,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738905_475_return_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 39.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_return_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 39.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738905_475_return_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 39.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_native_fixed": {
+      "end_ms": 780,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        132.9,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_once_fixed": {
+      "end_ms": 780,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        132.9,
+        0.0
+      ],
+      "extra_frames": 4,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_burst_fixed": {
+      "end_ms": 780,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        132.9,
+        0.0
+      ],
+      "extra_frames": 8,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_back_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        133.991,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750
+        ],
+        "no_fix": [
+          900
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_recover_fixed": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        133.991,
+        0.0
+      ],
+      "extra_frames": 10,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750
+        ],
+        "no_fix": [
+          900
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_return_native_fixed": {
+      "end_ms": 780,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 10.628,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        132.9,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738906_415_return_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": 1150,
+      "first_294_ms": null,
+      "buffer_mm": -20.075,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_return_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": 1150,
+      "first_294_ms": null,
+      "buffer_mm": -20.075,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_return_once_fixed": {
+      "end_ms": 780,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 10.628,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        132.9,
+        0.0
+      ],
+      "extra_frames": 4,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738906_415_return_burst_fixed": {
+      "end_ms": 780,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 10.628,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        132.9,
+        0.0
+      ],
+      "extra_frames": 8,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738906_415_return_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": 1150,
+      "first_294_ms": null,
+      "buffer_mm": -20.075,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_return_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": 1150,
+      "first_294_ms": null,
+      "buffer_mm": -16.069,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 74.21,
+      "end_offset_mm": [
+        74.21,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750,
+          900,
+          1050
+        ],
+        "no_fix": [
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_return_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": 1150,
+      "first_294_ms": null,
+      "buffer_mm": -16.069,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 74.21,
+      "end_offset_mm": [
+        74.21,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750,
+          900,
+          1050
+        ],
+        "no_fix": [
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_continue_native_fixed": {
+      "end_ms": 1100,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 77.409,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        228.26,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738907_510_continue_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 82.053,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_continue_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 82.053,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_continue_once_fixed": {
+      "end_ms": 1100,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 77.409,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        228.26,
+        0.0
+      ],
+      "extra_frames": 6,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738907_510_continue_burst_fixed": {
+      "end_ms": 1100,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 77.409,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        228.26,
+        0.0
+      ],
+      "extra_frames": 12,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738907_510_continue_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 82.053,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_continue_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 82.053,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_continue_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 82.053,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_return_native_fixed": {
+      "end_ms": 1100,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 23.0,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        228.26,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738907_510_return_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 74.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_return_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 74.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_return_once_fixed": {
+      "end_ms": 1100,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 23.0,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        228.26,
+        0.0
+      ],
+      "extra_frames": 6,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738907_510_return_burst_fixed": {
+      "end_ms": 1100,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 23.0,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        228.26,
+        0.0
+      ],
+      "extra_frames": 12,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738907_510_return_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 74.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_return_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 74.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738907_510_return_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 74.925,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_native_weak": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.327,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_wait_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 54.5,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 113.045,
+      "end_offset_mm": [
+        113.045,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_watch_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.01,
+      "complete_clear": true,
+      "progress_600_mm": 11.814,
+      "progress_end_mm": -7.433,
+      "end_offset_mm": [
+        13.99,
+        -112.753
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_continue_recover_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.01,
+      "complete_clear": true,
+      "progress_600_mm": 11.814,
+      "progress_end_mm": -7.433,
+      "end_offset_mm": [
+        13.99,
+        -112.753
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_return_native_weak": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 44.84,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        192.5,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "726161_475_return_wait_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 33.955,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 113.045,
+      "end_offset_mm": [
+        113.045,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 1,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_return_watch_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.01,
+      "complete_clear": true,
+      "progress_600_mm": 11.814,
+      "progress_end_mm": -7.433,
+      "end_offset_mm": [
+        13.99,
+        -112.753
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 2,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "stale": [
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "726161_475_return_recover_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 133.01,
+      "complete_clear": true,
+      "progress_600_mm": 11.814,
+      "progress_end_mm": -109.032,
+      "end_offset_mm": [
+        -93.073,
+        -113.137
+      ],
+      "extra_frames": 22,
+      "extra_hits": 2,
+      "pair_hits": 1,
+      "fixes": [
+        {
+          "at_ms": 300,
+          "exposure_ms": 200,
+          "position_error_mm": 10.618,
+          "velocity_error_mm_s": 457.731,
+          "complete": true
+        }
+      ],
+      "first_ms": 300,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          750,
+          900,
+          1050
+        ],
+        "stale": [
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_native_weak": {
+      "end_ms": 780,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        132.9,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_wait_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 113.045,
+      "end_offset_mm": [
+        113.045,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_watch_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 113.045,
+      "end_offset_mm": [
+        113.045,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_continue_recover_weak": {
+      "end_ms": 980,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 12.25,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        133.991,
+        0.0
+      ],
+      "extra_frames": 10,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750
+        ],
+        "no_fix": [
+          900
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_return_native_weak": {
+      "end_ms": 780,
+      "reason": "camera_depth",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": 10.628,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": null,
+      "end_offset_mm": [
+        132.9,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738906_415_return_wait_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": 1150,
+      "first_294_ms": null,
+      "buffer_mm": -26.045,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 113.045,
+      "end_offset_mm": [
+        113.045,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_return_watch_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": 1150,
+      "first_294_ms": null,
+      "buffer_mm": -26.045,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 113.045,
+      "end_offset_mm": [
+        113.045,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738906_415_return_recover_weak": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": 1150,
+      "first_294_ms": null,
+      "buffer_mm": -16.069,
+      "complete_clear": false,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 69.219,
+      "end_offset_mm": [
+        69.219,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750,
+          900,
+          1050
+        ],
+        "no_fix": [
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738908_475_absent_native_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 195.102,
+      "end_offset_mm": [
+        404.898,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738908_475_absent_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738908_475_absent_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738908_475_absent_once_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 195.102,
+      "end_offset_mm": [
+        404.898,
+        0.0
+      ],
+      "extra_frames": 11,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738908_475_absent_burst_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 195.102,
+      "end_offset_mm": [
+        404.898,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738908_475_absent_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 107.075,
+      "end_offset_mm": [
+        107.075,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738908_475_absent_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 74.21,
+      "end_offset_mm": [
+        74.21,
+        0.0
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750,
+          900,
+          1050
+        ],
+        "no_fix": [
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738908_475_absent_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": 79.271,
+      "progress_end_mm": 74.21,
+      "end_offset_mm": [
+        74.21,
+        0.0
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "back": [
+          600,
+          750,
+          900,
+          1050
+        ],
+        "no_fix": [
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738909_475_absent_native_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -131.908,
+      "end_offset_mm": [
+        74.306,
+        -368.248
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738909_475_absent_wait_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        -107.075
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738909_475_absent_early_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        -107.075
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738909_475_absent_once_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -131.908,
+      "end_offset_mm": [
+        74.306,
+        -368.248
+      ],
+      "extra_frames": 11,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738909_475_absent_burst_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -131.908,
+      "end_offset_mm": [
+        74.306,
+        -368.248
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {},
+      "nonzero_after_release": false
+    },
+    "738909_475_absent_watch_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        -107.075
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738909_475_absent_back_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        -107.075
+      ],
+      "extra_frames": 0,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    },
+    "738909_475_absent_recover_fixed": {
+      "end_ms": 1950,
+      "reason": "horizon",
+      "first_328_ms": null,
+      "first_294_ms": null,
+      "buffer_mm": null,
+      "complete_clear": true,
+      "progress_600_mm": -10.296,
+      "progress_end_mm": -18.536,
+      "end_offset_mm": [
+        0.0,
+        -107.075
+      ],
+      "extra_frames": 22,
+      "extra_hits": 0,
+      "pair_hits": 0,
+      "fixes": [],
+      "first_ms": null,
+      "reacquired_ms": [],
+      "released_ms": [],
+      "overrides": {
+        "no_fix": [
+          600,
+          750,
+          900,
+          1050,
+          1200,
+          1350,
+          1500,
+          1650,
+          1800
+        ]
+      },
+      "nonzero_after_release": false
+    }
+  }
+}

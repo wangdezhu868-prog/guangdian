@@ -1,0 +1,40 @@
+{
+  "protocol": "2c4ab154a12aeedc47aea53366447bace5f44b8251686540021b806eac75b7f5",
+  "nets": {
+    "history": "b095e39d3e2be673415fff8e97440d013b43409abdd1aaa1b91d0f391071775a",
+    "short": "a315a1df443b87eeb0b839ee152974eff0523257487c01472dbcfac4196340b1"
+  },
+  "source": {
+    "stable294_eval": "25349116bc0d5f10e0583d86ba235f2479c16e9b645b9bd827b62c4c8557b169",
+    "stable294_metrics": "96484f5cd8e291c5c1f3800851e0f40365f7ff671bcb4c1a4d3b2f2a7e0ef71f",
+    "whole294_eval": "b5ebeb38eccc586eb7af9b85faacfb3ae7e0012433f2939b125b9bfd997d8518",
+    "both294_eval": "a29895b83d8f697c543ae7e206eefd433c4e31acf76ce5e06ad11a6a1b5ff247",
+    "watch_metric": "c6d6411227858a1d4d265cee1c73adfa4823df5ecf9c8ced92d79eef8c1b126a"
+  },
+  "methods": [
+    "both",
+    "both_no_score",
+    "both_no_turn",
+    "both_result",
+    "both_cap",
+    "both_commit",
+    "both_guard",
+    "whole",
+    "reply",
+    "safe_net",
+    "free_net",
+    "without_response_cost",
+    "old_window",
+    "no_revision",
+    "no_flow",
+    "mean_gate",
+    "selective",
+    "repeat"
+  ],
+  "targets": [
+    "both",
+    "both_guard",
+    "safe_net"
+  ],
+  "rule": "Primary both, planned secondary both_guard and safe_net. All old models frozen. Same PPO gold. See design. Quality computed on common eligible parents reached by safe_net."
+}

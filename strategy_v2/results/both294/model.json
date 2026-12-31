@@ -1,0 +1,86 @@
+{
+  "heads": [
+    "win",
+    "draw",
+    "own_out",
+    "own_in",
+    "rival_out",
+    "rival_in",
+    "alert",
+    "turn",
+    "adverse_turn",
+    "paired_gain"
+  ],
+  "params": {
+    "n_estimators": 64,
+    "min_samples_leaf": 16,
+    "max_features": 16,
+    "max_depth": 12,
+    "n_jobs": 2,
+    "random_state": 294
+  },
+  "policy": "008669bc831722b4465cbf8c8db3379f67e79d32f49afcca5df61de5ff031b75",
+  "train": "10da092349d3cc9b118a7501bd25e849e0fade4f0fd0f56b8440520ceb017b80",
+  "data": "697cb3c6740574168e0afe5894c609346b4fc010c2429897f55c63afc2adddb3",
+  "sklearn": "1.6.1",
+  "sources": {
+    "reserve/fit": {
+      "boards": 96,
+      "holdout": false,
+      "digest": "767df6ba250aa77a764c531d62c50172419b85ff33c607f92f7771d42394f8e4"
+    },
+    "reserve/fixed": {
+      "boards": 96,
+      "holdout": false,
+      "digest": "9cd09b279ad1f7f19eff0ca1f21de5259900165ecca4a7286bdc7bc4384e5fe6"
+    },
+    "reserve/noise": {
+      "boards": 96,
+      "holdout": false,
+      "digest": "e96325d5f9bb1725ebc0cd057f3293ed817c4a246278a2c83338c649fa291250"
+    },
+    "confirm294/fixed": {
+      "boards": 96,
+      "holdout": false,
+      "digest": "572be2fa7b7d3ca680137a64e4b1b8f53513c5dfc892dc29431c41bb9f879708"
+    },
+    "confirm294/noise": {
+      "boards": 96,
+      "holdout": false,
+      "digest": "eecdfda2f722234a2462443cbe5fd2fc610a8444a600d6e0d4fd3604eaf219a7"
+    },
+    "whole294/standard": {
+      "boards": 96,
+      "holdout": false,
+      "digest": "f86e4af26772a3e67a64ccb1fb8f59b8fc0bba23c44878bc5a66947ad84177bb"
+    },
+    "whole294/random": {
+      "boards": 96,
+      "holdout": false,
+      "digest": "34331415eec54ce7c4b6ce656c30d767ce59cbe4d88bfe540d2174e8361722ce"
+    },
+    "reply294/fixed": {
+      "boards": 96,
+      "holdout": true,
+      "digest": "e266ccfef42e8186d178df431b6bfd5db08d1f00cf1c8751221abdd2daef75d4"
+    },
+    "reply294/noise": {
+      "boards": 96,
+      "holdout": true,
+      "digest": "b6296194fe76d80b7bad90025d571e21e0ff6a81e46136529490d2c6459f3959"
+    }
+  },
+  "history": "121c05d00483b667a2f4e1e31d73420fb74a4441760b8869ce7d99ab3d0f8892",
+  "mid": {
+    "n": 20474,
+    "leaves": 30287,
+    "max_error": 0.0,
+    "sha": "5148e8057cfd3ef4296fbe11d50172b711142dbe1eddafe0280eccbe2ab26b69"
+  },
+  "late": {
+    "n": 61931,
+    "leaves": 57165,
+    "max_error": 2.220446049250313e-16,
+    "sha": "064c7819e27c094212f36ed106343cdb9f09981c75ede5d5231074be317021f5"
+  }
+}

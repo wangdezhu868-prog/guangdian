@@ -1,0 +1,442 @@
+{
+  "source": "af45e9d4b020326f94c8d4c22a84c0e9f2e83b4fdd2d5d24f4e575f5e89a9ba6",
+  "script": "5caf68c2ddeac11449823b0b627b8b2858183164707da47dca28104e05e5c039",
+  "kernel": "91dd27a88e9a638afb3af63f21795d281bbeda4e3f1c02873a81aa476d5c1898",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "trajectories": 22400,
+  "cpu_checks": 28,
+  "max_diff": [
+    5.551e-05,
+    4e-07,
+    4.766e-05,
+    4.766e-05,
+    8.74e-06,
+    0.0
+  ],
+  "table": {
+    "8130000_415_continue_watch_fixed": {
+      "stock": {
+        "stock": {
+          "steps": 390,
+          "guard": 0,
+          "overlap": 0,
+          "worst": 31.167,
+          "nominal": 65.012,
+          "counts": {
+            "0": 80
+          },
+          "all_clocks": {
+            "0": 400
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 0,
+            "late": 0,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 0,
+            "brake80": 0,
+            "drive80": 0,
+            "lower": 0
+          }
+        },
+        "mcu": {
+          "steps": 390,
+          "guard": 0,
+          "overlap": 0,
+          "worst": 48.243,
+          "nominal": 74.805,
+          "counts": {
+            "1": 80
+          },
+          "all_clocks": {
+            "1": 400
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 0,
+            "late": 0,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 0,
+            "brake80": 0,
+            "drive80": 0,
+            "lower": 0
+          }
+        },
+        "host": {
+          "steps": 390,
+          "guard": 0,
+          "overlap": 0,
+          "worst": 43.418,
+          "nominal": 74.805,
+          "counts": {
+            "2": 20,
+            "3": 20,
+            "4": 15,
+            "0": 5,
+            "1": 20
+          },
+          "all_clocks": {
+            "2": 83,
+            "3": 78,
+            "4": 135,
+            "0": 25,
+            "1": 79
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 0,
+            "late": 0,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 0,
+            "brake80": 0,
+            "drive80": 0,
+            "lower": 0
+          }
+        },
+        "burst": {
+          "steps": 390,
+          "guard": 0,
+          "overlap": 0,
+          "worst": 31.167,
+          "nominal": 65.012,
+          "counts": {
+            "0": 72,
+            "1": 8
+          },
+          "all_clocks": {
+            "0": 360,
+            "1": 40
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 0,
+            "late": 0,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 0,
+            "brake80": 0,
+            "drive80": 0,
+            "lower": 0
+          }
+        }
+      },
+      "mcu": {
+        "mcu": {
+          "steps": 390,
+          "guard": 0,
+          "overlap": 0,
+          "worst": 48.243,
+          "nominal": 74.805,
+          "counts": {
+            "1": 80
+          },
+          "all_clocks": {
+            "1": 400
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 0,
+            "late": 0,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 0,
+            "brake80": 0,
+            "drive80": 0,
+            "lower": 0
+          }
+        }
+      },
+      "host": {
+        "host": {
+          "steps": 390,
+          "guard": 0,
+          "overlap": 0,
+          "worst": 43.418,
+          "nominal": 74.805,
+          "counts": {
+            "2": 20,
+            "3": 20,
+            "4": 15,
+            "0": 5,
+            "1": 20
+          },
+          "all_clocks": {
+            "2": 83,
+            "3": 78,
+            "4": 135,
+            "0": 25,
+            "1": 79
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 0,
+            "late": 0,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 0,
+            "brake80": 0,
+            "drive80": 0,
+            "lower": 0
+          }
+        }
+      },
+      "burst": {
+        "burst": {
+          "steps": 390,
+          "guard": 0,
+          "overlap": 0,
+          "worst": 31.167,
+          "nominal": 65.012,
+          "counts": {
+            "0": 72,
+            "1": 8
+          },
+          "all_clocks": {
+            "0": 360,
+            "1": 40
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 0,
+            "late": 0,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 0,
+            "brake80": 0,
+            "drive80": 0,
+            "lower": 0
+          }
+        }
+      }
+    },
+    "8130000_415_return_watch_fixed": {
+      "stock": {
+        "stock": {
+          "steps": 390,
+          "guard": 754,
+          "overlap": 568,
+          "worst": -69.064,
+          "nominal": 0.554,
+          "counts": {
+            "0": 80
+          },
+          "all_clocks": {
+            "0": 400
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 114,
+            "late": 320,
+            "periodic": 320,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 193,
+            "brake80": 184,
+            "drive80": 193,
+            "lower": 184
+          }
+        },
+        "mcu": {
+          "steps": 390,
+          "guard": 0,
+          "overlap": 0,
+          "worst": 12.156,
+          "nominal": 53.83,
+          "counts": {
+            "1": 80
+          },
+          "all_clocks": {
+            "1": 400
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 0,
+            "late": 0,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 0,
+            "brake80": 0,
+            "drive80": 0,
+            "lower": 0
+          }
+        },
+        "host": {
+          "steps": 390,
+          "guard": 44,
+          "overlap": 24,
+          "worst": -43.588,
+          "nominal": 51.414,
+          "counts": {
+            "2": 20,
+            "3": 20,
+            "4": 15,
+            "0": 5,
+            "1": 20
+          },
+          "all_clocks": {
+            "2": 83,
+            "3": 78,
+            "4": 135,
+            "0": 25,
+            "1": 79
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 24,
+            "late": 20,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 11,
+            "brake80": 11,
+            "drive80": 11,
+            "lower": 11
+          }
+        },
+        "burst": {
+          "steps": 390,
+          "guard": 682,
+          "overlap": 512,
+          "worst": -69.064,
+          "nominal": 0.554,
+          "counts": {
+            "0": 72,
+            "1": 8
+          },
+          "all_clocks": {
+            "0": 360,
+            "1": 40
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 106,
+            "late": 288,
+            "periodic": 288,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 175,
+            "brake80": 166,
+            "drive80": 175,
+            "lower": 166
+          }
+        }
+      },
+      "mcu": {
+        "mcu": {
+          "steps": 390,
+          "guard": 0,
+          "overlap": 0,
+          "worst": 11.164,
+          "nominal": 51.357,
+          "counts": {
+            "1": 80
+          },
+          "all_clocks": {
+            "1": 400
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 0,
+            "late": 0,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 0,
+            "brake80": 0,
+            "drive80": 0,
+            "lower": 0
+          }
+        }
+      },
+      "host": {
+        "host": {
+          "steps": 390,
+          "guard": 44,
+          "overlap": 24,
+          "worst": -43.588,
+          "nominal": 51.414,
+          "counts": {
+            "2": 20,
+            "3": 20,
+            "4": 15,
+            "0": 5,
+            "1": 20
+          },
+          "all_clocks": {
+            "2": 83,
+            "3": 78,
+            "4": 135,
+            "0": 25,
+            "1": 79
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 24,
+            "late": 20,
+            "periodic": 0,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 11,
+            "brake80": 11,
+            "drive80": 11,
+            "lower": 11
+          }
+        }
+      },
+      "burst": {
+        "burst": {
+          "steps": 390,
+          "guard": 682,
+          "overlap": 512,
+          "worst": -69.064,
+          "nominal": 0.554,
+          "counts": {
+            "0": 72,
+            "1": 8
+          },
+          "all_clocks": {
+            "0": 360,
+            "1": 40
+          },
+          "clocks": {
+            "drop": 0,
+            "jitter": 106,
+            "late": 288,
+            "periodic": 288,
+            "zero": 0
+          },
+          "grips": {
+            "fixed": 175,
+            "brake80": 166,
+            "drive80": 175,
+            "lower": 166
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2739 @@
+{
+  "input_sha256": "5bb0ca6941bf3d1afa3382c484fba0d2fe99d72b1d676484a7914ccd91d1e526",
+  "runs": [
+    {
+      "source": "synthetic",
+      "golden": false,
+      "start_ns": 1000000000,
+      "end_ns": 3700000000,
+      "session_sha256": "06d2f2dc30c31ab03bb6f8ee23621b0ad2fb91c3b85a9436561cd68585253415",
+      "run_id": null,
+      "scope": "hypothetical_gates",
+      "transmitted": 0,
+      "network_forward": "observed_policy_head",
+      "execution_summary": {
+        "forwards": 7,
+        "reused_selections": 6,
+        "routes": {
+          "committed": 2,
+          "continued": 11
+        },
+        "fixes_by_forward": {
+          "same_call": 6,
+          "later_with_new_fix": 4
+        }
+      },
+      "causal_effect": "unknown",
+      "measured_policy_time": false,
+      "delivered": 10,
+      "used": 10,
+      "not_used": 0,
+      "late": 0,
+      "first_delivered_exposure_ns": 1180000000,
+      "first_used_exposure_ns": 1180000000,
+      "call_count": 13,
+      "call_ms": null,
+      "schedules": {
+        "heartbeat": {
+          "outcomes": {
+            "no_prior_ok": 1,
+            "unchanged": 8,
+            "blocked": 1
+          },
+          "first_ok_only_ms": {
+            "n": 9,
+            "p50": 130.0,
+            "p95": 150.0,
+            "maximum": 150.0,
+            "rmse": 133.83239933256488
+          }
+        },
+        "heartbeat_ready": {
+          "outcomes": {
+            "no_prior_ok": 1,
+            "unchanged": 8,
+            "blocked": 1
+          },
+          "first_ok_only_ms": {
+            "n": 9,
+            "p50": 120.0,
+            "p95": 120.0,
+            "maximum": 120.0,
+            "rmse": 120.0
+          }
+        },
+        "both_ok": 9,
+        "periodic_minus_ready_ms": {
+          "n": 9,
+          "p50": 10.0,
+          "p95": 30.0,
+          "maximum": 30.0,
+          "rmse": 17.638342073763937
+        }
+      },
+      "events": [
+        {
+          "exposure_ns": 1180000000,
+          "ready_ns": 1285000000,
+          "delivered_ns": 1300000000,
+          "used_ns": 1300000000,
+          "done_ns": 1300000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1320000000,
+            "first_status": "ok",
+            "first_ok_ns": 1320000000,
+            "first_block_ns": 1440000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1320000000,
+            "first_slot_change_ns": 1320000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": false,
+            "first_changed_ok_ns": null,
+            "outcome": "no_prior_ok",
+            "exposure_to_ok_ms": 140.0,
+            "ready_to_ok_ms": 35.0,
+            "done_to_ok_ms": 20.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1300000000,
+            "first_status": "ok",
+            "first_ok_ns": 1300000000,
+            "first_block_ns": 1440000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1300000000,
+            "first_slot_change_ns": 1300000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": false,
+            "first_changed_ok_ns": null,
+            "outcome": "no_prior_ok",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 0,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 338400,
+              "done_ns": 1061600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 5352300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          },
+          "next_forward": {
+            "decision_ns": 1300000000,
+            "clock": "local_offset_ns",
+            "start_ns": 338400,
+            "done_ns": 1061600,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 1330000000,
+          "ready_ns": 1435000000,
+          "delivered_ns": 1450000000,
+          "used_ns": 1450000000,
+          "done_ns": 1450000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1480000000,
+            "first_status": "ok",
+            "first_ok_ns": 1480000000,
+            "first_block_ns": null,
+            "block_reason": null,
+            "first_nonzero_ns": 1480000000,
+            "first_slot_change_ns": 1480000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 150.0,
+            "ready_to_ok_ms": 45.0,
+            "done_to_ok_ms": 30.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1450000000,
+            "first_status": "ok",
+            "first_ok_ns": 1450000000,
+            "first_block_ns": null,
+            "block_reason": null,
+            "first_nonzero_ns": 1450000000,
+            "first_slot_change_ns": 1450000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 1,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1369900,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 1600000000,
+            "clock": "local_offset_ns",
+            "start_ns": 414700,
+            "done_ns": 554600,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 1480000000,
+          "ready_ns": 1585000000,
+          "delivered_ns": 1600000000,
+          "used_ns": 1600000000,
+          "done_ns": 1600000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1600000000,
+            "first_status": "ok",
+            "first_ok_ns": 1600000000,
+            "first_block_ns": 1720000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1600000000,
+            "first_slot_change_ns": 1720000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1600000000,
+            "first_status": "ok",
+            "first_ok_ns": 1600000000,
+            "first_block_ns": 1720000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1600000000,
+            "first_slot_change_ns": 1720000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 2,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 414700,
+              "done_ns": 554600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2897600,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 1600000000,
+            "clock": "local_offset_ns",
+            "start_ns": 414700,
+            "done_ns": 554600,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 1630000000,
+          "ready_ns": 1735000000,
+          "delivered_ns": 1750000000,
+          "used_ns": 1750000000,
+          "done_ns": 1750000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1760000000,
+            "first_status": "ok",
+            "first_ok_ns": 1760000000,
+            "first_block_ns": 1880000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1760000000,
+            "first_slot_change_ns": 1760000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 130.0,
+            "ready_to_ok_ms": 25.0,
+            "done_to_ok_ms": 10.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1750000000,
+            "first_status": "ok",
+            "first_ok_ns": 1750000000,
+            "first_block_ns": 1880000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1750000000,
+            "first_slot_change_ns": 1750000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 3,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1323000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 1900000000,
+            "clock": "local_offset_ns",
+            "start_ns": 298600,
+            "done_ns": 439300,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 1780000000,
+          "ready_ns": 1885000000,
+          "delivered_ns": 1900000000,
+          "used_ns": 1900000000,
+          "done_ns": 1900000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1920000000,
+            "first_status": "ok",
+            "first_ok_ns": 1920000000,
+            "first_block_ns": 2040000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1920000000,
+            "first_slot_change_ns": 1920000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 140.0,
+            "ready_to_ok_ms": 35.0,
+            "done_to_ok_ms": 20.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1900000000,
+            "first_status": "ok",
+            "first_ok_ns": 1900000000,
+            "first_block_ns": 2040000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1900000000,
+            "first_slot_change_ns": 1900000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 4,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 298600,
+              "done_ns": 439300,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2721200,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 1900000000,
+            "clock": "local_offset_ns",
+            "start_ns": 298600,
+            "done_ns": 439300,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 2680000000,
+          "ready_ns": 2785000000,
+          "delivered_ns": 2800000000,
+          "used_ns": 2800000000,
+          "done_ns": 2800000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 2800000000,
+            "first_status": "ok",
+            "first_ok_ns": 2800000000,
+            "first_block_ns": 2920000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 2800000000,
+            "first_slot_change_ns": 2800000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 2800000000,
+            "first_status": "ok",
+            "first_ok_ns": 2800000000,
+            "first_block_ns": 2920000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 2800000000,
+            "first_slot_change_ns": 2800000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 0,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 266200,
+              "done_ns": 410400,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2849700,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          },
+          "next_forward": {
+            "decision_ns": 2800000000,
+            "clock": "local_offset_ns",
+            "start_ns": 266200,
+            "done_ns": 410400,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 2830000000,
+          "ready_ns": 2935000000,
+          "delivered_ns": 2950000000,
+          "used_ns": 2950000000,
+          "done_ns": 2950000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 2960000000,
+            "first_status": "ok",
+            "first_ok_ns": 2960000000,
+            "first_block_ns": 3080000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 2960000000,
+            "first_slot_change_ns": 2960000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 130.0,
+            "ready_to_ok_ms": 25.0,
+            "done_to_ok_ms": 10.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 2950000000,
+            "first_status": "ok",
+            "first_ok_ns": 2950000000,
+            "first_block_ns": 3080000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 2950000000,
+            "first_slot_change_ns": 2950000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 1,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1390000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 3100000000,
+            "clock": "local_offset_ns",
+            "start_ns": 285400,
+            "done_ns": 428600,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 2980000000,
+          "ready_ns": 3085000000,
+          "delivered_ns": 3100000000,
+          "used_ns": 3100000000,
+          "done_ns": 3100000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "stale",
+          "heartbeat": {
+            "first_gate_ns": 3120000000,
+            "first_status": "no_valid_decision",
+            "first_ok_ns": null,
+            "first_block_ns": 3120000000,
+            "block_reason": "no_valid_decision",
+            "first_nonzero_ns": null,
+            "first_slot_change_ns": null,
+            "first_slot_change_status": null,
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "blocked"
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 3100000000,
+            "first_status": "no_valid_decision",
+            "first_ok_ns": null,
+            "first_block_ns": 3100000000,
+            "block_reason": "no_valid_decision",
+            "first_nonzero_ns": null,
+            "first_slot_change_ns": null,
+            "first_slot_change_status": null,
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "blocked"
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 2,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 285400,
+              "done_ns": 428600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2770300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 3100000000,
+            "clock": "local_offset_ns",
+            "start_ns": 285400,
+            "done_ns": 428600,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 3130000000,
+          "ready_ns": 3235000000,
+          "delivered_ns": 3250000000,
+          "used_ns": 3250000000,
+          "done_ns": 3250000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 3280000000,
+            "first_status": "ok",
+            "first_ok_ns": 3280000000,
+            "first_block_ns": null,
+            "block_reason": null,
+            "first_nonzero_ns": 3280000000,
+            "first_slot_change_ns": 3280000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 150.0,
+            "ready_to_ok_ms": 45.0,
+            "done_to_ok_ms": 30.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 3250000000,
+            "first_status": "ok",
+            "first_ok_ns": 3250000000,
+            "first_block_ns": null,
+            "block_reason": null,
+            "first_nonzero_ns": 3250000000,
+            "first_slot_change_ns": 3250000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 3,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1624000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 3400000000,
+            "clock": "local_offset_ns",
+            "start_ns": 280200,
+            "done_ns": 436600,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 3280000000,
+          "ready_ns": 3385000000,
+          "delivered_ns": 3400000000,
+          "used_ns": 3400000000,
+          "done_ns": 3400000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 3400000000,
+            "first_status": "ok",
+            "first_ok_ns": 3400000000,
+            "first_block_ns": 3520000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 3400000000,
+            "first_slot_change_ns": 3520000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 3400000000,
+            "first_status": "ok",
+            "first_ok_ns": 3400000000,
+            "first_block_ns": 3520000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 3400000000,
+            "first_slot_change_ns": 3520000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 4,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 280200,
+              "done_ns": 436600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2999200,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 3400000000,
+            "clock": "local_offset_ns",
+            "start_ns": 280200,
+            "done_ns": 436600,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        }
+      ],
+      "calls": [
+        {
+          "tick_ns": 1300000000,
+          "done_ns": 1300000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 0,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 338400,
+              "done_ns": 1061600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 5352300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          }
+        },
+        {
+          "tick_ns": 1450000000,
+          "done_ns": 1450000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 1,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1369900,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 1600000000,
+          "done_ns": 1600000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 2,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 414700,
+              "done_ns": 554600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2897600,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 1750000000,
+          "done_ns": 1750000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 3,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1323000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 1900000000,
+          "done_ns": 1900000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 4,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 298600,
+              "done_ns": 439300,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2721200,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 2050000000,
+          "done_ns": 2050000000,
+          "duration_ms": null,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 5,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1147500,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 2200000000,
+          "done_ns": 2200000000,
+          "duration_ms": null,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 6,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 180000,
+              "done_ns": 289600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2367100,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 2800000000,
+          "done_ns": 2800000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 0,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 266200,
+              "done_ns": 410400,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2849700,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          }
+        },
+        {
+          "tick_ns": 2950000000,
+          "done_ns": 2950000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 1,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1390000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 3100000000,
+          "done_ns": 3100000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 2,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 285400,
+              "done_ns": 428600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2770300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 3250000000,
+          "done_ns": 3250000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 3,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1624000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 3400000000,
+          "done_ns": 3400000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 4,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 280200,
+              "done_ns": 436600,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 2999200,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 3550000000,
+          "done_ns": 3550000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 5,
+            "model": "psro_br_2",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 1320400,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        }
+      ]
+    },
+    {
+      "source": "synthetic",
+      "golden": true,
+      "start_ns": 1000000000,
+      "end_ns": 3700000000,
+      "session_sha256": "06d2f2dc30c31ab03bb6f8ee23621b0ad2fb91c3b85a9436561cd68585253415",
+      "run_id": null,
+      "scope": "hypothetical_gates",
+      "transmitted": 0,
+      "network_forward": "observed_policy_head",
+      "execution_summary": {
+        "forwards": 9,
+        "reused_selections": 7,
+        "routes": {
+          "committed": 2,
+          "continued": 14
+        },
+        "fixes_by_forward": {
+          "later_with_new_fix": 4,
+          "same_call": 4,
+          "later_call": 2
+        }
+      },
+      "causal_effect": "unknown",
+      "measured_policy_time": false,
+      "delivered": 10,
+      "used": 10,
+      "not_used": 0,
+      "late": 0,
+      "first_delivered_exposure_ns": 1180000000,
+      "first_used_exposure_ns": 1180000000,
+      "call_count": 16,
+      "call_ms": null,
+      "schedules": {
+        "heartbeat": {
+          "outcomes": {
+            "unchanged": 9,
+            "blocked": 1
+          },
+          "first_ok_only_ms": {
+            "n": 9,
+            "p50": 130.0,
+            "p95": 150.0,
+            "maximum": 150.0,
+            "rmse": 133.83239933256488
+          }
+        },
+        "heartbeat_ready": {
+          "outcomes": {
+            "unchanged": 9,
+            "blocked": 1
+          },
+          "first_ok_only_ms": {
+            "n": 9,
+            "p50": 120.0,
+            "p95": 120.0,
+            "maximum": 120.0,
+            "rmse": 120.0
+          }
+        },
+        "both_ok": 9,
+        "periodic_minus_ready_ms": {
+          "n": 9,
+          "p50": 10.0,
+          "p95": 30.0,
+          "maximum": 30.0,
+          "rmse": 17.638342073763937
+        }
+      },
+      "events": [
+        {
+          "exposure_ns": 1180000000,
+          "ready_ns": 1285000000,
+          "delivered_ns": 1300000000,
+          "used_ns": 1300000000,
+          "done_ns": 1300000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1320000000,
+            "first_status": "ok",
+            "first_ok_ns": 1320000000,
+            "first_block_ns": 1440000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1320000000,
+            "first_slot_change_ns": 1320000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 140.0,
+            "ready_to_ok_ms": 35.0,
+            "done_to_ok_ms": 20.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1300000000,
+            "first_status": "ok",
+            "first_ok_ns": 1300000000,
+            "first_block_ns": 1440000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1300000000,
+            "first_slot_change_ns": 1300000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 1,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 314900,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 1450000000,
+            "clock": "local_offset_ns",
+            "start_ns": 316300,
+            "done_ns": 462900,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 1330000000,
+          "ready_ns": 1435000000,
+          "delivered_ns": 1450000000,
+          "used_ns": 1450000000,
+          "done_ns": 1450000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1480000000,
+            "first_status": "ok",
+            "first_ok_ns": 1480000000,
+            "first_block_ns": null,
+            "block_reason": null,
+            "first_nonzero_ns": 1480000000,
+            "first_slot_change_ns": 1480000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 150.0,
+            "ready_to_ok_ms": 45.0,
+            "done_to_ok_ms": 30.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1450000000,
+            "first_status": "ok",
+            "first_ok_ns": 1450000000,
+            "first_block_ns": null,
+            "block_reason": null,
+            "first_nonzero_ns": 1450000000,
+            "first_slot_change_ns": 1450000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 2,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 316300,
+              "done_ns": 462900,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 534300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 1450000000,
+            "clock": "local_offset_ns",
+            "start_ns": 316300,
+            "done_ns": 462900,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 1480000000,
+          "ready_ns": 1585000000,
+          "delivered_ns": 1600000000,
+          "used_ns": 1600000000,
+          "done_ns": 1600000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1600000000,
+            "first_status": "ok",
+            "first_ok_ns": 1600000000,
+            "first_block_ns": 1720000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1600000000,
+            "first_slot_change_ns": 1720000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1600000000,
+            "first_status": "ok",
+            "first_ok_ns": 1600000000,
+            "first_block_ns": 1720000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1600000000,
+            "first_slot_change_ns": 1720000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 3,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 310900,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 1750000000,
+            "clock": "local_offset_ns",
+            "start_ns": 309400,
+            "done_ns": 467700,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 1630000000,
+          "ready_ns": 1735000000,
+          "delivered_ns": 1750000000,
+          "used_ns": 1750000000,
+          "done_ns": 1750000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1760000000,
+            "first_status": "ok",
+            "first_ok_ns": 1760000000,
+            "first_block_ns": 1880000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1760000000,
+            "first_slot_change_ns": 1760000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 130.0,
+            "ready_to_ok_ms": 25.0,
+            "done_to_ok_ms": 10.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1750000000,
+            "first_status": "ok",
+            "first_ok_ns": 1750000000,
+            "first_block_ns": 1880000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1750000000,
+            "first_slot_change_ns": 1750000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 4,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 309400,
+              "done_ns": 467700,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 544100,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 1750000000,
+            "clock": "local_offset_ns",
+            "start_ns": 309400,
+            "done_ns": 467700,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 1780000000,
+          "ready_ns": 1885000000,
+          "delivered_ns": 1900000000,
+          "used_ns": 1900000000,
+          "done_ns": 1900000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 1920000000,
+            "first_status": "ok",
+            "first_ok_ns": 1920000000,
+            "first_block_ns": 2040000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1920000000,
+            "first_slot_change_ns": 1920000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 140.0,
+            "ready_to_ok_ms": 35.0,
+            "done_to_ok_ms": 20.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 1900000000,
+            "first_status": "ok",
+            "first_ok_ns": 1900000000,
+            "first_block_ns": 2040000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 1900000000,
+            "first_slot_change_ns": 1900000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 3,
+            "call": 5,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 288000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 2050000000,
+            "clock": "local_offset_ns",
+            "start_ns": 184600,
+            "done_ns": 325100,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_call"
+        },
+        {
+          "exposure_ns": 2680000000,
+          "ready_ns": 2785000000,
+          "delivered_ns": 2800000000,
+          "used_ns": 2800000000,
+          "done_ns": 2800000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 2800000000,
+            "first_status": "ok",
+            "first_ok_ns": 2800000000,
+            "first_block_ns": 2920000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 2800000000,
+            "first_slot_change_ns": 2920000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 2800000000,
+            "first_status": "ok",
+            "first_ok_ns": 2800000000,
+            "first_block_ns": 2920000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 2800000000,
+            "first_slot_change_ns": 2920000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 1,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 287300,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 2950000000,
+            "clock": "local_offset_ns",
+            "start_ns": 302900,
+            "done_ns": 448700,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 2830000000,
+          "ready_ns": 2935000000,
+          "delivered_ns": 2950000000,
+          "used_ns": 2950000000,
+          "done_ns": 2950000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 2960000000,
+            "first_status": "ok",
+            "first_ok_ns": 2960000000,
+            "first_block_ns": 3080000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 2960000000,
+            "first_slot_change_ns": 2960000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 130.0,
+            "ready_to_ok_ms": 25.0,
+            "done_to_ok_ms": 10.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 2950000000,
+            "first_status": "ok",
+            "first_ok_ns": 2950000000,
+            "first_block_ns": 3080000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 2950000000,
+            "first_slot_change_ns": 2950000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 2,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 302900,
+              "done_ns": 448700,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 515300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 2950000000,
+            "clock": "local_offset_ns",
+            "start_ns": 302900,
+            "done_ns": 448700,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 2980000000,
+          "ready_ns": 3085000000,
+          "delivered_ns": 3100000000,
+          "used_ns": 3100000000,
+          "done_ns": 3100000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "stale",
+          "heartbeat": {
+            "first_gate_ns": 3120000000,
+            "first_status": "no_valid_decision",
+            "first_ok_ns": null,
+            "first_block_ns": 3120000000,
+            "block_reason": "no_valid_decision",
+            "first_nonzero_ns": null,
+            "first_slot_change_ns": null,
+            "first_slot_change_status": null,
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "blocked"
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 3100000000,
+            "first_status": "no_valid_decision",
+            "first_ok_ns": null,
+            "first_block_ns": 3100000000,
+            "block_reason": "no_valid_decision",
+            "first_nonzero_ns": null,
+            "first_slot_change_ns": null,
+            "first_slot_change_status": null,
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "blocked"
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 3,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 490600,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 3250000000,
+            "clock": "local_offset_ns",
+            "start_ns": 300400,
+            "done_ns": 445100,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_with_new_fix"
+        },
+        {
+          "exposure_ns": 3130000000,
+          "ready_ns": 3235000000,
+          "delivered_ns": 3250000000,
+          "used_ns": 3250000000,
+          "done_ns": 3250000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 3280000000,
+            "first_status": "ok",
+            "first_ok_ns": 3280000000,
+            "first_block_ns": null,
+            "block_reason": null,
+            "first_nonzero_ns": 3280000000,
+            "first_slot_change_ns": 3280000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 150.0,
+            "ready_to_ok_ms": 45.0,
+            "done_to_ok_ms": 30.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 3250000000,
+            "first_status": "ok",
+            "first_ok_ns": 3250000000,
+            "first_block_ns": null,
+            "block_reason": null,
+            "first_nonzero_ns": 3250000000,
+            "first_slot_change_ns": 3250000000,
+            "first_slot_change_status": "ok",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 4,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 300400,
+              "done_ns": 445100,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 516300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 3250000000,
+            "clock": "local_offset_ns",
+            "start_ns": 300400,
+            "done_ns": 445100,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "same_call"
+        },
+        {
+          "exposure_ns": 3280000000,
+          "ready_ns": 3385000000,
+          "delivered_ns": 3400000000,
+          "used_ns": 3400000000,
+          "done_ns": 3400000000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 120.0,
+          "ready_to_use_ms": 15.0,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": false,
+          "preview_gate": "ok",
+          "heartbeat": {
+            "first_gate_ns": 3400000000,
+            "first_status": "ok",
+            "first_ok_ns": 3400000000,
+            "first_block_ns": 3520000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 3400000000,
+            "first_slot_change_ns": 3520000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "heartbeat_ready": {
+            "first_gate_ns": 3400000000,
+            "first_status": "ok",
+            "first_ok_ns": 3400000000,
+            "first_block_ns": 3520000000,
+            "block_reason": "old_feedback",
+            "first_nonzero_ns": 3400000000,
+            "first_slot_change_ns": 3520000000,
+            "first_slot_change_status": "old_feedback",
+            "prior_ok_available": true,
+            "first_changed_ok_ns": null,
+            "outcome": "unchanged",
+            "exposure_to_ok_ms": 120.0,
+            "ready_to_ok_ms": 15.0,
+            "done_to_ok_ms": 0.0
+          },
+          "execution": {
+            "epoch": 4,
+            "call": 5,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 292800,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          },
+          "next_forward": {
+            "decision_ns": 3550000000,
+            "clock": "local_offset_ns",
+            "start_ns": 298300,
+            "done_ns": 456700,
+            "opponent_memory_valid": true,
+            "skill": 8,
+            "switch": false
+          },
+          "forward_relation": "later_call"
+        }
+      ],
+      "calls": [
+        {
+          "tick_ns": 1150000000,
+          "done_ns": 1150000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 0,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 283800,
+              "done_ns": 515200,
+              "opponent_memory_valid": false,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 617300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          }
+        },
+        {
+          "tick_ns": 1300000000,
+          "done_ns": 1300000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 1,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 314900,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 1450000000,
+          "done_ns": 1450000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 2,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 316300,
+              "done_ns": 462900,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 534300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 1600000000,
+          "done_ns": 1600000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 3,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 310900,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 1750000000,
+          "done_ns": 1750000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 4,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 309400,
+              "done_ns": 467700,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 544100,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 1900000000,
+          "done_ns": 1900000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 5,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 288000,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 2050000000,
+          "done_ns": 2050000000,
+          "duration_ms": null,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 6,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 184600,
+              "done_ns": 325100,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 379000,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 2200000000,
+          "done_ns": 2200000000,
+          "duration_ms": null,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 7,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 158500,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 2350000000,
+          "done_ns": 2350000000,
+          "duration_ms": null,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 3,
+            "call": 8,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 166400,
+              "done_ns": 225400,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 276900,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 2650000000,
+          "done_ns": 2650000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 0,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 281300,
+              "done_ns": 442600,
+              "opponent_memory_valid": false,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": -1,
+              "active_skill": 8,
+              "route": "committed",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 520500,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": null
+          }
+        },
+        {
+          "tick_ns": 2800000000,
+          "done_ns": 2800000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 1,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 287300,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 2950000000,
+          "done_ns": 2950000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 2,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 302900,
+              "done_ns": 448700,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 515300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 3100000000,
+          "done_ns": 3100000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 3,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 490600,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 3250000000,
+          "done_ns": 3250000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 4,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 300400,
+              "done_ns": 445100,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 516300,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 3400000000,
+          "done_ns": 3400000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 5,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": null,
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 292800,
+            "selected_skill": 8,
+            "reused_selection": true,
+            "request_changed": false
+          }
+        },
+        {
+          "tick_ns": 3550000000,
+          "done_ns": 3550000000,
+          "duration_ms": null,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid",
+          "execution": {
+            "epoch": 4,
+            "call": 6,
+            "model": "ppo_generalist",
+            "clock": "local_offset_ns",
+            "enter_ns": 0,
+            "forward": {
+              "start_ns": 298300,
+              "done_ns": 456700,
+              "opponent_memory_valid": true,
+              "skill": 8,
+              "switch": false
+            },
+            "execute": {
+              "proposed_skill": 8,
+              "switch": false,
+              "prior_skill": 8,
+              "active_skill": 8,
+              "route": "continued",
+              "gold_blitz_feasible": false
+            },
+            "exit_ns": 538100,
+            "selected_skill": 8,
+            "reused_selection": false,
+            "request_changed": false
+          }
+        }
+      ]
+    }
+  ]
+}

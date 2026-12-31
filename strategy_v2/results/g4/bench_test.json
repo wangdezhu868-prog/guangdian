@@ -1,0 +1,77 @@
+{
+  "test_layouts": 48,
+  "n": 480,
+  "progress_layouts": 38,
+  "wins": 259,
+  "risky_games": 72,
+  "lock_sha256": "a502c7416019b06893d88be105664ead751a7ceb16972554770052ee50c8fce1",
+  "data_sha256": "2512d758d8ab669a7219f02481349ef0205947c16ac08d820f86cbe56edc21fc",
+  "groups": [
+    {
+      "layouts": 38,
+      "ppo": 190,
+      "progress": 205
+    },
+    {
+      "layouts": 10,
+      "ppo": 54,
+      "progress": 46
+    }
+  ],
+  "vs_ppo": {
+    "baseline_wins": 244,
+    "baseline_risky_games": 70,
+    "wins": {
+      "metric": "wins",
+      "n": 480,
+      "better": 84,
+      "worse": 69,
+      "gain": 15.0,
+      "delta_pp": 3.12,
+      "ci_pp": [
+        -3.33,
+        10.0
+      ]
+    },
+    "risky": {
+      "metric": "risky",
+      "n": 480,
+      "better": 39,
+      "worse": 37,
+      "gain": 2.0,
+      "delta_pp": 0.42,
+      "ci_pp": [
+        -6.67,
+        7.08
+      ]
+    }
+  },
+  "vs_progress": {
+    "baseline_wins": 251,
+    "baseline_risky_games": 72,
+    "wins": {
+      "metric": "wins",
+      "n": 480,
+      "better": 18,
+      "worse": 10,
+      "gain": 8.0,
+      "delta_pp": 1.67,
+      "ci_pp": [
+        -0.21,
+        4.17
+      ]
+    },
+    "risky": {
+      "metric": "risky",
+      "n": 480,
+      "better": 13,
+      "worse": 13,
+      "gain": 0.0,
+      "delta_pp": 0.0,
+      "ci_pp": [
+        -3.54,
+        3.54
+      ]
+    }
+  }
+}

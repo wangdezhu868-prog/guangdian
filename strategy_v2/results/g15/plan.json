@@ -1,0 +1,98 @@
+{
+  "seeds": {
+    "main_A": 30710000,
+    "main_B": 30710000,
+    "random_A": 30710000,
+    "random_B": 30710000
+  },
+  "layouts": 48,
+  "rivals": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid",
+    "buzzer"
+  ],
+  "arms": [
+    "ppo",
+    "repeat",
+    "race",
+    "late"
+  ],
+  "dr": 30719003,
+  "n": 480,
+  "physics": "4d6eea026bec0d91c6d9881da62247182f407246176d38257e21d1672462db67",
+  "sources": {
+    "g15_plan.py": "b5156de59a9dfa8c95f0fbc6fb3d8d75cda9559f995a8d91e68a144472ef62ed",
+    "g15_audit.py": "cfee84d18ed322dc4f047d875d09024bef4981736321337eec87917e88458a8b",
+    "g15_run.py": "d428c619816eab9b8da52beefe98b6b4754312c0dbfb4e41e864a6dad417304c",
+    "g15_gpu.py": "e0b012c6c8bc1ddc29b173b70e9563cc0ab1593255f2629340318ac38faa349b",
+    "g15_report.py": "bb92d76fe8ae6694149932543ec6f69f94b40acc2d2b39a63621743be2496b70",
+    "g15_check.py": "a53e756756ba237abf2bddc7c540b02990c7f293c7d6d5b35c41d81c4304bdd2",
+    "g12_report.py": "52d7eab759b5a97efe54b53d6ea19568060e4ae5bed2c4a2ef9473854a0c03da",
+    "g12_audit.py": "a90666e508aba3272ac6406b7b5812b8b6fe5607110e38bb7e9b459a470ba00d",
+    "g12_gpu.py": "a1eab462206e5a0943e951b19a15fad61e6c99dd56bbfb5a7b69e7ae03553821",
+    "g11_report.py": "bbb0f5e7795c524b1cabff12b0198c1dae0b88b87a94c372b30012b4e3cb296a",
+    "g10_data.py": "184b5eca1764d9b2a139360226602ea70f9f6bf7c3087168e0cc182c76bf6af0",
+    "g9_gpu.py": "99dafb6587b6534d5c3d12fc74612bd8c5851f232fe99be3fb249fb4313e8128",
+    "g9_design.py": "ba564b8414c2d5ee20584a933f70a2b45e2bd41b53da9ee06a2a635c98c47f00",
+    "mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+    "results/g11_audit/mirror.py": "3eeaaf102b6d01c153e0b2c924dffa19095a698d850784370313aefab6ab38f8"
+  },
+  "fit": "dd1473a39b328540be936eea7ff3014d3213f66cbeed4ef5bb05c2aa90429b96",
+  "extra": "dc7afebb588bd542e24cc4c2211a902f273f23879665250893305ab27b756c8d",
+  "choices": [
+    {
+      "method": "forest",
+      "cutoff": 0.025,
+      "veto": 194,
+      "remaining": 301,
+      "net": [
+        -3.0,
+        -2.0
+      ],
+      "se": 10.438548113281211,
+      "score": -13.438548113281211,
+      "flagged": 0,
+      "vision_wins": 1452,
+      "candidate_wins": 1449,
+      "ppo_wins": 1422,
+      "gain_by_source": [
+        0,
+        -3
+      ],
+      "gain_by_domain": [
+        -15,
+        12
+      ]
+    },
+    {
+      "method": "forest",
+      "residual": false,
+      "cutoff": 0.02,
+      "added": 395,
+      "veto": 168,
+      "net": [
+        12.0,
+        15.0
+      ],
+      "risk": [
+        8.0,
+        7.0
+      ],
+      "se": 21.013107797294033,
+      "score": -9.013107797294033,
+      "domain": [
+        -23,
+        35
+      ]
+    }
+  ],
+  "split": "G11 and G12 development, G13 completely excluded, fresh G15.",
+  "arms_note": "Pure PPO, second PPO, legal fastest t20 and t24 rollouts at true shared snapshots before any override. G11 vision and both learned strategies use identical pre-action windows. Declined t20 returns to PPO and may ask unchanged G11 at t24. No second intervention. t24 is absent from t20 predictors.",
+  "estimand": "All-start paired pure wins by first score within 60s. Primary keep-vs-vision. keep can decline a G11 t20 request only. Pass inherits same baseline. Also report both vs PPO, and substituting repeat for PPO on affected starts. Any own simulated foul flag is one risk. 48 clusters; 40 outcomes per cluster, full color and mirror pairing, both domains with shared board.",
+  "secondary": "extra (broader coverage) vs vision, PPO and repeat. Selected after negative first training screen. No substitution of secondary as primary. Role, domain, opponent, timing, alternative controls and action strata descriptive.",
+  "strong": "Five unaltered G12 rivals. raid and buzzer grouped for stress, chosen using earlier G12 PPO performance only.",
+  "exclusion": "If any branch fails health discard its entire base board including both physics, orientations, all opponents and colors. Do not retune. 16,384 paired percentile bootstrap draws of complete layouts.",
+  "review": "Shadow only. For review require primary and PPO contrasts lower 95% bounds >0, all 48 layouts, favorable signs for each color, mirror, domain and raid+buzzer combined vs both vision and PPO, no increase in risk vs either, nonnegative against repeat-based references. No automatic deployment."
+}

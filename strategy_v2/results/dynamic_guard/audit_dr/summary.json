@@ -1,0 +1,308 @@
+{
+  "static": {
+    "valid": 254,
+    "wins": 153,
+    "losses": 101,
+    "ties": 0,
+    "win_pct": 60.24,
+    "pct": 60.24,
+    "exits": 0,
+    "vetoes": 0,
+    "contact_games": 50,
+    "reached": 0,
+    "cleared": 0,
+    "risk": [
+      74,
+      3,
+      0
+    ]
+  },
+  "replay": {
+    "valid": 255,
+    "wins": 155,
+    "losses": 100,
+    "ties": 0,
+    "win_pct": 60.78,
+    "pct": 60.78,
+    "exits": 0,
+    "vetoes": 0,
+    "contact_games": 51,
+    "reached": 0,
+    "cleared": 0,
+    "risk": [
+      87,
+      7,
+      0
+    ],
+    "vs_static": {
+      "common_games": 252,
+      "common_layouts": 16,
+      "diff_pp": 0.4,
+      "ci95": [
+        -0.81,
+        1.59
+      ],
+      "games": 252,
+      "improved": 2,
+      "worse": 1,
+      "unchanged": 249,
+      "net_points": 1.0,
+      "regulation": {
+        "common_games": 252,
+        "common_layouts": 16,
+        "diff_pp": 0.2,
+        "ci95": [
+          -1.2,
+          1.38
+        ],
+        "games": 252,
+        "improved": 3,
+        "worse": 2,
+        "unchanged": 247,
+        "net_points": 0.5
+      },
+      "invalid_disagreements": 1,
+      "dropped_unpaired": 2,
+      "exits": 0,
+      "contact_games": 50,
+      "static_contact_games": 50
+    },
+    "score_mismatch": 19,
+    "vs_static_if_no_exit_copied": {
+      "common_games": 252,
+      "common_layouts": 16,
+      "diff_pp": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "games": 252,
+      "improved": 0,
+      "worse": 0,
+      "unchanged": 252,
+      "net_points": 0.0,
+      "regulation": {
+        "common_games": 252,
+        "common_layouts": 16,
+        "diff_pp": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "games": 252,
+        "improved": 0,
+        "worse": 0,
+        "unchanged": 252,
+        "net_points": 0.0
+      },
+      "invalid_disagreements": 0,
+      "dropped_unpaired": 2,
+      "exits": 0,
+      "contact_games": 50,
+      "static_contact_games": 50
+    }
+  },
+  "online": {
+    "valid": 254,
+    "wins": 152,
+    "losses": 102,
+    "ties": 0,
+    "win_pct": 59.84,
+    "pct": 59.84,
+    "exits": 36,
+    "vetoes": 0,
+    "contact_games": 50,
+    "reached": 36,
+    "cleared": 21,
+    "risk": [
+      82,
+      6,
+      0
+    ],
+    "vs_static": {
+      "common_games": 252,
+      "common_layouts": 16,
+      "diff_pp": -0.4,
+      "ci95": [
+        -3.15,
+        2.03
+      ],
+      "games": 252,
+      "improved": 7,
+      "worse": 8,
+      "unchanged": 237,
+      "net_points": -1.0,
+      "regulation": {
+        "common_games": 252,
+        "common_layouts": 16,
+        "diff_pp": -0.79,
+        "ci95": [
+          -3.12,
+          1.54
+        ],
+        "games": 252,
+        "improved": 9,
+        "worse": 17,
+        "unchanged": 226,
+        "net_points": -2.0
+      },
+      "invalid_disagreements": 0,
+      "dropped_unpaired": 2,
+      "exits": 36,
+      "contact_games": 50,
+      "static_contact_games": 50
+    },
+    "score_mismatch": 50,
+    "vs_static_if_no_exit_copied": {
+      "common_games": 252,
+      "common_layouts": 16,
+      "diff_pp": -1.19,
+      "ci95": [
+        -3.6,
+        1.19
+      ],
+      "games": 252,
+      "improved": 4,
+      "worse": 7,
+      "unchanged": 241,
+      "net_points": -3.0,
+      "regulation": {
+        "common_games": 252,
+        "common_layouts": 16,
+        "diff_pp": -1.59,
+        "ci95": [
+          -3.52,
+          0.4
+        ],
+        "games": 252,
+        "improved": 6,
+        "worse": 16,
+        "unchanged": 230,
+        "net_points": -4.0
+      },
+      "invalid_disagreements": 0,
+      "dropped_unpaired": 2,
+      "exits": 36,
+      "contact_games": 50,
+      "static_contact_games": 50
+    }
+  },
+  "lane": {
+    "valid": 256,
+    "wins": 151,
+    "losses": 105,
+    "ties": 0,
+    "win_pct": 58.98,
+    "pct": 58.98,
+    "exits": 28,
+    "vetoes": 12,
+    "contact_games": 53,
+    "reached": 28,
+    "cleared": 19,
+    "risk": [
+      93,
+      7,
+      0
+    ],
+    "vs_static": {
+      "common_games": 252,
+      "common_layouts": 16,
+      "diff_pp": -1.19,
+      "ci95": [
+        -4.69,
+        2.02
+      ],
+      "games": 252,
+      "improved": 7,
+      "worse": 10,
+      "unchanged": 235,
+      "net_points": -3.0,
+      "regulation": {
+        "common_games": 252,
+        "common_layouts": 16,
+        "diff_pp": -0.79,
+        "ci95": [
+          -2.95,
+          1.39
+        ],
+        "games": 252,
+        "improved": 10,
+        "worse": 17,
+        "unchanged": 225,
+        "net_points": -2.0
+      },
+      "invalid_disagreements": 2,
+      "dropped_unpaired": 2,
+      "exits": 28,
+      "contact_games": 53,
+      "static_contact_games": 50
+    },
+    "score_mismatch": 44,
+    "vs_static_if_no_exit_copied": {
+      "common_games": 252,
+      "common_layouts": 16,
+      "diff_pp": -1.59,
+      "ci95": [
+        -4.33,
+        1.2
+      ],
+      "games": 252,
+      "improved": 3,
+      "worse": 7,
+      "unchanged": 242,
+      "net_points": -4.0,
+      "regulation": {
+        "common_games": 252,
+        "common_layouts": 16,
+        "diff_pp": -1.39,
+        "ci95": [
+          -3.37,
+          0.61
+        ],
+        "games": 252,
+        "improved": 6,
+        "worse": 14,
+        "unchanged": 232,
+        "net_points": -3.5
+      },
+      "invalid_disagreements": 0,
+      "dropped_unpaired": 2,
+      "exits": 28,
+      "contact_games": 52,
+      "static_contact_games": 50
+    },
+    "vs_online": {
+      "common_games": 252,
+      "common_layouts": 16,
+      "diff_pp": -0.79,
+      "ci95": [
+        -2.76,
+        1.19
+      ],
+      "games": 252,
+      "improved": 3,
+      "worse": 5,
+      "unchanged": 244,
+      "net_points": -2.0,
+      "regulation": {
+        "common_games": 252,
+        "common_layouts": 16,
+        "diff_pp": 0.0,
+        "ci95": [
+          -1.39,
+          1.39
+        ],
+        "games": 252,
+        "improved": 6,
+        "worse": 6,
+        "unchanged": 240,
+        "net_points": 0.0
+      },
+      "invalid_disagreements": 2,
+      "dropped_unpaired": 2,
+      "exits": 28,
+      "contact_games": 53,
+      "static_contact_games": 50
+    }
+  }
+}

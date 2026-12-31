@@ -1,0 +1,2945 @@
+{
+  "input_sha256": "9bbb30f18c9420ab7a1d72fa8abc59bd60400562ba99efb58964465e59dbf81c",
+  "source": "synthetic",
+  "sent_frames": 0,
+  "weights": {
+    "actor": "c07fb35777ed15c435d027f604c431baaef09ba3bef575c594038e71333dc95b",
+    "chess": "09eeb56b5416068dada392eb3fecc4d19ca9daacf0c388b03ff20a2117ad751a",
+    "rival": "c8cb3ac02317c642f2150ace92e31e9b7be47b3bed69a2e199ff167253b904cc"
+  },
+  "mujoco": "4.0.1",
+  "decisions": 18,
+  "new_fixes": 12,
+  "first_plate_ms": 725,
+  "first_disk_pair_ms": 740,
+  "touched_disks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    10
+  ],
+  "first_plate_disks": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "before": {
+    "pairs": 4,
+    "forwards": 2,
+    "rival_mm": {
+      "n": 3,
+      "mean": 14.65,
+      "p95": 20.485
+    },
+    "rival_mm_s": {
+      "n": 3,
+      "mean": 49.449,
+      "p95": 111.511
+    },
+    "planning_rival_mm": {
+      "n": 3,
+      "mean": 26.108,
+      "p95": 30.435
+    },
+    "longest_without_fix": 1,
+    "extra_hits": 0,
+    "unmatched_slots": 0,
+    "all": {
+      "n": 56,
+      "hits": {
+        "n": 56,
+        "mean": 1.557,
+        "p95": 12.854
+      },
+      "correct": 55,
+      "unknown": 1,
+      "planning": {
+        "n": 56,
+        "mean": 1.557,
+        "p95": 12.854
+      },
+      "movement_100ms_mm": {
+        "n": 56,
+        "mean": 0.0,
+        "p95": 0.0
+      }
+    },
+    "full_disc": {
+      "n": 51,
+      "hits": {
+        "n": 51,
+        "mean": 0.436,
+        "p95": 0.725
+      },
+      "correct": 51,
+      "unknown": 0,
+      "planning": {
+        "n": 51,
+        "mean": 0.436,
+        "p95": 0.725
+      },
+      "movement_100ms_mm": {
+        "n": 51,
+        "mean": 0.0,
+        "p95": 0.0
+      }
+    },
+    "first_plate_group": {
+      "n": 20,
+      "hits": {
+        "n": 20,
+        "mean": 3.521,
+        "p95": 13.211
+      },
+      "correct": 19,
+      "unknown": 1,
+      "planning": {
+        "n": 20,
+        "mean": 3.521,
+        "p95": 13.211
+      },
+      "movement_100ms_mm": {
+        "n": 20,
+        "mean": 0.0,
+        "p95": 0.0
+      }
+    },
+    "first_plate_covered": 15,
+    "touched": {
+      "n": 0,
+      "hits": {
+        "n": 0,
+        "mean": null,
+        "p95": null
+      },
+      "correct": 0,
+      "unknown": 0,
+      "planning": {
+        "n": 0,
+        "mean": null,
+        "p95": null
+      },
+      "movement_100ms_mm": {
+        "n": 0,
+        "mean": null,
+        "p95": null
+      }
+    },
+    "touched_covered": 0
+  },
+  "straddling": {
+    "pairs": 1,
+    "forwards": 1,
+    "rival_mm": {
+      "n": 1,
+      "mean": 10.835,
+      "p95": 10.835
+    },
+    "rival_mm_s": {
+      "n": 1,
+      "mean": 93.961,
+      "p95": 93.961
+    },
+    "planning_rival_mm": {
+      "n": 1,
+      "mean": 13.074,
+      "p95": 13.074
+    },
+    "longest_without_fix": 0,
+    "extra_hits": 0,
+    "unmatched_slots": 0,
+    "all": {
+      "n": 14,
+      "hits": {
+        "n": 9,
+        "mean": 0.596,
+        "p95": 0.772
+      },
+      "correct": 8,
+      "unknown": 1,
+      "planning": {
+        "n": 14,
+        "mean": 3.473,
+        "p95": 6.369
+      },
+      "movement_100ms_mm": {
+        "n": 14,
+        "mean": 3.367,
+        "p95": 6.878
+      }
+    },
+    "full_disc": {
+      "n": 9,
+      "hits": {
+        "n": 9,
+        "mean": 0.596,
+        "p95": 0.772
+      },
+      "correct": 8,
+      "unknown": 1,
+      "planning": {
+        "n": 9,
+        "mean": 2.008,
+        "p95": 3.269
+      },
+      "movement_100ms_mm": {
+        "n": 9,
+        "mean": 1.415,
+        "p95": 2.548
+      }
+    },
+    "first_plate_group": {
+      "n": 5,
+      "hits": {
+        "n": 0,
+        "mean": null,
+        "p95": null
+      },
+      "correct": 0,
+      "unknown": 0,
+      "planning": {
+        "n": 5,
+        "mean": 6.109,
+        "p95": 6.417
+      },
+      "movement_100ms_mm": {
+        "n": 5,
+        "mean": 6.878,
+        "p95": 6.878
+      }
+    },
+    "first_plate_covered": 0,
+    "touched": {
+      "n": 0,
+      "hits": {
+        "n": 0,
+        "mean": null,
+        "p95": null
+      },
+      "correct": 0,
+      "unknown": 0,
+      "planning": {
+        "n": 0,
+        "mean": null,
+        "p95": null
+      },
+      "movement_100ms_mm": {
+        "n": 0,
+        "mean": null,
+        "p95": null
+      }
+    },
+    "touched_covered": 0
+  },
+  "after": {
+    "pairs": 12,
+    "forwards": 6,
+    "rival_mm": {
+      "n": 8,
+      "mean": 30.161,
+      "p95": 61.673
+    },
+    "rival_mm_s": {
+      "n": 8,
+      "mean": 134.74,
+      "p95": 304.316
+    },
+    "planning_rival_mm": {
+      "n": 12,
+      "mean": 52.9,
+      "p95": 99.804
+    },
+    "longest_without_fix": 4,
+    "extra_hits": 3,
+    "unmatched_slots": 45,
+    "all": {
+      "n": 168,
+      "hits": {
+        "n": 93,
+        "mean": 6.24,
+        "p95": 12.624
+      },
+      "correct": 82,
+      "unknown": 4,
+      "planning": {
+        "n": 65,
+        "mean": 15.951,
+        "p95": 22.566
+      },
+      "movement_100ms_mm": {
+        "n": 168,
+        "mean": 25.816,
+        "p95": 27.34
+      }
+    },
+    "full_disc": {
+      "n": 45,
+      "hits": {
+        "n": 42,
+        "mean": 0.847,
+        "p95": 1.419
+      },
+      "correct": 41,
+      "unknown": 1,
+      "planning": {
+        "n": 6,
+        "mean": 20.798,
+        "p95": 24.783
+      },
+      "movement_100ms_mm": {
+        "n": 45,
+        "mean": 25.856,
+        "p95": 27.361
+      }
+    },
+    "first_plate_group": {
+      "n": 60,
+      "hits": {
+        "n": 0,
+        "mean": null,
+        "p95": null
+      },
+      "correct": 0,
+      "unknown": 0,
+      "planning": {
+        "n": 7,
+        "mean": 14.013,
+        "p95": 22.87
+      },
+      "movement_100ms_mm": {
+        "n": 60,
+        "mean": 26.437,
+        "p95": 27.221
+      }
+    },
+    "first_plate_covered": 0,
+    "touched": {
+      "n": 60,
+      "hits": {
+        "n": 0,
+        "mean": null,
+        "p95": null
+      },
+      "correct": 0,
+      "unknown": 0,
+      "planning": {
+        "n": 7,
+        "mean": 14.013,
+        "p95": 22.87
+      },
+      "movement_100ms_mm": {
+        "n": 60,
+        "mean": 26.437,
+        "p95": 27.221
+      }
+    },
+    "touched_covered": 0
+  },
+  "rows": [
+    {
+      "exposure_ms": 50,
+      "decision_ms": 150,
+      "active_skill": 0,
+      "forward": true,
+      "rival_error_mm": null,
+      "rival_v_error_mm_s": null,
+      "planning_rival_error_mm": null,
+      "extra_hits": 0,
+      "unmatched_slots": 0,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_horse",
+          "predicted": "red_horse",
+          "exposure_error_mm": 0.6708203932498352,
+          "planning_error_mm": 0.6708203954712708
+        },
+        {
+          "disk": 1,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_advisor",
+          "predicted": "white_advisor",
+          "exposure_error_mm": 0.5000000000000454,
+          "planning_error_mm": 0.5000488287209882
+        },
+        {
+          "disk": 2,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_pawn",
+          "predicted": "red_pawn",
+          "exposure_error_mm": 0.20000000000004547,
+          "planning_error_mm": 0.199951171875
+        },
+        {
+          "disk": 3,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_horse",
+          "predicted": "white_horse",
+          "exposure_error_mm": 0.22360679774997896,
+          "planning_error_mm": 0.22360679941597944
+        },
+        {
+          "disk": 4,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_rook",
+          "predicted": "red_rook",
+          "exposure_error_mm": 0.2999999999999545,
+          "planning_error_mm": 0.29998779296875
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_rook",
+          "predicted": "white_rook",
+          "exposure_error_mm": 0.22360679774997896,
+          "planning_error_mm": 0.22355220624662203
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 0.09999999999990905,
+          "planning_error_mm": 0.0999755859375
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 0.10000000000002274,
+          "planning_error_mm": 0.0999755859375
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 0.22360679774997896,
+          "planning_error_mm": 0.22360679941597944
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 0.20000000000004547,
+          "planning_error_mm": 0.20001220703125
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.6708203932498352,
+          "planning_error_mm": 0.6708203954712708
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 0.6082762530297173,
+          "planning_error_mm": 0.6082481578308255
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.728010988928108,
+          "planning_error_mm": 0.7279673934804343
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.6708203932498352,
+          "planning_error_mm": 0.6707930974982584
+        }
+      ]
+    },
+    {
+      "exposure_ms": 200,
+      "decision_ms": 300,
+      "active_skill": 0,
+      "forward": false,
+      "rival_error_mm": 20.512577570822252,
+      "rival_v_error_mm_s": 21.78528491623072,
+      "planning_rival_error_mm": 27.293595787964822,
+      "extra_hits": 0,
+      "unmatched_slots": 0,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_horse",
+          "predicted": "red_horse",
+          "exposure_error_mm": 0.6708203932498352,
+          "planning_error_mm": 0.6708203954712708
+        },
+        {
+          "disk": 1,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_advisor",
+          "predicted": "white_advisor",
+          "exposure_error_mm": 0.5000000000000454,
+          "planning_error_mm": 0.5000488287209882
+        },
+        {
+          "disk": 2,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_pawn",
+          "predicted": "red_pawn",
+          "exposure_error_mm": 0.2236067977500298,
+          "planning_error_mm": 0.22355220624662203
+        },
+        {
+          "disk": 3,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_horse",
+          "predicted": "white_horse",
+          "exposure_error_mm": 0.22360679774997896,
+          "planning_error_mm": 0.22360679941597944
+        },
+        {
+          "disk": 4,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_rook",
+          "predicted": "red_rook",
+          "exposure_error_mm": 0.20000000000004547,
+          "planning_error_mm": 0.20001220703125
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_rook",
+          "predicted": "white_rook",
+          "exposure_error_mm": 0.31622776601676605,
+          "planning_error_mm": 0.31626637039484967
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 0.09999999999990905,
+          "planning_error_mm": 0.0999755859375
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 0.14142135623726126,
+          "planning_error_mm": 0.14138682953900938
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 0.10000000000002274,
+          "planning_error_mm": 0.0999755859375
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 0.20000000000004547,
+          "planning_error_mm": 0.20001220703125
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.6708203932498352,
+          "planning_error_mm": 0.6708203954712708
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 0.5385164807134672,
+          "planning_error_mm": 0.5384983483114743
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.6708203932498352,
+          "planning_error_mm": 0.6707930974982584
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.5830951894845067,
+          "planning_error_mm": 0.5830889091127198
+        }
+      ]
+    },
+    {
+      "exposure_ms": 350,
+      "decision_ms": 450,
+      "active_skill": 0,
+      "forward": true,
+      "rival_error_mm": 20.23434406792875,
+      "rival_v_error_mm_s": 5.079611397755013,
+      "planning_rival_error_mm": 30.783744033338934,
+      "extra_hits": 0,
+      "unmatched_slots": 0,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_horse",
+          "predicted": "red_horse",
+          "exposure_error_mm": 0.6708203932498352,
+          "planning_error_mm": 0.6708203954712708
+        },
+        {
+          "disk": 1,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_advisor",
+          "predicted": "white_advisor",
+          "exposure_error_mm": 0.4242640687118642,
+          "planning_error_mm": 0.42433312210852875
+        },
+        {
+          "disk": 2,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_pawn",
+          "predicted": "red_pawn",
+          "exposure_error_mm": 0.31622776601680197,
+          "planning_error_mm": 0.31626637039484967
+        },
+        {
+          "disk": 3,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_horse",
+          "predicted": "white_horse",
+          "exposure_error_mm": 0.2236067977500298,
+          "planning_error_mm": 0.22355220624662203
+        },
+        {
+          "disk": 4,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_rook",
+          "predicted": "red_rook",
+          "exposure_error_mm": 0.14142135623726126,
+          "planning_error_mm": 0.14138682953900938
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_rook",
+          "predicted": "white_rook",
+          "exposure_error_mm": 0.22360679774997896,
+          "planning_error_mm": 0.22355220624662203
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 0.20000000000004547,
+          "planning_error_mm": 0.199951171875
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 0.3605551275463863,
+          "planning_error_mm": 0.36060252664214293
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 0.10000000000002274,
+          "planning_error_mm": 0.0999755859375
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 0.09999999999990905,
+          "planning_error_mm": 0.0999755859375
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.6708203932498352,
+          "planning_error_mm": 0.6708203954712708
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 0.7211102550927726,
+          "planning_error_mm": 0.7211034846449522
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.7211102550927095,
+          "planning_error_mm": 0.7211034846449522
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.4472135954999579,
+          "planning_error_mm": 0.4472135988319589
+        }
+      ]
+    },
+    {
+      "exposure_ms": 500,
+      "decision_ms": 600,
+      "active_skill": 0,
+      "forward": false,
+      "rival_error_mm": 3.203635505668439,
+      "rival_v_error_mm_s": 121.48086558466116,
+      "planning_rival_error_mm": 20.24602542905234,
+      "extra_hits": 0,
+      "unmatched_slots": 0,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 0.0,
+          "label": "red_horse",
+          "predicted": "red_horse",
+          "exposure_error_mm": 12.599999999999909,
+          "planning_error_mm": 12.5999755859375
+        },
+        {
+          "disk": 1,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 0.0,
+          "label": "white_advisor",
+          "predicted": "white_advisor",
+          "exposure_error_mm": 12.80351514233489,
+          "planning_error_mm": 12.803565101238146
+        },
+        {
+          "disk": 2,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 0.0,
+          "label": "red_pawn",
+          "predicted": "red_pawn",
+          "exposure_error_mm": 13.309395177843312,
+          "planning_error_mm": 13.309443971500432
+        },
+        {
+          "disk": 3,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 0.0,
+          "label": "white_horse",
+          "predicted": "white_horse",
+          "exposure_error_mm": 13.003461077728497,
+          "planning_error_mm": 13.003460796108483
+        },
+        {
+          "disk": 4,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 0.0,
+          "label": "red_rook",
+          "predicted": "unknown_unknown",
+          "exposure_error_mm": 13.206059215375387,
+          "planning_error_mm": 13.206011149159698
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_rook",
+          "predicted": "white_rook",
+          "exposure_error_mm": 1.2165525060596962,
+          "planning_error_mm": 1.216496315661651
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 0.7071067811865797,
+          "planning_error_mm": 0.7070549913498471
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 0.5385164807134672,
+          "planning_error_mm": 0.5385210144103121
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 0.7071067811865958,
+          "planning_error_mm": 0.7070549913498471
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 0.7999999999999545,
+          "planning_error_mm": 0.800048828125
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.6708203932498352,
+          "planning_error_mm": 0.6708203954712708
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 0.7071067811865797,
+          "planning_error_mm": 0.7070549913498471
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.509901951359283,
+          "planning_error_mm": 0.5098971639296952
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.509901951359283,
+          "planning_error_mm": 0.5098971639296952
+        }
+      ]
+    },
+    {
+      "exposure_ms": 650,
+      "decision_ms": 750,
+      "active_skill": 0,
+      "forward": true,
+      "rival_error_mm": 10.835232885044366,
+      "rival_v_error_mm_s": 93.96140385304416,
+      "planning_rival_error_mm": 13.074114177317329,
+      "extra_hits": 0,
+      "unmatched_slots": 0,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 6.878431423107985,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 5.721779838491972
+        },
+        {
+          "disk": 1,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 6.878431423107983,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 5.927503352121363
+        },
+        {
+          "disk": 2,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 6.878431423107985,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 6.438295338734305
+        },
+        {
+          "disk": 3,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 6.878431423107984,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 6.127263336750134
+        },
+        {
+          "disk": 4,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 6.878431423107985,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 6.331963276639737
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 2.5478584495877206,
+          "label": "white_rook",
+          "predicted": "white_rook",
+          "exposure_error_mm": 0.5099019513592606,
+          "planning_error_mm": 3.049583528480892
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 2.54785844958772,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 0.5099019513592606,
+          "planning_error_mm": 3.049411433714316
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 2.5478584495877206,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 0.608276253029736,
+          "planning_error_mm": 3.1493376777101743
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 2.5478584495877206,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 0.509901951359283,
+          "planning_error_mm": 3.0495835284808885
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 2.5478584495877206,
+          "label": "white_pawn",
+          "predicted": "white_unknown",
+          "exposure_error_mm": 0.8062257748298127,
+          "planning_error_mm": 3.3493210195866365
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.5000000000000454,
+          "planning_error_mm": 0.5000488287209882
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 0.7211102550927726,
+          "planning_error_mm": 0.7211034846449522
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.7000000000000455,
+          "planning_error_mm": 0.699951171875
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 0.0,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.5,
+          "planning_error_mm": 0.5
+        }
+      ]
+    },
+    {
+      "exposure_ms": 800,
+      "decision_ms": 900,
+      "active_skill": 0,
+      "forward": false,
+      "rival_error_mm": 15.87102083558671,
+      "rival_v_error_mm_s": 41.34830680392836,
+      "planning_rival_error_mm": 15.517923108925856,
+      "extra_hits": 0,
+      "unmatched_slots": 4,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.59026013179307,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.567479249373243,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 23.51798622387916
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.56786339847055,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.572510947061346,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.61008635947668,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.73064713441798,
+          "label": "white_rook",
+          "predicted": "white_rook",
+          "exposure_error_mm": 10.139165556446489,
+          "planning_error_mm": 16.608520426836577
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.610919612869576,
+          "label": "red_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.601521473028324,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 9.522809260722008,
+          "planning_error_mm": 17.07876683913412
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.621414885139398,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.926875690101982,
+          "planning_error_mm": 16.695745815301258
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.759538180845595,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 10.239161306218687,
+          "planning_error_mm": 16.54176464754921
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.22492118335165,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.8052410259704134,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.48528386490184,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.4916824229854608,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.487255598830387,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.8063169130035529,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.249073669458927,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.6372701625969882,
+          "planning_error_mm": null
+        }
+      ]
+    },
+    {
+      "exposure_ms": 950,
+      "decision_ms": 1050,
+      "active_skill": 0,
+      "forward": true,
+      "rival_error_mm": 35.43032917549478,
+      "rival_v_error_mm_s": 313.3961682541168,
+      "planning_rival_error_mm": 30.284520375919502,
+      "extra_hits": 0,
+      "unmatched_slots": 4,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.93390025391822,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.93081419359646,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.930683945307383,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.93105929263126,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.944046128634604,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.924612989177454,
+          "label": "white_rook",
+          "predicted": "white_horse",
+          "exposure_error_mm": 10.237621864277783,
+          "planning_error_mm": 16.79025840182455
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.926458421386048,
+          "label": "red_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.92948927748029,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 16.748833397783876,
+          "planning_error_mm": 12.467432606693778
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.931180594988426,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.774512711841837,
+          "planning_error_mm": 17.159033669488213
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.94918794569608,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 10.103131434787835,
+          "planning_error_mm": 16.903032650109953
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.51726850258227,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.6546486792363948,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.898838574048757,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.436074570261547,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.900045134832173,
+          "label": "white_king",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.533607129376133,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.4546707893177469,
+          "planning_error_mm": null
+        }
+      ]
+    },
+    {
+      "exposure_ms": 1100,
+      "decision_ms": 1200,
+      "active_skill": 0,
+      "forward": false,
+      "rival_error_mm": 29.46337406306897,
+      "rival_v_error_mm_s": 24.007560459211977,
+      "planning_rival_error_mm": 35.774090778920275,
+      "extra_hits": 0,
+      "unmatched_slots": 4,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.94339523115272,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.939345368410468,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.939430690238957,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.939036616320568,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.954020916773857,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.918095174557727,
+          "label": "white_rook",
+          "predicted": "white_rook",
+          "exposure_error_mm": 10.377829421974523,
+          "planning_error_mm": 16.549628602786782
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.933590940336504,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 9.857994038214656,
+          "planning_error_mm": 17.1847737311155
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.93780757199452,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 16.59719350060622,
+          "planning_error_mm": 12.696240072878012
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.93922341711955,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.883404332586446,
+          "planning_error_mm": 17.070861911704682
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.952969232653295,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 10.15080065700985,
+          "planning_error_mm": 16.917446196699544
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.41047298658203,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.6265555570977073,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.918498149593415,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.3428853780318457,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.906883226686585,
+          "label": "white_king",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.41801500073918,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.6288308968355082,
+          "planning_error_mm": null
+        }
+      ]
+    },
+    {
+      "exposure_ms": 1250,
+      "decision_ms": 1350,
+      "active_skill": 0,
+      "forward": true,
+      "rival_error_mm": 25.38821927150207,
+      "rival_v_error_mm_s": 52.4700693548897,
+      "planning_rival_error_mm": 36.438464547845044,
+      "extra_hits": 0,
+      "unmatched_slots": 4,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.94401430550549,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.93896576488871,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.938660431979205,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.938255419875983,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.955643503594615,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.894644918940177,
+          "label": "white_rook",
+          "predicted": "white_rook",
+          "exposure_error_mm": 10.266138134126528,
+          "planning_error_mm": 16.673024589118494
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.931107643592753,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 9.76854839880622,
+          "planning_error_mm": 17.287931187558907
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.936299950391653,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 9.97824923649257,
+          "planning_error_mm": 16.973600174204503
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.938500480168123,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.877161188857858,
+          "planning_error_mm": 17.079152999128542
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.94415305021741,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 10.196615104896567,
+          "planning_error_mm": 16.873099343901472
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.291931733719455,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.4814154606418445,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.92722465345761,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.2295453513723127,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.898985603531145,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.7214114719498999,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.339033081123798,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.4857606193722636,
+          "planning_error_mm": null
+        }
+      ]
+    },
+    {
+      "exposure_ms": 1400,
+      "decision_ms": 1500,
+      "active_skill": 0,
+      "forward": false,
+      "rival_error_mm": 11.014127415390094,
+      "rival_v_error_mm_s": 116.00380746856906,
+      "planning_rival_error_mm": 27.843802954557408,
+      "extra_hits": 0,
+      "unmatched_slots": 4,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.947986772169717,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.94132213971398,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.94050553948184,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.94015097354954,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.960643483328663,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.863048113806713,
+          "label": "white_rook",
+          "predicted": "unknown_unknown",
+          "exposure_error_mm": 10.012371272323916,
+          "planning_error_mm": 16.880476283901718
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.932186421783488,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 9.620484956167134,
+          "planning_error_mm": 17.356026626135424
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.93716100213684,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 9.971573931013378,
+          "planning_error_mm": 16.97951685617759
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.94060078741379,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.872674388733605,
+          "planning_error_mm": 17.089623778606654
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.932184780669633,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 10.172784322556707,
+          "planning_error_mm": 16.882713854076165
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.141727504485196,
+          "label": "red_cannon",
+          "predicted": "unknown_unknown",
+          "exposure_error_mm": 0.5493442668294202,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.9397624595686,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.1259300520122901,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.94768068208112,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.5884644554663614,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.118542531223532,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.7706202231589067,
+          "planning_error_mm": null
+        }
+      ]
+    },
+    {
+      "exposure_ms": 1550,
+      "decision_ms": 1650,
+      "active_skill": 0,
+      "forward": true,
+      "rival_error_mm": 5.14713141197526,
+      "rival_v_error_mm_s": 78.40378761235806,
+      "planning_rival_error_mm": 19.465606375693195,
+      "extra_hits": 0,
+      "unmatched_slots": 4,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.924622410460515,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.94303092458722,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.941946787766575,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.94115500950919,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.966501508770758,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.78838480203801,
+          "label": "white_rook",
+          "predicted": "unknown_unknown",
+          "exposure_error_mm": 10.14717427981345,
+          "planning_error_mm": 16.672531280104167
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.932397530911174,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 9.611792849633241,
+          "planning_error_mm": 17.348963225071024
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.937820512208017,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 10.061575471407888,
+          "planning_error_mm": 16.884940851946677
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.941296036560022,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.863919841366794,
+          "planning_error_mm": 17.10119883111241
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.910715164808202,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 10.104248052017116,
+          "planning_error_mm": 16.951820151356607
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 25.86136597641117,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.8704967022079981,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.968377991668493,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.2282901758415854,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.96425338171133,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.5409667142773789,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 25.886421875197023,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 1.0044919641384216,
+          "planning_error_mm": null
+        }
+      ]
+    },
+    {
+      "exposure_ms": 1700,
+      "decision_ms": 1800,
+      "active_skill": 0,
+      "forward": false,
+      "rival_error_mm": 52.20084766935184,
+      "rival_v_error_mm_s": 287.45375224016163,
+      "planning_rival_error_mm": 43.861237457751265,
+      "extra_hits": 1,
+      "unmatched_slots": 5,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.84070104509369,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.94690891272205,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.94530966186835,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 9.765930678595195
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.944606918324375,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.969833729163227,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.624727749002464,
+          "label": "white_rook",
+          "predicted": "white_horse",
+          "exposure_error_mm": 10.383895508366262,
+          "planning_error_mm": 16.329658545683895
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.9335968466732,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 9.901720937629626,
+          "planning_error_mm": 17.042637106901164
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.9397784805616,
+          "label": "white_elephant",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.94453030152422,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.84215021673646,
+          "planning_error_mm": 17.112321720781008
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.87237080841024,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 10.201093715172922,
+          "planning_error_mm": 16.749104106178294
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 25.24270004927628,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.4677872766754435,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.983085665729224,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.2908413612978145,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 26.97787233579756,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.5906225931514922,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 25.649306793931036,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.5565846040290834,
+          "planning_error_mm": null
+        }
+      ]
+    },
+    {
+      "exposure_ms": 1850,
+      "decision_ms": 1950,
+      "active_skill": 0,
+      "forward": true,
+      "rival_error_mm": 66.7732124595411,
+      "rival_v_error_mm_s": 164.8367394206013,
+      "planning_rival_error_mm": 65.44219213378057,
+      "extra_hits": 0,
+      "unmatched_slots": 4,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.666992401537428,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.95663262248612,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.954148573311297,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.953550136987403,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.92513022054387,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.305975015127775,
+          "label": "white_rook",
+          "predicted": "white_horse",
+          "exposure_error_mm": 11.46635345593246,
+          "planning_error_mm": 14.845218494472405
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.93967672943891,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 10.000631425923977,
+          "planning_error_mm": 16.951588773214905
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.947132982692462,
+          "label": "white_elephant",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.953111847455094,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.915392532109344,
+          "planning_error_mm": 17.0380108482424
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.764212003658205,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 10.563035600117692,
+          "planning_error_mm": 16.288854258888758
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 24.332729051899765,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.4724565626075324,
+          "planning_error_mm": 24.794944992664824
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.01959411852984,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.373198470777237,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.00151946692928,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.6863198237698893,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 24.893485505829446,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.6471415845172052,
+          "planning_error_mm": null
+        }
+      ]
+    },
+    {
+      "exposure_ms": 2000,
+      "decision_ms": 2100,
+      "active_skill": 0,
+      "forward": false,
+      "rival_error_mm": null,
+      "rival_v_error_mm_s": null,
+      "planning_rival_error_mm": 74.79065788396865,
+      "extra_hits": 1,
+      "unmatched_slots": 3,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.215410530070297,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.980980375257825,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.976183572236668,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.97586738740097,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.81989418782063,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 25.68063022456945,
+          "label": "white_rook",
+          "predicted": "white_horse",
+          "exposure_error_mm": 12.049032579969834,
+          "planning_error_mm": 14.363507696875246
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.961310136565345,
+          "label": "red_advisor",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 10.000704167654051,
+          "planning_error_mm": 16.988729101300088
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.967452508369608,
+          "label": "white_elephant",
+          "predicted": "unknown_unknown",
+          "exposure_error_mm": 10.114692619069366,
+          "planning_error_mm": 16.85529769971639
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.974958208426845,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.984114033477939,
+          "planning_error_mm": 17.00028560211174
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.543400862002045,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 11.066297816272826,
+          "planning_error_mm": 15.928378342478194
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 22.054787182586406,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.6849612398271947,
+          "planning_error_mm": 22.739416187872727
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.06693386681307,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.3799556990403214,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.043345210963512,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.7368687184205733,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 23.77695692828439,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.9773395212523633,
+          "planning_error_mm": 24.74868605313437
+        }
+      ]
+    },
+    {
+      "exposure_ms": 2150,
+      "decision_ms": 2250,
+      "active_skill": 0,
+      "forward": true,
+      "rival_error_mm": null,
+      "rival_v_error_mm_s": null,
+      "planning_rival_error_mm": 84.71484227783802,
+      "extra_hits": 0,
+      "unmatched_slots": 3,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 24.9813307670234,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 27.04627230302264,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 10.397559588570708
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 27.036349687881593,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 27.036589415950072,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 26.564826272822334,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 24.169977876829737,
+          "label": "white_rook",
+          "predicted": "white_horse",
+          "exposure_error_mm": 13.487217702949792,
+          "planning_error_mm": 13.587189605524678
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 27.028351987760328,
+          "label": "red_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 27.025067879698966,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 24.537179187850143,
+          "planning_error_mm": 14.972619342630505
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 27.03537426639519,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.912886777317066,
+          "planning_error_mm": 17.13087544919574
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 26.167930415854396,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 11.896488791309132,
+          "planning_error_mm": 15.263965897835211
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 16.17782500124048,
+          "label": "red_cannon",
+          "predicted": "red_cannon",
+          "exposure_error_mm": 0.5899090792282414,
+          "planning_error_mm": 16.65329553008566
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.211929414880743,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.311533481665206,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.126331991806985,
+          "label": "white_king",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 21.294604735662844,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.5795013119307211,
+          "planning_error_mm": 21.87412184302094
+        }
+      ]
+    },
+    {
+      "exposure_ms": 2300,
+      "decision_ms": 2400,
+      "active_skill": 0,
+      "forward": false,
+      "rival_error_mm": null,
+      "rival_v_error_mm_s": null,
+      "planning_rival_error_mm": 95.03455422950628,
+      "extra_hits": 1,
+      "unmatched_slots": 3,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 22.460999308806237,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 21.356937875128466
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 27.2064230940979,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 27.20475680346303,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 27.207941522200052,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 25.93474209086503,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 21.078025293375426,
+          "label": "white_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 27.17757614039755,
+          "label": "red_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 27.182329801747112,
+          "label": "white_elephant",
+          "predicted": "white_elephant",
+          "exposure_error_mm": 10.29365668041527,
+          "planning_error_mm": 16.90156248489671
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 27.208892414759184,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.930459635986828,
+          "planning_error_mm": 17.290954869741377
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 25.152797285431888,
+          "label": "white_pawn",
+          "predicted": "white_pawn",
+          "exposure_error_mm": 13.55853325200881,
+          "planning_error_mm": 13.599712172533092
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 1.5903538907994872,
+          "label": "red_cannon",
+          "predicted": "red_advisor",
+          "exposure_error_mm": 3.6443814741672544,
+          "planning_error_mm": 2.618646202195791
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.22048595145469,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.4212758020431155,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.389059064900042,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.6804210056575383,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 13.495703126109111,
+          "label": "red_king",
+          "predicted": "red_king",
+          "exposure_error_mm": 0.6107117950159081,
+          "planning_error_mm": 13.979443907513971
+        }
+      ]
+    },
+    {
+      "exposure_ms": 2450,
+      "decision_ms": 2550,
+      "active_skill": 0,
+      "forward": true,
+      "rival_error_mm": null,
+      "rival_v_error_mm_s": null,
+      "planning_rival_error_mm": 105.63393627543653,
+      "extra_hits": 0,
+      "unmatched_slots": 3,
+      "discs": [
+        {
+          "disk": 0,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 7.173147612846212,
+          "label": "red_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 5.064907834936745
+        },
+        {
+          "disk": 1,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 27.472347863938733,
+          "label": "white_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 2,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 27.46867430298099,
+          "label": "red_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 9.595962731080458
+        },
+        {
+          "disk": 3,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 27.471960637556908,
+          "label": "white_horse",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 4,
+          "touched": true,
+          "covered": false,
+          "movement_mm": 24.443949236013708,
+          "label": "red_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 18.39020684989778
+        },
+        {
+          "disk": 5,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 7.549667729256535,
+          "label": "white_rook",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 6,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 27.42155066329182,
+          "label": "red_advisor",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 7,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 27.437436376885078,
+          "label": "white_elephant",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 8,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 27.460328233314364,
+          "label": "red_elephant",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 9.897974104081332,
+          "planning_error_mm": 17.562476913125217
+        },
+        {
+          "disk": 9,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 23.54887129624263,
+          "label": "white_pawn",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 10,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 1.5130485241267,
+          "label": "red_cannon",
+          "predicted": null,
+          "exposure_error_mm": null,
+          "planning_error_mm": 0.2490191817071796
+        },
+        {
+          "disk": 11,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.106329879498443,
+          "label": "white_cannon",
+          "predicted": "white_cannon",
+          "exposure_error_mm": 1.2927354174421215,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 12,
+          "touched": false,
+          "covered": true,
+          "movement_mm": 27.223296771098333,
+          "label": "white_king",
+          "predicted": "white_king",
+          "exposure_error_mm": 0.7500437928564582,
+          "planning_error_mm": null
+        },
+        {
+          "disk": 13,
+          "touched": false,
+          "covered": false,
+          "movement_mm": 3.7881490997027885,
+          "label": "red_king",
+          "predicted": "red_elephant",
+          "exposure_error_mm": 8.993820944946435,
+          "planning_error_mm": 5.584832947690782
+        }
+      ]
+    }
+  ]
+}

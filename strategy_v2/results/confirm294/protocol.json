@@ -1,0 +1,44 @@
+{
+  "domains": {
+    "fixed": [
+      24100000,
+      false,
+      96
+    ],
+    "noise": [
+      24110000,
+      true,
+      96
+    ]
+  },
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender",
+    "read",
+    "press",
+    "chase",
+    "returner"
+  ],
+  "parent": "a41c808c31b7fd576e1d9134f8f2e7fa3f4b2e00e50e864672183bf72de47439",
+  "selection": "6950a77610c8c5b0e08e899fed174899ffaaa28c8089fdf26e534d7a0887b673",
+  "back": "ca3e3343da052e757a6d518cc18f6d6370a5db193b5959a6efc7482a43d42c95",
+  "exploration": "6bbe9c6c21c0baf993bde42de3260a9ed9035dc6c68c8822eb339d3699930ee0",
+  "code": {
+    "confirm294.py": "9d98271da7b0ea2813c6641fa72f5548e95b3f8feec171a5150a74d2ab6018d9",
+    "reserve_backward.py": "c13ab90273af2b8b15e8e9d77fe60f9bdb2fd810eba03f89fce14ec9531c318a",
+    "reserve_back_live.py": "8c3c948b54b2789979bb56579be73a6f8546c050052d65e9edd82c6cb05fa127",
+    "reserve_metrics.py": "0b35155d8cc5a1cbc64d9b952512abe414ed6c6c6bcdb9dec68d4f7097e3b1ea",
+    "reserve_data.py": "a1677b0c54609c53cc1262ccd94ce31e31e0685f7474f03250fd2af67680b445",
+    "reserve_play.py": "a1cbf15656b95eb517514be024f8283eb8aac2020b8529c19ef3c0b0aa71db9e",
+    "reserve_tree.py": "bd4ba88c0604b4319283fb9893d320d894a3ad0ca828a48ff7bf7e3c18902fc8",
+    "watch_metric.py": "c6d6411227858a1d4d265cee1c73adfa4823df5ecf9c8ced92d79eef8c1b126a"
+  },
+  "primary": "Frozen greedy vs selective. Same release 102. Independent 105 and 111 predictions; choose when fresh and estimated advantage > 0.025. Only both selected branches valid. Eight external roles both sides, fixed & noise combined. Tie to shared PPO gold; unresolved no win. Stratified paired bootstrap by board, 16384 samples. Pass iff win difference 95% lower bound > 0 and net games with any added alert <= 0. No pooling with discovery results.",
+  "secondary": "Report domain, self-play regular utility, all paths complete, raw versus relay, max, reserve and repeat. First move switch, hybrid alternatives and role breakdowns exploratory only. No controller change."
+}

@@ -1,0 +1,45 @@
+{
+  "protocol": "415b77d16f58385238f27e773016ab721f2455fce89ff36dcd2b5561327fbb1c",
+  "arena": "54fddea11c568bd63b3866f00479f852ad6bc1e8fc68b59a50a30070983254e4",
+  "source": {
+    "relay_data.py": "690ddd4c3f126252fe75ef97a7845cfe1d182716c97d672010594aaba8744b1e",
+    "relay_rules.py": "4f80f47fbda6a71c349641322d13a267784a16a1cfa7cc5f52e154983fc9546f",
+    "relay_net.py": "667a4e188858379d68ba626aec6a7938ea1eb4d481a8a8786a15c0bbf7e95220",
+    "pulse_data.py": "0f438b2ed9636d97055c9fe7f9be18cf43a0c9156595eb5a501689b339c4e93b",
+    "pulse_live.py": "e17dd748491c2ca2c83d2302903b049b7ac1d367db6fcef75f97456004a7148e",
+    "watch_metric.py": "c6d6411227858a1d4d265cee1c73adfa4823df5ecf9c8ced92d79eef8c1b126a"
+  },
+  "seeds": [
+    403,
+    881,
+    1387
+  ],
+  "epochs": 32,
+  "hidden": 48,
+  "experts": 3,
+  "features": 138,
+  "split": "Standard only. Eligible, fresh on both decision ticks, healthy three leaves and read. Training boards mod 5 != 0. Validation entire standard held boards. No random domain observations or score used in fitting.",
+  "entry": "Initial probe/direct at 102s. Update P(read direction, observed direction) for 105s on 11 consecutive observation prefixes each 0.3s. Identical network on prefix length 1,5 and 11. Recurrent adapter to previous frozen ONNX.",
+  "second": "The last output predicts 3 continuations after 105s, including direction, location zone, intervention effect and regular score changes. Risk and disagreement discount. Selection uses only the observed parent path.",
+  "performance": "Data are fixed interventions, not policy gradients. Evaluate random-only among all external complete eight arms. Compare conservative update and optimistic alternative with selective 102-only. Internal regular separately. No overrule at 111.",
+  "lookup": [
+    "pair",
+    "direction",
+    "change",
+    "effect",
+    "winpair",
+    "alert",
+    "zone",
+    "mix",
+    "spread"
+  ],
+  "targets": [
+    "x",
+    "pair",
+    "direction",
+    "event",
+    "zone",
+    "reg",
+    "post"
+  ]
+}

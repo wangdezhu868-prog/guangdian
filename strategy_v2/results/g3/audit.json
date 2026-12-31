@@ -1,0 +1,212 @@
+{
+  "training": {
+    "valid": 1280,
+    "mirror_requested": 658,
+    "hashes": {
+      "candidate.pt": "c7a9560ce2c1cbec506b69e8e09a472897a89e45419d19980adb1429ecdc0731",
+      "candidate.onnx": "a6da07ef06ed33b1d3abbcb625df80142c91f8a08eda5c9a5864707223279abc"
+    }
+  },
+  "tests": {
+    "test": {
+      "standard": {
+        "total": 960,
+        "valid": 960,
+        "time_limit": 0,
+        "simultaneous": 0
+      },
+      "dr": {
+        "total": 960,
+        "valid": 960,
+        "time_limit": 15,
+        "simultaneous": 0
+      },
+      "camera": {
+        "arms": {
+          "ppo": {
+            "wins": 159,
+            "points": 160.5
+          },
+          "fine": {
+            "wins": 167,
+            "points": 170.0
+          },
+          "g3": {
+            "wins": 154,
+            "points": 155.5
+          }
+        },
+        "intermediate_vs_ppo": {
+          "metric": "points",
+          "n": 320,
+          "better": 30,
+          "worse": 18,
+          "gain": 9.5,
+          "delta_pp": 2.97,
+          "ci_pp": [
+            -2.19,
+            8.28
+          ]
+        },
+        "primary_vs_ppo": {
+          "metric": "points",
+          "n": 320,
+          "better": 25,
+          "worse": 29,
+          "gain": -5.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -8.28,
+            4.84
+          ]
+        }
+      },
+      "tracker": {
+        "arms": {
+          "ppo": {
+            "wins": 170,
+            "points": 170.5
+          },
+          "fine": {
+            "wins": 165,
+            "points": 165.0
+          },
+          "g3": {
+            "wins": 173,
+            "points": 174.0
+          }
+        },
+        "intermediate_vs_ppo": {
+          "metric": "points",
+          "n": 320,
+          "better": 19,
+          "worse": 24,
+          "gain": -5.5,
+          "delta_pp": -1.72,
+          "ci_pp": [
+            -7.66,
+            3.28
+          ]
+        },
+        "primary_vs_ppo": {
+          "metric": "points",
+          "n": 320,
+          "better": 27,
+          "worse": 25,
+          "gain": 3.5,
+          "delta_pp": 1.09,
+          "ci_pp": [
+            -5.0,
+            6.88
+          ]
+        }
+      }
+    },
+    "race": {
+      "standard": {
+        "total": 576,
+        "valid": 576,
+        "time_limit": 0,
+        "simultaneous": 0,
+        "phase_counts": [
+          0,
+          4,
+          8,
+          180
+        ]
+      },
+      "dr": {
+        "total": 576,
+        "valid": 576,
+        "time_limit": 4,
+        "simultaneous": 0,
+        "phase_counts": [
+          0,
+          0,
+          2,
+          190
+        ]
+      },
+      "camera": {
+        "arms": {
+          "ppo": {
+            "wins": 104,
+            "points": 105.0
+          },
+          "u2": {
+            "wins": 103,
+            "points": 104.0
+          },
+          "lane": {
+            "wins": 103,
+            "points": 103.0
+          }
+        },
+        "intermediate_vs_ppo": {
+          "metric": "points",
+          "n": 192,
+          "better": 10,
+          "worse": 12,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -3.91,
+            3.12
+          ]
+        },
+        "primary_vs_ppo": {
+          "metric": "points",
+          "n": 192,
+          "better": 44,
+          "worse": 47,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -15.1,
+            13.54
+          ]
+        }
+      },
+      "tracker": {
+        "arms": {
+          "ppo": {
+            "wins": 113,
+            "points": 113.0
+          },
+          "u2": {
+            "wins": 113,
+            "points": 113.0
+          },
+          "lane": {
+            "wins": 126,
+            "points": 126.0
+          }
+        },
+        "intermediate_vs_ppo": {
+          "metric": "points",
+          "n": 192,
+          "better": 8,
+          "worse": 8,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -5.73,
+            4.69
+          ]
+        },
+        "primary_vs_ppo": {
+          "metric": "points",
+          "n": 192,
+          "better": 45,
+          "worse": 32,
+          "gain": 13.0,
+          "delta_pp": 6.77,
+          "ci_pp": [
+            -5.73,
+            19.79
+          ]
+        }
+      }
+    }
+  }
+}

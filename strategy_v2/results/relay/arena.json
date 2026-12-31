@@ -1,0 +1,49 @@
+{
+  "parent": "415b77d16f58385238f27e773016ab721f2455fce89ff36dcd2b5561327fbb1c",
+  "code": "a8ff5357fa929e0ad31cd28e4ba083ad7bec0f138cd6f9e5cd1106c0b111df0c",
+  "checkpoints": [
+    680,
+    700
+  ],
+  "arms": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "labels": [
+    "board state mm at 102 and after every fourth tick",
+    "motion before second choice and 6 seconds after",
+    "monitor"
+  ],
+  "replicate": "0/3 branch at 105, all 3 second alternatives share the same first 3 s. Permute 1 vs 2 first actions per world, then all children. Read evaluated between active branches.",
+  "entry": "Only for fresh guard at 102. Continue first action if 105 second measurement stale. No second override after read. Probe and direct use same existing feedback, from first release apply seven-velocity safety heuristic."
+}

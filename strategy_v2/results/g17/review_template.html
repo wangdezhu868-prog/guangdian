@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G17 · 视觉换线盲测</title>
+<style>
+:root{font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#1d3442;background:#f5f6f3;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}body{margin:0 auto;padding:24px 20px 70px;max-width:1130px}
+header{border-top:5px solid #184f61;border-bottom:1px solid #b2c3c5;padding:14px 0 8px}
+.tag,small,.muted{color:#47616d;font-size:13px}.tag{font-weight:700;letter-spacing:1px}
+#test{color:#a7431d;font-weight:800}h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(24px,3.5vw,36px)}h2{font-size:21px}h3{font-size:16px}#headline{font-size:17px;color:#164857}
+section{margin-top:23px}button,select{display:block;background:#fff;color:#194459;border:1px solid #b4c5ca;border-radius:7px;font-size:14px;line-height:1.5;cursor:pointer;padding:7px 10px;max-width:100%}button{background:#164e5c;color:white;border-color:#164e5c}button:disabled{opacity:.48;cursor:default}
+.ctrl{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin-bottom:13px}label{display:block;font-size:13px;max-width:100%}
+.grid,.duel{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+article{min-width:0;background:#fff;padding:12px 14px;border:1px solid #d7e1e5;border-radius:11px}
+.grid strong{font-size:clamp(21px,2.7vw,28px);font-weight:650;display:block;color:#1c4957}
+.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;margin:8px 0}td,th{text-align:right;border-bottom:1px solid #d7e1e5;padding:6px 13px;font-size:14px}td:first-child,th:first-child{text-align:left;padding-left:0}
+#band{display:flex;height:11px;overflow:hidden;margin:14px 0 6px;background:#e2e7e6;border-radius:6px}
+#gains{background:#158377}#losses{background:#c06738}#neutral{background:#bccacc}
+.good{color:#0b7469}.bad{color:#a44a1d}.legend{display:flex;gap:8px 18px;flex-wrap:wrap;font-size:14px}
+.wide{flex:1;min-width:min(320px,100%)}#sample{width:100%}
+#explain{background:#e5eff1;border-radius:8px;padding:12px 14px}
+.clock{display:flex;gap:8px;align-items:center;margin:14px 0}.clock button{flex-shrink:0}.clock input{flex:1;min-width:0;accent-color:#175467}.clock output{font-weight:bold;min-width:62px;text-align:center}
+.duel{grid-template-columns:1fr 1fr;margin-bottom:12px}svg{width:100%;height:auto;display:block;margin:5px auto}details{margin-top:14px}summary{cursor:pointer;color:#165466;font-weight:bold}
+@media(max-width:700px){body{padding:12px 11px 45px}.grid{grid-template-columns:1fr 1fr}.duel{grid-template-columns:100%}.clock{gap:4px}.clock button{font-size:13px;padding:6px}article{padding:10px}.ctrl{gap:8px}}
+
+.conf{margin:12px 0;padding:9px 0;border-top:1px solid #ccd8d9;border-bottom:1px solid #ccd8d9}
+.conf svg{max-width:500px;margin:0}.track{display:inline-block;background:#dde7e8;border-radius:6px;width:90px;height:10px;overflow:hidden;margin-right:8px}.track b{display:block;background:#138474;height:100%}
+.stage{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:12px}
+@media(max-width:600px){.track{width:40px}.legend{font-size:13px}}
+</style>
+<header><div class="tag">G17　/　金球独立盲测 · 单一候选</div>
+<div id="test"></div>
+<h1>第 3 秒改线，能多抢到几次首球？</h1>
+<p id="headline"></p>
+<div class="conf"><div class="muted">首次视觉减首次 PPO · 配对胜率差，百分点</div><div id="interval"></div></div>
+<p class="muted">使用原 G11 视觉策略，保留可行性和己棋保护，未追加 100 mm 限制。每个起点从 3.00 秒发令前同一快照分别运行两次原 PPO、两次视觉。主要结论只看首次对照，重放不增加样本数。</p></header>
+<section><h2>按环境、执方或对手查看</h2>
+<div class="ctrl">
+<label>对照<select id="round"><option value="0">首次 · 主比较</option><option value="1">两支重放</option></select></label>
+<label>物理条件<select id="domain"><option value="">全部</option><option value="main">标准</option><option value="random">随机</option></select></label>
+<label>执方<select id="side"><option value="">全部</option><option value="red">红方</option><option value="white">白方</option></select></label>
+<label>阵形<select id="mirror"><option value="">全部</option><option value="A">原场 A</option><option value="B">镜像 B</option></select></label>
+<label>对手<select id="opponent"><option value="">全部</option><option value="strong">raid + buzzer</option></select></label>
+<button id="clear">重置</button></div>
+<div class="grid">
+<article><small>起点 / 视觉介入</small><strong id="n"></strong><small id="layouts"></small></article>
+<article><small>原 PPO 胜 → 视觉胜</small><strong id="wins"></strong><small id="gain"></small></article>
+<article><small>净胜率变化</small><strong id="pp"></strong><small>百分点，全部有效起点</small></article>
+<article><small>己方风险局数</small><strong id="flags"></strong><small>任一仿真风险标记计一局</small></article>
+</div>
+<div class="scroll"><table><thead><tr><th>视觉选择</th><th>起点</th><th>PPO 胜</th><th>视觉胜</th><th>救回 / 牺牲</th><th>净增胜</th></tr></thead><tbody id="phases"></tbody></table></div>
+<p class="muted">盲测按相同基准棋阵整簇重抽 16,384 次，主区间始终显示全组。A 红与 B 白、A 白与 B 红互为旋转 180° 后翻色的对应角色。下方分组用于解释，不能将早改与晚改的差异解读为两种时机的独立效果。</p>
+</section>
+<section><h2>先看重复运行，再看对手反应</h2>
+<p id="stable"></p>
+<p class="muted">主记录包括采样位姿、终局位姿、控制指令、活动状态和技能。末子步压力近似不参与策略。画面中的棋子位置取自全局仿真，车上不一定可见。</p>
+<div class="scroll"><table><thead><tr><th>介入后</th><th>两支仍在场</th><th>本车指令轴改变</th><th>对手指令轴改变</th><th>对手技能改变</th></tr></thead><tbody id="reaction"></tbody></table></div>
+<p class="muted">按首次视觉的实际换线时点对齐，分别比较首次 PPO 与首次视觉的执行记录。每行只计两支都未结束的局，低于 0.1 m/s 计停。避障和接触也会引起分歧，不能由此断言对手受到诱骗。该表不随首次或重放选择切换。</p></section>
+<section><h2>看同一棋阵的两条分支</h2>
+<div class="ctrl">
+<label>局面<select id="effect"><option value="used">首次视觉介入</option><option value="early">3.00 秒早改</option><option value="late">3.60 秒晚改</option><option value="gain">首次救回</option><option value="lost">首次牺牲</option><option value="pass">首次未改线</option><option value="unstable">主记录重放差异</option><option value="all">全部</option></select></label>
+<label class="wide">起点<select id="sample"></select></label>
+<label>并排查看<select id="pair"><option value="02">首次 PPO · 首次视觉</option><option value="13">重放 PPO · 重放视觉</option><option value="01">两次 PPO</option><option value="23">两次视觉</option></select></label></div>
+<div class="stage"><button id="point">跳到换线时点</button><span class="muted" id="count"></span></div>
+<p id="explain"></p>
+<div id="view"><div class="clock"><button id="prev">上一帧</button><input type="range" id="frame" min="0" value="0" aria-label="快照时间"><output id="time"></output><button id="next">下一帧</button><button id="end">终局</button></div>
+<div class="duel"><article id="left"></article><article id="right"></article></div></div>
+<p class="muted">橙框为我车，红车向左、白车向右得分。指令场地 x 向右、y 向下。画面是实际记录的离散位置，取整至毫米，不插值。已结束的一支停留在己方或对方得首球时的记录。小于一毫米的位置差异可能无法看出。</p>
+<details><summary>怎样判断一局的决策</summary>
+<p>三秒时，原 G11 模型用五帧编码后的相机历史和原规划器信息估计收益差。只有该估计大于 0.08、路线可用且未触发己棋保护才换线。否则继续 PPO 且仅在 3.60 秒再次评估。技能序号 0、2、10 由原执行器的预计到达时长决定。</p>
+<p>每个棋阵有 2 个物理域、2 个镜像、2 个执方和 5 个对手，共 40 个相关起点。每个起点两种策略重复运行，两条主分支才进入主要比较。比较的是仿真表现，不能代替实车测试。默认 PPO 未自动更改。</p></details></section>
+<script>
+'use strict';
+const db=__ARCHIVE__;
+const $=s=>document.getElementById(s),v=s=>$(s).value,put=(s,x)=>{$(s).textContent=x},pair=(a,b)=>a+' → '+b;
+const sign=x=>(x>0?'+':'')+x,fmt=x=>sign(+x.toFixed(3));
+const m=db.primary,h=m.estimate,names=['首次 PPO','重放 PPO','首次视觉','重放视觉'],event=['首球胜','首球负','同时进球','超时未进'];
+if(db.test)put('test','仅用 G16 旧档验收 · 第 2 条视觉轨迹为复制样例 · 不是 G17 实测');
+put('headline',m.n+' 个起点，PPO '+m.wins[0]+' 胜，视觉 '+m.wins[1]+' 胜，净增 '+sign(h.delta)+' 胜。'+(h.ci[0]>0?'区间下限高于零。':h.ci[1]<0?'区间上限低于零。':'区间包含零，本次未确认胜率改善。'));
+function plot(){
+ const w=Math.max(1,Math.ceil(Math.max(...h.ci.map(Math.abs)))),pos=x=>250+182*x/w;
+ $('interval').innerHTML='<svg role="img" aria-label="主比较区间" viewBox="0 0 500 66"><line x1="50" x2="450" y1="33" y2="33" stroke="#bfd1d6"/><line x1="250" x2="250" y1="17" y2="50" stroke="#b97548" stroke-dasharray="4 3"/><line x1="'+pos(h.ci[0])+'" x2="'+pos(h.ci[1])+'" y1="33" y2="33" stroke="#146c68" stroke-width="7" stroke-linecap="round"/><circle cx="'+pos(h.pp)+'" cy="33" r="6" fill="#133146"/><text x="'+pos(h.pp)+'" y="14" text-anchor="middle" font-size="14" font-weight="bold">'+fmt(h.pp)+'</text><text x="250" y="62" text-anchor="middle" font-size="14" fill="#315567">95% 区间 ['+h.ci.map(fmt).join(', ')+']　虚线为 0</text></svg>';
+}
+plot();
+db.rivals.forEach(k=>$('opponent').add(new Option(k,k)));
+$('frame').max=db.ticks.length;
+let rows=[],chosen=new Map(),version=0,cache=-1,records;
+const win=(r,k)=>+(r.y[k][0]===0),net=(r,j=0)=>win(r,j+2)-win(r,j),sum=(a,fn)=>a.reduce((s,r)=>s+Number(fn(r)),0);
+function update(){
+ const j=+v('round'),route=r=>j?r.repeat:r.route;
+ rows=db.rows.filter(r=>['side','domain','mirror'].every(k=>!v(k)||v(k)===r[k])&&(!v('opponent')||
+  (v('opponent')==='strong'?['raid','buzzer'].includes(r.opponent):v('opponent')===r.opponent)));
+ const change=sum(rows,r=>net(r,j));
+ put('n',rows.length+' / '+sum(rows,r=>route(r)>0));put('layouts',new Set(rows.map(r=>r.board)).size+' 个基准棋阵');
+ put('wins',pair(sum(rows,r=>win(r,j)),sum(rows,r=>win(r,j+2))));put('gain','净增 '+sign(change)+' 胜');
+ put('flags',pair(sum(rows,r=>r.y[j][2]),sum(rows,r=>r.y[j+2][2])));
+ put('pp',rows.length?fmt(change*100/rows.length):'—');
+ $('phases').innerHTML=[[2,'3.00 秒早改'],[3,'3.60 秒晚改'],[0,'保持原路']].map(([a,label])=>{
+  const q=rows.filter(r=>route(r)===a);
+  return '<tr>'+[label,q.length,sum(q,r=>win(r,j)),sum(q,r=>win(r,j+2)),sum(q,r=>net(r,j)>0)+' / '+sum(q,r=>net(r,j)<0),sign(sum(q,r=>net(r,j)))].map(c=>'<td>'+c+'</td>').join('')+'</tr>'
+ }).join('');
+ put('stable','首次与重放的主记录逐位不同，PPO '+sum(rows,r=>r.ppo)+' 局，视觉 '+sum(rows,r=>r.vision)+' 局。两种控制器的首球结果不同分别为 '+sum(rows,r=>r.y[0][0]!==r.y[1][0])+'、'+sum(rows,r=>r.y[2][0]!==r.y[3][0])+' 局。');
+ $('reaction').innerHTML=db.delay.map((d,i)=>{
+  const q=rows.filter(r=>r.react),s=j=>sum(q,r=>r.react[i][j]),n=s(0);
+  return '<tr>'+[(d*.15).toFixed(2)+' 秒',n,s(1),'<span class="track"><b style="width:'+(n?100*s(2)/n:0)+'%"></b></span>'+s(2),s(3)].map(c=>'<td>'+c+'</td>').join('')+'</tr>';
+ }).join('');
+ choices();
+}
+function choices(){
+ const s=$('sample');s.replaceChildren();chosen.clear();
+ for(const r of rows){
+  const a=r.route,d=net(r);
+  if(!({used:a>0,early:a===2,late:a===3,gain:d>0,lost:d<0,pass:a===0,unstable:r.ppo||r.vision,all:true}[v('effect')]))continue;
+  const label=[r.board,r.mirror+(r.side==='red'?' 红':' 白'),r.domain==='main'?'标准':'随机',r.opponent,d>0?'救回':d<0?'牺牲':'纯胜未变'].join(' · ');
+  chosen.set(r.id,r);s.add(new Option(label,r.id));
+ }
+ s.disabled=!s.length;$('view').hidden=!s.length;put('count','符合 '+s.length+' 局');
+ $('frame').value=0;render();
+}
+function field(p,colors,side){
+ let g='<svg role="img" aria-label="场地位置" viewBox="-12 -12 3024 2024"><rect width="3000" height="2000" fill="#eaf1f0" stroke="#446378" stroke-width="17"/><path d="M1500 0V2000" stroke="#c7d8d7" stroke-width="9" stroke-dasharray="38 22"/>';
+ const paint=['#b44030','#fff'];
+ for(let i=0;i<2;i++){
+  g+='<rect x="'+(i?2600:0)+'" y="700" width="400" height="600" fill="'+(i?'#fff':'#f3c0b9')+'" stroke="#91abaa" stroke-width="8"/>';
+  g+='<rect x="'+(p[2*i]-147)+'" y="'+(p[2*i+1]-147)+'" width="294" height="294" fill="'+paint[i]+'" stroke="'+(i===side?'#f29606':'#294f62')+'" stroke-width="'+(i===side?29:10)+'"/>';
+ }
+ colors.forEach((c,i)=>{g+='<circle cx="'+p[4+i*2]+'" cy="'+p[5+i*2]+'" r="33.5" fill="'+paint[c-1]+'" stroke="#254967" stroke-width="7"/>'});
+ return g+'</svg>';
+}
+
+async function readTrace(id){
+ const page=Math.floor(id/db.chunk);
+ if(page!==cache){
+  const z=Uint8Array.from(atob(db.pages[page]),c=>c.charCodeAt(0));
+  const stream=new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'));
+  records=JSON.parse(await new Response(stream).text());cache=page;
+ }
+ return records[id%db.chunk];
+}
+async function render(){
+ const id=++version;$('view').dataset.ready='0';
+ $('point').disabled=!$('sample').length;
+ if(!$('sample').length){put('explain','没有符合条件的起点。请换一个筛选条件。');return}
+ const r=chosen.get(+v('sample')),n=+v('frame'),last=db.ticks.length;
+ $('point').disabled=!r.route;
+ const dec=r.decision;
+ const brief=t=>(t*.15).toFixed(2)+' 秒收益估计 '+dec['adv'+t].toFixed(4)+'，'+
+ (!dec['legal'+t]?'未通过路线条件':dec['held'+t]?'触发己棋保护':dec['adv'+t]>.08?'执行技能 '+dec['fast'+t]:'未超过 0.08');
+ put('explain','首次视觉决策。'+brief(20)+'。'+(r.route===2?'此局不再改线。':brief(24)+'。'));
+ put('time',n===last?'终局':(db.ticks[n]*.15).toFixed(2)+' 秒');
+ $('prev').disabled=n===0;$('next').disabled=n===last;
+ if(typeof DecompressionStream==='undefined'){put('left','请使用支持本地 gzip 解压的现代浏览器。');return}
+ const [colors,arms]=await readTrace(r.id);
+ if(id!==version)return;
+ v('pair').split('').map(Number).forEach((j,i)=>{
+  const states=arms[j],[evt,t,risk]=r.y[j],end=n===last||!states[n];
+  const [p,c,k]=states[end?last:n],which=a=>(a?'对方':'我车')+'　技能 '+(k[a]<0?'—':k[a])+'　('+c[2*a]+', '+c[2*a+1]+') mm/s';
+  $(i?'right':'left').innerHTML='<h3>'+names[j]+' · '+event[evt]+'</h3>'+field(p,colors,r.side==='red'?0:1)+
+   (end?'<b>终局位置</b>':which(0)+'<br>'+which(1))+'<div class="muted">结束于 '+(t||60).toFixed(2)+' 秒 · 己方'+(risk?'有':'无')+'风险标记</div>';
+ });
+ $('view').dataset.ready='1';
+}
+['side','mirror','opponent','domain','round'].forEach(k=>$(k).onchange=update);
+$('clear').onclick=()=>{['side','mirror','opponent','domain','round','effect','pair'].forEach(k=>$(k).selectedIndex=0);update()};
+$('effect').onchange=choices;$('sample').onchange=render;$('pair').onchange=render;$('frame').oninput=render;
+$('point').onclick=()=>{$('frame').value=chosen.get(+v('sample')).route===3?4:0;render()};
+$('next').onclick=()=>{$('frame').stepUp();render()};$('prev').onclick=()=>{$('frame').stepDown();render()};
+$('end').onclick=()=>{$('frame').value=db.ticks.length;render()};
+update();
+</script></html>

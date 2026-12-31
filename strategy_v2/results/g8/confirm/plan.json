@@ -1,0 +1,29 @@
+{
+  "arms": [
+    "ppo",
+    "model",
+    "repeat"
+  ],
+  "seeds": {
+    "fresh_main": 19840000,
+    "fresh_dr": 19850000
+  },
+  "base": "3c0f74d08de89b9e1922f2e24c953b7fe761596173eabd624f0ed56ce505f3a9",
+  "training": "f3b54dbe94e4f3e255bebeb5f29bd221b659d8dfd00ea8b59ea81e9fbb134b9f",
+  "decision": {
+    "method": "forest",
+    "threshold": 0.08,
+    "used": 228,
+    "oof_net": 24.5,
+    "score": 8.9268280619995,
+    "vs_ppo": 22
+  },
+  "order": "Same as base but only PPO, frozen model as live branch, and repeat. DR reverses order.",
+  "primary": "Pure wins vs first PPO, nonrequests carry PPO. Also report full unmodified suffix and repeated PPO drift.",
+  "hashes": {
+    "g8_confirm.py": "7cc4102fb05204354b366b61e3158f29884dee2da4bf2f08d6031e5c4d850670",
+    "g8_confirm_gpu.py": "68ad7930fd057084791e01f65707169db520ac54e141fe3f18d91315e11183d4",
+    "g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8",
+    "g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89"
+  }
+}

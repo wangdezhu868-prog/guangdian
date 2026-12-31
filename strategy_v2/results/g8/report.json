@@ -1,0 +1,2461 @@
+{
+  "source": "06334bf4bfa1cd10ab58b1d10258483beef9755e22e1babc34452a8882f9ae17",
+  "scores": "1bc926cfd71069d4ce9014da954781aad694880a697030a34e3146c4d173488e",
+  "fit": "f3b54dbe94e4f3e255bebeb5f29bd221b659d8dfd00ea8b59ea81e9fbb134b9f",
+  "predictions": "6206d9eca2b27ed5e2e86ad7136448012b09fb253b7256ca4cd0945441885195",
+  "test": {
+    "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+    "plan.json": "3c0f74d08de89b9e1922f2e24c953b7fe761596173eabd624f0ed56ce505f3a9",
+    "test_main.npz": "ad9308c8ea359a176b1a802759e3917f83b2ae11d1de0b78327909a50b464b5b",
+    "test_main.json": "80c9108c5788c2337696579f689e357dc450fdfa9a4b8c7eaefa51d61c46fbc9",
+    "test_dr.npz": "83d83a2b8b1a50df9f17076afc8382c8828327de22dafaec84fedced3001459a",
+    "test_dr.json": "b059be0b84a54c9e85c6f3dc15ce119ae87fe975da6ea85dc8f13bd8f80ad57a"
+  },
+  "observations": {
+    "train_main": {
+      "samples": 143342,
+      "p01_p50_p99_mm": [
+        -1.1714,
+        -0.0071,
+        0.2347
+      ],
+      "max_positive_mm": 2.0076334476470947,
+      "velocity_diff_above_50mmps": [
+        0,
+        0,
+        462,
+        0
+      ]
+    },
+    "train_dr": {
+      "samples": 121676,
+      "p01_p50_p99_mm": [
+        -1.1626,
+        -0.0069,
+        0.2474
+      ],
+      "max_positive_mm": 2.9423422813415527,
+      "velocity_diff_above_50mmps": [
+        0,
+        2,
+        480,
+        1
+      ]
+    },
+    "test_main": {
+      "samples": 135433,
+      "p01_p50_p99_mm": [
+        -1.1788,
+        -0.0066,
+        0.2135
+      ],
+      "max_positive_mm": 1.5560686588287354,
+      "velocity_diff_above_50mmps": [
+        0,
+        1,
+        461,
+        1
+      ]
+    },
+    "test_dr": {
+      "samples": 106257,
+      "p01_p50_p99_mm": [
+        -1.0864,
+        -0.007,
+        0.2657
+      ],
+      "max_positive_mm": 1.7450153827667236,
+      "velocity_diff_above_50mmps": [
+        0,
+        2,
+        475,
+        2
+      ]
+    }
+  },
+  "comparison": {
+    "ppo": {
+      "n": 960,
+      "requests": 0,
+      "wins": 491,
+      "losses": 461,
+      "pending": 8,
+      "win_pct": 51.1458,
+      "risk": 86,
+      "selected_before_after": [
+        0,
+        0
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 0,
+        "worse": 0,
+        "gain": 0.0,
+        "delta_pp": 0.0,
+        "ci_pp": [
+          0.0,
+          0.0
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 0,
+          "worse": 0,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "replay": {
+      "n": 960,
+      "requests": 960,
+      "wins": 488,
+      "losses": 461,
+      "pending": 11,
+      "win_pct": 50.8333,
+      "risk": 94,
+      "selected_before_after": [
+        491,
+        488
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 54,
+        "worse": 57,
+        "gain": -3.0,
+        "delta_pp": -0.31,
+        "ci_pp": [
+          -2.71,
+          2.08
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 37,
+        "worse": 29,
+        "gain": 8.0,
+        "delta_pp": 0.83,
+        "ci_pp": [
+          -0.62,
+          2.29
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 17,
+          "worse": 25,
+          "gain": -8.0,
+          "delta_pp": -1.67,
+          "ci_pp": [
+            -4.17,
+            0.83
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 37,
+          "worse": 32,
+          "gain": 5.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -3.12,
+            5.21
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 6,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -2.08,
+            5.73
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 10,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -4.17,
+            5.73
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 13,
+          "worse": 13,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -5.21,
+            5.21
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 13,
+          "worse": 10,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -2.6,
+            6.25
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 18,
+          "gain": -10.0,
+          "delta_pp": -5.21,
+          "ci_pp": [
+            -10.42,
+            0.0
+          ]
+        }
+      }
+    },
+    "selected": {
+      "n": 960,
+      "requests": 228,
+      "wins": 496,
+      "losses": 457,
+      "pending": 7,
+      "win_pct": 51.6667,
+      "risk": 92,
+      "selected_before_after": [
+        83,
+        88
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 43,
+        "worse": 38,
+        "gain": 5.0,
+        "delta_pp": 0.52,
+        "ci_pp": [
+          -2.6,
+          3.65
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 22,
+        "worse": 16,
+        "gain": 6.0,
+        "delta_pp": 0.62,
+        "ci_pp": [
+          -1.25,
+          2.71
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 17,
+          "worse": 19,
+          "gain": -2.0,
+          "delta_pp": -0.42,
+          "ci_pp": [
+            -4.58,
+            3.54
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 26,
+          "worse": 19,
+          "gain": 7.0,
+          "delta_pp": 1.46,
+          "ci_pp": [
+            -2.92,
+            6.46
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 6,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -2.6,
+            6.25
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 7,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -3.65,
+            4.69
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 6,
+          "gain": 3.0,
+          "delta_pp": 1.56,
+          "ci_pp": [
+            -2.08,
+            5.21
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 8,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -3.12,
+            4.69
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 8,
+          "worse": 11,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -5.73,
+            2.6
+          ]
+        }
+      }
+    },
+    "full": {
+      "n": 960,
+      "requests": 960,
+      "wins": 429,
+      "losses": 525,
+      "pending": 6,
+      "win_pct": 44.6875,
+      "risk": 99,
+      "selected_before_after": [
+        491,
+        429
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 162,
+        "worse": 224,
+        "gain": -62.0,
+        "delta_pp": -6.46,
+        "ci_pp": [
+          -12.29,
+          -0.62
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 81,
+        "worse": 68,
+        "gain": 13.0,
+        "delta_pp": 1.35,
+        "ci_pp": [
+          -2.5,
+          5.21
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 69,
+          "worse": 106,
+          "gain": -37.0,
+          "delta_pp": -7.71,
+          "ci_pp": [
+            -15.42,
+            0.0
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 93,
+          "worse": 118,
+          "gain": -25.0,
+          "delta_pp": -5.21,
+          "ci_pp": [
+            -13.96,
+            3.54
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 31,
+          "worse": 40,
+          "gain": -9.0,
+          "delta_pp": -4.69,
+          "ci_pp": [
+            -13.02,
+            3.65
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 33,
+          "worse": 43,
+          "gain": -10.0,
+          "delta_pp": -5.21,
+          "ci_pp": [
+            -13.54,
+            2.6
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 34,
+          "worse": 43,
+          "gain": -9.0,
+          "delta_pp": -4.69,
+          "ci_pp": [
+            -13.54,
+            3.65
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 32,
+          "worse": 47,
+          "gain": -15.0,
+          "delta_pp": -7.81,
+          "ci_pp": [
+            -15.62,
+            0.52
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 32,
+          "worse": 51,
+          "gain": -19.0,
+          "delta_pp": -9.9,
+          "ci_pp": [
+            -18.23,
+            -1.56
+          ]
+        }
+      }
+    },
+    "reference_replay": {
+      "n": 960,
+      "requests": 228,
+      "wins": 494,
+      "losses": 456,
+      "pending": 10,
+      "win_pct": 51.4583,
+      "risk": 97,
+      "selected_before_after": [
+        82,
+        88
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 41,
+        "worse": 35,
+        "gain": 6.0,
+        "delta_pp": 0.62,
+        "ci_pp": [
+          -2.29,
+          3.44
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 20,
+        "worse": 17,
+        "gain": 3.0,
+        "delta_pp": 0.31,
+        "ci_pp": [
+          -1.56,
+          2.4
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 19,
+          "worse": 18,
+          "gain": 1.0,
+          "delta_pp": 0.21,
+          "ci_pp": [
+            -4.17,
+            4.38
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 22,
+          "worse": 17,
+          "gain": 5.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -2.92,
+            5.0
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 7,
+          "worse": 6,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -3.12,
+            4.17
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 5,
+          "gain": 4.0,
+          "delta_pp": 2.08,
+          "ci_pp": [
+            -1.56,
+            5.73
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 6,
+          "worse": 5,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -3.12,
+            4.17
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 10,
+          "worse": 8,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -3.12,
+            5.21
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 9,
+          "worse": 11,
+          "gain": -2.0,
+          "delta_pp": -1.04,
+          "ci_pp": [
+            -5.73,
+            3.65
+          ]
+        }
+      }
+    },
+    "replay_if_requested": {
+      "n": 960,
+      "requests": 228,
+      "wins": 490,
+      "losses": 462,
+      "pending": 8,
+      "win_pct": 51.0417,
+      "risk": 89,
+      "selected_before_after": [
+        83,
+        82
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 15,
+        "worse": 16,
+        "gain": -1.0,
+        "delta_pp": -0.1,
+        "ci_pp": [
+          -1.46,
+          1.35
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 9,
+        "worse": 6,
+        "gain": 3.0,
+        "delta_pp": 0.31,
+        "ci_pp": [
+          -0.42,
+          1.04
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 5,
+          "worse": 8,
+          "gain": -3.0,
+          "delta_pp": -0.62,
+          "ci_pp": [
+            -2.29,
+            0.62
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 10,
+          "worse": 8,
+          "gain": 2.0,
+          "delta_pp": 0.42,
+          "ci_pp": [
+            -1.67,
+            2.92
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 3,
+          "worse": 1,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -1.04,
+            3.12
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 2,
+          "worse": 5,
+          "gain": -3.0,
+          "delta_pp": -1.56,
+          "ci_pp": [
+            -4.17,
+            1.04
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 5,
+          "worse": 3,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -1.56,
+            4.17
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 2,
+          "worse": 3,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -2.08,
+            1.04
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 3,
+          "worse": 4,
+          "gain": -1.0,
+          "delta_pp": -0.52,
+          "ci_pp": [
+            -3.12,
+            2.08
+          ]
+        }
+      }
+    },
+    "expected_gain": 35.8232,
+    "hold": {
+      "n": 960,
+      "requests": 960,
+      "wins": 500,
+      "losses": 455,
+      "pending": 5,
+      "win_pct": 52.0833,
+      "risk": 85,
+      "selected_before_after": [
+        491,
+        500
+      ],
+      "primary": {
+        "metric": "pure_win",
+        "n": 960,
+        "better": 62,
+        "worse": 53,
+        "gain": 9.0,
+        "delta_pp": 0.94,
+        "ci_pp": [
+          -1.15,
+          3.12
+        ]
+      },
+      "risky": {
+        "metric": "risk",
+        "n": 960,
+        "better": 27,
+        "worse": 28,
+        "gain": -1.0,
+        "delta_pp": -0.1,
+        "ci_pp": [
+          -1.77,
+          1.67
+        ]
+      },
+      "domains": {
+        "main": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 20,
+          "worse": 23,
+          "gain": -3.0,
+          "delta_pp": -0.62,
+          "ci_pp": [
+            -2.92,
+            1.67
+          ]
+        },
+        "dr": {
+          "metric": "pure_win",
+          "n": 480,
+          "better": 42,
+          "worse": 30,
+          "gain": 12.0,
+          "delta_pp": 2.5,
+          "ci_pp": [
+            -1.04,
+            6.25
+          ]
+        }
+      },
+      "rivals": {
+        "ppo": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 11,
+          "worse": 9,
+          "gain": 2.0,
+          "delta_pp": 1.04,
+          "ci_pp": [
+            -3.12,
+            4.69
+          ]
+        },
+        "br2": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 10,
+          "worse": 10,
+          "gain": 0.0,
+          "delta_pp": 0.0,
+          "ci_pp": [
+            -4.69,
+            5.21
+          ]
+        },
+        "br3": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 16,
+          "worse": 11,
+          "gain": 5.0,
+          "delta_pp": 2.6,
+          "ci_pp": [
+            -2.6,
+            7.81
+          ]
+        },
+        "raid": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 13,
+          "worse": 12,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -4.69,
+            5.73
+          ]
+        },
+        "buzzer": {
+          "metric": "pure_win",
+          "n": 192,
+          "better": 12,
+          "worse": 11,
+          "gain": 1.0,
+          "delta_pp": 0.52,
+          "ci_pp": [
+            -4.17,
+            5.73
+          ]
+        }
+      }
+    },
+    "by_contact": {
+      "own_contact": {
+        "n": 282,
+        "requested": 0,
+        "original": 193,
+        "all_race": 129,
+        "selected": 193
+      },
+      "any_contact": {
+        "n": 350,
+        "requested": 5,
+        "original": 247,
+        "all_race": 178,
+        "selected": 249
+      },
+      "no_contact": {
+        "n": 610,
+        "requested": 223,
+        "original": 244,
+        "all_race": 251,
+        "selected": 247
+      }
+    }
+  },
+  "diagnostic": {
+    "3.00": {
+      "plate_touch": {
+        "n": 960,
+        "positives": 350,
+        "auc": 0.97675,
+        "brier": 0.056779,
+        "frequency_brier": 0.232014,
+        "delta": {
+          "mean": -0.175235,
+          "ci": [
+            -0.195601,
+            -0.154477
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 290,
+          "fp": 20,
+          "fn": 60,
+          "tn": 590
+        }
+      },
+      "own_touch": {
+        "n": 960,
+        "positives": 282,
+        "auc": 0.96011,
+        "brier": 0.07162,
+        "frequency_brier": 0.20753,
+        "delta": {
+          "mean": -0.135911,
+          "ci": [
+            -0.159765,
+            -0.111247
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 231,
+          "fp": 36,
+          "fn": 51,
+          "tn": 642
+        }
+      },
+      "same_own_two_samples": {
+        "n": 960,
+        "positives": 9,
+        "auc": 0.93095,
+        "brier": 0.009673,
+        "frequency_brier": 0.009861,
+        "delta": {
+          "mean": -0.000189,
+          "ci": [
+            -0.003468,
+            0.001994
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "tn": 951
+        }
+      },
+      "advanced_same_own": {
+        "n": 960,
+        "positives": 0,
+        "auc": null,
+        "brier": 5.2e-05,
+        "frequency_brier": 0.0,
+        "delta": {
+          "mean": 5.2e-05,
+          "ci": [
+            4e-05,
+            6.4e-05
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 960
+        }
+      },
+      "win": {
+        "n": 960,
+        "positives": 491,
+        "auc": 0.67847,
+        "brier": 0.234434,
+        "frequency_brier": 0.249896,
+        "delta": {
+          "mean": -0.015462,
+          "ci": [
+            -0.026735,
+            -0.004133
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 183,
+          "fp": 64,
+          "fn": 308,
+          "tn": 405
+        }
+      },
+      "groups": {
+        "carried": {
+          "n": 0,
+          "wins": 0,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        },
+        "same_but_slow": {
+          "n": 9,
+          "wins": 3,
+          "touch": 9,
+          "own_touch": 9,
+          "held": 9,
+          "carried": 0
+        },
+        "own_touch": {
+          "n": 282,
+          "wins": 193,
+          "touch": 282,
+          "own_touch": 282,
+          "held": 9,
+          "carried": 0
+        },
+        "slow_push_near": {
+          "n": 0,
+          "wins": 0,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        },
+        "pushing": {
+          "n": 0,
+          "wins": 0,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        },
+        "not_pushing": {
+          "n": 960,
+          "wins": 491,
+          "touch": 350,
+          "own_touch": 282,
+          "held": 9,
+          "carried": 0
+        },
+        "own_touch_invisible": {
+          "n": 47,
+          "wins": 22,
+          "touch": 47,
+          "own_touch": 47,
+          "held": 2,
+          "carried": 0
+        },
+        "no_touch": {
+          "n": 610,
+          "wins": 244,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        }
+      }
+    },
+    "3.60": {
+      "plate_touch": {
+        "n": 960,
+        "positives": 404,
+        "auc": 0.95312,
+        "brier": 0.089303,
+        "frequency_brier": 0.245062,
+        "delta": {
+          "mean": -0.155759,
+          "ci": [
+            -0.178032,
+            -0.132544
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 350,
+          "fp": 75,
+          "fn": 54,
+          "tn": 481
+        }
+      },
+      "own_touch": {
+        "n": 960,
+        "positives": 279,
+        "auc": 0.88941,
+        "brier": 0.124942,
+        "frequency_brier": 0.206554,
+        "delta": {
+          "mean": -0.081612,
+          "ci": [
+            -0.109418,
+            -0.053316
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 212,
+          "fp": 103,
+          "fn": 67,
+          "tn": 578
+        }
+      },
+      "same_own_two_samples": {
+        "n": 960,
+        "positives": 65,
+        "auc": 0.88661,
+        "brier": 0.052593,
+        "frequency_brier": 0.063125,
+        "delta": {
+          "mean": -0.010532,
+          "ci": [
+            -0.020527,
+            -0.001919
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 65,
+          "tn": 895
+        }
+      },
+      "advanced_same_own": {
+        "n": 960,
+        "positives": 32,
+        "auc": 0.94897,
+        "brier": 0.024954,
+        "frequency_brier": 0.032275,
+        "delta": {
+          "mean": -0.007322,
+          "ci": [
+            -0.016098,
+            -0.000474
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 32,
+          "tn": 928
+        }
+      },
+      "win": {
+        "n": 960,
+        "positives": 491,
+        "auc": 0.73346,
+        "brier": 0.21391,
+        "frequency_brier": 0.249896,
+        "delta": {
+          "mean": -0.035986,
+          "ci": [
+            -0.051591,
+            -0.020648
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 285,
+          "fp": 89,
+          "fn": 206,
+          "tn": 380
+        }
+      },
+      "groups": {
+        "carried": {
+          "n": 32,
+          "wins": 29,
+          "touch": 32,
+          "own_touch": 32,
+          "held": 32,
+          "carried": 32
+        },
+        "same_but_slow": {
+          "n": 33,
+          "wins": 23,
+          "touch": 33,
+          "own_touch": 33,
+          "held": 33,
+          "carried": 0
+        },
+        "own_touch": {
+          "n": 279,
+          "wins": 201,
+          "touch": 279,
+          "own_touch": 279,
+          "held": 65,
+          "carried": 32
+        },
+        "slow_push_near": {
+          "n": 16,
+          "wins": 11,
+          "touch": 13,
+          "own_touch": 5,
+          "held": 0,
+          "carried": 0
+        },
+        "pushing": {
+          "n": 124,
+          "wins": 110,
+          "touch": 119,
+          "own_touch": 95,
+          "held": 34,
+          "carried": 29
+        },
+        "not_pushing": {
+          "n": 836,
+          "wins": 381,
+          "touch": 285,
+          "own_touch": 184,
+          "held": 31,
+          "carried": 3
+        },
+        "own_touch_invisible": {
+          "n": 40,
+          "wins": 24,
+          "touch": 40,
+          "own_touch": 40,
+          "held": 10,
+          "carried": 0
+        },
+        "no_touch": {
+          "n": 556,
+          "wins": 226,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        }
+      }
+    },
+    "4.20": {
+      "plate_touch": {
+        "n": 960,
+        "positives": 526,
+        "auc": 0.93287,
+        "brier": 0.109135,
+        "frequency_brier": 0.248747,
+        "delta": {
+          "mean": -0.139611,
+          "ci": [
+            -0.159302,
+            -0.118519
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 452,
+          "fp": 64,
+          "fn": 74,
+          "tn": 370
+        }
+      },
+      "own_touch": {
+        "n": 960,
+        "positives": 429,
+        "auc": 0.93036,
+        "brier": 0.114576,
+        "frequency_brier": 0.248432,
+        "delta": {
+          "mean": -0.133856,
+          "ci": [
+            -0.154263,
+            -0.112451
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 345,
+          "fp": 67,
+          "fn": 84,
+          "tn": 464
+        }
+      },
+      "same_own_two_samples": {
+        "n": 960,
+        "positives": 132,
+        "auc": 0.93504,
+        "brier": 0.064992,
+        "frequency_brier": 0.118595,
+        "delta": {
+          "mean": -0.053603,
+          "ci": [
+            -0.080307,
+            -0.028517
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 70,
+          "fp": 24,
+          "fn": 62,
+          "tn": 804
+        }
+      },
+      "advanced_same_own": {
+        "n": 960,
+        "positives": 111,
+        "auc": 0.9705,
+        "brier": 0.046549,
+        "frequency_brier": 0.102344,
+        "delta": {
+          "mean": -0.055795,
+          "ci": [
+            -0.083893,
+            -0.029663
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 70,
+          "fp": 24,
+          "fn": 41,
+          "tn": 825
+        }
+      },
+      "win": {
+        "n": 960,
+        "positives": 491,
+        "auc": 0.76919,
+        "brier": 0.197831,
+        "frequency_brier": 0.249896,
+        "delta": {
+          "mean": -0.052065,
+          "ci": [
+            -0.066691,
+            -0.0376
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 320,
+          "fp": 122,
+          "fn": 171,
+          "tn": 347
+        }
+      },
+      "groups": {
+        "carried": {
+          "n": 111,
+          "wins": 106,
+          "touch": 111,
+          "own_touch": 111,
+          "held": 111,
+          "carried": 111
+        },
+        "same_but_slow": {
+          "n": 21,
+          "wins": 8,
+          "touch": 21,
+          "own_touch": 21,
+          "held": 21,
+          "carried": 0
+        },
+        "own_touch": {
+          "n": 429,
+          "wins": 270,
+          "touch": 429,
+          "own_touch": 429,
+          "held": 132,
+          "carried": 111
+        },
+        "slow_push_near": {
+          "n": 21,
+          "wins": 13,
+          "touch": 11,
+          "own_touch": 4,
+          "held": 1,
+          "carried": 0
+        },
+        "pushing": {
+          "n": 266,
+          "wins": 224,
+          "touch": 192,
+          "own_touch": 175,
+          "held": 98,
+          "carried": 96
+        },
+        "not_pushing": {
+          "n": 694,
+          "wins": 267,
+          "touch": 334,
+          "own_touch": 254,
+          "held": 34,
+          "carried": 15
+        },
+        "own_touch_invisible": {
+          "n": 67,
+          "wins": 26,
+          "touch": 67,
+          "own_touch": 67,
+          "held": 21,
+          "carried": 19
+        },
+        "no_touch": {
+          "n": 434,
+          "wins": 181,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        }
+      }
+    },
+    "4.80": {
+      "plate_touch": {
+        "n": 916,
+        "positives": 525,
+        "auc": 0.90929,
+        "brier": 0.122457,
+        "frequency_brier": 0.246839,
+        "delta": {
+          "mean": -0.124382,
+          "ci": [
+            -0.147881,
+            -0.099905
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 467,
+          "fp": 113,
+          "fn": 58,
+          "tn": 278
+        }
+      },
+      "own_touch": {
+        "n": 916,
+        "positives": 424,
+        "auc": 0.87709,
+        "brier": 0.143613,
+        "frequency_brier": 0.250041,
+        "delta": {
+          "mean": -0.106428,
+          "ci": [
+            -0.128407,
+            -0.083511
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 341,
+          "fp": 113,
+          "fn": 83,
+          "tn": 379
+        }
+      },
+      "same_own_two_samples": {
+        "n": 916,
+        "positives": 182,
+        "auc": 0.89976,
+        "brier": 0.083573,
+        "frequency_brier": 0.159712,
+        "delta": {
+          "mean": -0.076139,
+          "ci": [
+            -0.10777,
+            -0.046398
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 116,
+          "fp": 21,
+          "fn": 66,
+          "tn": 713
+        }
+      },
+      "advanced_same_own": {
+        "n": 916,
+        "positives": 125,
+        "auc": 0.98673,
+        "brier": 0.031118,
+        "frequency_brier": 0.119276,
+        "delta": {
+          "mean": -0.088159,
+          "ci": [
+            -0.125482,
+            -0.053451
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 111,
+          "fp": 20,
+          "fn": 14,
+          "tn": 771
+        }
+      },
+      "win": {
+        "n": 916,
+        "positives": 457,
+        "auc": 0.76325,
+        "brier": 0.194154,
+        "frequency_brier": 0.250023,
+        "delta": {
+          "mean": -0.055869,
+          "ci": [
+            -0.073361,
+            -0.038541
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 305,
+          "fp": 156,
+          "fn": 152,
+          "tn": 303
+        }
+      },
+      "groups": {
+        "carried": {
+          "n": 125,
+          "wins": 118,
+          "touch": 125,
+          "own_touch": 125,
+          "held": 125,
+          "carried": 125
+        },
+        "same_but_slow": {
+          "n": 57,
+          "wins": 27,
+          "touch": 57,
+          "own_touch": 57,
+          "held": 57,
+          "carried": 0
+        },
+        "own_touch": {
+          "n": 424,
+          "wins": 280,
+          "touch": 424,
+          "own_touch": 424,
+          "held": 182,
+          "carried": 125
+        },
+        "slow_push_near": {
+          "n": 36,
+          "wins": 14,
+          "touch": 14,
+          "own_touch": 9,
+          "held": 3,
+          "carried": 0
+        },
+        "pushing": {
+          "n": 378,
+          "wins": 272,
+          "touch": 327,
+          "own_touch": 281,
+          "held": 142,
+          "carried": 125
+        },
+        "not_pushing": {
+          "n": 538,
+          "wins": 185,
+          "touch": 198,
+          "own_touch": 143,
+          "held": 40,
+          "carried": 0
+        },
+        "own_touch_invisible": {
+          "n": 86,
+          "wins": 58,
+          "touch": 86,
+          "own_touch": 86,
+          "held": 45,
+          "carried": 31
+        },
+        "no_touch": {
+          "n": 391,
+          "wins": 132,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        }
+      }
+    },
+    "5.40": {
+      "plate_touch": {
+        "n": 786,
+        "positives": 440,
+        "auc": 0.90357,
+        "brier": 0.130017,
+        "frequency_brier": 0.246624,
+        "delta": {
+          "mean": -0.116607,
+          "ci": [
+            -0.139344,
+            -0.092084
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 352,
+          "fp": 65,
+          "fn": 88,
+          "tn": 281
+        }
+      },
+      "own_touch": {
+        "n": 786,
+        "positives": 362,
+        "auc": 0.87292,
+        "brier": 0.144759,
+        "frequency_brier": 0.248543,
+        "delta": {
+          "mean": -0.103784,
+          "ci": [
+            -0.128247,
+            -0.076729
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 250,
+          "fp": 59,
+          "fn": 112,
+          "tn": 365
+        }
+      },
+      "same_own_two_samples": {
+        "n": 786,
+        "positives": 160,
+        "auc": 0.94593,
+        "brier": 0.056754,
+        "frequency_brier": 0.163697,
+        "delta": {
+          "mean": -0.106942,
+          "ci": [
+            -0.137997,
+            -0.077219
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 120,
+          "fp": 11,
+          "fn": 40,
+          "tn": 615
+        }
+      },
+      "advanced_same_own": {
+        "n": 786,
+        "positives": 130,
+        "auc": 0.994,
+        "brier": 0.022631,
+        "frequency_brier": 0.138651,
+        "delta": {
+          "mean": -0.11602,
+          "ci": [
+            -0.151215,
+            -0.083387
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 120,
+          "fp": 10,
+          "fn": 10,
+          "tn": 646
+        }
+      },
+      "win": {
+        "n": 786,
+        "positives": 381,
+        "auc": 0.75313,
+        "brier": 0.198184,
+        "frequency_brier": 0.249767,
+        "delta": {
+          "mean": -0.051583,
+          "ci": [
+            -0.069271,
+            -0.034258
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 232,
+          "fp": 117,
+          "fn": 149,
+          "tn": 288
+        }
+      },
+      "groups": {
+        "carried": {
+          "n": 130,
+          "wins": 119,
+          "touch": 130,
+          "own_touch": 130,
+          "held": 130,
+          "carried": 130
+        },
+        "same_but_slow": {
+          "n": 30,
+          "wins": 18,
+          "touch": 30,
+          "own_touch": 30,
+          "held": 30,
+          "carried": 0
+        },
+        "own_touch": {
+          "n": 362,
+          "wins": 222,
+          "touch": 362,
+          "own_touch": 362,
+          "held": 160,
+          "carried": 130
+        },
+        "slow_push_near": {
+          "n": 38,
+          "wins": 17,
+          "touch": 25,
+          "own_touch": 17,
+          "held": 5,
+          "carried": 1
+        },
+        "pushing": {
+          "n": 316,
+          "wins": 228,
+          "touch": 245,
+          "own_touch": 219,
+          "held": 137,
+          "carried": 129
+        },
+        "not_pushing": {
+          "n": 470,
+          "wins": 153,
+          "touch": 195,
+          "own_touch": 143,
+          "held": 23,
+          "carried": 1
+        },
+        "own_touch_invisible": {
+          "n": 91,
+          "wins": 56,
+          "touch": 91,
+          "own_touch": 91,
+          "held": 33,
+          "carried": 28
+        },
+        "no_touch": {
+          "n": 346,
+          "wins": 125,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        }
+      }
+    },
+    "6.00": {
+      "plate_touch": {
+        "n": 619,
+        "positives": 316,
+        "auc": 0.9211,
+        "brier": 0.121098,
+        "frequency_brier": 0.251585,
+        "delta": {
+          "mean": -0.130487,
+          "ci": [
+            -0.150911,
+            -0.109579
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 270,
+          "fp": 44,
+          "fn": 46,
+          "tn": 259
+        }
+      },
+      "own_touch": {
+        "n": 619,
+        "positives": 263,
+        "auc": 0.88156,
+        "brier": 0.14335,
+        "frequency_brier": 0.244608,
+        "delta": {
+          "mean": -0.101258,
+          "ci": [
+            -0.122949,
+            -0.078245
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 172,
+          "fp": 43,
+          "fn": 91,
+          "tn": 313
+        }
+      },
+      "same_own_two_samples": {
+        "n": 619,
+        "positives": 132,
+        "auc": 0.88729,
+        "brier": 0.097576,
+        "frequency_brier": 0.167789,
+        "delta": {
+          "mean": -0.070213,
+          "ci": [
+            -0.104345,
+            -0.038948
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 64,
+          "fp": 16,
+          "fn": 68,
+          "tn": 471
+        }
+      },
+      "advanced_same_own": {
+        "n": 619,
+        "positives": 81,
+        "auc": 0.97717,
+        "brier": 0.037911,
+        "frequency_brier": 0.115404,
+        "delta": {
+          "mean": -0.077493,
+          "ci": [
+            -0.114998,
+            -0.044131
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 63,
+          "fp": 12,
+          "fn": 18,
+          "tn": 526
+        }
+      },
+      "win": {
+        "n": 619,
+        "positives": 275,
+        "auc": 0.70289,
+        "brier": 0.215762,
+        "frequency_brier": 0.247208,
+        "delta": {
+          "mean": -0.031447,
+          "ci": [
+            -0.048888,
+            -0.014443
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 144,
+          "fp": 75,
+          "fn": 131,
+          "tn": 269
+        }
+      },
+      "groups": {
+        "carried": {
+          "n": 81,
+          "wins": 61,
+          "touch": 81,
+          "own_touch": 81,
+          "held": 81,
+          "carried": 81
+        },
+        "same_but_slow": {
+          "n": 51,
+          "wins": 21,
+          "touch": 51,
+          "own_touch": 51,
+          "held": 51,
+          "carried": 0
+        },
+        "own_touch": {
+          "n": 263,
+          "wins": 156,
+          "touch": 263,
+          "own_touch": 263,
+          "held": 132,
+          "carried": 81
+        },
+        "slow_push_near": {
+          "n": 21,
+          "wins": 11,
+          "touch": 12,
+          "own_touch": 12,
+          "held": 7,
+          "carried": 2
+        },
+        "pushing": {
+          "n": 228,
+          "wins": 150,
+          "touch": 180,
+          "own_touch": 155,
+          "held": 94,
+          "carried": 79
+        },
+        "not_pushing": {
+          "n": 391,
+          "wins": 125,
+          "touch": 136,
+          "own_touch": 108,
+          "held": 38,
+          "carried": 2
+        },
+        "own_touch_invisible": {
+          "n": 60,
+          "wins": 30,
+          "touch": 60,
+          "own_touch": 60,
+          "held": 32,
+          "carried": 20
+        },
+        "no_touch": {
+          "n": 303,
+          "wins": 96,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        }
+      }
+    },
+    "6.60": {
+      "plate_touch": {
+        "n": 560,
+        "positives": 232,
+        "auc": 0.85253,
+        "brier": 0.159267,
+        "frequency_brier": 0.259694,
+        "delta": {
+          "mean": -0.100427,
+          "ci": [
+            -0.128021,
+            -0.070922
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 186,
+          "fp": 75,
+          "fn": 46,
+          "tn": 253
+        }
+      },
+      "own_touch": {
+        "n": 560,
+        "positives": 184,
+        "auc": 0.87407,
+        "brier": 0.129917,
+        "frequency_brier": 0.230761,
+        "delta": {
+          "mean": -0.100844,
+          "ci": [
+            -0.123705,
+            -0.077021
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 130,
+          "fp": 46,
+          "fn": 54,
+          "tn": 330
+        }
+      },
+      "same_own_two_samples": {
+        "n": 560,
+        "positives": 107,
+        "auc": 0.93006,
+        "brier": 0.07531,
+        "frequency_brier": 0.155545,
+        "delta": {
+          "mean": -0.080235,
+          "ci": [
+            -0.109962,
+            -0.053882
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 59,
+          "fp": 15,
+          "fn": 48,
+          "tn": 438
+        }
+      },
+      "advanced_same_own": {
+        "n": 560,
+        "positives": 79,
+        "auc": 0.96753,
+        "brier": 0.040191,
+        "frequency_brier": 0.122048,
+        "delta": {
+          "mean": -0.081857,
+          "ci": [
+            -0.115698,
+            -0.052201
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 59,
+          "fp": 12,
+          "fn": 20,
+          "tn": 469
+        }
+      },
+      "win": {
+        "n": 560,
+        "positives": 246,
+        "auc": 0.71679,
+        "brier": 0.208366,
+        "frequency_brier": 0.246344,
+        "delta": {
+          "mean": -0.037979,
+          "ci": [
+            -0.056015,
+            -0.019359
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 125,
+          "fp": 64,
+          "fn": 121,
+          "tn": 250
+        }
+      },
+      "groups": {
+        "carried": {
+          "n": 79,
+          "wins": 65,
+          "touch": 79,
+          "own_touch": 79,
+          "held": 79,
+          "carried": 79
+        },
+        "same_but_slow": {
+          "n": 28,
+          "wins": 14,
+          "touch": 28,
+          "own_touch": 28,
+          "held": 28,
+          "carried": 0
+        },
+        "own_touch": {
+          "n": 184,
+          "wins": 117,
+          "touch": 184,
+          "own_touch": 184,
+          "held": 107,
+          "carried": 79
+        },
+        "slow_push_near": {
+          "n": 9,
+          "wins": 5,
+          "touch": 7,
+          "own_touch": 6,
+          "held": 5,
+          "carried": 0
+        },
+        "pushing": {
+          "n": 199,
+          "wins": 132,
+          "touch": 143,
+          "own_touch": 129,
+          "held": 88,
+          "carried": 74
+        },
+        "not_pushing": {
+          "n": 361,
+          "wins": 114,
+          "touch": 89,
+          "own_touch": 55,
+          "held": 19,
+          "carried": 5
+        },
+        "own_touch_invisible": {
+          "n": 39,
+          "wins": 22,
+          "touch": 39,
+          "own_touch": 39,
+          "held": 18,
+          "carried": 14
+        },
+        "no_touch": {
+          "n": 328,
+          "wins": 111,
+          "touch": 0,
+          "own_touch": 0,
+          "held": 0,
+          "carried": 0
+        }
+      }
+    }
+  },
+  "rival": {
+    "3.30": {
+      "ppo": {
+        "all": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.50313,
+            "brier": 0.63494
+          },
+          "frequency": {
+            "accuracy": 0.49583,
+            "brier": 0.67024
+          }
+        },
+        "both_labels_live": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.50313,
+            "brier": 0.63494
+          },
+          "frequency": {
+            "accuracy": 0.49583,
+            "brier": 0.67024
+          }
+        }
+      },
+      "race": {
+        "all": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.50104,
+            "brier": 0.62699
+          },
+          "frequency": {
+            "accuracy": 0.50521,
+            "brier": 0.66349
+          }
+        },
+        "both_labels_live": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.50104,
+            "brier": 0.62699
+          },
+          "frequency": {
+            "accuracy": 0.50521,
+            "brier": 0.66349
+          }
+        }
+      },
+      "changed": {
+        "n": 960,
+        "positives": 26,
+        "auc": 0.69301,
+        "brier": 0.026274,
+        "frequency_brier": 0.026389,
+        "delta": {
+          "mean": -0.000115,
+          "ci": [
+            -0.002569,
+            0.002028
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 26,
+          "tn": 934
+        }
+      },
+      "different_skill": 2,
+      "different_both": 0,
+      "replay": {
+        "both_alive": 960,
+        "changed": 0
+      }
+    },
+    "3.60": {
+      "ppo": {
+        "all": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.45312,
+            "brier": 0.64077
+          },
+          "frequency": {
+            "accuracy": 0.30521,
+            "brier": 0.74994
+          }
+        },
+        "both_labels_live": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.45312,
+            "brier": 0.64077
+          },
+          "frequency": {
+            "accuracy": 0.30521,
+            "brier": 0.74994
+          }
+        }
+      },
+      "race": {
+        "all": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.46563,
+            "brier": 0.63985
+          },
+          "frequency": {
+            "accuracy": 0.32396,
+            "brier": 0.74254
+          }
+        },
+        "both_labels_live": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.46563,
+            "brier": 0.63985
+          },
+          "frequency": {
+            "accuracy": 0.32396,
+            "brier": 0.74254
+          }
+        }
+      },
+      "changed": {
+        "n": 960,
+        "positives": 122,
+        "auc": 0.71433,
+        "brier": 0.099821,
+        "frequency_brier": 0.111285,
+        "delta": {
+          "mean": -0.011464,
+          "ci": [
+            -0.020373,
+            -0.003012
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 122,
+          "tn": 838
+        }
+      },
+      "different_skill": 6,
+      "different_both": 4,
+      "replay": {
+        "both_alive": 960,
+        "changed": 1
+      }
+    },
+    "3.90": {
+      "ppo": {
+        "all": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.44375,
+            "brier": 0.66011
+          },
+          "frequency": {
+            "accuracy": 0.28542,
+            "brier": 0.74826
+          }
+        },
+        "both_labels_live": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.44375,
+            "brier": 0.66011
+          },
+          "frequency": {
+            "accuracy": 0.28542,
+            "brier": 0.74826
+          }
+        }
+      },
+      "race": {
+        "all": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.46146,
+            "brier": 0.6622
+          },
+          "frequency": {
+            "accuracy": 0.2875,
+            "brier": 0.74781
+          }
+        },
+        "both_labels_live": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.46146,
+            "brier": 0.6622
+          },
+          "frequency": {
+            "accuracy": 0.2875,
+            "brier": 0.74781
+          }
+        }
+      },
+      "changed": {
+        "n": 960,
+        "positives": 166,
+        "auc": 0.59752,
+        "brier": 0.140594,
+        "frequency_brier": 0.143016,
+        "delta": {
+          "mean": -0.002423,
+          "ci": [
+            -0.01146,
+            0.006596
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 166,
+          "tn": 793
+        }
+      },
+      "different_skill": 25,
+      "different_both": 15,
+      "replay": {
+        "both_alive": 960,
+        "changed": 1
+      }
+    },
+    "4.20": {
+      "ppo": {
+        "all": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.51354,
+            "brier": 0.63182
+          },
+          "frequency": {
+            "accuracy": 0.35208,
+            "brier": 0.73442
+          }
+        },
+        "both_labels_live": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.51354,
+            "brier": 0.63182
+          },
+          "frequency": {
+            "accuracy": 0.35208,
+            "brier": 0.73442
+          }
+        }
+      },
+      "race": {
+        "all": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.51354,
+            "brier": 0.62135
+          },
+          "frequency": {
+            "accuracy": 0.33854,
+            "brier": 0.73591
+          }
+        },
+        "both_labels_live": {
+          "n": 960,
+          "model": {
+            "accuracy": 0.51354,
+            "brier": 0.62135
+          },
+          "frequency": {
+            "accuracy": 0.33854,
+            "brier": 0.73591
+          }
+        }
+      },
+      "changed": {
+        "n": 960,
+        "positives": 226,
+        "auc": 0.59959,
+        "brier": 0.175855,
+        "frequency_brier": 0.180621,
+        "delta": {
+          "mean": -0.004766,
+          "ci": [
+            -0.014702,
+            0.005197
+          ]
+        },
+        "threshold_0_5": {
+          "tp": 5,
+          "fp": 5,
+          "fn": 221,
+          "tn": 729
+        }
+      },
+      "different_skill": 74,
+      "different_both": 56,
+      "replay": {
+        "both_alive": 960,
+        "changed": 1
+      }
+    }
+  }
+}

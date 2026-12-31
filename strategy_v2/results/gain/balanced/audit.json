@@ -1,0 +1,155 @@
+{
+  "arms": [
+    "read",
+    "gain"
+  ],
+  "criterion": "Difference in final wins, shared PPO golden. Keep both colors or neither. Resample layouts within domain, 16384 draws. Require lower 95% bound >0. Risk and regulation secondary. No pooling with earlier trials.",
+  "plan": "d2dbb7bf7016546de83df85863c7406b281d5f3d2bb6c6dba5d91806b46a8264",
+  "balanced_std": {
+    "source": "839c5af686e41cec3effe59202f7417bd3c562985f28073ba0d7d47e16e25e42",
+    "valid": 764,
+    "total": 768,
+    "delta_by_rival": {
+      "buzzer": 5,
+      "br3": -2,
+      "ppo": 3,
+      "raid": 4,
+      "br2": -5,
+      "shadow": 5,
+      "mirror": 7,
+      "defender": 8
+    },
+    "delta_by_side": [
+      13,
+      12
+    ],
+    "delta_by_gain_slot": [
+      7,
+      18
+    ],
+    "n": 376,
+    "net": 25,
+    "better": 81,
+    "worse": 56,
+    "pp": 6.648936170212766,
+    "ci": [
+      2.380952380952381,
+      10.962566844919786
+    ],
+    "wins": [
+      210.0,
+      235.0
+    ],
+    "regular_wins": [
+      130.0,
+      163.0
+    ],
+    "golden": [
+      145.0,
+      135.0
+    ],
+    "risk": [
+      109.0,
+      107.0
+    ],
+    "draws": [
+      1.0,
+      0.0
+    ],
+    "points": [
+      210.5,
+      235.0
+    ]
+  },
+  "balanced_dr": {
+    "source": "4a0f8a0d0cf591272df18dcdab0363a386266dfe867e5c43f199823118bda850",
+    "valid": 764,
+    "total": 768,
+    "delta_by_rival": {
+      "buzzer": -3,
+      "br3": 0,
+      "ppo": -3,
+      "raid": 3,
+      "br2": -6,
+      "shadow": 3,
+      "mirror": 0,
+      "defender": 7
+    },
+    "delta_by_side": [
+      -12,
+      13
+    ],
+    "delta_by_gain_slot": [
+      -3,
+      4
+    ],
+    "n": 376,
+    "net": 1,
+    "better": 78,
+    "worse": 77,
+    "pp": 0.26595744680851063,
+    "ci": [
+      -4.864864864864865,
+      5.49738219895288
+    ],
+    "wins": [
+      223.0,
+      224.0
+    ],
+    "regular_wins": [
+      146.0,
+      158.0
+    ],
+    "golden": [
+      132.0,
+      109.0
+    ],
+    "risk": [
+      85.0,
+      77.0
+    ],
+    "draws": [
+      4.0,
+      0.0
+    ],
+    "points": [
+      225.0,
+      224.0
+    ]
+  },
+  "combined": {
+    "n": 752,
+    "net": 26,
+    "better": 159,
+    "worse": 133,
+    "pp": 3.4574468085106385,
+    "ci": [
+      0.13227513227513227,
+      6.836461126005362
+    ],
+    "wins": [
+      433.0,
+      459.0
+    ],
+    "regular_wins": [
+      276.0,
+      321.0
+    ],
+    "golden": [
+      277.0,
+      244.0
+    ],
+    "risk": [
+      194.0,
+      184.0
+    ],
+    "draws": [
+      5.0,
+      0.0
+    ],
+    "points": [
+      435.5,
+      459.0
+    ]
+  }
+}

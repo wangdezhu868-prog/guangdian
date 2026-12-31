@@ -1,0 +1,205 @@
+{
+  "engine": {
+    "mask": 2,
+    "options": [
+      "CONSTRAINT"
+    ],
+    "versions": {
+      "warp-lang": "1.17.0",
+      "mujoco-warp": "4.0.1",
+      "mujoco": "4.0.1"
+    },
+    "source": "1673e66f20c0813963f61f2d22672b706707213c6abfaad11ee03a42fdb142d7",
+    "arena": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "flags": 11,
+    "solver": "5e03972d7934d1077f75ac36df6f2528f0b3927e8984beae0d50a9576b2db922",
+    "constraint": "5157e4f58c072f81db3a6c96e70c589fbb3a303922f5fc1db84451e43c45538c",
+    "modules": {
+      "stable294_engine": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+      "stable294_sparse": "7e7a1eda54bd78f8df3f2cc384cffc93575646ac009cdfacb0a89dd90d5238ed",
+      "stable294_rows": "59080493607503a5cfb31b3b0ef1170aa4a637bc01b25c287fb407e81202acab",
+      "stable294_capacity": "1f642b482e7ad8b310599cbfb6f9c1a728eb34c610e1511ba4c2ca493dbec9aa",
+      "stable294_guarded": "7e435509442a08fb54e65c276bc942a8e5f2c21a4115bb9c966fb1f342e077e2"
+    },
+    "method": "Standard Newton reassembly; per-world sparse contact row rank by geom and contact coordinates. One contact lane and one Hessian group per world. Raw contact list is not sorted. Bounded force loop min(nefc, allocated rows). Reject capacity flags.",
+    "guarded_version": 1,
+    "guarded_layout": {
+      "xml_sha256": "4de4cfe95a9eb4f129e563bff8eaa3cc52c5a0c1c7722cbfb69533ea211ba2bd",
+      "nv": 100,
+      "geom": 38,
+      "condim": 3,
+      "rows_per_contact": 4,
+      "njmax_per_world": 768,
+      "naconmax_per_batch": "192*nworld",
+      "max_columns": 6,
+      "njmax_nnz_per_world": 4608
+    },
+    "warp_util_sha256": "ad5c10d7bfac46b930faff03a860adeef86a5b588ac0733db09d8d1e9931d142",
+    "geometry": {
+      "full_width_mm": [
+        294,
+        294
+      ],
+      "shape": "box294",
+      "xml": "4de4cfe95a9eb4f129e563bff8eaa3cc52c5a0c1c7722cbfb69533ea211ba2bd",
+      "sources": {
+        "strategy_v2/mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+        "strategy_v2/mini_kernels.py": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89",
+        "strategy_v2/arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+        "win_lab/device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+        "hardware_v3/contact_fit/width.py": "0109fd603b6434a2654be56e9d5ffdbcbb1cdc5b3d95196031c5cb33fadf9861",
+        "win_lab/warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f"
+      },
+      "clamp_min_mm": 147,
+      "near_mm": 309,
+      "touch_mm": 296,
+      "policy_prior_mm": 150
+    }
+  },
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "files": {},
+  "sha256": {
+    "shift294_trial.py": "0bd7a94bf537efb26660378ffaebe099a57f9729ab473d182510a78aed7b8cee",
+    "shift294_eval.py": "13c6bbc7784df950e6053e33241140f1f3c288f22cecb94baaf21f9a66ea8502",
+    "shift294_check.py": "7ca121e4f7b5831ff2e255c224336ccc66bea88a674bffb1a24efae8396f65d6",
+    "early294_trial.py": "b9f30b45753322bea10e0f6a712488774bb40b10c84b75ce52c098bd75a05653",
+    "early294_fit.py": "7795c99d3db59bb22167aab9f812ee52cd20c24b93aaa7e21de98917d07477b6",
+    "both294.py": "008669bc831722b4465cbf8c8db3379f67e79d32f49afcca5df61de5ff031b75",
+    "reserve_backward.py": "c13ab90273af2b8b15e8e9d77fe60f9bdb2fd810eba03f89fce14ec9531c318a",
+    "reserve_tree.py": "bd4ba88c0604b4319283fb9893d320d894a3ad0ca828a48ff7bf7e3c18902fc8",
+    "reserve_inputs.py": "f4992e44047dee28a24754edbb9e728112c9b2b231c800c7d5fffad4dc7f3d70",
+    "relay_tree.py": "c44271144f8d08e3945563c26ac17a3cb93fc555e53553cbfa6095f002b1cce3",
+    "pulse_forest.py": "e79b56aa991e7221c73720f86b4c76d95cb077d16b6aaea69c5d382e7c6fab18",
+    "relay_rules.py": "4f80f47fbda6a71c349641322d13a267784a16a1cfa7cc5f52e154983fc9546f",
+    "watch_alt.py": "2ab13bc4e60a8857dd9f23a6c63254da09099912b05a1beb352931d1927d7638",
+    "end_actions.py": "db8088cb270a0c1e578de1d085c21c4360e90cc1d70e144903de65a8b01cc247",
+    "watch_rule.py": "51c63820df6d1dee8257d4c6a239458851701d114299fe1082db2b76fde6c43c",
+    "lanes_motion.py": "9cde74e037ca270754fd9f8fce710e5096b566934d7c179d05119ef63a1b8510",
+    "pulse_data.py": "0f438b2ed9636d97055c9fe7f9be18cf43a0c9156595eb5a501689b339c4e93b",
+    "strategy_trials.py": "78f6df74f1178c6e2a4150c9567324fdbba9219787b046bdd95819262f2c7510",
+    "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "mind_arena.py": "9e5cdabb3c5e1c52611ae7a74ad58156f7521bf89ec8b6451bc64981952d5570",
+    "mind_features.py": "e815c9bf0eae22bd268965add87f9e52d7b78b66e795b67d799ef2ba7f793656",
+    "feint_motion.py": "89895a465a7f6fda9ac131e0cbf0d2b98e801f397f2ff8cfac2021928f11c239",
+    "feint_arena.py": "f7764651c6c1fedff4c752dee40806142072be0d9096829ca52a9e2d9314581d",
+    "feint_plan.py": "fec7b21ebe1e61c7aeb263a1ac8eae242eeaf1e8b87e3ee46c96e1e68c95aa6e",
+    "closing.py": "0830c1e9222abaaf4bc4838c8b374ec7b1541833ea4eebe247c26bc2141639c8",
+    "flow_net.py": "09f36548e5457f5a540aefbd742feae660c17ef6590e195acbb651ef7b18544d",
+    "flow_features.py": "24173fa9af6947c3b166195f020ed88d81c4764d7ff0a3d397c277fc0c1765fc",
+    "mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+    "stable294_engine.py": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+    "stable294_guarded.py": "7e435509442a08fb54e65c276bc942a8e5f2c21a4115bb9c966fb1f342e077e2",
+    "stable294_rows.py": "59080493607503a5cfb31b3b0ef1170aa4a637bc01b25c287fb407e81202acab",
+    "stable294_capacity.py": "1f642b482e7ad8b310599cbfb6f9c1a728eb34c610e1511ba4c2ca493dbec9aa",
+    "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+    "match_runner.py": "75e51aa4eba49fd231812520d5cc2a1ced8e08c8cc62b1f63bae513c0cecab26",
+    "skills.py": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+    "belief.py": "117231b54c1f4ade032e9045545212c2a19b3092eefe92d9a90191d7c1558487",
+    "opponent_model.py": "78809f704b03df92c07008937e1b350ebff5b927d2e5539c70d779705f89fcc6",
+    "paired_review.py": "caacdfd9049c54ea7b54ce931507cd998943f7a56fe87accd679ed5f7339deeb",
+    "legacy_adapter.py": "a51c0ee970f05c43640f27fb0b3569b31fbb69514a1577af32a6614ee7e0834d",
+    "obs_builder.py": "10b67c81bebe6b2fccc40f16ab7794cf897b7a13b189951bd796aa01a2549cbd",
+    "hysteresis_switcher.py": "46f689a1b69732b3721f18aef5d0b5b60196e03acfcdf3a0b12a19e7a52ce6ee",
+    "policy_net.py": "f5df3835497bc2fc115517d035c79946e748e933b53ed8fdf11411c6d7ce2bd7",
+    "lanes_live.py": "1e5e8354640494c2f0beef583edd32f41db5a0bd6d861a933a576b834bfff575",
+    "anticipate294.py": "90160049fd14bc81c9fc965115f4b1ae8d217f2d98601ab50dabb4f3cb6f4135",
+    "results/anticipate294/plan.json": "54923c6faa5c62049f97e217b0f3966a27d869d323e8120376e07e9386892e68",
+    "../win_lab/device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+    "../win_lab/device_policy.py": "908550c344cfd6c548f2d8eb240ea679ff35f5c326935403b1ef14d68d22e815",
+    "../win_lab/warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f",
+    "results/early294/design.json": "a1638180f5a0c933c0ee386acdc5196488df4aee7a37bf22d6cdea57ce7f1b21",
+    "results/flow/model.pt": "7efa1a6d9092d5f73584ff03d3f931758a9aaf0fb1fda6d6f2d77167bb0204e3",
+    "results/pulse/model/extra.npz": "fda034d6c75ced23bb790947e138ffb6a294177053ea881142746ceb41ca69a7",
+    "results/pulse/model/trees.json": "1a030570ea26bd7482566f5a35b9d82ad92282485e696e76790bda361f296858",
+    "results/reserve/model/back.json": "ca3e3343da052e757a6d518cc18f6d6370a5db193b5959a6efc7482a43d42c95",
+    "results/reserve/model/back_greedy.npz": "98413d292247aaad91da94ae86cdecf20ae725fa09034156b91f8e8a4a00cfa5",
+    "results/reserve/model/back_late.npz": "b936532467ca9309792048622418830d46d0febfea5c76000ed2d93e51b061af",
+    "results/ppo_generalist/policy_best.pt": "09b0b5fb98c5ee1eca51222a60c955314e3bbb9d2a17f799e83a31a4ad5e1e72",
+    "results/psro_league/br_round_2/policy_best.pt": "085d490322f26ab1460baccb7ffe89f8f9adc00f2abefa1bb373ca571aec2bc2",
+    "results/psro_league/br_round_3/policy_best.pt": "a71d254ef79c3a94d718d18b5706a2e2096ebb1b9b27edf7a1ee5fd3903da48a",
+    "strategy_v2/mini_lane.py": "02b81c94d151650ec9053b897865914b4d5cb84ff33ef5c96e8095ede381787a",
+    "strategy_v2/mini_lane_gpu.py": "8f30780cd7020d44531a98a187fed73d437bcefed992cffc700a11bbbc4b7bb7",
+    "strategy_v2/mini_lane_motion.py": "e6daa424712bf0beba8efe92f8030697930a7aaa584280cf8701c4722e2a2416",
+    "strategy_v2/mini_motion.py": "fbacab6449314aed958133457a291c2a34c1628232ad94ecbc0028b566fc9470",
+    "strategy_v2/mini_whole.py": "36f5f658625d9548ecaf5dd18650feeb2908d5a583ec731bf9e8d91ea391bcff",
+    "strategy_v2/mini_duel.py": "8469e81c910c9031283c9ff6f5a6c8690e75512063e2f5035aff1fafff4db2e9",
+    "strategy_v2/mini_gmr.py": "05a26593a00f0145297b1c89be420059d6c6f78a7781b37f49578801e5e8e2fe",
+    "strategy_v2/mini_gmr_kernels.py": "e6fa7f27021764578d327becc0dda8b47054817c3859af16e0265ca5423d77b7",
+    "strategy_v2/mini_kernels.py": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89",
+    "strategy_v2/mini_corridor.py": "2972b84e7a21c0dab930d8473ea7b9422e34198270b8c3f3fdfb7e309dad8f07",
+    "rival_vision/plate_lookup.py": "cf826590fdba25c20212c7182b2fee050d013fcd25ed28c4e94f8d970d7c8ac1",
+    "rival_vision/plate_choice.py": "891b7d17926dd574a5ebf7c1e0755f8c667b29515acc7c69d33fbd4e0d5369a9",
+    "rival_vision/push_follow.py": "e3fbbe2ab373b6e13b540bf2be056a75690111a8d5dc42d26345f35ef5a378bd",
+    "rival_vision/push_memory.py": "46e0062ef3e3361bd578d85d1f11114c6ec166ea51b7ecb3051b214cb01dc0e4",
+    "vision/detect.py": "8f7c70f9da343a00ac84d9426cf075a9fcc27c75e8dad389b1ef0134bef9a069",
+    "rival_vision/results/plate_loop/choice.json": "4ef25397269154a72eeb377a534c17133189d50d36b3d1789a5ad4807e075a87",
+    "rival_vision/results/consumption/contact_red.json": "9bbb30f18c9420ab7a1d72fa8abc59bd60400562ba99efb58964465e59dbf81c",
+    "rival_vision/results/push_trials/logs/upper.json": "46c92d22bd1ea62356a912f3e9498c4136a11cd93ea8d1894a5906a4e1c56bef",
+    "rival_vision/results/push_trials/logs/lower.json": "44d53632d094954d655e331b30355b12e2a4bbf548acfc740066a2a8b80a91db",
+    "rival_vision/results/push_trials/logs/stagger.json": "ac41f6170218039e46c7a7d8106230079db9db6c68077053670400376ce94496",
+    "rival_vision/results/push_trials/logs/near.json": "25a3cb49d26bfe23530973b0b8e725d647e2251b82f41790fce3fbe0ea76c3f5",
+    "rival_vision/results/push_trials/probes/blind_left.json": "2156ab0749afb0a2d55fca4e81c6c4b7774e6a43a547e62c713887e0d3aa3bff",
+    "rival_vision/results/push_trials/probes/blind_right.json": "b97517194e394d2b78a7e45c82585cc58b6ecc0b73bc483aeaa72d1e1693717b",
+    "rival_vision/results/push_trials/probes/spread.json": "500f5e62646ae001715f7a82dbe142485083b5177ca4187afc81a7fe22bea80a",
+    "rival_vision/results/push_trials/probes/side.json": "fd065bfc8c5cf38d323e7996e4c1af81aeebc971376fe096851a0fe920dddb6e",
+    "rival_vision/results/push_trials/check/partial.json": "f547f63125a81c10633fd7a7cc2d8fe1239a5a9921fa18e78914a6e2e0accb97",
+    "rival_vision/results/push_trials/check/close.json": "e2cc8cc9de1f853c7f7b3be7956b1bdc41751b525b58dc5b9af0074b9c645299",
+    "rival_vision/results/push_trials/check/gaps.json": "9d6221224eb85d1346391978e73ad0857a70f516532363c6e2c90d9f87573627",
+    "rival_vision/results/push_trials/check/wide.json": "52328b81e5e62eb957029d7002e48c454f3cc64b345cb42a50ce123311fa5ce6"
+  },
+  "size": 20,
+  "jobs": [
+    [
+      "fixed",
+      92164000
+    ],
+    [
+      "fixed",
+      92164020
+    ],
+    [
+      "fixed",
+      92164040
+    ],
+    [
+      "noise",
+      92264000
+    ],
+    [
+      "noise",
+      92264020
+    ],
+    [
+      "noise",
+      92264040
+    ]
+  ],
+  "primary": [
+    "own",
+    "whole"
+  ],
+  "arms": [
+    "whole",
+    "center",
+    "signed",
+    "own",
+    "strip",
+    "repeat"
+  ],
+  "roles": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid"
+  ],
+  "seconds": 120,
+  "late": [
+    102,
+    105,
+    111
+  ],
+  "wheel": 0.65,
+  "dr_seed": 3843,
+  "one_shot": true,
+  "look": 54
+}

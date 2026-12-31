@@ -1,0 +1,56 @@
+{
+  "source": "ac54c4d107a1a70bc6ff5967d34887c6c2af3a0e0f384ab9c6396dcf4a8da038",
+  "sets": {
+    "train": "69bf15f205b110e1b5106c088ce1a252775b66b0f547dbd7dc5b7722fa3bd821",
+    "random": "2ec018a936df0a8e71da7da7e70e254305f15aa6cc39a5fca0644da3875b6852",
+    "verify": "de6a81d3b6b6322b5eaa74ab21eb00f8b2c9ca7013eecefa326452d02a0c6e16",
+    "dr": "a199e9ce5b2d6bfe55ec674f44006890f3cb090d41fa1474a1952a4bbb48fc63"
+  },
+  "read": "11ab571fac7d2095405ef67fc3670b972ad65ae5ed474b0950d063f148f365e2",
+  "seeds": [
+    713,
+    897,
+    521
+  ],
+  "epochs": 20,
+  "modes": 12,
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender",
+    "read",
+    "press"
+  ],
+  "splits": "previous 4 Mini sets, complete matched first-four runs, board % 5 == 0 for model selection; new seeds for test",
+  "inputs": "local [171,58] at t 0:0.60:102, no opponent ID or true position",
+  "outputs": [
+    "style",
+    "weight",
+    "paths",
+    "command",
+    "change",
+    "alert"
+  ],
+  "horizon": [
+    1.2,
+    3.0
+  ],
+  "directions": [
+    "idle",
+    "home",
+    "attack",
+    "up",
+    "down"
+  ],
+  "arms": [
+    "read",
+    "probe",
+    "direct"
+  ],
+  "coords": "metres, own goal at x0, y0 midline +y down, rival centers"
+}

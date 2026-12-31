@@ -1,0 +1,211 @@
+{
+  "size": 82412061,
+  "files": 342,
+  "sha256": "f1602321a39600bc885c2295583411c81fb53f0ff026098cd58c1da4fed1aa78",
+  "tests": {
+    "strategy_v2.adapt_verify": {
+      "optics": {
+        "components": 14,
+        "both": 14,
+        "later_group": [
+          "front"
+        ]
+      },
+      "cases": [
+        {
+          "team": "red",
+          "profile": "read",
+          "regular_ticks": 150,
+          "gold_ticks": 43,
+          "last_expert": "read",
+          "alerts": 2
+        },
+        {
+          "team": "red",
+          "profile": "gain",
+          "regular_ticks": 150,
+          "gold_ticks": 43,
+          "last_expert": "gain",
+          "alerts": 2
+        },
+        {
+          "team": "red",
+          "profile": "switch",
+          "regular_ticks": 150,
+          "gold_ticks": 43,
+          "last_expert": "gain",
+          "alerts": 2
+        },
+        {
+          "team": "red",
+          "profile": "react",
+          "regular_ticks": 150,
+          "gold_ticks": 43,
+          "last_expert": "read",
+          "alerts": 2
+        },
+        {
+          "team": "white",
+          "profile": "read",
+          "regular_ticks": 150,
+          "gold_ticks": 43,
+          "last_expert": "read",
+          "alerts": 2
+        },
+        {
+          "team": "white",
+          "profile": "gain",
+          "regular_ticks": 150,
+          "gold_ticks": 43,
+          "last_expert": "gain",
+          "alerts": 2
+        },
+        {
+          "team": "white",
+          "profile": "switch",
+          "regular_ticks": 150,
+          "gold_ticks": 43,
+          "last_expert": "gain",
+          "alerts": 2
+        },
+        {
+          "team": "white",
+          "profile": "react",
+          "regular_ticks": 150,
+          "gold_ticks": 43,
+          "last_expert": "read",
+          "alerts": 2
+        }
+      ]
+    },
+    "hardware_v3.verify_stack": [
+      {
+        "team": "red",
+        "golden": false,
+        "cycles": 42,
+        "nonzero": 42
+      },
+      {
+        "team": "red",
+        "golden": true,
+        "cycles": 42,
+        "nonzero": 42
+      },
+      {
+        "team": "white",
+        "golden": false,
+        "cycles": 42,
+        "nonzero": 42
+      },
+      {
+        "team": "white",
+        "golden": true,
+        "cycles": 42,
+        "nonzero": 42
+      }
+    ],
+    "rival_vision.verify": {
+      "runs": [
+        {
+          "team": "red",
+          "policy": "read",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "red",
+          "policy": "gain",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "red",
+          "policy": "strike",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "red",
+          "policy": "read",
+          "golden": true,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 18,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "white",
+          "policy": "read",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "white",
+          "policy": "gain",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "white",
+          "policy": "strike",
+          "golden": false,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 17,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        },
+        {
+          "team": "white",
+          "policy": "read",
+          "golden": true,
+          "frames": 18,
+          "rival_detections": 16,
+          "fixes": 15,
+          "commands": 18,
+          "center_error_mm": 8.11,
+          "chess_outputs_not_scored": 4
+        }
+      ],
+      "clock": "virtual, 75ms nominal delay per exposure",
+      "two_camera_ms": [
+        73.12,
+        78.71,
+        80.17
+      ],
+      "policy_ms": [
+        1.32,
+        2.68,
+        2.83
+      ]
+    }
+  }
+}

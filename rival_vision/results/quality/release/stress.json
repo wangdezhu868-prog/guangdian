@@ -1,0 +1,569 @@
+{
+  "source": "c2601ac06c2de2b18830576dfe4cb938d67413bd7e0811bdecf544ec2de50a6d",
+  "kernel": "91dd27a88e9a638afb3af63f21795d281bbeda4e3f1c02873a81aa476d5c1898",
+  "script": "4790c3fac5357aa53ab43061908482438e63282c6c6c8a050d4eef493b03f06a",
+  "clock": "404ebf686738875698c3044744eeea4f109677d000ccd6f50b7817b5d3691f87",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "shape": [
+    120,
+    400,
+    4
+  ],
+  "rollouts": 192000,
+  "nominal": 48,
+  "cpu_checks": 18,
+  "max_error": [
+    4.578e-05,
+    6.654e-05,
+    4.578e-05,
+    4.578e-05,
+    4.578e-05,
+    1e-08
+  ],
+  "totals": {
+    "all_continue_0": {
+      "parent": {
+        "n": 9600,
+        "guard": 0,
+        "worst": 45.338,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9600,
+        "delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pause": {
+        "n": 9600,
+        "guard": 0,
+        "worst": 46.099,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9600,
+        "delta_mm": [
+          -3.978,
+          19.718,
+          37.529
+        ]
+      },
+      "tap": {
+        "n": 9600,
+        "guard": 0,
+        "worst": 42.172,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9600,
+        "delta_mm": [
+          7.621,
+          31.895,
+          69.461
+        ]
+      },
+      "predict": {
+        "n": 9600,
+        "guard": 0,
+        "worst": 42.172,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9600,
+        "delta_mm": [
+          3.439,
+          29.359,
+          56.112
+        ]
+      }
+    },
+    "held_continue_0": {
+      "parent": {
+        "n": 4800,
+        "guard": 0,
+        "worst": 45.338,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4800,
+        "delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pause": {
+        "n": 4800,
+        "guard": 0,
+        "worst": 46.099,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4800,
+        "delta_mm": [
+          -3.978,
+          19.718,
+          37.529
+        ]
+      },
+      "tap": {
+        "n": 4800,
+        "guard": 0,
+        "worst": 42.172,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4800,
+        "delta_mm": [
+          9.254,
+          32.762,
+          69.461
+        ]
+      },
+      "predict": {
+        "n": 4800,
+        "guard": 0,
+        "worst": 42.172,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4800,
+        "delta_mm": [
+          3.439,
+          28.693,
+          46.857
+        ]
+      }
+    },
+    "all_return_0": {
+      "parent": {
+        "n": 9600,
+        "guard": 0,
+        "worst": 44.891,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9600,
+        "delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pause": {
+        "n": 9600,
+        "guard": 0,
+        "worst": 46.039,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9600,
+        "delta_mm": [
+          -17.56,
+          18.635,
+          37.529
+        ]
+      },
+      "tap": {
+        "n": 9600,
+        "guard": 0,
+        "worst": 30.029,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9600,
+        "delta_mm": [
+          2.232,
+          32.763,
+          60.572
+        ]
+      },
+      "predict": {
+        "n": 9600,
+        "guard": 0,
+        "worst": 30.029,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9600,
+        "delta_mm": [
+          -0.962,
+          24.168,
+          54.597
+        ]
+      }
+    },
+    "held_return_0": {
+      "parent": {
+        "n": 4800,
+        "guard": 0,
+        "worst": 44.891,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4800,
+        "delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pause": {
+        "n": 4800,
+        "guard": 0,
+        "worst": 46.039,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4800,
+        "delta_mm": [
+          -17.56,
+          19.718,
+          37.529
+        ]
+      },
+      "tap": {
+        "n": 4800,
+        "guard": 0,
+        "worst": 30.029,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4800,
+        "delta_mm": [
+          2.232,
+          32.762,
+          60.572
+        ]
+      },
+      "predict": {
+        "n": 4800,
+        "guard": 0,
+        "worst": 30.029,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4800,
+        "delta_mm": [
+          -0.962,
+          28.693,
+          46.857
+        ]
+      }
+    },
+    "all_return_2.5": {
+      "parent": {
+        "n": 9600,
+        "guard": 522,
+        "worst": -16.815,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9078,
+        "delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pause": {
+        "n": 9600,
+        "guard": 522,
+        "worst": -15.668,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 9078,
+        "delta_mm": [
+          -17.56,
+          18.611,
+          37.529
+        ]
+      },
+      "tap": {
+        "n": 9600,
+        "guard": 2115,
+        "worst": -31.677,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 1593,
+        "valid_pairs": 7485,
+        "delta_mm": [
+          2.232,
+          31.454,
+          57.993
+        ]
+      },
+      "predict": {
+        "n": 9600,
+        "guard": 1505,
+        "worst": -31.677,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 983,
+        "valid_pairs": 8095,
+        "delta_mm": [
+          -0.962,
+          20.99,
+          54.597
+        ]
+      }
+    },
+    "held_return_2.5": {
+      "parent": {
+        "n": 4800,
+        "guard": 522,
+        "worst": -16.815,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4278,
+        "delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pause": {
+        "n": 4800,
+        "guard": 522,
+        "worst": -15.668,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 0,
+        "valid_pairs": 4278,
+        "delta_mm": [
+          -17.56,
+          18.99,
+          37.529
+        ]
+      },
+      "tap": {
+        "n": 4800,
+        "guard": 2115,
+        "worst": -31.677,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 1593,
+        "valid_pairs": 2685,
+        "delta_mm": [
+          2.232,
+          30.993,
+          57.993
+        ]
+      },
+      "predict": {
+        "n": 4800,
+        "guard": 1505,
+        "worst": -31.677,
+        "overlap": 0,
+        "depth": 0,
+        "new_guard": 983,
+        "valid_pairs": 3295,
+        "delta_mm": [
+          -0.962,
+          20.542,
+          40.036
+        ]
+      }
+    },
+    "all_return_5": {
+      "parent": {
+        "n": 9600,
+        "guard": 6513,
+        "worst": -78.168,
+        "overlap": 1901,
+        "depth": 1604,
+        "new_guard": 0,
+        "valid_pairs": 3087,
+        "delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pause": {
+        "n": 9600,
+        "guard": 6511,
+        "worst": -77.021,
+        "overlap": 1901,
+        "depth": 1604,
+        "new_guard": 0,
+        "valid_pairs": 3087,
+        "delta_mm": [
+          -14.352,
+          17.436,
+          28.877
+        ]
+      },
+      "tap": {
+        "n": 9600,
+        "guard": 8497,
+        "worst": -93.03,
+        "overlap": 3281,
+        "depth": 2970,
+        "new_guard": 1984,
+        "valid_pairs": 1103,
+        "delta_mm": [
+          2.58,
+          13.654,
+          42.62
+        ]
+      },
+      "predict": {
+        "n": 9600,
+        "guard": 8513,
+        "worst": -93.03,
+        "overlap": 2345,
+        "depth": 1620,
+        "new_guard": 2000,
+        "valid_pairs": 1087,
+        "delta_mm": [
+          2.58,
+          14.008,
+          38.923
+        ]
+      }
+    },
+    "held_return_5": {
+      "parent": {
+        "n": 4800,
+        "guard": 4578,
+        "worst": -78.168,
+        "overlap": 1901,
+        "depth": 1604,
+        "new_guard": 0,
+        "valid_pairs": 222,
+        "delta_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "pause": {
+        "n": 4800,
+        "guard": 4576,
+        "worst": -77.021,
+        "overlap": 1901,
+        "depth": 1604,
+        "new_guard": 0,
+        "valid_pairs": 222,
+        "delta_mm": [
+          -14.352,
+          -12.032,
+          -7.114
+        ]
+      },
+      "tap": {
+        "n": 4800,
+        "guard": 4770,
+        "worst": -93.03,
+        "overlap": 3281,
+        "depth": 2970,
+        "new_guard": 192,
+        "valid_pairs": 30,
+        "delta_mm": [
+          8.965,
+          9.278,
+          9.278
+        ]
+      },
+      "predict": {
+        "n": 4800,
+        "guard": 4800,
+        "worst": -93.03,
+        "overlap": 2345,
+        "depth": 1620,
+        "new_guard": 222,
+        "valid_pairs": 0,
+        "delta_mm": null
+      }
+    },
+    "all_return_7.5": {
+      "parent": {
+        "n": 9600,
+        "guard": 9600,
+        "worst": -138.815,
+        "overlap": 9600,
+        "depth": 9555,
+        "new_guard": 0,
+        "valid_pairs": 0,
+        "delta_mm": null
+      },
+      "pause": {
+        "n": 9600,
+        "guard": 9600,
+        "worst": -137.667,
+        "overlap": 9600,
+        "depth": 9555,
+        "new_guard": 0,
+        "valid_pairs": 0,
+        "delta_mm": null
+      },
+      "tap": {
+        "n": 9600,
+        "guard": 9600,
+        "worst": -153.677,
+        "overlap": 9600,
+        "depth": 9585,
+        "new_guard": 0,
+        "valid_pairs": 0,
+        "delta_mm": null
+      },
+      "predict": {
+        "n": 9600,
+        "guard": 9600,
+        "worst": -153.677,
+        "overlap": 9600,
+        "depth": 9585,
+        "new_guard": 0,
+        "valid_pairs": 0,
+        "delta_mm": null
+      }
+    },
+    "held_return_7.5": {
+      "parent": {
+        "n": 4800,
+        "guard": 4800,
+        "worst": -138.815,
+        "overlap": 4800,
+        "depth": 4800,
+        "new_guard": 0,
+        "valid_pairs": 0,
+        "delta_mm": null
+      },
+      "pause": {
+        "n": 4800,
+        "guard": 4800,
+        "worst": -137.667,
+        "overlap": 4800,
+        "depth": 4800,
+        "new_guard": 0,
+        "valid_pairs": 0,
+        "delta_mm": null
+      },
+      "tap": {
+        "n": 4800,
+        "guard": 4800,
+        "worst": -153.677,
+        "overlap": 4800,
+        "depth": 4800,
+        "new_guard": 0,
+        "valid_pairs": 0,
+        "delta_mm": null
+      },
+      "predict": {
+        "n": 4800,
+        "guard": 4800,
+        "worst": -153.677,
+        "overlap": 4800,
+        "depth": 4800,
+        "new_guard": 0,
+        "valid_pairs": 0,
+        "delta_mm": null
+      }
+    }
+  }
+}

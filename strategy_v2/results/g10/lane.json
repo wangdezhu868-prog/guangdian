@@ -1,0 +1,43 @@
+{
+  "source": {
+    "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+    "plan.json": "c062d48e3ea763a0ddff2ceec723f9860186ecc9aa409336a359c368c1d7b792",
+    "train_main.npz": "efe336d0173d050ce4e80114334bb95ecc05dba571d3783ec8fe14897ae5c03a",
+    "train_main.json": "f2e0069cc5a3b30b6f86493d4fc2448cf04e80c4a464221393ca4fada161819b",
+    "train_dr.npz": "169a1f7d0d7772430aa6020865a2cd6b9b729ff18ce04ea007ec15f59388a088",
+    "train_dr.json": "60736c748b0aa3f3e24544684d15668ac459c623fefc1ca3dbfa699b5e392ddf"
+  },
+  "code": {
+    "g10_lane.py": "a7ebb413da8bb750517d188c770f7fdee6d65109ac22a833a7898142ebfb3e17",
+    "g10_lane_fit.py": "7c9543ebabdcfb1a15e731527cb65619f9fa193f57124b1ff3b04cfab43d0126",
+    "g10_forest.py": "eacfad5cb6696b73aa9bd509ef024c4788fd9a755fa98ffaafe2c913fb46d359"
+  },
+  "scope": "Post-hoc after the main G10 report. Specialised enemy-side and event heads using camera-only geometry. Compare CV 0.3 and 0.6s.",
+  "prior": "99d8fa159f6223ffbda73592479c16f169db48bf38254d2a391bdf2f21951224",
+  "models": {
+    "lane": {
+      "n": 2116,
+      "sha256": "1eb65a9be27724e3d96e765c8461253c4e2dc02917d37a0c340704c19f94b715"
+    },
+    "event": {
+      "n": 5161,
+      "sha256": "fca12c5d52485d25545f8c34fcbda7b88af8a309adf1a3438bb7cb1971ace4f0"
+    },
+    "standard_only_lane": {
+      "n": 1037,
+      "sha256": "7d7933938e1574d508786159f15692ec5220d61d0ef515f40365c9325c7b3ab4"
+    },
+    "standard_only_event": {
+      "n": 2478,
+      "sha256": "0f2bab26c7b49b370201f5e636ee3d068c1f6d79ca290f3e2c6ec9e5a64cd401"
+    },
+    "random_only_lane": {
+      "n": 1079,
+      "sha256": "fec0cf5ce0534449c2910e380ac2e0fc974b6dc521ea8562cfe1ed11e2367367"
+    },
+    "random_only_event": {
+      "n": 2683,
+      "sha256": "1c0b235b02a3bb07773b047687a4151710869ea8144ecad61491a8f3fcb1fe96"
+    }
+  }
+}

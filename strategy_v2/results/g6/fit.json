@@ -1,0 +1,213 @@
+{
+  "training": 960,
+  "validation": 480,
+  "seeds": [
+    173,
+    419,
+    794
+  ],
+  "branch_usable": 509,
+  "versions": {
+    "torch": "2.13.0+cu126",
+    "numpy": "2.4.4"
+  },
+  "primary": "gru",
+  "threads": [
+    2,
+    1
+  ],
+  "fits": {
+    "motion": {
+      "members": [
+        {
+          "epoch": 18,
+          "best": 2.5959439277648926
+        },
+        {
+          "epoch": 12,
+          "best": 2.601685047149658
+        },
+        {
+          "epoch": 17,
+          "best": 2.5660922527313232
+        }
+      ],
+      "temperatures": [
+        1.0,
+        1.35,
+        1.2,
+        1.35,
+        1.0,
+        1.35
+      ],
+      "params": 26673
+    },
+    "snapshot": {
+      "members": [
+        {
+          "epoch": 28,
+          "best": 2.1238746643066406
+        },
+        {
+          "epoch": 26,
+          "best": 2.126217842102051
+        },
+        {
+          "epoch": 32,
+          "best": 2.0952415466308594
+        }
+      ],
+      "temperatures": [
+        1.0,
+        1.35,
+        1.2,
+        1.1,
+        1.0,
+        1.1
+      ],
+      "params": 26673
+    },
+    "gru": {
+      "members": [
+        {
+          "epoch": 18,
+          "best": 2.174825429916382
+        },
+        {
+          "epoch": 20,
+          "best": 2.1670570373535156
+        },
+        {
+          "epoch": 20,
+          "best": 2.1429803371429443
+        }
+      ],
+      "temperatures": [
+        1.0,
+        1.35,
+        1.1,
+        1.1,
+        1.0,
+        1.1
+      ],
+      "params": 26673
+    }
+  },
+  "plan": "f393a84c8d56a52b8c04c6b24ede883d62ad0d28fd02090a99cf15b8892ff27c",
+  "folds": [
+    {
+      "members": [
+        {
+          "epoch": 25,
+          "best": 2.208913803100586
+        },
+        {
+          "epoch": 21,
+          "best": 2.1889522075653076
+        },
+        {
+          "epoch": 27,
+          "best": 2.176393747329712
+        }
+      ],
+      "temperatures": [
+        1.0,
+        1.35,
+        1.2,
+        1.1,
+        1.0,
+        1.1
+      ],
+      "params": 26673
+    },
+    {
+      "members": [
+        {
+          "epoch": 26,
+          "best": 2.286647081375122
+        },
+        {
+          "epoch": 22,
+          "best": 2.2798242568969727
+        },
+        {
+          "epoch": 27,
+          "best": 2.2513346672058105
+        }
+      ],
+      "temperatures": [
+        1.2,
+        1.5,
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ],
+      "params": 26673
+    },
+    {
+      "members": [
+        {
+          "epoch": 24,
+          "best": 2.21621036529541
+        },
+        {
+          "epoch": 21,
+          "best": 2.210073471069336
+        },
+        {
+          "epoch": 22,
+          "best": 2.2131733894348145
+        }
+      ],
+      "temperatures": [
+        1.1,
+        1.35,
+        1.1,
+        1.1,
+        1.1,
+        1.1
+      ],
+      "params": 26673
+    },
+    {
+      "members": [
+        {
+          "epoch": 25,
+          "best": 2.230318546295166
+        },
+        {
+          "epoch": 26,
+          "best": 2.2442972660064697
+        },
+        {
+          "epoch": 25,
+          "best": 2.217055559158325
+        }
+      ],
+      "temperatures": [
+        1.2,
+        1.35,
+        1.2,
+        1.2,
+        1.2,
+        1.2
+      ],
+      "params": 26673
+    }
+  ],
+  "seconds": 13.95,
+  "hashes": {
+    "cross_0.npz": "6cb8544b1de1806fd7d1fe3530f8997bd4005ed8a69e497479a538ae1e776c7d",
+    "cross_1.npz": "42ced00b2251376115fd27d7c7f0c89ba1ef96d79f81a6f9792234abcc94a4df",
+    "cross_2.npz": "c615bb40fa7d8dd0c66a962cee9c3d6e28ecaadf18761bf406da17d3692156a3",
+    "cross_3.npz": "39b372e0d15964d6a066199f9ee73e64fc143719bb83a92973cfb2356e5d6227",
+    "gru.npz": "23dbf5442b74dd59f499c08c4e71f174ac50345e9e22d0d1625f73018efa1358",
+    "gru_val.npy": "3424d2f4f7bf343c60130ae862c9786616a4481d7a588d4dab4d468538595896",
+    "motion.npz": "0529d746019b95332e7d31a1149b89715de4e555ede81d182286f926af500fc0",
+    "motion_val.npy": "04866dc20e72b5edeffed16be04a7b9041fb676b5483edb3ac4f5e3800b4a5bd",
+    "oof.npy": "dfb18987f6bc543bd850a14bf07c42ed18f4996fc02dadcc99374b4c19547c52",
+    "snapshot.npz": "585ae9266caaca9e5fbe0d6935d03db9c7ed6c4a5ce86c32703f5d7469d41127",
+    "snapshot_val.npy": "b18be225b59acd4977f48389efeb2bc496fdeccf2e6aa646ef529880104eed74"
+  }
+}

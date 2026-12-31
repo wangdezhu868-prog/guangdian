@@ -1,0 +1,255 @@
+{
+  "source": {
+    "main": "c2e03826f266312d5ce506d1c4455eafc42cf8c41456237fadd4510e51a2376e",
+    "random": "11e58b1aa9d82a60c5100def07171652fd30335bb08ec24cc459f17191fb97b5",
+    "report.json": "a564fc28d69a3dfbaf63f6ea583e378700717b67ff1d6edc36b9fd7bd1311084",
+    "predictions.npz": "440585df09883b305e3b74ebb638490e34279764ae235b42c7e92629af377e79",
+    "plan.json": "63d3db30a6507cdec6aae2598fc298883d78f04a5e1d0fc113330ef414f98b03",
+    "fit.json": "3d546ccea785972cc18d3648ca54ad36959e0600565f8ef4089ad1fdf8fc19dc",
+    "scoring": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+    "script": "a447ba9b8dc56cba797d408856e3d9b0d1a76134435349529206a589e9ed9f8d",
+    "gate_script": "3423a3506f1d7da37c7882af819fa6d69d38dad85304543f853ad94ce225a300"
+  },
+  "family_size": 232,
+  "max_band_pp": 3.9583333333333335,
+  "crossfit": {
+    "fused": {
+      "mod8": {
+        "choices": [
+          {
+            "fold": 0,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": 5.0,
+            "held_out_requests": 15
+          },
+          {
+            "fold": 1,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": 0.0,
+            "held_out_requests": 15
+          },
+          {
+            "fold": 2,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": 3.0,
+            "held_out_requests": 9
+          },
+          {
+            "fold": 3,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": 0.0,
+            "held_out_requests": 10
+          },
+          {
+            "fold": 4,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": 6.0,
+            "held_out_requests": 21
+          },
+          {
+            "fold": 5,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": 3.0,
+            "held_out_requests": 5
+          },
+          {
+            "fold": 6,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": -1.0,
+            "held_out_requests": 12
+          },
+          {
+            "fold": 7,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": -1.0,
+            "held_out_requests": 20
+          }
+        ],
+        "totals": {
+          "early": 104,
+          "late": 3,
+          "boards_switched": 22,
+          "wins": 488.0,
+          "risk": 86.0,
+          "delta": 15.0,
+          "main": 11.0,
+          "random": 4.0,
+          "vs_repeat": 16.0,
+          "vs_unchanged": 17.0
+        }
+      },
+      "physical_transfer": {
+        "choices": [
+          {
+            "fold": 0,
+            "winner": "ppo",
+            "held_out_gain": 0.0,
+            "held_out_requests": 0
+          },
+          {
+            "fold": 1,
+            "winner": "rival_behind_ge500_yes",
+            "held_out_gain": -9.0,
+            "held_out_requests": 54
+          }
+        ],
+        "totals": {
+          "early": 51,
+          "late": 3,
+          "boards_switched": 12,
+          "wins": 464.0,
+          "risk": 82.0,
+          "delta": -9.0,
+          "main": 0.0,
+          "random": -9.0,
+          "vs_repeat": -7.0,
+          "vs_unchanged": -7.0
+        }
+      }
+    },
+    "vision": {
+      "mod8": {
+        "choices": [
+          {
+            "fold": 0,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": 6.0,
+            "held_out_requests": 16
+          },
+          {
+            "fold": 1,
+            "winner": "other_gap_ge100_no",
+            "held_out_gain": -1.0,
+            "held_out_requests": 25
+          },
+          {
+            "fold": 2,
+            "winner": "adv_ge0p12_yes",
+            "held_out_gain": -10.0,
+            "held_out_requests": 10
+          },
+          {
+            "fold": 3,
+            "winner": "nearest_dx_ge250_no",
+            "held_out_gain": -2.0,
+            "held_out_requests": 10
+          },
+          {
+            "fold": 4,
+            "winner": "nearest_dx_ge250_no",
+            "held_out_gain": 1.0,
+            "held_out_requests": 8
+          },
+          {
+            "fold": 5,
+            "winner": "nearest_dx_ge250_no",
+            "held_out_gain": 3.0,
+            "held_out_requests": 10
+          },
+          {
+            "fold": 6,
+            "winner": "nearest_dx_ge250_no",
+            "held_out_gain": -5.0,
+            "held_out_requests": 20
+          },
+          {
+            "fold": 7,
+            "winner": "away_ge250_no",
+            "held_out_gain": -3.0,
+            "held_out_requests": 12
+          }
+        ],
+        "totals": {
+          "early": 108,
+          "late": 3,
+          "boards_switched": 24,
+          "wins": 462.0,
+          "risk": 84.0,
+          "delta": -11.0,
+          "main": 4.0,
+          "random": -15.0,
+          "vs_repeat": -8.0,
+          "vs_unchanged": -17.0
+        }
+      },
+      "physical_transfer": {
+        "choices": [
+          {
+            "fold": 0,
+            "winner": "ppo",
+            "held_out_gain": 0.0,
+            "held_out_requests": 0
+          },
+          {
+            "fold": 1,
+            "winner": "other_edge_no",
+            "held_out_gain": -21.0,
+            "held_out_requests": 77
+          }
+        ],
+        "totals": {
+          "early": 74,
+          "late": 3,
+          "boards_switched": 16,
+          "wins": 452.0,
+          "risk": 81.0,
+          "delta": -21.0,
+          "main": 0.0,
+          "random": -21.0,
+          "vs_repeat": -19.0,
+          "vs_unchanged": -27.0
+        }
+      }
+    }
+  },
+  "best_naive": {
+    "fused": {
+      "mode": "fused",
+      "rule": "other_gap_ge100_no",
+      "early": 104,
+      "late": 3,
+      "boards_switched": 22,
+      "wins": 488.0,
+      "risk": 86.0,
+      "delta": 15.0,
+      "main": 11.0,
+      "random": 4.0,
+      "vs_repeat": 16.0,
+      "vs_unchanged": 17.0,
+      "delta_pp": 1.562,
+      "delta_lo": -0.625,
+      "delta_hi": 3.958,
+      "delta_simultaneous_lo": -2.396,
+      "delta_simultaneous_hi": 5.521,
+      "vs_unchanged_pp": 1.771,
+      "vs_unchanged_lo": -0.312,
+      "vs_unchanged_hi": 3.958,
+      "vs_unchanged_simultaneous_lo": -2.188,
+      "vs_unchanged_simultaneous_hi": 5.729
+    },
+    "vision": {
+      "mode": "vision",
+      "rule": "nearest_dx_ge250_no",
+      "early": 128,
+      "late": 3,
+      "boards_switched": 28,
+      "wins": 493.0,
+      "risk": 84.0,
+      "delta": 20.0,
+      "main": 20.0,
+      "random": 0.0,
+      "vs_repeat": 21.0,
+      "vs_unchanged": 14.0,
+      "delta_pp": 2.083,
+      "delta_lo": -0.417,
+      "delta_hi": 4.792,
+      "delta_simultaneous_lo": -1.875,
+      "delta_simultaneous_hi": 6.042,
+      "vs_unchanged_pp": 1.458,
+      "vs_unchanged_lo": -0.521,
+      "vs_unchanged_hi": 3.542,
+      "vs_unchanged_simultaneous_lo": -2.5,
+      "vs_unchanged_simultaneous_hi": 5.417
+    }
+  }
+}

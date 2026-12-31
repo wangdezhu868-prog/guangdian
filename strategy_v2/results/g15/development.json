@@ -1,0 +1,943 @@
+{
+  "source": "8f8631f51ba00d35cb5a71690a727110282e134a0f2c140c004d54bafae12bd8",
+  "training": "dd1473a39b328540be936eea7ff3014d3213f66cbeed4ef5bb05c2aa90429b96",
+  "extra": "dc7afebb588bd542e24cc4c2211a902f273f23879665250893305ab27b756c8d",
+  "tables": {
+    "all": {
+      "n": 2880,
+      "layouts": 144,
+      "ppo": 1422,
+      "repeat": 1408,
+      "vision": 1452,
+      "vis_flags": 303,
+      "candidate": {
+        "keep": {
+          "wins": 1449,
+          "flags": 303,
+          "all": {
+            "n": 194,
+            "gain": 25,
+            "loss": 28,
+            "net": -3,
+            "risk": 0,
+            "repeat": -2,
+            "gain_both": 19,
+            "loss_both": 22
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 194,
+            "gain": 25,
+            "loss": 28,
+            "net": -3,
+            "risk": 0,
+            "repeat": -2,
+            "gain_both": 19,
+            "loss_both": 22
+          }
+        },
+        "extra": {
+          "wins": 1464,
+          "flags": 311,
+          "all": {
+            "n": 563,
+            "gain": 111,
+            "loss": 99,
+            "net": 12,
+            "risk": 8,
+            "repeat": 15,
+            "gain_both": 92,
+            "loss_both": 71
+          },
+          "added": {
+            "n": 395,
+            "gain": 83,
+            "loss": 71,
+            "net": 12,
+            "risk": 1,
+            "repeat": 16,
+            "gain_both": 71,
+            "loss_both": 50
+          },
+          "veto": {
+            "n": 168,
+            "gain": 28,
+            "loss": 28,
+            "net": 0,
+            "risk": 7,
+            "repeat": -1,
+            "gain_both": 21,
+            "loss_both": 21
+          }
+        }
+      }
+    },
+    "standard": {
+      "n": 1440,
+      "layouts": 96,
+      "ppo": 722,
+      "repeat": 716,
+      "vision": 765,
+      "vis_flags": 159,
+      "candidate": {
+        "keep": {
+          "wins": 750,
+          "flags": 161,
+          "all": {
+            "n": 91,
+            "gain": 4,
+            "loss": 19,
+            "net": -15,
+            "risk": 2,
+            "repeat": -13,
+            "gain_both": 2,
+            "loss_both": 14
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 91,
+            "gain": 4,
+            "loss": 19,
+            "net": -15,
+            "risk": 2,
+            "repeat": -13,
+            "gain_both": 2,
+            "loss_both": 14
+          }
+        },
+        "extra": {
+          "wins": 742,
+          "flags": 151,
+          "all": {
+            "n": 245,
+            "gain": 37,
+            "loss": 60,
+            "net": -23,
+            "risk": -8,
+            "repeat": -16,
+            "gain_both": 30,
+            "loss_both": 43
+          },
+          "added": {
+            "n": 166,
+            "gain": 26,
+            "loss": 46,
+            "net": -20,
+            "risk": -8,
+            "repeat": -15,
+            "gain_both": 22,
+            "loss_both": 34
+          },
+          "veto": {
+            "n": 79,
+            "gain": 11,
+            "loss": 14,
+            "net": -3,
+            "risk": 0,
+            "repeat": -1,
+            "gain_both": 8,
+            "loss_both": 9
+          }
+        }
+      }
+    },
+    "random": {
+      "n": 1440,
+      "layouts": 96,
+      "ppo": 700,
+      "repeat": 692,
+      "vision": 687,
+      "vis_flags": 144,
+      "candidate": {
+        "keep": {
+          "wins": 699,
+          "flags": 142,
+          "all": {
+            "n": 103,
+            "gain": 21,
+            "loss": 9,
+            "net": 12,
+            "risk": -2,
+            "repeat": 11,
+            "gain_both": 17,
+            "loss_both": 8
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 103,
+            "gain": 21,
+            "loss": 9,
+            "net": 12,
+            "risk": -2,
+            "repeat": 11,
+            "gain_both": 17,
+            "loss_both": 8
+          }
+        },
+        "extra": {
+          "wins": 722,
+          "flags": 160,
+          "all": {
+            "n": 318,
+            "gain": 74,
+            "loss": 39,
+            "net": 35,
+            "risk": 16,
+            "repeat": 31,
+            "gain_both": 62,
+            "loss_both": 28
+          },
+          "added": {
+            "n": 229,
+            "gain": 57,
+            "loss": 25,
+            "net": 32,
+            "risk": 9,
+            "repeat": 31,
+            "gain_both": 49,
+            "loss_both": 16
+          },
+          "veto": {
+            "n": 89,
+            "gain": 17,
+            "loss": 14,
+            "net": 3,
+            "risk": 7,
+            "repeat": 0,
+            "gain_both": 13,
+            "loss_both": 12
+          }
+        }
+      }
+    },
+    "red": {
+      "n": 1440,
+      "layouts": 144,
+      "ppo": 757,
+      "repeat": 746,
+      "vision": 794,
+      "vis_flags": 160,
+      "candidate": {
+        "keep": {
+          "wins": 802,
+          "flags": 156,
+          "all": {
+            "n": 125,
+            "gain": 15,
+            "loss": 7,
+            "net": 8,
+            "risk": -4,
+            "repeat": 7,
+            "gain_both": 12,
+            "loss_both": 6
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 125,
+            "gain": 15,
+            "loss": 7,
+            "net": 8,
+            "risk": -4,
+            "repeat": 7,
+            "gain_both": 12,
+            "loss_both": 6
+          }
+        },
+        "extra": {
+          "wins": 800,
+          "flags": 151,
+          "all": {
+            "n": 254,
+            "gain": 49,
+            "loss": 43,
+            "net": 6,
+            "risk": -9,
+            "repeat": 3,
+            "gain_both": 38,
+            "loss_both": 30
+          },
+          "added": {
+            "n": 146,
+            "gain": 33,
+            "loss": 33,
+            "net": 0,
+            "risk": -12,
+            "repeat": 0,
+            "gain_both": 25,
+            "loss_both": 22
+          },
+          "veto": {
+            "n": 108,
+            "gain": 16,
+            "loss": 10,
+            "net": 6,
+            "risk": 3,
+            "repeat": 3,
+            "gain_both": 13,
+            "loss_both": 8
+          }
+        }
+      }
+    },
+    "white": {
+      "n": 1440,
+      "layouts": 144,
+      "ppo": 665,
+      "repeat": 662,
+      "vision": 658,
+      "vis_flags": 143,
+      "candidate": {
+        "keep": {
+          "wins": 647,
+          "flags": 147,
+          "all": {
+            "n": 69,
+            "gain": 10,
+            "loss": 21,
+            "net": -11,
+            "risk": 4,
+            "repeat": -9,
+            "gain_both": 7,
+            "loss_both": 16
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 69,
+            "gain": 10,
+            "loss": 21,
+            "net": -11,
+            "risk": 4,
+            "repeat": -9,
+            "gain_both": 7,
+            "loss_both": 16
+          }
+        },
+        "extra": {
+          "wins": 664,
+          "flags": 160,
+          "all": {
+            "n": 309,
+            "gain": 62,
+            "loss": 56,
+            "net": 6,
+            "risk": 17,
+            "repeat": 12,
+            "gain_both": 54,
+            "loss_both": 41
+          },
+          "added": {
+            "n": 249,
+            "gain": 50,
+            "loss": 38,
+            "net": 12,
+            "risk": 13,
+            "repeat": 16,
+            "gain_both": 46,
+            "loss_both": 28
+          },
+          "veto": {
+            "n": 60,
+            "gain": 12,
+            "loss": 18,
+            "net": -6,
+            "risk": 4,
+            "repeat": -4,
+            "gain_both": 8,
+            "loss_both": 13
+          }
+        }
+      }
+    },
+    "G11": {
+      "n": 960,
+      "layouts": 96,
+      "ppo": 473,
+      "repeat": 467,
+      "vision": 479,
+      "vis_flags": 84,
+      "candidate": {
+        "keep": {
+          "wins": 479,
+          "flags": 84,
+          "all": {
+            "n": 61,
+            "gain": 9,
+            "loss": 9,
+            "net": 0,
+            "risk": 0,
+            "repeat": -2,
+            "gain_both": 6,
+            "loss_both": 8
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 61,
+            "gain": 9,
+            "loss": 9,
+            "net": 0,
+            "risk": 0,
+            "repeat": -2,
+            "gain_both": 6,
+            "loss_both": 8
+          }
+        },
+        "extra": {
+          "wins": 487,
+          "flags": 90,
+          "all": {
+            "n": 158,
+            "gain": 35,
+            "loss": 27,
+            "net": 8,
+            "risk": 6,
+            "repeat": 12,
+            "gain_both": 30,
+            "loss_both": 19
+          },
+          "added": {
+            "n": 104,
+            "gain": 24,
+            "loss": 17,
+            "net": 7,
+            "risk": 5,
+            "repeat": 12,
+            "gain_both": 21,
+            "loss_both": 10
+          },
+          "veto": {
+            "n": 54,
+            "gain": 11,
+            "loss": 10,
+            "net": 1,
+            "risk": 1,
+            "repeat": 0,
+            "gain_both": 9,
+            "loss_both": 9
+          }
+        }
+      }
+    },
+    "G12": {
+      "n": 1920,
+      "layouts": 48,
+      "ppo": 949,
+      "repeat": 941,
+      "vision": 973,
+      "vis_flags": 219,
+      "candidate": {
+        "keep": {
+          "wins": 970,
+          "flags": 219,
+          "all": {
+            "n": 133,
+            "gain": 16,
+            "loss": 19,
+            "net": -3,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 13,
+            "loss_both": 14
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 133,
+            "gain": 16,
+            "loss": 19,
+            "net": -3,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 13,
+            "loss_both": 14
+          }
+        },
+        "extra": {
+          "wins": 977,
+          "flags": 221,
+          "all": {
+            "n": 405,
+            "gain": 76,
+            "loss": 72,
+            "net": 4,
+            "risk": 2,
+            "repeat": 3,
+            "gain_both": 62,
+            "loss_both": 52
+          },
+          "added": {
+            "n": 291,
+            "gain": 59,
+            "loss": 54,
+            "net": 5,
+            "risk": -4,
+            "repeat": 4,
+            "gain_both": 50,
+            "loss_both": 40
+          },
+          "veto": {
+            "n": 114,
+            "gain": 17,
+            "loss": 18,
+            "net": -1,
+            "risk": 6,
+            "repeat": -1,
+            "gain_both": 12,
+            "loss_both": 12
+          }
+        }
+      }
+    },
+    "fold_0": {
+      "n": 600,
+      "layouts": 30,
+      "ppo": 307,
+      "repeat": 311,
+      "vision": 306,
+      "vis_flags": 54,
+      "candidate": {
+        "keep": {
+          "wins": 306,
+          "flags": 57,
+          "all": {
+            "n": 37,
+            "gain": 3,
+            "loss": 3,
+            "net": 0,
+            "risk": 3,
+            "repeat": 1,
+            "gain_both": 2,
+            "loss_both": 3
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 37,
+            "gain": 3,
+            "loss": 3,
+            "net": 0,
+            "risk": 3,
+            "repeat": 1,
+            "gain_both": 2,
+            "loss_both": 3
+          }
+        },
+        "extra": {
+          "wins": 329,
+          "flags": 63,
+          "all": {
+            "n": 123,
+            "gain": 31,
+            "loss": 8,
+            "net": 23,
+            "risk": 9,
+            "repeat": 23,
+            "gain_both": 27,
+            "loss_both": 7
+          },
+          "added": {
+            "n": 88,
+            "gain": 24,
+            "loss": 8,
+            "net": 16,
+            "risk": 6,
+            "repeat": 15,
+            "gain_both": 21,
+            "loss_both": 7
+          },
+          "veto": {
+            "n": 35,
+            "gain": 7,
+            "loss": 0,
+            "net": 7,
+            "risk": 3,
+            "repeat": 8,
+            "gain_both": 6,
+            "loss_both": 0
+          }
+        }
+      }
+    },
+    "fold_1": {
+      "n": 600,
+      "layouts": 30,
+      "ppo": 298,
+      "repeat": 283,
+      "vision": 309,
+      "vis_flags": 49,
+      "candidate": {
+        "keep": {
+          "wins": 307,
+          "flags": 49,
+          "all": {
+            "n": 47,
+            "gain": 5,
+            "loss": 7,
+            "net": -2,
+            "risk": 0,
+            "repeat": -3,
+            "gain_both": 4,
+            "loss_both": 6
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 47,
+            "gain": 5,
+            "loss": 7,
+            "net": -2,
+            "risk": 0,
+            "repeat": -3,
+            "gain_both": 4,
+            "loss_both": 6
+          }
+        },
+        "extra": {
+          "wins": 321,
+          "flags": 59,
+          "all": {
+            "n": 68,
+            "gain": 17,
+            "loss": 5,
+            "net": 12,
+            "risk": 10,
+            "repeat": 13,
+            "gain_both": 12,
+            "loss_both": 1
+          },
+          "added": {
+            "n": 53,
+            "gain": 14,
+            "loss": 3,
+            "net": 11,
+            "risk": 11,
+            "repeat": 13,
+            "gain_both": 11,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 15,
+            "gain": 3,
+            "loss": 2,
+            "net": 1,
+            "risk": -1,
+            "repeat": 0,
+            "gain_both": 1,
+            "loss_both": 1
+          }
+        }
+      }
+    },
+    "fold_2": {
+      "n": 600,
+      "layouts": 30,
+      "ppo": 292,
+      "repeat": 290,
+      "vision": 304,
+      "vis_flags": 70,
+      "candidate": {
+        "keep": {
+          "wins": 305,
+          "flags": 73,
+          "all": {
+            "n": 69,
+            "gain": 11,
+            "loss": 10,
+            "net": 1,
+            "risk": 3,
+            "repeat": 2,
+            "gain_both": 7,
+            "loss_both": 5
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 69,
+            "gain": 11,
+            "loss": 10,
+            "net": 1,
+            "risk": 3,
+            "repeat": 2,
+            "gain_both": 7,
+            "loss_both": 5
+          }
+        },
+        "extra": {
+          "wins": 302,
+          "flags": 77,
+          "all": {
+            "n": 134,
+            "gain": 19,
+            "loss": 21,
+            "net": -2,
+            "risk": 7,
+            "repeat": 1,
+            "gain_both": 15,
+            "loss_both": 14
+          },
+          "added": {
+            "n": 60,
+            "gain": 8,
+            "loss": 7,
+            "net": 1,
+            "risk": 2,
+            "repeat": 3,
+            "gain_both": 8,
+            "loss_both": 5
+          },
+          "veto": {
+            "n": 74,
+            "gain": 11,
+            "loss": 14,
+            "net": -3,
+            "risk": 5,
+            "repeat": -2,
+            "gain_both": 7,
+            "loss_both": 9
+          }
+        }
+      }
+    },
+    "fold_3": {
+      "n": 540,
+      "layouts": 27,
+      "ppo": 252,
+      "repeat": 248,
+      "vision": 271,
+      "vis_flags": 57,
+      "candidate": {
+        "keep": {
+          "wins": 268,
+          "flags": 52,
+          "all": {
+            "n": 28,
+            "gain": 3,
+            "loss": 6,
+            "net": -3,
+            "risk": -5,
+            "repeat": -3,
+            "gain_both": 3,
+            "loss_both": 6
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 28,
+            "gain": 3,
+            "loss": 6,
+            "net": -3,
+            "risk": -5,
+            "repeat": -3,
+            "gain_both": 3,
+            "loss_both": 6
+          }
+        },
+        "extra": {
+          "wins": 262,
+          "flags": 50,
+          "all": {
+            "n": 107,
+            "gain": 19,
+            "loss": 28,
+            "net": -9,
+            "risk": -7,
+            "repeat": -7,
+            "gain_both": 17,
+            "loss_both": 20
+          },
+          "added": {
+            "n": 72,
+            "gain": 15,
+            "loss": 17,
+            "net": -2,
+            "risk": -8,
+            "repeat": 1,
+            "gain_both": 13,
+            "loss_both": 10
+          },
+          "veto": {
+            "n": 35,
+            "gain": 4,
+            "loss": 11,
+            "net": -7,
+            "risk": 1,
+            "repeat": -8,
+            "gain_both": 4,
+            "loss_both": 10
+          }
+        }
+      }
+    },
+    "fold_4": {
+      "n": 540,
+      "layouts": 27,
+      "ppo": 273,
+      "repeat": 276,
+      "vision": 262,
+      "vis_flags": 73,
+      "candidate": {
+        "keep": {
+          "wins": 263,
+          "flags": 72,
+          "all": {
+            "n": 13,
+            "gain": 3,
+            "loss": 2,
+            "net": 1,
+            "risk": -1,
+            "repeat": 1,
+            "gain_both": 3,
+            "loss_both": 2
+          },
+          "added": {
+            "n": 0,
+            "gain": 0,
+            "loss": 0,
+            "net": 0,
+            "risk": 0,
+            "repeat": 0,
+            "gain_both": 0,
+            "loss_both": 0
+          },
+          "veto": {
+            "n": 13,
+            "gain": 3,
+            "loss": 2,
+            "net": 1,
+            "risk": -1,
+            "repeat": 1,
+            "gain_both": 3,
+            "loss_both": 2
+          }
+        },
+        "extra": {
+          "wins": 250,
+          "flags": 62,
+          "all": {
+            "n": 131,
+            "gain": 25,
+            "loss": 37,
+            "net": -12,
+            "risk": -11,
+            "repeat": -15,
+            "gain_both": 21,
+            "loss_both": 29
+          },
+          "added": {
+            "n": 122,
+            "gain": 22,
+            "loss": 36,
+            "net": -14,
+            "risk": -10,
+            "repeat": -16,
+            "gain_both": 18,
+            "loss_both": 28
+          },
+          "veto": {
+            "n": 9,
+            "gain": 3,
+            "loss": 1,
+            "net": 2,
+            "risk": -1,
+            "repeat": 1,
+            "gain_both": 3,
+            "loss_both": 1
+          }
+        }
+      }
+    }
+  }
+}

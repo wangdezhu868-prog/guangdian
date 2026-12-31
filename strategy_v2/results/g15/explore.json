@@ -1,0 +1,29 @@
+{
+  "primary": "dd1473a39b328540be936eea7ff3014d3213f66cbeed4ef5bb05c2aa90429b96",
+  "code": {
+    "g15_extra.py": "e19683669f2cc4d6c36c27f63505dcfa8b319560bb08f9ca2d3391ed00df0e76",
+    "g15_expand_fit.py": "f207c85f26fd567b72960124c7dc3975afa32a02532935f0899b34a83c185f8a"
+  },
+  "exploratory": "Additional variants defined after the negative initial development screen. Same G11 and G12 training boards. Every legal, unheld t20. Outcome advantage vs t24 continuation minus .10 times own-flag change. Direct regression or fit residual relative to G11. Keep normal t24.",
+  "variants": [
+    [
+      "forest",
+      false
+    ],
+    [
+      "forest",
+      true
+    ],
+    [
+      "ridge",
+      true
+    ]
+  ],
+  "cutoffs": [
+    0.02,
+    0.05,
+    0.08,
+    0.11
+  ],
+  "selection": "5-fold by board, maximize lower paired net win across two PPO continuations minus board SE. Require >=40 extra early interventions. Tie prefer fewer flags, then fewer changes."
+}

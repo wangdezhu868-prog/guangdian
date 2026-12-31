@@ -1,0 +1,99 @@
+{
+  "opportunities": 289,
+  "active_interventions": 222,
+  "horizons": [
+    {
+      "seconds": 0.6,
+      "live": 222,
+      "changed": 2,
+      "p_live": 1.0,
+      "p_changed_live": 0.04063963517546654,
+      "model": {
+        "original_accuracy": 0.6351351351351351,
+        "original_brier": 0.5355416536331177,
+        "intervention_accuracy": 0.6486486486486487,
+        "intervention_brier": 0.529639720916748,
+        "joint_brier": 0.00906869675964117,
+        "conditional_brier": 0.00906869675964117
+      },
+      "prior": {
+        "original_accuracy": 0.3063063063063063,
+        "original_brier": 0.7470721006393433,
+        "intervention_accuracy": 0.3153153153153153,
+        "intervention_brier": 0.7462790012359619,
+        "joint_brier": 0.010092583484947681,
+        "conditional_brier": 0.010092583484947681
+      }
+    },
+    {
+      "seconds": 1.2,
+      "live": 222,
+      "changed": 37,
+      "p_live": 1.0,
+      "p_changed_live": 0.12698327004909515,
+      "model": {
+        "original_accuracy": 0.6801801801801802,
+        "original_brier": 0.4852691888809204,
+        "intervention_accuracy": 0.5990990990990991,
+        "intervention_brier": 0.5676594972610474,
+        "joint_brier": 0.12771804630756378,
+        "conditional_brier": 0.12771804630756378
+      },
+      "prior": {
+        "original_accuracy": 0.33783783783783783,
+        "original_brier": 0.7140350937843323,
+        "intervention_accuracy": 0.28378378378378377,
+        "intervention_brier": 0.7158058881759644,
+        "joint_brier": 0.13941217958927155,
+        "conditional_brier": 0.13941217958927155
+      }
+    },
+    {
+      "seconds": 2.4,
+      "live": 202,
+      "changed": 118,
+      "p_live": 0.8951825499534607,
+      "p_changed_live": 0.47800639271736145,
+      "model": {
+        "original_accuracy": 0.46396396396396394,
+        "original_brier": 0.681756854057312,
+        "intervention_accuracy": 0.5135135135135135,
+        "intervention_brier": 0.6448198556900024,
+        "joint_brier": 0.2138732224702835,
+        "conditional_brier": 0.22450467944145203
+      },
+      "prior": {
+        "original_accuracy": 0.40540540540540543,
+        "original_brier": 0.7469536662101746,
+        "intervention_accuracy": 0.5,
+        "intervention_brier": 0.6921989917755127,
+        "joint_brier": 0.25930115580558777,
+        "conditional_brier": 0.2548880875110626
+      }
+    }
+  ],
+  "predicted": [
+    0.1356649100780487,
+    -0.03293035551905632
+  ],
+  "actual": [
+    0.045045044273138046,
+    -0.03153153136372566
+  ],
+  "mse": [
+    0.4210728108882904,
+    0.18249262869358063
+  ],
+  "timing": {
+    "20": {
+      "n": 217,
+      "net": 12,
+      "flags": -7
+    },
+    "24": {
+      "n": 5,
+      "net": -2,
+      "flags": 0
+    }
+  }
+}

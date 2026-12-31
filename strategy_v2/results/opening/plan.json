@@ -1,0 +1,35 @@
+{
+  "plan": "7762e95b9751170a641c3a2785a6c4dbd0e9213c13e4d845cce30721d08b7926",
+  "source": "5bdc194b388b9b72ee95405105bde0166f9c82de51ecd0e22e1d58440fc9d811",
+  "domains": {
+    "standard": [
+      17000000,
+      false
+    ],
+    "dr": [
+      17010000,
+      true
+    ]
+  },
+  "n": 64,
+  "time": 134,
+  "policies": [
+    "read",
+    "wait",
+    "repeat",
+    "direct"
+  ],
+  "rivals": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender"
+  ],
+  "change": "Only when the first read move at t=20.1 is stage 1. wait = prime base through 24.9, direct = prime direct. No other early acts changed.",
+  "target": "Independent screen read stage 1, all four policies valid. Each side is independently eligible and retained. Include all screened regardless of replay trigger.",
+  "primary": "Wait minus mean of read and duplicate, final wins including shared PPO tiebreak. 16384 paired layout bootstrap within domain. Require positive lower 95% bound. Direct is secondary. Report both single controls, early score and invalid sensitivity."
+}

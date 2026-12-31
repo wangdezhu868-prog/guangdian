@@ -1,0 +1,85 @@
+{
+  "files": {
+    "finish294_trial.py": "00cfb2deed68b75b909b975bc503abd2d3ca9dbd4e6a5d7511f18a7fcd14bcea",
+    "finish294_eval.py": "d5e85cd06e326584084fe260aa623d68b8d47108a148361e9638324f9382bdbf",
+    "finish294_preflight.py": "e2b89dfb66eb617692c8435e6c414317b6ad74d3f9f1b58b59edf025ad715fb4",
+    "finish294.py": "703c3bb780822683478fefbc4f46788c78ed7c65dbd19d7598a35b27096969a5",
+    "duel294_live.py": "d348f47b489ee3fe43fa7f8eb60f2a5d5a343f422d04e7282deed863d530ceed",
+    "results/duel294/blind.onnx": "c2d84df21afcf61e4c2941ef1e24bff349960fe008c21acd5e2f9ead52f9916d",
+    "results/duel294/blind.json": "ea90e9eea887a0e05f8822cac4d1b8c3eca3f0afaa5b6f4ab0000412966d37d2",
+    "results/finish294/cart.npz": "1bd9d10b3cd3c4dc7b80ef1f79ad37da5a509ace9b45258eee080864ca2dc066",
+    "results/finish294/model.json": "7405f0538d759c4e3c7729c1a468531d378b0cdfca59d7ec3eb2a7a46991ee66",
+    "results/shift294/seal.json": "efc41dd727609884a7be31b5560003d34b08aeda7e500b96a3daafb2e3d96f4f",
+    "results/duel294/deployment/seal.json": "401c1d693008fa3780b30f006b2505166e7badb6b267514dbed8e7cb07e54bdf"
+  },
+  "sets": {
+    "fixed": [
+      53010000,
+      false,
+      24
+    ],
+    "noise": [
+      53020000,
+      true,
+      24
+    ]
+  },
+  "arms": [
+    "whole",
+    "cart36",
+    "blind36",
+    "replay"
+  ],
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender",
+    "read",
+    "press",
+    "chase",
+    "returner"
+  ],
+  "fields": [
+    "rival_x",
+    "rival_y",
+    "own_goal",
+    "other_goal",
+    "ram",
+    "pin",
+    "restart",
+    "x",
+    "y",
+    "rival_cmd_x",
+    "rival_cmd_y",
+    "cmd_x",
+    "cmd_y",
+    "stage",
+    "intent",
+    "draw_hits",
+    "recall_hits",
+    "switches",
+    "flank",
+    "avoidance"
+  ],
+  "ticks": [
+    240,
+    400,
+    600,
+    680,
+    700,
+    740
+  ],
+  "dt": 0.15,
+  "operation": "Per-world random rewind order with a common 36s initial state. Replay target rotates by board, same across all sides and rivals. Full per-tick qpos, qvel and command checks. Additional equal-history checks between active policies. Replay is never a sample.",
+  "outcome": "External 8 roles. Final wins include actual shared PPO gold only on regulation draws. No win for unresolved gold. Match alert includes gold only when played. Internal 4 roles use regulation only. Retain restart incidents.",
+  "primary": "Both policies vs whole, all valid in matched four arms. Pool fixed and noise using board-stratified bootstrap 16384 replicates, Bonferroni 97.5% two-sided interval per comparison. Require lower >0 and no increase in alert games or replay discrepancy. Pair-specific healthy, separate domains, regular-only and internal secondary.",
+  "deployment": "At 36 s choose the frozen CART's whole/early_tree/anticipate identity once. Use that controller's live local decision on every one of 36/60/90 s. Blind36 is eligible at 60/90 s only after a nonzero blind request at 36 s. Eligibility tests the first request, not the resulting physical mode. If the first request is zero, continue whole permanently. Otherwise reevaluate blind at both later times even after a zero follow-up. All arms return to the frozen whole policy at 102,105,111 s with their own live prefixes. Positive requests trigger the shared 64-tick motion guard.",
+  "end_points": "For each comparison require strictly positive 97.5% two-sided stratified paired bootstrap lower bound on final win difference, no net extra match alert games including played gold, and exact valid replay. No promotion on secondary contrasts.",
+  "sensors": "No policy sees board index, policy role, gold, actual score, future choices, physical state or a controller tag of an opposing robot. Blind excludes only the added counterfactual response head from auxiliary loss and valuation.",
+  "group": "Two domains, regular seed +800000 for PPO shared gold. Report four-way healthy primary, pairwise sensitivity, internal regulation and external regulation. Repeat rotates by layout across whole/cart36/blind36."
+}

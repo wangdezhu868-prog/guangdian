@@ -1,0 +1,82 @@
+{
+  "seeds": {
+    "main_A": 28710000,
+    "main_B": 28710000,
+    "random_A": 28710000,
+    "random_B": 28710000
+  },
+  "dr": 28719003,
+  "arms": [
+    "ppo",
+    "repeat",
+    "race",
+    "late"
+  ],
+  "rivals": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid",
+    "buzzer"
+  ],
+  "starts_per_batch": 480,
+  "layouts": 48,
+  "previous": "63d3db30a6507cdec6aae2598fc298883d78f04a5e1d0fc113330ef414f98b03",
+  "weights": "3d546ccea785972cc18d3648ca54ad36959e0600565f8ef4089ad1fdf8fc19dc",
+  "training": "59f13902f0a3e2259ebde6168c3e2ae35ccb7bda686414ddd89b185c0a1ecaf6",
+  "sources": {
+    "g12_gpu.py": "a1eab462206e5a0943e951b19a15fad61e6c99dd56bbfb5a7b69e7ae03553821",
+    "g12_plan.py": "df23ee4558ba91be0478302810f292f8f557abf89f0203fd22098c53369cefc5",
+    "g11_gpu.py": "856575b12ad64e491ff280bfddae1b1b4ffa74104c8c8f3abe6135f680b4788d",
+    "g11_report.py": "bbb0f5e7795c524b1cabff12b0198c1dae0b88b87a94c372b30012b4e3cb296a",
+    "g11_data.py": "123f9001695d3e026b4cd6934c9f1c3b2727079241001e350ffea5561bfe47ec",
+    "g11_policy.py": "f2833b08925bde614b7be348f6d71e1e94e1455fbaf823e980a4e1d74d3f5169",
+    "g9_gpu.py": "99dafb6587b6534d5c3d12fc74612bd8c5851f232fe99be3fb249fb4313e8128",
+    "g9_data.py": "9b12b0f107a6ca58265a0258366d713f482ea6c74c7472264ccfd8e4c640fbdc",
+    "g10_data.py": "184b5eca1764d9b2a139360226602ea70f9f6bf7c3087168e0cc182c76bf6af0",
+    "g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+    "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+    "results/g11_audit/NEXT.md": "decd3b8eeff8d9a95431abaab8651944ff3d8297631f683d143bccb2b1d67fb5",
+    "results/g11_audit/mirror.py": "3eeaaf102b6d01c153e0b2c924dffa19095a698d850784370313aefab6ab38f8"
+  },
+  "extra_ticks": [
+    48,
+    50,
+    52,
+    54,
+    56,
+    58,
+    60,
+    62,
+    64,
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    80,
+    82,
+    84,
+    86,
+    88,
+    90,
+    92,
+    94,
+    96,
+    98,
+    100
+  ],
+  "bootstrap": {
+    "seed": 240129,
+    "draws": 16384,
+    "units": "Unique 48 layout seeds. Both domains, both transforms, five rivals, both roles jointly. Paired percentile interval 2.5..97.5."
+  },
+  "primary": "vision100 vs first PPO. At 3.00 s approve G11 vision early only if other_gap < 100 mm. Else follow PPO and reconsider G11 vision late at 3.60. Once only. No change to presets. 60 s pure wins over all starts, carry original PPO if no switch. Risk indicator any own foul flag.",
+  "comparisons": "G11 vision, fused, fused100, unconditional PPO repeat, paired repeat only on requests. Splits by domain, transform, color, opponent, mirror paired strata. Timing is descriptive.",
+  "mirror": "Same seed. B from A after reset before observation, (3-x,2-y,3-color), retain piece order and values. Candidate red 0 then white 1. Both use 294 mm fixed yaw, camera opponent and shared localization.",
+  "exclusion": "Require all four arms, domains, transforms, opponents and roles healthy for each retained base seed. No release unless all 48 seeds complete.",
+  "eligibility": "No automatic deployment. Require lower 95% bound >0, positive in both domains, colors and transforms, no increase in any-flag count overall, no reversal vs PPO repeat on requests."
+}

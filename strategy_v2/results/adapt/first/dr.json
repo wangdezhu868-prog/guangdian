@@ -1,0 +1,100 @@
+{
+  "first_seed": 16910000,
+  "layouts": 48,
+  "gold_offset": 800000,
+  "opponents": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender"
+  ],
+  "models": [
+    "br2",
+    "flow"
+  ],
+  "sensors": "shared pose, rival velocities from differenced observations for both",
+  "shared_localization": true,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "order": "pair, board, red then white; state and score candidate first, regular winner global",
+  "primary": "Paired points, regulation draws half for self-play, shared gold for external",
+  "sha256": {
+    "strategy_v2/arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "strategy_v2/match_runner.py": "75e51aa4eba49fd231812520d5cc2a1ced8e08c8cc62b1f63bae513c0cecab26",
+    "strategy_v2/opponent_model.py": "78809f704b03df92c07008937e1b350ebff5b927d2e5539c70d779705f89fcc6",
+    "strategy_v2/belief.py": "117231b54c1f4ade032e9045545212c2a19b3092eefe92d9a90191d7c1558487",
+    "strategy_v2/skills.py": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+    "strategy_v2/obs_builder.py": "10b67c81bebe6b2fccc40f16ab7794cf897b7a13b189951bd796aa01a2549cbd",
+    "strategy_v2/legacy_adapter.py": "a51c0ee970f05c43640f27fb0b3569b31fbb69514a1577af32a6614ee7e0834d",
+    "strategy_v2/policy_net.py": "f5df3835497bc2fc115517d035c79946e748e933b53ed8fdf11411c6d7ce2bd7",
+    "strategy_v2/hysteresis_switcher.py": "46f689a1b69732b3721f18aef5d0b5b60196e03acfcdf3a0b12a19e7a52ce6ee",
+    "strategy_v2/paired_review.py": "caacdfd9049c54ea7b54ce931507cd998943f7a56fe87accd679ed5f7339deeb",
+    "strategy_v2/benchmark_v2.py": "1eb69b7392d2621273f434b09e5dfdbede0f9cec4fde7f4ff12dd72d7cb27194",
+    "strategy_v2/portable/__init__.py": "b30713aac0fd2a930bf373fcef2cdb1879b36628705c91299a7321016c271794",
+    "strategy_v2/portable/belief.py": "9b2338427a750ab2b49e0a891d6a023e4a0df4a5022c37bc57b49642155e80d3",
+    "strategy_v2/portable/bundle.py": "2a789b8fcbed2f0b1ed79edfd654538b6a8b3b6a128830c2ae19f044e773b9cf",
+    "strategy_v2/portable/hysteresis_switcher.py": "590bd31524f5106ef493672740e5d61753be3086da4376dcbca0e15af5508d20",
+    "strategy_v2/portable/obs_builder.py": "aa69f08641cdbf2117ccec69d00334a9a02ffe77c7979388b508bd5a4410dc3c",
+    "strategy_v2/portable/opponent_model.py": "1d55e3231602525897049c2955302fa654fd889036e5b2ff04e7d15a641b6870",
+    "strategy_v2/portable/skills.py": "bfd3f150ca2ca2ea73444066fa74fa963c999b7f1fdc4de83bda5d3acdf022b4",
+    "strategy_v2/results/ppo_generalist/policy_best.pt": "09b0b5fb98c5ee1eca51222a60c955314e3bbb9d2a17f799e83a31a4ad5e1e72",
+    "strategy_v2/results/psro_league/br_round_2/policy_best.pt": "085d490322f26ab1460baccb7ffe89f8f9adc00f2abefa1bb373ca571aec2bc2",
+    "strategy_v2/results/psro_league/br_round_3/policy_best.pt": "a71d254ef79c3a94d718d18b5706a2e2096ebb1b9b27edf7a1ee5fd3903da48a",
+    "strategy_v2/results/psro_league/bpr_bundle.json": "19a840eb41babfef855d49e3e228445e2208a37818b7eeffb3d378f3df99a700",
+    "strategy_v2/results/psro_league/br_round_1/policy_best.pt": "ec6f92f60f7c86f0c13db4ba92f1c6cd4323bec96fb7937b6e7683f37a9dec88",
+    "win_lab/device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+    "win_lab/warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f",
+    "win_lab/device_policy.py": "908550c344cfd6c548f2d8eb240ea679ff35f5c326935403b1ef14d68d22e815",
+    "win_lab/device_mixtures.py": "c54caa7d1e95dff4551fca7d5ff813fca4472a2af6ffb9ff5e14fe52f8457825",
+    "win_lab/results/device_campaign/best_adaptive.json": "587950c02fbdcb9944f444ba00b8ff6757919864ce34a28e46ea8de1302b3ce0",
+    "strategy_v2/feint_arena.py": "f7764651c6c1fedff4c752dee40806142072be0d9096829ca52a9e2d9314581d",
+    "strategy_v2/feint_motion.py": "89895a465a7f6fda9ac131e0cbf0d2b98e801f397f2ff8cfac2021928f11c239",
+    "strategy_v2/feint_plan.py": "fec7b21ebe1e61c7aeb263a1ac8eae242eeaf1e8b87e3ee46c96e1e68c95aa6e",
+    "strategy_v2/flow_net.py": "09f36548e5457f5a540aefbd742feae660c17ef6590e195acbb651ef7b18544d",
+    "strategy_v2/flow_features.py": "24173fa9af6947c3b166195f020ed88d81c4764d7ff0a3d397c277fc0c1765fc",
+    "strategy_v2/exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+    "strategy_v2/closing.py": "0830c1e9222abaaf4bc4838c8b374ec7b1541833ea4eebe247c26bc2141639c8",
+    "strategy_v2/results/flow/model.pt": "7efa1a6d9092d5f73584ff03d3f931758a9aaf0fb1fda6d6f2d77167bb0204e3"
+  },
+  "seed": 16910000,
+  "dr": true,
+  "pairs": [
+    [
+      "read",
+      "buzzer"
+    ],
+    [
+      "read",
+      "br3"
+    ],
+    [
+      "read",
+      "ppo"
+    ],
+    [
+      "read",
+      "raid"
+    ],
+    [
+      "read",
+      "br2"
+    ],
+    [
+      "read",
+      "shadow"
+    ],
+    [
+      "read",
+      "mirror"
+    ],
+    [
+      "read",
+      "defender"
+    ]
+  ],
+  "hash": "212e35be162d5df4551553a2d5a87c65734a5be181fc70f4a2dc95d9458c5e3f",
+  "protocol": "ad6aa013f3b2bb2777495c25c3288d6d7e4feb65b3abf96acdaddb0c9516be88"
+}

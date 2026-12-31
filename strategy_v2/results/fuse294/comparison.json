@@ -1,0 +1,43 @@
+{
+  "protocol": "68e6056f00d0a92bc6f95e66eb656a4ba3edd36bea9b96e1a14ff9d10b287857",
+  "nets": {
+    "local": "880bec8e80d0939e4adad82204d0d97876c9c4c7ea7c784b1461145e4cea3044",
+    "fused": "b998b1eaf277876aa2045f1af873c2d27d9bbf045a8c7627ce0e8f673f7435dc"
+  },
+  "plan": "7004ac71e35e2dadce96e904d8dbc11a043da478ab5cc4ffb695e8f0ed809628",
+  "source": {
+    "fuse294_eval": "a4a15e8873f4df4669fc51c4aa766c31fbc12e097a1924ae9a5f048f5ca1169d",
+    "fuse294_metrics": "302843ce32163b4b94dd4cdacfd58915dd6c4d88bc0b1f6aa42c39a5fe947f30",
+    "fuse294_policy": "5d8379338f68abaf0365388fd5e7b1979ed4c3378483ec46067f4767112782cb",
+    "fuse294_fields": "46d8f43599c811842aacd90dc5aa58e57c890b0614c3e3f7c88e4721c0fa1bbc",
+    "fuse294_net": "61246eba46949a10823f8066db03f4efe0dbb414934ea79c3a7ca72349f249b4",
+    "stable294_eval": "25349116bc0d5f10e0583d86ba235f2479c16e9b645b9bd827b62c4c8557b169",
+    "whole294_eval": "b5ebeb38eccc586eb7af9b85faacfb3ae7e0012433f2939b125b9bfd997d8518",
+    "watch_metric": "c6d6411227858a1d4d265cee1c73adfa4823df5ecf9c8ced92d79eef8c1b126a",
+    "reply294_policy": "22f7b3e19ae78e542ee89bf5f7594f324b3f72f6b399b0d446ed18141d506d66",
+    "reserve_backward": "c13ab90273af2b8b15e8e9d77fe60f9bdb2fd810eba03f89fce14ec9531c318a",
+    "pulse_data": "0f438b2ed9636d97055c9fe7f9be18cf43a0c9156595eb5a501689b339c4e93b",
+    "stable294_routes": "23981a0e1ee47f3f3761d64063b1941b3ca84e9d310639be6c9acd8831833734",
+    "stable294_far": "13a137485d4d69238dac196f6a3561501970d260913fed84c54f13efa723b505",
+    "stable294_data": "eefcea23b1b2705fa808c4d3fc8505c071c1606168f7d8fe53b42af3e0c67c99",
+    "stable294_policy": "32fe27829e888983dd63f706e2f78896f6933481d8ada11b39bedcc27c25ff2a"
+  },
+  "methods": [
+    "whole",
+    "mean_gate",
+    "safe_net",
+    "fused",
+    "local",
+    "selective",
+    "repeat",
+    "commit",
+    "fused_only105",
+    "fused_only111"
+  ],
+  "targets": [
+    "mean_gate",
+    "fused",
+    "local"
+  ],
+  "rule": "See design.json. Supplemental contrasts include open-loop commit, one-stage-only, mean vs conservative. No tuning on these layouts. Quality uses common eligible parents reached by fused."
+}

@@ -1,0 +1,29 @@
+{
+  "settings": {
+    "mask": 2,
+    "options": [
+      "CONSTRAINT"
+    ],
+    "versions": {
+      "warp-lang": "1.17.0",
+      "mujoco-warp": "4.0.1",
+      "mujoco": "4.0.1"
+    },
+    "source": "1673e66f20c0813963f61f2d22672b706707213c6abfaad11ee03a42fdb142d7",
+    "arena": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "flags": 11,
+    "solver": "5e03972d7934d1077f75ac36df6f2528f0b3927e8984beae0d50a9576b2db922",
+    "constraint": "5157e4f58c072f81db3a6c96e70c589fbb3a303922f5fc1db84451e43c45538c",
+    "modules": {
+      "stable294_engine": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+      "stable294_sparse": "7e7a1eda54bd78f8df3f2cc384cffc93575646ac009cdfacb0a89dd90d5238ed",
+      "stable294_rows": "59080493607503a5cfb31b3b0ef1170aa4a637bc01b25c287fb407e81202acab"
+    },
+    "method": "Standard Newton reassembly; per-world sparse contact row rank by geom and contact coordinates. One contact lane and one Hessian group per world. Raw contact list is not sorted."
+  },
+  "patch": {
+    "entry": "strategy_v2.stable294_engine:install",
+    "sha256": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136"
+  },
+  "protocol": "e6aa3e4feac641caca58b6480735aba0f0382f553b72ebab1f6b2bc3b7f3540e"
+}

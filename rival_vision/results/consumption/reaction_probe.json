@@ -1,0 +1,672 @@
+{
+  "input_sha256": "0a0f793e3d19808bfb5c29aa97e24f85e05db4c63a83bec46ecc60ca12853e89",
+  "runs": [
+    {
+      "source": "synthetic",
+      "golden": false,
+      "start_ns": 122150056165700,
+      "end_ns": 122152761451700,
+      "session_sha256": null,
+      "run_id": "shadow-red-122150056165700",
+      "scope": "shadow_no_gates",
+      "transmitted": 0,
+      "network_forward": "unrecorded",
+      "causal_effect": "unknown",
+      "measured_policy_time": true,
+      "delivered": 10,
+      "used": 10,
+      "not_used": 0,
+      "late": 0,
+      "first_delivered_exposure_ns": 122150256165700,
+      "first_used_exposure_ns": 122150256165700,
+      "call_count": 12,
+      "call_ms": {
+        "n": 12,
+        "p50": 2.49,
+        "p95": 5.202794999999998,
+        "maximum": 6.7566,
+        "rmse": 3.169972973990998
+      },
+      "schedules": {},
+      "events": [
+        {
+          "exposure_ns": 122150256165700,
+          "ready_ns": 122150397188200,
+          "delivered_ns": 122150416558200,
+          "used_ns": 122150416558200,
+          "done_ns": 122150423314800,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 160.3925,
+          "ready_to_use_ms": 19.37,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122150406165700,
+          "ready_ns": 122150515389400,
+          "delivered_ns": 122150560378500,
+          "used_ns": 122150560378500,
+          "done_ns": 122150562249000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 154.2128,
+          "ready_to_use_ms": 44.9891,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122150556165700,
+          "ready_ns": 122150653174300,
+          "delivered_ns": 122150740536600,
+          "used_ns": 122150740536600,
+          "done_ns": 122150744141200,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 184.3709,
+          "ready_to_use_ms": 87.3623,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122150706165700,
+          "ready_ns": 122150826209800,
+          "delivered_ns": 122150864652300,
+          "used_ns": 122150864652300,
+          "done_ns": 122150866203000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 158.4866,
+          "ready_to_use_ms": 38.4425,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122150856165700,
+          "ready_ns": 122150962748300,
+          "delivered_ns": 122151021492400,
+          "used_ns": 122151021492400,
+          "done_ns": 122151024545100,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 165.3267,
+          "ready_to_use_ms": 58.7441,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122151756165700,
+          "ready_ns": 122151849242000,
+          "delivered_ns": 122151922085600,
+          "used_ns": 122151922085600,
+          "done_ns": 122151926017100,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 165.9199,
+          "ready_to_use_ms": 72.8436,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122151906165700,
+          "ready_ns": 122152020590600,
+          "delivered_ns": 122152060190200,
+          "used_ns": 122152060190200,
+          "done_ns": 122152062247100,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 154.0245,
+          "ready_to_use_ms": 39.5996,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122152056165700,
+          "ready_ns": 122152158346900,
+          "delivered_ns": 122152231359700,
+          "used_ns": 122152231359700,
+          "done_ns": 122152234411900,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 175.194,
+          "ready_to_use_ms": 73.0128,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122152206165700,
+          "ready_ns": 122152329633900,
+          "delivered_ns": 122152381309400,
+          "used_ns": 122152381309400,
+          "done_ns": 122152383068500,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 175.1437,
+          "ready_to_use_ms": 51.6755,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122152356165700,
+          "ready_ns": 122152465862800,
+          "delivered_ns": 122152507855200,
+          "used_ns": 122152507855200,
+          "done_ns": 122152510778300,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 151.6895,
+          "ready_to_use_ms": 41.9924,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        }
+      ],
+      "calls": [
+        {
+          "tick_ns": 122150416558200,
+          "done_ns": 122150423314800,
+          "duration_ms": 6.7566,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122150560378500,
+          "done_ns": 122150562249000,
+          "duration_ms": 1.8705,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122150740536600,
+          "done_ns": 122150744141200,
+          "duration_ms": 3.6046,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122150864652300,
+          "done_ns": 122150866203000,
+          "duration_ms": 1.5507,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122151021492400,
+          "done_ns": 122151024545100,
+          "duration_ms": 3.0527,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122151161553700,
+          "done_ns": 122151163487700,
+          "duration_ms": 1.934,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122151922085600,
+          "done_ns": 122151926017100,
+          "duration_ms": 3.9315,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122152060190200,
+          "done_ns": 122152062247100,
+          "duration_ms": 2.0569,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122152231359700,
+          "done_ns": 122152234411900,
+          "duration_ms": 3.0522,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122152381309400,
+          "done_ns": 122152383068500,
+          "duration_ms": 1.7591,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122152507855200,
+          "done_ns": 122152510778300,
+          "duration_ms": 2.9231,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122152663910900,
+          "done_ns": 122152665438900,
+          "duration_ms": 1.528,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid"
+        }
+      ]
+    },
+    {
+      "source": "synthetic",
+      "golden": true,
+      "start_ns": 122153165583000,
+      "end_ns": 122155867751600,
+      "session_sha256": null,
+      "run_id": "shadow-red-122153165583000",
+      "scope": "shadow_no_gates",
+      "transmitted": 0,
+      "network_forward": "unrecorded",
+      "causal_effect": "unknown",
+      "measured_policy_time": true,
+      "delivered": 10,
+      "used": 10,
+      "not_used": 0,
+      "late": 0,
+      "first_delivered_exposure_ns": 122153365583000,
+      "first_used_exposure_ns": 122153365583000,
+      "call_count": 15,
+      "call_ms": {
+        "n": 15,
+        "p50": 0.7205,
+        "p95": 1.1281299999999999,
+        "maximum": 1.1436,
+        "rmse": 0.7439689209458507
+      },
+      "schedules": {},
+      "events": [
+        {
+          "exposure_ns": 122153365583000,
+          "ready_ns": 122153463607700,
+          "delivered_ns": 122153516396000,
+          "used_ns": 122153516396000,
+          "done_ns": 122153516862000,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 150.813,
+          "ready_to_use_ms": 52.7883,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122153515583000,
+          "ready_ns": 122153613899300,
+          "delivered_ns": 122153672098000,
+          "used_ns": 122153672098000,
+          "done_ns": 122153673241600,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 156.515,
+          "ready_to_use_ms": 58.1987,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122153665583000,
+          "ready_ns": 122153776260900,
+          "delivered_ns": 122153828564400,
+          "used_ns": 122153828564400,
+          "done_ns": 122153829026200,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 162.9814,
+          "ready_to_use_ms": 52.3035,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122153815583000,
+          "ready_ns": 122153911757800,
+          "delivered_ns": 122153967926000,
+          "used_ns": 122153967926000,
+          "done_ns": 122153969008700,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 152.343,
+          "ready_to_use_ms": 56.1682,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122153965583000,
+          "ready_ns": 122154072401900,
+          "delivered_ns": 122154123222100,
+          "used_ns": 122154123222100,
+          "done_ns": 122154123979900,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 157.6391,
+          "ready_to_use_ms": 50.8202,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122154865583000,
+          "ready_ns": 122154966840700,
+          "delivered_ns": 122155024380200,
+          "used_ns": 122155024380200,
+          "done_ns": 122155024892200,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 158.7972,
+          "ready_to_use_ms": 57.5395,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122155015583000,
+          "ready_ns": 122155124352100,
+          "delivered_ns": 122155180655500,
+          "used_ns": 122155180655500,
+          "done_ns": 122155181422800,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 165.0725,
+          "ready_to_use_ms": 56.3034,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122155165583000,
+          "ready_ns": 122155264800700,
+          "delivered_ns": 122155320870100,
+          "used_ns": 122155320870100,
+          "done_ns": 122155321297800,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 155.2871,
+          "ready_to_use_ms": 56.0694,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122155315583000,
+          "ready_ns": 122155419334400,
+          "delivered_ns": 122155474305100,
+          "used_ns": 122155474305100,
+          "done_ns": 122155475025600,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 158.7221,
+          "ready_to_use_ms": 54.9707,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        },
+        {
+          "exposure_ns": 122155465583000,
+          "ready_ns": 122155572644200,
+          "delivered_ns": 122155628070300,
+          "used_ns": 122155628070300,
+          "done_ns": 122155628507800,
+          "status": "used",
+          "cameras": [
+            "front"
+          ],
+          "exposure_to_use_ms": 162.4873,
+          "ready_to_use_ms": 55.4261,
+          "used_after_delivery": false,
+          "action": "active_recon_raid",
+          "forward_ns": null,
+          "request_changed": null,
+          "preview_gate": null
+        }
+      ],
+      "calls": [
+        {
+          "tick_ns": 122153377172900,
+          "done_ns": 122153378294400,
+          "duration_ms": 1.1215,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122153516396000,
+          "done_ns": 122153516862000,
+          "duration_ms": 0.466,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122153672098000,
+          "done_ns": 122153673241600,
+          "duration_ms": 1.1436,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122153828564400,
+          "done_ns": 122153829026200,
+          "duration_ms": 0.4618,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122153967926000,
+          "done_ns": 122153969008700,
+          "duration_ms": 1.0827,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122154123222100,
+          "done_ns": 122154123979900,
+          "duration_ms": 0.7578,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122154279749900,
+          "done_ns": 122154280327500,
+          "duration_ms": 0.5776,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122154421659300,
+          "done_ns": 122154422146000,
+          "duration_ms": 0.4867,
+          "new_camera": false,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122154869069000,
+          "done_ns": 122154869918100,
+          "duration_ms": 0.8491,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122155024380200,
+          "done_ns": 122155024892200,
+          "duration_ms": 0.512,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122155180655500,
+          "done_ns": 122155181422800,
+          "duration_ms": 0.7673,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122155320870100,
+          "done_ns": 122155321297800,
+          "duration_ms": 0.4277,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122155474305100,
+          "done_ns": 122155475025600,
+          "duration_ms": 0.7205,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122155628070300,
+          "done_ns": 122155628507800,
+          "duration_ms": 0.4375,
+          "new_camera": true,
+          "new_fix": true,
+          "late": false,
+          "action": "active_recon_raid"
+        },
+        {
+          "tick_ns": 122155768304700,
+          "done_ns": 122155769028600,
+          "duration_ms": 0.7239,
+          "new_camera": true,
+          "new_fix": false,
+          "late": false,
+          "action": "active_recon_raid"
+        }
+      ]
+    }
+  ]
+}

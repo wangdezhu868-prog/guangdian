@@ -1,0 +1,139 @@
+{
+  "baseline": "ppo",
+  "gold_folder": null,
+  "gold_model": null,
+  "arms": {
+    "ppo": {
+      "valid": 48,
+      "wins": 27,
+      "losses": 21,
+      "ties": 0,
+      "pct": 56.25,
+      "contact_games": 2,
+      "contact_counts": [
+        9,
+        2,
+        0
+      ],
+      "own_score_sum": 147,
+      "own_scored": 27,
+      "win_median_s": 6.22,
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 12,
+            "losses": 12,
+            "ties": 0,
+            "pct": 50.0
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 15,
+            "losses": 9,
+            "ties": 0,
+            "pct": 62.5
+          }
+        }
+      }
+    },
+    "fine": {
+      "valid": 48,
+      "wins": 29,
+      "losses": 19,
+      "ties": 0,
+      "pct": 60.42,
+      "contact_games": 4,
+      "contact_counts": [
+        35,
+        9,
+        0
+      ],
+      "own_score_sum": 152,
+      "own_scored": 29,
+      "win_median_s": 6.605,
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 13,
+            "losses": 11,
+            "ties": 0,
+            "pct": 54.17
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 16,
+            "losses": 8,
+            "ties": 0,
+            "pct": 66.67
+          }
+        }
+      }
+    },
+    "rule": {
+      "valid": 48,
+      "wins": 24,
+      "losses": 24,
+      "ties": 0,
+      "pct": 50.0,
+      "contact_games": 3,
+      "contact_counts": [
+        3,
+        1,
+        0
+      ],
+      "own_score_sum": 101,
+      "own_scored": 24,
+      "win_median_s": 7.135,
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 24,
+            "wins": 13,
+            "losses": 11,
+            "ties": 0,
+            "pct": 54.17
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 24,
+            "wins": 11,
+            "losses": 13,
+            "ties": 0,
+            "pct": 45.83
+          }
+        }
+      }
+    }
+  },
+  "paired_vs_baseline": {
+    "fine": {
+      "period": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": 4.17,
+        "ci95": [
+          -4.17,
+          14.58
+        ]
+      }
+    },
+    "rule": {
+      "period": {
+        "common_games": 48,
+        "common_layouts": 12,
+        "diff_pp": -6.25,
+        "ci95": [
+          -18.75,
+          4.17
+        ]
+      }
+    }
+  }
+}

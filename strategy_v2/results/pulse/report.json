@@ -1,0 +1,8551 @@
+{
+  "primary": {
+    "n": 2533,
+    "total": 2560,
+    "policies": {
+      "hold": {
+        "early": 0,
+        "probe": 0,
+        "direct": 0,
+        "win": 1453.0,
+        "points": 1418.5,
+        "reg": 952.0,
+        "draw": 933.0,
+        "lead": 2949.0,
+        "alert": 226.0,
+        "warnings": 358.0
+      },
+      "old": {
+        "early": 0,
+        "probe": 162,
+        "direct": 0,
+        "win": 1479.0,
+        "points": 1440.5,
+        "reg": 958.0,
+        "draw": 965.0,
+        "lead": 3506.0,
+        "alert": 226.0,
+        "warnings": 358.0
+      },
+      "tree": {
+        "early": 0,
+        "probe": 277,
+        "direct": 188,
+        "win": 1495.0,
+        "points": 1455.0,
+        "reg": 972.0,
+        "draw": 966.0,
+        "lead": 4029.0,
+        "alert": 226.0,
+        "warnings": 358.0
+      },
+      "joint": {
+        "early": 0,
+        "probe": 313,
+        "direct": 88,
+        "win": 1484.0,
+        "points": 1446.5,
+        "reg": 963.0,
+        "draw": 967.0,
+        "lead": 3841.0,
+        "alert": 226.0,
+        "warnings": 358.0
+      },
+      "pulse": {
+        "early": 0,
+        "probe": 295,
+        "direct": 154,
+        "win": 1488.0,
+        "points": 1448.0,
+        "reg": 965.0,
+        "draw": 966.0,
+        "lead": 3898.0,
+        "alert": 226.0,
+        "warnings": 358.0
+      },
+      "advance": {
+        "early": 136,
+        "probe": 218,
+        "direct": 160,
+        "win": 1489.0,
+        "points": 1453.5,
+        "reg": 966.0,
+        "draw": 975.0,
+        "lead": 4059.0,
+        "alert": 227.0,
+        "warnings": 359.0
+      },
+      "rush": {
+        "early": 172,
+        "probe": 218,
+        "direct": 154,
+        "win": 1490.0,
+        "points": 1455.5,
+        "reg": 964.0,
+        "draw": 983.0,
+        "lead": 4077.0,
+        "alert": 225.0,
+        "warnings": 357.0
+      },
+      "reaction": {
+        "early": 0,
+        "probe": 295,
+        "direct": 154,
+        "win": 1488.0,
+        "points": 1448.0,
+        "reg": 965.0,
+        "draw": 966.0,
+        "lead": 3898.0,
+        "alert": 226.0,
+        "warnings": 358.0
+      },
+      "repeat": {
+        "early": 0,
+        "probe": 0,
+        "direct": 0,
+        "win": 1458.0,
+        "points": 1423.5,
+        "reg": 960.0,
+        "draw": 927.0,
+        "lead": 3018.0,
+        "alert": 229.0,
+        "warnings": 360.0
+      }
+    },
+    "changes": {
+      "advance_old": {
+        "actions": 429,
+        "plus": 45,
+        "minus": 35
+      },
+      "advance_pulse": {
+        "actions": 136,
+        "plus": 20,
+        "minus": 19
+      },
+      "pulse_old": {
+        "actions": 332,
+        "plus": 29,
+        "minus": 20
+      },
+      "reaction_pulse": {
+        "actions": 0,
+        "plus": 0,
+        "minus": 0
+      },
+      "rush_pulse": {
+        "actions": 172,
+        "plus": 28,
+        "minus": 26
+      },
+      "joint_old": {
+        "actions": 284,
+        "plus": 25,
+        "minus": 20
+      },
+      "tree_old": {
+        "actions": 352,
+        "plus": 32,
+        "minus": 16
+      },
+      "pulse_hold": {
+        "actions": 449,
+        "plus": 57,
+        "minus": 22
+      },
+      "advance_hold": {
+        "actions": 465,
+        "plus": 63,
+        "minus": 27
+      },
+      "repeat_hold": {
+        "actions": 2533,
+        "plus": 14,
+        "minus": 9
+      }
+    },
+    "effect": {
+      "advance_old_win": {
+        "net": 10.0,
+        "pp": 0.3947887879984208,
+        "ci": [
+          -0.31570639305445936,
+          1.104286052053584
+        ]
+      },
+      "advance_old_points": {
+        "net": 13.0,
+        "pp": 0.513225424397947,
+        "ci": [
+          -0.07920792079207921,
+          1.1233740638549468
+        ]
+      },
+      "advance_old_alert": {
+        "net": 1.0,
+        "pp": 0.03947887879984208,
+        "ci": [
+          0.0,
+          0.1188118811881188
+        ]
+      },
+      "advance_pulse_win": {
+        "net": 1.0,
+        "pp": 0.03947887879984208,
+        "ci": [
+          -0.4750593824228028,
+          0.5907837731390311
+        ]
+      },
+      "advance_pulse_points": {
+        "net": 5.5,
+        "pp": 0.21713383339913148,
+        "ci": [
+          -0.2170481452249408,
+          0.6526512478987313
+        ]
+      },
+      "advance_pulse_alert": {
+        "net": 1.0,
+        "pp": 0.03947887879984208,
+        "ci": [
+          0.0,
+          0.1188118811881188
+        ]
+      },
+      "pulse_old_win": {
+        "net": 9.0,
+        "pp": 0.35530990919857874,
+        "ci": [
+          -0.1586042823156225,
+          0.9062253743104807
+        ]
+      },
+      "pulse_old_points": {
+        "net": 7.5,
+        "pp": 0.29609159099881566,
+        "ci": [
+          -0.19794140934283452,
+          0.7895775759968416
+        ]
+      },
+      "pulse_old_alert": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "reaction_pulse_win": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "reaction_pulse_points": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "reaction_pulse_alert": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "rush_pulse_win": {
+        "net": 2.0,
+        "pp": 0.07895775759968417,
+        "ci": [
+          -0.4743083003952569,
+          0.6692913385826772
+        ]
+      },
+      "rush_pulse_points": {
+        "net": 7.5,
+        "pp": 0.29609159099881566,
+        "ci": [
+          -0.1583531274742676,
+          0.7717958400815138
+        ]
+      },
+      "rush_pulse_alert": {
+        "net": -1.0,
+        "pp": -0.03947887879984208,
+        "ci": [
+          -0.15863102044334332,
+          0.07911392405063292
+        ]
+      },
+      "joint_old_win": {
+        "net": 5.0,
+        "pp": 0.1973943939992104,
+        "ci": [
+          -0.2751572327044025,
+          0.6332683816053446
+        ]
+      },
+      "joint_old_points": {
+        "net": 6.0,
+        "pp": 0.23687327279905251,
+        "ci": [
+          -0.21674237052070647,
+          0.6889763779527559
+        ]
+      },
+      "joint_old_alert": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "tree_old_win": {
+        "net": 16.0,
+        "pp": 0.6316620607974733,
+        "ci": [
+          0.11848341232227488,
+          1.147605856747131
+        ]
+      },
+      "tree_old_points": {
+        "net": 14.5,
+        "pp": 0.5724437425977102,
+        "ci": [
+          0.09873617693522907,
+          1.063588864773365
+        ]
+      },
+      "tree_old_alert": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "pulse_hold_win": {
+        "net": 35.0,
+        "pp": 1.381760757994473,
+        "ci": [
+          0.6715585351436812,
+          2.095213702864948
+        ]
+      },
+      "pulse_hold_points": {
+        "net": 29.5,
+        "pp": 1.1646269245953416,
+        "ci": [
+          0.5321245565628695,
+          1.8245727290078155
+        ]
+      },
+      "pulse_hold_alert": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "advance_hold_win": {
+        "net": 36.0,
+        "pp": 1.421239636794315,
+        "ci": [
+          0.7495069033530573,
+          2.132701421800948
+        ]
+      },
+      "advance_hold_points": {
+        "net": 35.0,
+        "pp": 1.381760757994473,
+        "ci": [
+          0.7692307692307693,
+          2.025167125442391
+        ]
+      },
+      "advance_hold_alert": {
+        "net": 1.0,
+        "pp": 0.03947887879984208,
+        "ci": [
+          0.0,
+          0.1188118811881188
+        ]
+      },
+      "repeat_hold_win": {
+        "net": 5.0,
+        "pp": 0.1973943939992104,
+        "ci": [
+          -0.1970831690973591,
+          0.5919494869771112
+        ]
+      },
+      "repeat_hold_points": {
+        "net": 5.0,
+        "pp": 0.1973943939992104,
+        "ci": [
+          -0.09840292432454208,
+          0.4924022522098912
+        ]
+      },
+      "repeat_hold_alert": {
+        "net": 3.0,
+        "pp": 0.11843663639952626,
+        "ci": [
+          -0.1966510403436966,
+          0.43341213553979513
+        ]
+      },
+      "worst_0": {
+        "net": 10.0,
+        "pp": 0.390625,
+        "ci": [
+          -0.3125,
+          1.09375
+        ]
+      },
+      "worst_1": {
+        "net": 10.0,
+        "pp": 0.390625,
+        "ci": [
+          -0.3125,
+          1.09375
+        ]
+      }
+    }
+  },
+  "selfplay": {
+    "n": 1276,
+    "total": 1280,
+    "policies": {
+      "hold": {
+        "early": 0,
+        "probe": 0,
+        "direct": 0,
+        "win": 688.0,
+        "points": 781.5,
+        "reg": 688.0,
+        "draw": 187.0,
+        "lead": 3648.0,
+        "alert": 48.0,
+        "warnings": 69.0
+      },
+      "old": {
+        "early": 0,
+        "probe": 108,
+        "direct": 0,
+        "win": 689.0,
+        "points": 787.0,
+        "reg": 689.0,
+        "draw": 196.0,
+        "lead": 3770.0,
+        "alert": 49.0,
+        "warnings": 70.0
+      },
+      "tree": {
+        "early": 0,
+        "probe": 184,
+        "direct": 76,
+        "win": 699.0,
+        "points": 795.5,
+        "reg": 699.0,
+        "draw": 193.0,
+        "lead": 3954.0,
+        "alert": 48.0,
+        "warnings": 69.0
+      },
+      "joint": {
+        "early": 0,
+        "probe": 241,
+        "direct": 7,
+        "win": 703.0,
+        "points": 800.5,
+        "reg": 703.0,
+        "draw": 195.0,
+        "lead": 3962.0,
+        "alert": 49.0,
+        "warnings": 70.0
+      },
+      "pulse": {
+        "early": 0,
+        "probe": 214,
+        "direct": 44,
+        "win": 700.0,
+        "points": 797.0,
+        "reg": 700.0,
+        "draw": 194.0,
+        "lead": 3943.0,
+        "alert": 49.0,
+        "warnings": 70.0
+      },
+      "advance": {
+        "early": 111,
+        "probe": 167,
+        "direct": 43,
+        "win": 714.0,
+        "points": 808.5,
+        "reg": 714.0,
+        "draw": 189.0,
+        "lead": 4091.0,
+        "alert": 50.0,
+        "warnings": 71.0
+      },
+      "rush": {
+        "early": 106,
+        "probe": 167,
+        "direct": 46,
+        "win": 714.0,
+        "points": 809.5,
+        "reg": 714.0,
+        "draw": 191.0,
+        "lead": 4104.0,
+        "alert": 50.0,
+        "warnings": 71.0
+      },
+      "reaction": {
+        "early": 0,
+        "probe": 214,
+        "direct": 44,
+        "win": 700.0,
+        "points": 797.0,
+        "reg": 700.0,
+        "draw": 194.0,
+        "lead": 3943.0,
+        "alert": 49.0,
+        "warnings": 70.0
+      },
+      "repeat": {
+        "early": 0,
+        "probe": 0,
+        "direct": 0,
+        "win": 688.0,
+        "points": 780.5,
+        "reg": 688.0,
+        "draw": 185.0,
+        "lead": 3699.0,
+        "alert": 49.0,
+        "warnings": 76.0
+      }
+    },
+    "changes": {
+      "advance_old": {
+        "actions": 243,
+        "plus": 43,
+        "minus": 18
+      },
+      "advance_pulse": {
+        "actions": 111,
+        "plus": 27,
+        "minus": 13
+      },
+      "pulse_old": {
+        "actions": 172,
+        "plus": 19,
+        "minus": 8
+      },
+      "reaction_pulse": {
+        "actions": 0,
+        "plus": 0,
+        "minus": 0
+      },
+      "rush_pulse": {
+        "actions": 106,
+        "plus": 27,
+        "minus": 13
+      },
+      "joint_old": {
+        "actions": 167,
+        "plus": 22,
+        "minus": 8
+      },
+      "tree_old": {
+        "actions": 178,
+        "plus": 17,
+        "minus": 7
+      },
+      "pulse_hold": {
+        "actions": 258,
+        "plus": 27,
+        "minus": 15
+      },
+      "advance_hold": {
+        "actions": 267,
+        "plus": 45,
+        "minus": 19
+      },
+      "repeat_hold": {
+        "actions": 1276,
+        "plus": 2,
+        "minus": 2
+      }
+    },
+    "effect": {
+      "advance_old_win": {
+        "net": 25.0,
+        "pp": 1.9592476489028212,
+        "ci": [
+          0.8613938919342208,
+          3.127443315089914
+        ]
+      },
+      "advance_old_points": {
+        "net": 21.5,
+        "pp": 1.6849529780564263,
+        "ci": [
+          0.6656225528582616,
+          2.7058823529411766
+        ]
+      },
+      "advance_old_alert": {
+        "net": 1.0,
+        "pp": 0.07836990595611286,
+        "ci": [
+          0.0,
+          0.2356637863315004
+        ]
+      },
+      "advance_pulse_win": {
+        "net": 14.0,
+        "pp": 1.09717868338558,
+        "ci": [
+          0.15673981191222572,
+          2.045633359559402
+        ]
+      },
+      "advance_pulse_points": {
+        "net": 11.5,
+        "pp": 0.9012539184952978,
+        "ci": [
+          0.03918495297805643,
+          1.7660910518053374
+        ]
+      },
+      "advance_pulse_alert": {
+        "net": 1.0,
+        "pp": 0.07836990595611286,
+        "ci": [
+          0.0,
+          0.2356637863315004
+        ]
+      },
+      "pulse_old_win": {
+        "net": 11.0,
+        "pp": 0.8620689655172413,
+        "ci": [
+          0.07836990595611286,
+          1.64576802507837
+        ]
+      },
+      "pulse_old_points": {
+        "net": 10.0,
+        "pp": 0.7836990595611285,
+        "ci": [
+          0.0392156862745098,
+          1.5270164447924823
+        ]
+      },
+      "pulse_old_alert": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "reaction_pulse_win": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "reaction_pulse_points": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "reaction_pulse_alert": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "rush_pulse_win": {
+        "net": 14.0,
+        "pp": 1.09717868338558,
+        "ci": [
+          0.1568627450980392,
+          2.0440251572327046
+        ]
+      },
+      "rush_pulse_points": {
+        "net": 12.5,
+        "pp": 0.9796238244514106,
+        "ci": [
+          0.1564945226917058,
+          1.8431372549019607
+        ]
+      },
+      "rush_pulse_alert": {
+        "net": 1.0,
+        "pp": 0.07836990595611286,
+        "ci": [
+          0.0,
+          0.2356637863315004
+        ]
+      },
+      "joint_old_win": {
+        "net": 14.0,
+        "pp": 1.09717868338558,
+        "ci": [
+          0.3127443315089914,
+          1.9561815336463224
+        ]
+      },
+      "joint_old_points": {
+        "net": 13.5,
+        "pp": 1.0579937304075235,
+        "ci": [
+          0.31323414252153486,
+          1.8402505873140171
+        ]
+      },
+      "joint_old_alert": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "tree_old_win": {
+        "net": 10.0,
+        "pp": 0.7836990595611285,
+        "ci": [
+          0.0782472613458529,
+          1.493035999249037
+        ]
+      },
+      "tree_old_points": {
+        "net": 8.5,
+        "pp": 0.6661442006269592,
+        "ci": [
+          0.0,
+          1.3333333333333333
+        ]
+      },
+      "tree_old_alert": {
+        "net": -1.0,
+        "pp": -0.07836990595611286,
+        "ci": [
+          -0.23547880690737832,
+          0.0
+        ]
+      },
+      "pulse_hold_win": {
+        "net": 12.0,
+        "pp": 0.9404388714733543,
+        "ci": [
+          -0.07836990595611286,
+          1.9577133907595927
+        ]
+      },
+      "pulse_hold_points": {
+        "net": 15.5,
+        "pp": 1.2147335423197492,
+        "ci": [
+          0.31323414252153486,
+          2.151799687010955
+        ]
+      },
+      "pulse_hold_alert": {
+        "net": 1.0,
+        "pp": 0.07836990595611286,
+        "ci": [
+          0.0,
+          0.23547880690737832
+        ]
+      },
+      "advance_hold_win": {
+        "net": 26.0,
+        "pp": 2.0376175548589344,
+        "ci": [
+          0.7855459544383346,
+          3.2863849765258215
+        ]
+      },
+      "advance_hold_points": {
+        "net": 27.0,
+        "pp": 2.115987460815047,
+        "ci": [
+          0.9788566953797964,
+          3.2574568288854002
+        ]
+      },
+      "advance_hold_alert": {
+        "net": 2.0,
+        "pp": 0.15673981191222572,
+        "ci": [
+          0.0,
+          0.39215686274509803
+        ]
+      },
+      "repeat_hold_win": {
+        "net": 0.0,
+        "pp": 0.0,
+        "ci": [
+          -0.31347962382445144,
+          0.31347962382445144
+        ]
+      },
+      "repeat_hold_points": {
+        "net": -1.0,
+        "pp": -0.07836990595611286,
+        "ci": [
+          -0.3137254901960784,
+          0.11755485893416928
+        ]
+      },
+      "repeat_hold_alert": {
+        "net": 1.0,
+        "pp": 0.07836990595611286,
+        "ci": [
+          -0.15698587127158556,
+          0.390625
+        ]
+      },
+      "worst_0": {
+        "net": 25.0,
+        "pp": 1.953125,
+        "ci": [
+          0.859375,
+          3.125
+        ]
+      },
+      "worst_1": {
+        "net": 25.0,
+        "pp": 1.953125,
+        "ci": [
+          0.859375,
+          3.125
+        ]
+      }
+    }
+  },
+  "diagnostics": {
+    "early": {
+      "n": 1284,
+      "acc": 0.7235202492211839,
+      "brier": 0.3794371273016784,
+      "behind_auc": 0.7936513099532794,
+      "behind": 370,
+      "largest": 0.6495327102803738
+    },
+    "late": {
+      "n": 1345,
+      "acc": 0.7278810408921933,
+      "brier": 0.37397223392160683,
+      "behind_auc": 0.7972647280741275,
+      "behind": 383,
+      "largest": 0.6520446096654275
+    },
+    "cohorts": {
+      "old": [
+        {
+          "n": 383,
+          "released": 109,
+          "gain": 28
+        },
+        {
+          "n": 85,
+          "released": 16,
+          "gain": 2
+        },
+        {
+          "n": 877,
+          "released": 37,
+          "gain": -4
+        }
+      ],
+      "pulse": [
+        {
+          "n": 383,
+          "released": 192,
+          "gain": 49
+        },
+        {
+          "n": 85,
+          "released": 38,
+          "gain": 3
+        },
+        {
+          "n": 877,
+          "released": 219,
+          "gain": -17
+        }
+      ],
+      "joint": [
+        {
+          "n": 383,
+          "released": 188,
+          "gain": 45
+        },
+        {
+          "n": 85,
+          "released": 40,
+          "gain": 2
+        },
+        {
+          "n": 877,
+          "released": 173,
+          "gain": -16
+        }
+      ],
+      "reaction": [
+        {
+          "n": 383,
+          "released": 192,
+          "gain": 49
+        },
+        {
+          "n": 85,
+          "released": 38,
+          "gain": 3
+        },
+        {
+          "n": 877,
+          "released": 219,
+          "gain": -17
+        }
+      ],
+      "tree": [
+        {
+          "n": 383,
+          "released": 195,
+          "gain": 52
+        },
+        {
+          "n": 85,
+          "released": 38,
+          "gain": 3
+        },
+        {
+          "n": 877,
+          "released": 232,
+          "gain": -13
+        }
+      ]
+    },
+    "behavior": [
+      {
+        "n": 1345,
+        "acc": 0.6423791821561339,
+        "brier": 0.4464153229146966,
+        "majority": 0.31524163568773234,
+        "shifted": 234,
+        "pairs": 2690,
+        "shift_auc": 0.7527770817673097,
+        "shift_brier": 0.07453513890504837,
+        "shift_null": 0.07942178797971283,
+        "return_auc": 0.8813244047619048,
+        "leave_auc": 0.8319066825290892,
+        "return_only": 2,
+        "leave_only": 39,
+        "event_brier": 0.007336847484111786
+      },
+      {
+        "n": 1345,
+        "acc": 0.59182156133829,
+        "brier": 0.49529866742950573,
+        "majority": 0.32193308550185873,
+        "shifted": 695,
+        "pairs": 2690,
+        "shift_auc": 0.8030551198139233,
+        "shift_brier": 0.1511080265045166,
+        "shift_null": 0.19161219441411811,
+        "return_auc": 0.8116322269226597,
+        "leave_auc": 0.7601463669229107,
+        "return_only": 56,
+        "leave_only": 211,
+        "event_brier": 0.04414835199713707
+      },
+      {
+        "n": 1345,
+        "acc": 0.5539033457249071,
+        "brier": 0.5151283083110941,
+        "majority": 0.3204460966542751,
+        "shifted": 1046,
+        "pairs": 2690,
+        "shift_auc": 0.8283113052620805,
+        "shift_brier": 0.15789379179477692,
+        "shift_null": 0.2376451403380274,
+        "return_auc": 0.8122215466042548,
+        "leave_auc": 0.7435624593106985,
+        "return_only": 101,
+        "leave_only": 346,
+        "event_brier": 0.06861574202775955
+      }
+    ],
+    "forecast": {
+      "loss_auc": 0.7807731108584605,
+      "gain_rmse": 0.38897788524627686,
+      "gain_zero": 0.4098009169101715
+    }
+  },
+  "internal_diagnostics": {
+    "early": {
+      "n": 832,
+      "acc": 0.7487980769230769,
+      "brier": 0.35960557988192343,
+      "behind_auc": 0.790800827327667,
+      "behind": 194,
+      "largest": 0.7235576923076923
+    },
+    "late": {
+      "n": 881,
+      "acc": 0.7559591373439274,
+      "brier": 0.35494954234626974,
+      "behind_auc": 0.7982968741324746,
+      "behind": 217,
+      "largest": 0.7071509648127128
+    },
+    "cohorts": {
+      "old": [
+        {
+          "n": 217,
+          "released": 63,
+          "gain": 8
+        },
+        {
+          "n": 41,
+          "released": 8,
+          "gain": 2
+        },
+        {
+          "n": 623,
+          "released": 37,
+          "gain": -9
+        }
+      ],
+      "pulse": [
+        {
+          "n": 217,
+          "released": 136,
+          "gain": 20
+        },
+        {
+          "n": 41,
+          "released": 22,
+          "gain": 7
+        },
+        {
+          "n": 623,
+          "released": 100,
+          "gain": -15
+        }
+      ],
+      "joint": [
+        {
+          "n": 217,
+          "released": 132,
+          "gain": 22
+        },
+        {
+          "n": 41,
+          "released": 23,
+          "gain": 7
+        },
+        {
+          "n": 623,
+          "released": 93,
+          "gain": -14
+        }
+      ],
+      "reaction": [
+        {
+          "n": 217,
+          "released": 136,
+          "gain": 20
+        },
+        {
+          "n": 41,
+          "released": 22,
+          "gain": 7
+        },
+        {
+          "n": 623,
+          "released": 100,
+          "gain": -15
+        }
+      ],
+      "tree": [
+        {
+          "n": 217,
+          "released": 136,
+          "gain": 18
+        },
+        {
+          "n": 41,
+          "released": 21,
+          "gain": 6
+        },
+        {
+          "n": 623,
+          "released": 103,
+          "gain": -13
+        }
+      ]
+    },
+    "behavior": [
+      {
+        "n": 881,
+        "acc": 0.6242905788876277,
+        "brier": 0.485945373332114,
+        "majority": 0.2565266742338252,
+        "shifted": 70,
+        "pairs": 1762,
+        "shift_auc": 0.6399611617696724,
+        "shift_brier": 0.04325118660926819,
+        "shift_null": 0.038149301498013946,
+        "return_auc": 0.7269886363636363,
+        "leave_auc": 0.7019047619047619,
+        "return_only": 2,
+        "leave_only": 12,
+        "event_brier": 0.004102142062038183
+      },
+      {
+        "n": 881,
+        "acc": 0.5698070374574348,
+        "brier": 0.5337559125510282,
+        "majority": 0.2576617480136209,
+        "shifted": 419,
+        "pairs": 1762,
+        "shift_auc": 0.7814780786789808,
+        "shift_brier": 0.152088925242424,
+        "shift_null": 0.18125008857698338,
+        "return_auc": 0.7791762894534258,
+        "leave_auc": 0.6719611543550239,
+        "return_only": 30,
+        "leave_only": 89,
+        "event_brier": 0.03250180557370186
+      },
+      {
+        "n": 881,
+        "acc": 0.49035187287173665,
+        "brier": 0.5764117328752856,
+        "majority": 0.24971623155505107,
+        "shifted": 764,
+        "pairs": 1762,
+        "shift_auc": 0.8104743518450513,
+        "shift_brier": 0.1718684285879135,
+        "shift_null": 0.245590798816225,
+        "return_auc": 0.7072397392989255,
+        "leave_auc": 0.6845632798573975,
+        "return_only": 140,
+        "leave_only": 187,
+        "event_brier": 0.08207163214683533
+      }
+    ],
+    "forecast": {
+      "loss_auc": 0.7889334933576129,
+      "gain_rmse": 0.3625686466693878,
+      "gain_zero": 0.3642275929450989
+    }
+  },
+  "main": {
+    "proof": {
+      "manifest": "1c18e4dc792c8447331b9db40469417baebbf5d5ff5d350d2bd2f4995b85b505",
+      "gold": "e4de345bf5c180f5a09f457fa71ecdca15e7e6d26b2fbd1d3f8705eb8ffe66cb",
+      "gold_valid": 1280,
+      "undecided": 1,
+      "regular_valid": 15320,
+      "seconds": 447.76600000000326,
+      "motion": {
+        "n": 980320,
+        "changed": 13232,
+        "mismatch": 0,
+        "max_error": 0.0
+      }
+    },
+    "external": {
+      "n": 1263,
+      "total": 1280,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 741.0,
+          "points": 715.0,
+          "reg": 450.0,
+          "draw": 530.0,
+          "lead": 1815.0,
+          "alert": 123.0,
+          "warnings": 205.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 72,
+          "direct": 0,
+          "win": 759.0,
+          "points": 729.0,
+          "reg": 454.0,
+          "draw": 550.0,
+          "lead": 2081.0,
+          "alert": 123.0,
+          "warnings": 205.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 126,
+          "direct": 98,
+          "win": 767.0,
+          "points": 734.5,
+          "reg": 460.0,
+          "draw": 549.0,
+          "lead": 2347.0,
+          "alert": 123.0,
+          "warnings": 205.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 158,
+          "direct": 36,
+          "win": 761.0,
+          "points": 731.5,
+          "reg": 455.0,
+          "draw": 553.0,
+          "lead": 2251.0,
+          "alert": 123.0,
+          "warnings": 205.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 138,
+          "direct": 78,
+          "win": 763.0,
+          "points": 731.5,
+          "reg": 457.0,
+          "draw": 549.0,
+          "lead": 2283.0,
+          "alert": 123.0,
+          "warnings": 205.0
+        },
+        "advance": {
+          "early": 65,
+          "probe": 100,
+          "direct": 80,
+          "win": 762.0,
+          "points": 734.0,
+          "reg": 455.0,
+          "draw": 558.0,
+          "lead": 2377.0,
+          "alert": 123.0,
+          "warnings": 205.0
+        },
+        "rush": {
+          "early": 87,
+          "probe": 107,
+          "direct": 76,
+          "win": 758.0,
+          "points": 730.5,
+          "reg": 447.0,
+          "draw": 567.0,
+          "lead": 2358.0,
+          "alert": 121.0,
+          "warnings": 203.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 138,
+          "direct": 78,
+          "win": 763.0,
+          "points": 731.5,
+          "reg": 457.0,
+          "draw": 549.0,
+          "lead": 2283.0,
+          "alert": 123.0,
+          "warnings": 205.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 741.0,
+          "points": 715.5,
+          "reg": 452.0,
+          "draw": 527.0,
+          "lead": 1806.0,
+          "alert": 123.0,
+          "warnings": 209.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 217,
+          "plus": 22,
+          "minus": 19
+        },
+        "advance_pulse": {
+          "actions": 65,
+          "plus": 9,
+          "minus": 10
+        },
+        "pulse_old": {
+          "actions": 171,
+          "plus": 15,
+          "minus": 11
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 87,
+          "plus": 12,
+          "minus": 17
+        },
+        "joint_old": {
+          "actions": 146,
+          "plus": 13,
+          "minus": 11
+        },
+        "tree_old": {
+          "actions": 181,
+          "plus": 16,
+          "minus": 8
+        },
+        "pulse_hold": {
+          "actions": 216,
+          "plus": 32,
+          "minus": 10
+        },
+        "advance_hold": {
+          "actions": 226,
+          "plus": 35,
+          "minus": 14
+        },
+        "repeat_hold": {
+          "actions": 1263,
+          "plus": 3,
+          "minus": 3
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 3.0,
+          "pp": 0.2375296912114014,
+          "ci": [
+            -0.7911392405063291,
+            1.263823064770932
+          ]
+        },
+        "advance_old_points": {
+          "net": 5.0,
+          "pp": 0.39588281868566905,
+          "ci": [
+            -0.4344391785150079,
+            1.225296442687747
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": -1.0,
+          "pp": -0.0791765637371338,
+          "ci": [
+            -0.7923930269413629,
+            0.6334125098970704
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 2.5,
+          "pp": 0.19794140934283452,
+          "ci": [
+            -0.31620553359683795,
+            0.7142857142857143
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 4.0,
+          "pp": 0.3167062549485352,
+          "ci": [
+            -0.4754358161648177,
+            1.109350237717908
+          ]
+        },
+        "pulse_old_points": {
+          "net": 2.5,
+          "pp": 0.19794140934283452,
+          "ci": [
+            -0.5166931637519873,
+            0.9463722397476341
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": -5.0,
+          "pp": -0.39588281868566905,
+          "ci": [
+            -1.2682561446591702,
+            0.4769475357710652
+          ]
+        },
+        "rush_pulse_points": {
+          "net": -1.0,
+          "pp": -0.0791765637371338,
+          "ci": [
+            -0.753968253968254,
+            0.6329113924050633
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": -2.0,
+          "pp": -0.1583531274742676,
+          "ci": [
+            -0.39619651347068147,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 2.0,
+          "pp": 0.1583531274742676,
+          "ci": [
+            -0.47770700636942676,
+            0.7936507936507936
+          ]
+        },
+        "joint_old_points": {
+          "net": 2.5,
+          "pp": 0.19794140934283452,
+          "ci": [
+            -0.4365079365079365,
+            0.8668242710795903
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 8.0,
+          "pp": 0.6334125098970704,
+          "ci": [
+            -0.07923930269413629,
+            1.3485911282303027
+          ]
+        },
+        "tree_old_points": {
+          "net": 5.5,
+          "pp": 0.43547110055423593,
+          "ci": [
+            -0.19857029388403494,
+            1.106216710688171
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 22.0,
+          "pp": 1.7418844022169437,
+          "ci": [
+            0.7930214115781126,
+            2.7580772261623325
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 16.5,
+          "pp": 1.3064133016627077,
+          "ci": [
+            0.47452406564266775,
+            2.1670606776989754
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 21.0,
+          "pp": 1.66270783847981,
+          "ci": [
+            0.6321987649001868,
+            2.7699191071088514
+          ]
+        },
+        "advance_hold_points": {
+          "net": 19.0,
+          "pp": 1.5043547110055424,
+          "ci": [
+            0.6374501992031872,
+            2.372338895281932
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.3952569169960474,
+            0.39556962025316456
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 0.5,
+          "pp": 0.0395882818685669,
+          "ci": [
+            -0.2775574940523394,
+            0.3568596352101507
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.39619651347068147,
+            0.3952569169960474
+          ]
+        },
+        "worst_0": {
+          "net": 3.0,
+          "pp": 0.234375,
+          "ci": [
+            -0.78125,
+            1.25
+          ]
+        },
+        "worst_1": {
+          "net": 3.0,
+          "pp": 0.234375,
+          "ci": [
+            -0.78125,
+            1.25
+          ]
+        }
+      }
+    },
+    "internal": {
+      "n": 637,
+      "total": 640,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 356.0,
+          "points": 405.5,
+          "reg": 356.0,
+          "draw": 99.0,
+          "lead": 2344.0,
+          "alert": 20.0,
+          "warnings": 31.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 46,
+          "direct": 0,
+          "win": 361.0,
+          "points": 411.0,
+          "reg": 361.0,
+          "draw": 100.0,
+          "lead": 2422.0,
+          "alert": 20.0,
+          "warnings": 31.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 82,
+          "direct": 48,
+          "win": 364.0,
+          "points": 413.5,
+          "reg": 364.0,
+          "draw": 99.0,
+          "lead": 2474.0,
+          "alert": 20.0,
+          "warnings": 31.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 116,
+          "direct": 3,
+          "win": 368.0,
+          "points": 417.5,
+          "reg": 368.0,
+          "draw": 99.0,
+          "lead": 2515.0,
+          "alert": 20.0,
+          "warnings": 31.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 100,
+          "direct": 29,
+          "win": 365.0,
+          "points": 414.0,
+          "reg": 365.0,
+          "draw": 98.0,
+          "lead": 2480.0,
+          "alert": 20.0,
+          "warnings": 31.0
+        },
+        "advance": {
+          "early": 58,
+          "probe": 76,
+          "direct": 28,
+          "win": 371.0,
+          "points": 419.0,
+          "reg": 371.0,
+          "draw": 96.0,
+          "lead": 2552.0,
+          "alert": 21.0,
+          "warnings": 32.0
+        },
+        "rush": {
+          "early": 54,
+          "probe": 78,
+          "direct": 29,
+          "win": 372.0,
+          "points": 420.0,
+          "reg": 372.0,
+          "draw": 96.0,
+          "lead": 2591.0,
+          "alert": 21.0,
+          "warnings": 32.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 100,
+          "direct": 29,
+          "win": 365.0,
+          "points": 414.0,
+          "reg": 365.0,
+          "draw": 98.0,
+          "lead": 2480.0,
+          "alert": 20.0,
+          "warnings": 31.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 357.0,
+          "points": 406.0,
+          "reg": 357.0,
+          "draw": 98.0,
+          "lead": 2363.0,
+          "alert": 20.0,
+          "warnings": 35.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 123,
+          "plus": 21,
+          "minus": 11
+        },
+        "advance_pulse": {
+          "actions": 58,
+          "plus": 14,
+          "minus": 8
+        },
+        "pulse_old": {
+          "actions": 91,
+          "plus": 10,
+          "minus": 6
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 54,
+          "plus": 14,
+          "minus": 7
+        },
+        "joint_old": {
+          "actions": 86,
+          "plus": 11,
+          "minus": 4
+        },
+        "tree_old": {
+          "actions": 92,
+          "plus": 8,
+          "minus": 5
+        },
+        "pulse_hold": {
+          "actions": 129,
+          "plus": 16,
+          "minus": 7
+        },
+        "advance_hold": {
+          "actions": 136,
+          "plus": 24,
+          "minus": 9
+        },
+        "repeat_hold": {
+          "actions": 637,
+          "plus": 1,
+          "minus": 0
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 10.0,
+          "pp": 1.5698587127158556,
+          "ci": [
+            -0.1564945226917058,
+            3.1446540880503147
+          ]
+        },
+        "advance_old_points": {
+          "net": 8.0,
+          "pp": 1.2558869701726845,
+          "ci": [
+            -0.390625,
+            2.7577529248118404
+          ]
+        },
+        "advance_old_alert": {
+          "net": 1.0,
+          "pp": 0.15698587127158556,
+          "ci": [
+            0.0,
+            0.47244094488188976
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 6.0,
+          "pp": 0.9419152276295133,
+          "ci": [
+            -0.4716981132075472,
+            2.3547880690737832
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 5.0,
+          "pp": 0.7849293563579278,
+          "ci": [
+            -0.6289308176100629,
+            2.197802197802198
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 1.0,
+          "pp": 0.15698587127158556,
+          "ci": [
+            0.0,
+            0.47244094488188976
+          ]
+        },
+        "pulse_old_win": {
+          "net": 4.0,
+          "pp": 0.6279434850863422,
+          "ci": [
+            -0.6269592476489029,
+            1.8838304552590266
+          ]
+        },
+        "pulse_old_points": {
+          "net": 3.0,
+          "pp": 0.47095761381475665,
+          "ci": [
+            -0.706436420722135,
+            1.6483516483516483
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 7.0,
+          "pp": 1.098901098901099,
+          "ci": [
+            -0.3139717425431711,
+            2.5236593059936907
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 6.0,
+          "pp": 0.9419152276295133,
+          "ci": [
+            -0.39184952978056425,
+            2.347417840375587
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 1.0,
+          "pp": 0.15698587127158556,
+          "ci": [
+            0.0,
+            0.47244094488188976
+          ]
+        },
+        "joint_old_win": {
+          "net": 7.0,
+          "pp": 1.098901098901099,
+          "ci": [
+            -0.15659877061042676,
+            2.3547880690737832
+          ]
+        },
+        "joint_old_points": {
+          "net": 6.5,
+          "pp": 1.0204081632653061,
+          "ci": [
+            -0.15723270440251572,
+            2.2706821738511853
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 3.0,
+          "pp": 0.47095761381475665,
+          "ci": [
+            -0.6279434850863422,
+            1.5723270440251573
+          ]
+        },
+        "tree_old_points": {
+          "net": 2.5,
+          "pp": 0.3924646781789639,
+          "ci": [
+            -0.6309148264984227,
+            1.486697965571205
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 9.0,
+          "pp": 1.41287284144427,
+          "ci": [
+            0.0,
+            2.8213166144200628
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 8.5,
+          "pp": 1.3343799058084773,
+          "ci": [
+            0.0782472613458529,
+            2.5984251968503935
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 15.0,
+          "pp": 2.3547880690737832,
+          "ci": [
+            0.6289308176100629,
+            4.068857589984351
+          ]
+        },
+        "advance_hold_points": {
+          "net": 13.5,
+          "pp": 2.119309262166405,
+          "ci": [
+            0.47095761381475665,
+            3.6949685534591197
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 1.0,
+          "pp": 0.15698587127158556,
+          "ci": [
+            0.0,
+            0.47244094488188976
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 1.0,
+          "pp": 0.15698587127158556,
+          "ci": [
+            0.0,
+            0.47244094488188976
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 0.5,
+          "pp": 0.07849293563579278,
+          "ci": [
+            0.0,
+            0.23622047244094488
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "worst_0": {
+          "net": 10.0,
+          "pp": 1.5625,
+          "ci": [
+            -0.15625,
+            3.125
+          ]
+        },
+        "worst_1": {
+          "net": 10.0,
+          "pp": 1.5625,
+          "ci": [
+            -0.15625,
+            3.125
+          ]
+        }
+      }
+    },
+    "diagnostics": {
+      "early": {
+        "n": 653,
+        "acc": 0.7442572741194488,
+        "brier": 0.36255691515232735,
+        "behind_auc": 0.7954226243927148,
+        "behind": 186,
+        "largest": 0.663093415007657
+      },
+      "late": {
+        "n": 662,
+        "acc": 0.7447129909365559,
+        "brier": 0.35741343018175314,
+        "behind_auc": 0.818943706514864,
+        "behind": 186,
+        "largest": 0.6586102719033232
+      },
+      "cohorts": {
+        "old": [
+          {
+            "n": 186,
+            "released": 52,
+            "gain": 18
+          },
+          {
+            "n": 40,
+            "released": 5,
+            "gain": 1
+          },
+          {
+            "n": 436,
+            "released": 15,
+            "gain": -1
+          }
+        ],
+        "pulse": [
+          {
+            "n": 186,
+            "released": 95,
+            "gain": 30
+          },
+          {
+            "n": 40,
+            "released": 14,
+            "gain": 2
+          },
+          {
+            "n": 436,
+            "released": 107,
+            "gain": -10
+          }
+        ],
+        "joint": [
+          {
+            "n": 186,
+            "released": 92,
+            "gain": 28
+          },
+          {
+            "n": 40,
+            "released": 15,
+            "gain": 2
+          },
+          {
+            "n": 436,
+            "released": 87,
+            "gain": -10
+          }
+        ],
+        "reaction": [
+          {
+            "n": 186,
+            "released": 95,
+            "gain": 30
+          },
+          {
+            "n": 40,
+            "released": 14,
+            "gain": 2
+          },
+          {
+            "n": 436,
+            "released": 107,
+            "gain": -10
+          }
+        ],
+        "tree": [
+          {
+            "n": 186,
+            "released": 94,
+            "gain": 30
+          },
+          {
+            "n": 40,
+            "released": 14,
+            "gain": 2
+          },
+          {
+            "n": 436,
+            "released": 116,
+            "gain": -6
+          }
+        ]
+      },
+      "behavior": [
+        {
+          "n": 662,
+          "acc": 0.7114803625377644,
+          "brier": 0.38210279895383603,
+          "majority": 0.3549848942598187,
+          "shifted": 136,
+          "pairs": 1324,
+          "shift_auc": 0.7779882154882155,
+          "shift_brier": 0.08497351408004761,
+          "shift_null": 0.09216783344438258,
+          "return_auc": 0.9909297052154195,
+          "leave_auc": 0.8357032627865961,
+          "return_only": 1,
+          "leave_only": 28,
+          "event_brier": 0.010402034968137741
+        },
+        {
+          "n": 662,
+          "acc": 0.620845921450151,
+          "brier": 0.4659671741792284,
+          "majority": 0.3640483383685801,
+          "shifted": 319,
+          "pairs": 1324,
+          "shift_auc": 0.8267190692306493,
+          "shift_brier": 0.13944049179553986,
+          "shift_null": 0.18288613192650668,
+          "return_auc": 0.870207055214724,
+          "leave_auc": 0.775049570678616,
+          "return_only": 20,
+          "leave_only": 93,
+          "event_brier": 0.03785019740462303
+        },
+        {
+          "n": 662,
+          "acc": 0.5891238670694864,
+          "brier": 0.47604930432264286,
+          "majority": 0.3564954682779456,
+          "shifted": 488,
+          "pairs": 1324,
+          "shift_auc": 0.8651830535728292,
+          "shift_brier": 0.1399117112159729,
+          "shift_null": 0.23272879948156733,
+          "return_auc": 0.8729091636654662,
+          "leave_auc": 0.7425072393822394,
+          "return_only": 49,
+          "leave_only": 140,
+          "event_brier": 0.06030876189470291
+        }
+      ],
+      "forecast": {
+        "loss_auc": 0.7950936663693131,
+        "gain_rmse": 0.3810161352157593,
+        "gain_zero": 0.39991500973701477
+      }
+    }
+  },
+  "noise": {
+    "proof": {
+      "manifest": "2e26b4f0ed6a4e049d6bc0c1ed9e6b88c5b6ca553cc381770ab94bd03b1410f3",
+      "gold": "1ac4977391125a69ef9d3533fe7bd7bd59841481ebd3ea373bcb2db8a8fc7444",
+      "gold_valid": 1280,
+      "undecided": 17,
+      "regular_valid": 15342,
+      "seconds": 436.90699999999197,
+      "motion": {
+        "n": 953200,
+        "changed": 13160,
+        "mismatch": 0,
+        "max_error": 0.0
+      }
+    },
+    "external": {
+      "n": 1270,
+      "total": 1280,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 712.0,
+          "points": 703.5,
+          "reg": 502.0,
+          "draw": 403.0,
+          "lead": 1134.0,
+          "alert": 103.0,
+          "warnings": 153.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 90,
+          "direct": 0,
+          "win": 720.0,
+          "points": 711.5,
+          "reg": 504.0,
+          "draw": 415.0,
+          "lead": 1425.0,
+          "alert": 103.0,
+          "warnings": 153.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 151,
+          "direct": 90,
+          "win": 728.0,
+          "points": 720.5,
+          "reg": 512.0,
+          "draw": 417.0,
+          "lead": 1682.0,
+          "alert": 103.0,
+          "warnings": 153.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 155,
+          "direct": 52,
+          "win": 723.0,
+          "points": 715.0,
+          "reg": 508.0,
+          "draw": 414.0,
+          "lead": 1590.0,
+          "alert": 103.0,
+          "warnings": 153.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 157,
+          "direct": 76,
+          "win": 725.0,
+          "points": 716.5,
+          "reg": 508.0,
+          "draw": 417.0,
+          "lead": 1615.0,
+          "alert": 103.0,
+          "warnings": 153.0
+        },
+        "advance": {
+          "early": 71,
+          "probe": 118,
+          "direct": 80,
+          "win": 727.0,
+          "points": 719.5,
+          "reg": 511.0,
+          "draw": 417.0,
+          "lead": 1682.0,
+          "alert": 104.0,
+          "warnings": 154.0
+        },
+        "rush": {
+          "early": 85,
+          "probe": 111,
+          "direct": 78,
+          "win": 732.0,
+          "points": 725.0,
+          "reg": 517.0,
+          "draw": 416.0,
+          "lead": 1719.0,
+          "alert": 104.0,
+          "warnings": 154.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 157,
+          "direct": 76,
+          "win": 725.0,
+          "points": 716.5,
+          "reg": 508.0,
+          "draw": 417.0,
+          "lead": 1615.0,
+          "alert": 103.0,
+          "warnings": 153.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 717.0,
+          "points": 708.0,
+          "reg": 508.0,
+          "draw": 400.0,
+          "lead": 1212.0,
+          "alert": 106.0,
+          "warnings": 151.0
+        },
+        "credit": {
+          "early": 162,
+          "probe": 125,
+          "direct": 61,
+          "win": 725.0,
+          "points": 716.5,
+          "reg": 501.0,
+          "draw": 431.0,
+          "lead": 1593.0,
+          "alert": 103.0,
+          "warnings": 153.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 212,
+          "plus": 23,
+          "minus": 16
+        },
+        "advance_pulse": {
+          "actions": 71,
+          "plus": 11,
+          "minus": 9
+        },
+        "pulse_old": {
+          "actions": 161,
+          "plus": 14,
+          "minus": 9
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 85,
+          "plus": 16,
+          "minus": 9
+        },
+        "joint_old": {
+          "actions": 138,
+          "plus": 12,
+          "minus": 9
+        },
+        "tree_old": {
+          "actions": 171,
+          "plus": 16,
+          "minus": 8
+        },
+        "pulse_hold": {
+          "actions": 233,
+          "plus": 25,
+          "minus": 12
+        },
+        "advance_hold": {
+          "actions": 239,
+          "plus": 28,
+          "minus": 13
+        },
+        "repeat_hold": {
+          "actions": 1270,
+          "plus": 11,
+          "minus": 6
+        },
+        "credit_old": {
+          "actions": 241,
+          "plus": 30,
+          "minus": 25
+        },
+        "credit_pulse": {
+          "actions": 162,
+          "plus": 21,
+          "minus": 21
+        },
+        "credit_hold": {
+          "actions": 291,
+          "plus": 40,
+          "minus": 27
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 7.0,
+          "pp": 0.5511811023622047,
+          "ci": [
+            -0.47037617554858935,
+            1.499605367008682
+          ]
+        },
+        "advance_old_points": {
+          "net": 8.0,
+          "pp": 0.6299212598425197,
+          "ci": [
+            -0.27503294723008587,
+            1.5007898894154819
+          ]
+        },
+        "advance_old_alert": {
+          "net": 1.0,
+          "pp": 0.07874015748031496,
+          "ci": [
+            0.0,
+            0.23696682464454977
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 2.0,
+          "pp": 0.15748031496062992,
+          "ci": [
+            -0.631911532385466,
+            0.9441384736428009
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 3.0,
+          "pp": 0.23622047244094488,
+          "ci": [
+            -0.47206923682140045,
+            0.9069400630914827
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 1.0,
+          "pp": 0.07874015748031496,
+          "ci": [
+            0.0,
+            0.23696682464454977
+          ]
+        },
+        "pulse_old_win": {
+          "net": 5.0,
+          "pp": 0.3937007874015748,
+          "ci": [
+            -0.31545741324921134,
+            1.1049723756906078
+          ]
+        },
+        "pulse_old_points": {
+          "net": 5.0,
+          "pp": 0.3937007874015748,
+          "ci": [
+            -0.27602523659305994,
+            1.0638297872340425
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 7.0,
+          "pp": 0.5511811023622047,
+          "ci": [
+            -0.15735641227380015,
+            1.2568735271013354
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 8.5,
+          "pp": 0.6692913385826772,
+          "ci": [
+            0.03937007874015748,
+            1.2981904012588512
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 1.0,
+          "pp": 0.07874015748031496,
+          "ci": [
+            0.0,
+            0.23696682464454977
+          ]
+        },
+        "joint_old_win": {
+          "net": 3.0,
+          "pp": 0.23622047244094488,
+          "ci": [
+            -0.39401103230890466,
+            0.8681925808997633
+          ]
+        },
+        "joint_old_points": {
+          "net": 3.5,
+          "pp": 0.2755905511811024,
+          "ci": [
+            -0.35377358490566035,
+            0.9040880503144654
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 8.0,
+          "pp": 0.6299212598425197,
+          "ci": [
+            -0.07880220646178093,
+            1.411764705882353
+          ]
+        },
+        "tree_old_points": {
+          "net": 9.0,
+          "pp": 0.7086614173228346,
+          "ci": [
+            0.03927729772191673,
+            1.4162077104642015
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 13.0,
+          "pp": 1.0236220472440944,
+          "ci": [
+            0.0,
+            2.1209740769835035
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 13.0,
+          "pp": 1.0236220472440944,
+          "ci": [
+            0.07896244565224168,
+            2.045633359559402
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 15.0,
+          "pp": 1.1811023622047243,
+          "ci": [
+            0.3147128245476003,
+            2.1176470588235294
+          ]
+        },
+        "advance_hold_points": {
+          "net": 16.0,
+          "pp": 1.2598425196850394,
+          "ci": [
+            0.3543307086614173,
+            2.199528672427337
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 1.0,
+          "pp": 0.07874015748031496,
+          "ci": [
+            0.0,
+            0.23696682464454977
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 5.0,
+          "pp": 0.3937007874015748,
+          "ci": [
+            -0.23629958489231398,
+            1.0997643362136684
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 4.5,
+          "pp": 0.3543307086614173,
+          "ci": [
+            -0.1179245283018868,
+            0.8293838862559242
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 3.0,
+          "pp": 0.23622047244094488,
+          "ci": [
+            -0.2358490566037736,
+            0.7081038552321007
+          ]
+        },
+        "credit_old_win": {
+          "net": 5.0,
+          "pp": 0.3937007874015748,
+          "ci": [
+            -0.7109004739336493,
+            1.5321652135032002
+          ]
+        },
+        "credit_old_points": {
+          "net": 5.0,
+          "pp": 0.3937007874015748,
+          "ci": [
+            -0.6089285714285699,
+            1.3768686073957515
+          ]
+        },
+        "credit_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "credit_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9448818897637795,
+            0.9426551453260016
+          ]
+        },
+        "credit_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.7855459544383346,
+            0.7503949447077409
+          ]
+        },
+        "credit_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "credit_hold_win": {
+          "net": 13.0,
+          "pp": 1.0236220472440944,
+          "ci": [
+            -0.15847860538827258,
+            2.285263987391647
+          ]
+        },
+        "credit_hold_points": {
+          "net": 13.0,
+          "pp": 1.0236220472440944,
+          "ci": [
+            -0.0395077396674347,
+            2.1592763789907754
+          ]
+        },
+        "credit_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "worst_0": {
+          "net": 7.0,
+          "pp": 0.546875,
+          "ci": [
+            -0.46875,
+            1.484375
+          ]
+        },
+        "worst_1": {
+          "net": 7.0,
+          "pp": 0.546875,
+          "ci": [
+            -0.46875,
+            1.484375
+          ]
+        }
+      }
+    },
+    "internal": {
+      "n": 639,
+      "total": 640,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 332.0,
+          "points": 376.0,
+          "reg": 332.0,
+          "draw": 88.0,
+          "lead": 1304.0,
+          "alert": 28.0,
+          "warnings": 38.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 62,
+          "direct": 0,
+          "win": 328.0,
+          "points": 376.0,
+          "reg": 328.0,
+          "draw": 96.0,
+          "lead": 1348.0,
+          "alert": 29.0,
+          "warnings": 39.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 102,
+          "direct": 28,
+          "win": 335.0,
+          "points": 382.0,
+          "reg": 335.0,
+          "draw": 94.0,
+          "lead": 1480.0,
+          "alert": 28.0,
+          "warnings": 38.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 125,
+          "direct": 4,
+          "win": 335.0,
+          "points": 383.0,
+          "reg": 335.0,
+          "draw": 96.0,
+          "lead": 1447.0,
+          "alert": 29.0,
+          "warnings": 39.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 114,
+          "direct": 15,
+          "win": 335.0,
+          "points": 383.0,
+          "reg": 335.0,
+          "draw": 96.0,
+          "lead": 1463.0,
+          "alert": 29.0,
+          "warnings": 39.0
+        },
+        "advance": {
+          "early": 53,
+          "probe": 91,
+          "direct": 15,
+          "win": 343.0,
+          "points": 389.5,
+          "reg": 343.0,
+          "draw": 93.0,
+          "lead": 1539.0,
+          "alert": 29.0,
+          "warnings": 39.0
+        },
+        "rush": {
+          "early": 52,
+          "probe": 89,
+          "direct": 17,
+          "win": 342.0,
+          "points": 389.5,
+          "reg": 342.0,
+          "draw": 95.0,
+          "lead": 1513.0,
+          "alert": 29.0,
+          "warnings": 39.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 114,
+          "direct": 15,
+          "win": 335.0,
+          "points": 383.0,
+          "reg": 335.0,
+          "draw": 96.0,
+          "lead": 1463.0,
+          "alert": 29.0,
+          "warnings": 39.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 331.0,
+          "points": 374.5,
+          "reg": 331.0,
+          "draw": 87.0,
+          "lead": 1336.0,
+          "alert": 29.0,
+          "warnings": 41.0
+        },
+        "credit": {
+          "early": 91,
+          "probe": 86,
+          "direct": 19,
+          "win": 341.0,
+          "points": 387.0,
+          "reg": 341.0,
+          "draw": 92.0,
+          "lead": 1484.0,
+          "alert": 28.0,
+          "warnings": 38.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 120,
+          "plus": 22,
+          "minus": 7
+        },
+        "advance_pulse": {
+          "actions": 53,
+          "plus": 13,
+          "minus": 5
+        },
+        "pulse_old": {
+          "actions": 81,
+          "plus": 9,
+          "minus": 2
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 52,
+          "plus": 13,
+          "minus": 6
+        },
+        "joint_old": {
+          "actions": 81,
+          "plus": 11,
+          "minus": 4
+        },
+        "tree_old": {
+          "actions": 86,
+          "plus": 9,
+          "minus": 2
+        },
+        "pulse_hold": {
+          "actions": 129,
+          "plus": 11,
+          "minus": 8
+        },
+        "advance_hold": {
+          "actions": 131,
+          "plus": 21,
+          "minus": 10
+        },
+        "repeat_hold": {
+          "actions": 639,
+          "plus": 1,
+          "minus": 2
+        },
+        "credit_old": {
+          "actions": 123,
+          "plus": 21,
+          "minus": 8
+        },
+        "credit_pulse": {
+          "actions": 91,
+          "plus": 13,
+          "minus": 7
+        },
+        "credit_hold": {
+          "actions": 157,
+          "plus": 22,
+          "minus": 13
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 15.0,
+          "pp": 2.347417840375587,
+          "ci": [
+            0.7836990595611285,
+            3.912363067292645
+          ]
+        },
+        "advance_old_points": {
+          "net": 13.5,
+          "pp": 2.112676056338028,
+          "ci": [
+            0.7836990595611285,
+            3.4428794992175273
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 8.0,
+          "pp": 1.2519561815336464,
+          "ci": [
+            0.0,
+            2.511773940345369
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 6.5,
+          "pp": 1.0172143974960877,
+          "ci": [
+            0.0,
+            2.109375
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 7.0,
+          "pp": 1.0954616588419406,
+          "ci": [
+            0.1564945226917058,
+            2.0376175548589344
+          ]
+        },
+        "pulse_old_points": {
+          "net": 7.0,
+          "pp": 1.0954616588419406,
+          "ci": [
+            0.23510971786833856,
+            2.03125
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 7.0,
+          "pp": 1.0954616588419406,
+          "ci": [
+            -0.1564945226917058,
+            2.347417840375587
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 6.5,
+          "pp": 1.0172143974960877,
+          "ci": [
+            0.0,
+            2.112676056338028
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 7.0,
+          "pp": 1.0954616588419406,
+          "ci": [
+            0.0,
+            2.190923317683881
+          ]
+        },
+        "joint_old_points": {
+          "net": 7.0,
+          "pp": 1.0954616588419406,
+          "ci": [
+            0.234375,
+            2.0344287949921753
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 7.0,
+          "pp": 1.0954616588419406,
+          "ci": [
+            0.1564945226917058,
+            2.0376175548589344
+          ]
+        },
+        "tree_old_points": {
+          "net": 6.0,
+          "pp": 0.9389671361502347,
+          "ci": [
+            0.15625,
+            1.7996870109546166
+          ]
+        },
+        "tree_old_alert": {
+          "net": -1.0,
+          "pp": -0.1564945226917058,
+          "ci": [
+            -0.4702194357366771,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 3.0,
+          "pp": 0.4694835680751174,
+          "ci": [
+            -0.9419152276295133,
+            1.8779342723004695
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 7.0,
+          "pp": 1.0954616588419406,
+          "ci": [
+            -0.15698587127158556,
+            2.4256651017214397
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 1.0,
+          "pp": 0.1564945226917058,
+          "ci": [
+            0.0,
+            0.4702194357366771
+          ]
+        },
+        "advance_hold_win": {
+          "net": 11.0,
+          "pp": 1.7214397496087637,
+          "ci": [
+            0.0,
+            3.4482758620689653
+          ]
+        },
+        "advance_hold_points": {
+          "net": 13.5,
+          "pp": 2.112676056338028,
+          "ci": [
+            0.4694835680751174,
+            3.828125
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 1.0,
+          "pp": 0.1564945226917058,
+          "ci": [
+            0.0,
+            0.4702194357366771
+          ]
+        },
+        "repeat_hold_win": {
+          "net": -1.0,
+          "pp": -0.1564945226917058,
+          "ci": [
+            -0.78125,
+            0.31347962382445144
+          ]
+        },
+        "repeat_hold_points": {
+          "net": -1.5,
+          "pp": -0.2347417840375587,
+          "ci": [
+            -0.703125,
+            0.15625
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 1.0,
+          "pp": 0.1564945226917058,
+          "ci": [
+            -0.31347962382445144,
+            0.78125
+          ]
+        },
+        "credit_old_win": {
+          "net": 13.0,
+          "pp": 2.0344287949921753,
+          "ci": [
+            0.4694835680751174,
+            3.599374021909233
+          ]
+        },
+        "credit_old_points": {
+          "net": 11.0,
+          "pp": 1.7214397496087637,
+          "ci": [
+            0.39184952978056425,
+            3.125
+          ]
+        },
+        "credit_old_alert": {
+          "net": -1.0,
+          "pp": -0.1564945226917058,
+          "ci": [
+            -0.4702194357366771,
+            0.0
+          ]
+        },
+        "credit_pulse_win": {
+          "net": 6.0,
+          "pp": 0.9389671361502347,
+          "ci": [
+            -0.4702194357366771,
+            2.5
+          ]
+        },
+        "credit_pulse_points": {
+          "net": 4.0,
+          "pp": 0.6259780907668232,
+          "ci": [
+            -0.54858934169279,
+            1.8762470657276975
+          ]
+        },
+        "credit_pulse_alert": {
+          "net": -1.0,
+          "pp": -0.1564945226917058,
+          "ci": [
+            -0.4702194357366771,
+            0.0
+          ]
+        },
+        "credit_hold_win": {
+          "net": 9.0,
+          "pp": 1.408450704225352,
+          "ci": [
+            -0.4702194357366771,
+            3.2863849765258215
+          ]
+        },
+        "credit_hold_points": {
+          "net": 11.0,
+          "pp": 1.7214397496087637,
+          "ci": [
+            0.0,
+            3.4375
+          ]
+        },
+        "credit_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "worst_0": {
+          "net": 15.0,
+          "pp": 2.34375,
+          "ci": [
+            0.78125,
+            3.90625
+          ]
+        },
+        "worst_1": {
+          "net": 15.0,
+          "pp": 2.34375,
+          "ci": [
+            0.78125,
+            3.90625
+          ]
+        }
+      }
+    },
+    "diagnostics": {
+      "early": {
+        "n": 631,
+        "acc": 0.7020602218700476,
+        "brier": 0.39690587299664876,
+        "behind_auc": 0.7917639334695069,
+        "behind": 184,
+        "largest": 0.6354992076069731
+      },
+      "late": {
+        "n": 683,
+        "acc": 0.7115666178623719,
+        "brier": 0.39002190899595984,
+        "behind_auc": 0.7761275093480395,
+        "behind": 197,
+        "largest": 0.6456808199121523
+      },
+      "cohorts": {
+        "old": [
+          {
+            "n": 197,
+            "released": 57,
+            "gain": 10
+          },
+          {
+            "n": 45,
+            "released": 11,
+            "gain": 1
+          },
+          {
+            "n": 441,
+            "released": 22,
+            "gain": -3
+          }
+        ],
+        "pulse": [
+          {
+            "n": 197,
+            "released": 97,
+            "gain": 19
+          },
+          {
+            "n": 45,
+            "released": 24,
+            "gain": 1
+          },
+          {
+            "n": 441,
+            "released": 112,
+            "gain": -7
+          }
+        ],
+        "joint": [
+          {
+            "n": 197,
+            "released": 96,
+            "gain": 17
+          },
+          {
+            "n": 45,
+            "released": 25,
+            "gain": 0
+          },
+          {
+            "n": 441,
+            "released": 86,
+            "gain": -6
+          }
+        ],
+        "reaction": [
+          {
+            "n": 197,
+            "released": 97,
+            "gain": 19
+          },
+          {
+            "n": 45,
+            "released": 24,
+            "gain": 1
+          },
+          {
+            "n": 441,
+            "released": 112,
+            "gain": -7
+          }
+        ],
+        "tree": [
+          {
+            "n": 197,
+            "released": 101,
+            "gain": 22
+          },
+          {
+            "n": 45,
+            "released": 24,
+            "gain": 1
+          },
+          {
+            "n": 441,
+            "released": 116,
+            "gain": -7
+          }
+        ]
+      },
+      "behavior": [
+        {
+          "n": 683,
+          "acc": 0.575402635431918,
+          "brier": 0.5087504486278587,
+          "majority": 0.2767203513909224,
+          "shifted": 98,
+          "pairs": 1366,
+          "shift_auc": 0.7176736625249469,
+          "shift_brier": 0.06441772729158401,
+          "shift_null": 0.06659535380255482,
+          "return_auc": 0.7553113553113553,
+          "leave_auc": 0.824220060382422,
+          "return_only": 1,
+          "leave_only": 11,
+          "event_brier": 0.004365905188024044
+        },
+        {
+          "n": 683,
+          "acc": 0.5636896046852123,
+          "brier": 0.523728313888779,
+          "majority": 0.28111273792093705,
+          "shifted": 376,
+          "pairs": 1366,
+          "shift_auc": 0.7812620889748549,
+          "shift_brier": 0.16241680085659027,
+          "shift_null": 0.199490234496419,
+          "return_auc": 0.7775898078529657,
+          "leave_auc": 0.7461565623641895,
+          "return_only": 36,
+          "leave_only": 118,
+          "event_brier": 0.05025285482406616
+        },
+        {
+          "n": 683,
+          "acc": 0.5197657393850659,
+          "brier": 0.5530057616644685,
+          "majority": 0.28550512445095166,
+          "shifted": 558,
+          "pairs": 1366,
+          "shift_auc": 0.7887300826856879,
+          "shift_brier": 0.1753229945898056,
+          "shift_null": 0.24162627628947306,
+          "return_auc": 0.7528392459899309,
+          "leave_auc": 0.7452125878808169,
+          "return_only": 52,
+          "leave_only": 206,
+          "event_brier": 0.07666731625795364
+        }
+      ],
+      "forecast": {
+        "loss_auc": 0.7651049981579271,
+        "gain_rmse": 0.3965423107147217,
+        "gain_zero": 0.4191604256629944
+      },
+      "credit": {
+        "n": 631,
+        "predicted": [
+          -0.05499306975857712,
+          -0.04839221929806686,
+          -0.0014136710286650727,
+          0.07214310930044551,
+          0.26031475457767594,
+          0.3938164031203053,
+          0.014199153485117057,
+          0.07151670739550318,
+          0.5525212529221416,
+          0.1037106918854887,
+          0.1587037616440658
+        ],
+        "observed": [
+          -0.03328050713153724,
+          -0.03803486529318542,
+          0.01584786053882726,
+          0.044374009508716325,
+          0.24722662440570523,
+          0.40253565768621236,
+          0.012678288431061807,
+          0.06497622820919176,
+          0.5340729001584786,
+          0.11251980982567353,
+          0.14580031695721077
+        ],
+        "auc": [
+          0.493033199195171,
+          0.5009819324430479,
+          0.3296311254711901,
+          0.7574034588959963,
+          0.7316059379217273,
+          0.7748595417615238,
+          0.8117977528089888,
+          0.6630012401818933,
+          0.7464119178828802,
+          0.7002012072434608,
+          0.6188392352988626
+        ]
+      }
+    }
+  },
+  "plan": "aa61ab87a1bf76937fe6ea28b670cb161c909d44ca1cf289cef40a506ef5f92e",
+  "review": "fc88639984b4a3d0d9c25bbadbd606f31d6d88e533bbff599f5b8cea5fe68fee",
+  "per_role": {
+    "buzzer": {
+      "n": 313,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 155.0,
+          "points": 151.0,
+          "reg": 90.0,
+          "draw": 122.0,
+          "lead": -160.0,
+          "alert": 27.0,
+          "warnings": 33.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 31,
+          "direct": 0,
+          "win": 157.0,
+          "points": 154.0,
+          "reg": 87.0,
+          "draw": 134.0,
+          "lead": -24.0,
+          "alert": 27.0,
+          "warnings": 33.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 34,
+          "direct": 1,
+          "win": 157.0,
+          "points": 153.5,
+          "reg": 89.0,
+          "draw": 129.0,
+          "lead": -40.0,
+          "alert": 27.0,
+          "warnings": 33.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 40,
+          "direct": 0,
+          "win": 157.0,
+          "points": 153.5,
+          "reg": 88.0,
+          "draw": 131.0,
+          "lead": -39.0,
+          "alert": 27.0,
+          "warnings": 33.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 34,
+          "direct": 0,
+          "win": 156.0,
+          "points": 152.5,
+          "reg": 88.0,
+          "draw": 129.0,
+          "lead": -62.0,
+          "alert": 27.0,
+          "warnings": 33.0
+        },
+        "advance": {
+          "early": 19,
+          "probe": 25,
+          "direct": 0,
+          "win": 154.0,
+          "points": 151.5,
+          "reg": 89.0,
+          "draw": 125.0,
+          "lead": -42.0,
+          "alert": 27.0,
+          "warnings": 33.0
+        },
+        "rush": {
+          "early": 27,
+          "probe": 25,
+          "direct": 0,
+          "win": 156.0,
+          "points": 153.5,
+          "reg": 90.0,
+          "draw": 127.0,
+          "lead": 5.0,
+          "alert": 26.0,
+          "warnings": 32.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 34,
+          "direct": 0,
+          "win": 156.0,
+          "points": 152.5,
+          "reg": 88.0,
+          "draw": 129.0,
+          "lead": -62.0,
+          "alert": 27.0,
+          "warnings": 33.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 151.0,
+          "points": 148.0,
+          "reg": 90.0,
+          "draw": 116.0,
+          "lead": -168.0,
+          "alert": 28.0,
+          "warnings": 37.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 33,
+          "plus": 5,
+          "minus": 8
+        },
+        "advance_pulse": {
+          "actions": 19,
+          "plus": 4,
+          "minus": 6
+        },
+        "pulse_old": {
+          "actions": 15,
+          "plus": 2,
+          "minus": 3
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 27,
+          "plus": 6,
+          "minus": 6
+        },
+        "joint_old": {
+          "actions": 15,
+          "plus": 2,
+          "minus": 2
+        },
+        "tree_old": {
+          "actions": 16,
+          "plus": 2,
+          "minus": 2
+        },
+        "pulse_hold": {
+          "actions": 34,
+          "plus": 6,
+          "minus": 5
+        },
+        "advance_hold": {
+          "actions": 39,
+          "plus": 7,
+          "minus": 8
+        },
+        "repeat_hold": {
+          "actions": 313,
+          "plus": 2,
+          "minus": 6
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": -3.0,
+          "pp": -0.9584664536741214,
+          "ci": [
+            -3.2051282051282053,
+            1.2779552715654952
+          ]
+        },
+        "advance_old_points": {
+          "net": -2.5,
+          "pp": -0.7987220447284346,
+          "ci": [
+            -2.733118971061093,
+            1.1182108626198084
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": -2.0,
+          "pp": -0.6389776357827476,
+          "ci": [
+            -2.572347266881029,
+            1.2820512820512822
+          ]
+        },
+        "advance_pulse_points": {
+          "net": -1.0,
+          "pp": -0.3194888178913738,
+          "ci": [
+            -1.948051948051948,
+            1.2861736334405145
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": -1.0,
+          "pp": -0.3194888178913738,
+          "ci": [
+            -1.6233766233766234,
+            0.9646302250803859
+          ]
+        },
+        "pulse_old_points": {
+          "net": -1.5,
+          "pp": -0.4792332268370607,
+          "ci": [
+            -1.6129032258064515,
+            0.4838709677419355
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -2.2151898734177213,
+            2.2222222222222223
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 1.0,
+          "pp": 0.3194888178913738,
+          "ci": [
+            -1.4563106796116505,
+            2.229299363057325
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": -1.0,
+          "pp": -0.3194888178913738,
+          "ci": [
+            -0.967741935483871,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -1.2779552715654952,
+            1.2779552715654952
+          ]
+        },
+        "joint_old_points": {
+          "net": -0.5,
+          "pp": -0.1597444089456869,
+          "ci": [
+            -1.4331210191082802,
+            0.967741935483871
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -1.2820512820512822,
+            1.2738853503184713
+          ]
+        },
+        "tree_old_points": {
+          "net": -0.5,
+          "pp": -0.1597444089456869,
+          "ci": [
+            -1.1290322580645162,
+            0.6472491909385113
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 1.0,
+          "pp": 0.3194888178913738,
+          "ci": [
+            -1.6129032258064515,
+            2.5316455696202533
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 1.5,
+          "pp": 0.4792332268370607,
+          "ci": [
+            -1.1182108626198084,
+            2.096774193548387
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": -1.0,
+          "pp": -0.3194888178913738,
+          "ci": [
+            -2.707256282439993,
+            2.2082018927444795
+          ]
+        },
+        "advance_hold_points": {
+          "net": 0.5,
+          "pp": 0.1597444089456869,
+          "ci": [
+            -1.746031746031746,
+            2.072874483628737
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": -4.0,
+          "pp": -1.2779552715654952,
+          "ci": [
+            -3.1746031746031744,
+            0.32362459546925565
+          ]
+        },
+        "repeat_hold_points": {
+          "net": -3.0,
+          "pp": -0.9584664536741214,
+          "ci": [
+            -2.4038461538461537,
+            0.3257328990228013
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 1.0,
+          "pp": 0.3194888178913738,
+          "ci": [
+            0.0,
+            0.967741935483871
+          ]
+        },
+        "worst_0": {
+          "net": -3.0,
+          "pp": -0.9375,
+          "ci": [
+            -3.125,
+            1.25
+          ]
+        },
+        "worst_1": {
+          "net": -3.0,
+          "pp": -0.9375,
+          "ci": [
+            -3.125,
+            1.25
+          ]
+        }
+      }
+    },
+    "br3": {
+      "n": 318,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 180.0,
+          "points": 175.0,
+          "reg": 107.0,
+          "draw": 136.0,
+          "lead": 295.0,
+          "alert": 38.0,
+          "warnings": 68.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 183.0,
+          "points": 178.5,
+          "reg": 108.0,
+          "draw": 141.0,
+          "lead": 396.0,
+          "alert": 38.0,
+          "warnings": 68.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 23,
+          "direct": 0,
+          "win": 183.0,
+          "points": 177.5,
+          "reg": 108.0,
+          "draw": 139.0,
+          "lead": 406.0,
+          "alert": 38.0,
+          "warnings": 68.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 21,
+          "direct": 0,
+          "win": 185.0,
+          "points": 179.0,
+          "reg": 109.0,
+          "draw": 140.0,
+          "lead": 414.0,
+          "alert": 38.0,
+          "warnings": 68.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 184.0,
+          "points": 178.5,
+          "reg": 109.0,
+          "draw": 139.0,
+          "lead": 409.0,
+          "alert": 38.0,
+          "warnings": 68.0
+        },
+        "advance": {
+          "early": 14,
+          "probe": 13,
+          "direct": 0,
+          "win": 186.0,
+          "points": 181.5,
+          "reg": 111.0,
+          "draw": 141.0,
+          "lead": 429.0,
+          "alert": 38.0,
+          "warnings": 68.0
+        },
+        "rush": {
+          "early": 21,
+          "probe": 14,
+          "direct": 0,
+          "win": 185.0,
+          "points": 180.0,
+          "reg": 109.0,
+          "draw": 142.0,
+          "lead": 419.0,
+          "alert": 38.0,
+          "warnings": 68.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 184.0,
+          "points": 178.5,
+          "reg": 109.0,
+          "draw": 139.0,
+          "lead": 409.0,
+          "alert": 38.0,
+          "warnings": 68.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 183.0,
+          "points": 176.5,
+          "reg": 108.0,
+          "draw": 137.0,
+          "lead": 321.0,
+          "alert": 37.0,
+          "warnings": 57.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 22,
+          "plus": 5,
+          "minus": 2
+        },
+        "advance_pulse": {
+          "actions": 14,
+          "plus": 3,
+          "minus": 1
+        },
+        "pulse_old": {
+          "actions": 8,
+          "plus": 2,
+          "minus": 1
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 21,
+          "plus": 4,
+          "minus": 3
+        },
+        "joint_old": {
+          "actions": 9,
+          "plus": 2,
+          "minus": 0
+        },
+        "tree_old": {
+          "actions": 9,
+          "plus": 2,
+          "minus": 2
+        },
+        "pulse_hold": {
+          "actions": 24,
+          "plus": 5,
+          "minus": 1
+        },
+        "advance_hold": {
+          "actions": 25,
+          "plus": 7,
+          "minus": 1
+        },
+        "repeat_hold": {
+          "actions": 318,
+          "plus": 3,
+          "minus": 0
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 3.0,
+          "pp": 0.9433962264150944,
+          "ci": [
+            -0.6289308176100629,
+            2.5236593059936907
+          ]
+        },
+        "advance_old_points": {
+          "net": 3.0,
+          "pp": 0.9433962264150944,
+          "ci": [
+            -0.31446540880503143,
+            2.2222222222222223
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 2.0,
+          "pp": 0.6289308176100629,
+          "ci": [
+            -0.6269592476489029,
+            1.8927444794952681
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 3.0,
+          "pp": 0.9433962264150944,
+          "ci": [
+            0.0,
+            2.0569620253164556
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 1.0,
+          "pp": 0.31446540880503143,
+          "ci": [
+            -0.6309148264984227,
+            1.5625
+          ]
+        },
+        "pulse_old_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.7886435331230284,
+            0.6329113924050633
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 1.0,
+          "pp": 0.31446540880503143,
+          "ci": [
+            -1.2618296529968454,
+            1.8927444794952681
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 1.5,
+          "pp": 0.4716981132075472,
+          "ci": [
+            -1.09717868338558,
+            2.050473186119874
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 2.0,
+          "pp": 0.6289308176100629,
+          "ci": [
+            0.0,
+            1.5772870662460567
+          ]
+        },
+        "joint_old_points": {
+          "net": 0.5,
+          "pp": 0.15723270440251572,
+          "ci": [
+            -0.31545741324921134,
+            0.78125
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -1.2578616352201257,
+            1.2578616352201257
+          ]
+        },
+        "tree_old_points": {
+          "net": -1.0,
+          "pp": -0.31446540880503143,
+          "ci": [
+            -1.4106583072100314,
+            0.47619047619047616
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 4.0,
+          "pp": 1.2578616352201257,
+          "ci": [
+            0.0,
+            2.830188679245283
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 3.5,
+          "pp": 1.10062893081761,
+          "ci": [
+            -0.15673981191222572,
+            2.365930599369085
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 6.0,
+          "pp": 1.8867924528301887,
+          "ci": [
+            0.31347962382445144,
+            3.761755485893417
+          ]
+        },
+        "advance_hold_points": {
+          "net": 6.5,
+          "pp": 2.0440251572327046,
+          "ci": [
+            0.625,
+            3.6392405063291138
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 3.0,
+          "pp": 0.9433962264150944,
+          "ci": [
+            0.0,
+            2.19435736677116
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 1.5,
+          "pp": 0.4716981132075472,
+          "ci": [
+            -0.15723270440251572,
+            1.1111111111111112
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": -1.0,
+          "pp": -0.31446540880503143,
+          "ci": [
+            -1.5625,
+            0.6309148264984227
+          ]
+        },
+        "worst_0": {
+          "net": 3.0,
+          "pp": 0.9375,
+          "ci": [
+            -0.625,
+            2.5
+          ]
+        },
+        "worst_1": {
+          "net": 3.0,
+          "pp": 0.9375,
+          "ci": [
+            -0.625,
+            2.5
+          ]
+        }
+      }
+    },
+    "ppo": {
+      "n": 314,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 186.0,
+          "points": 184.5,
+          "reg": 109.0,
+          "draw": 151.0,
+          "lead": 429.0,
+          "alert": 45.0,
+          "warnings": 67.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 20,
+          "direct": 0,
+          "win": 190.0,
+          "points": 188.0,
+          "reg": 112.0,
+          "draw": 152.0,
+          "lead": 516.0,
+          "alert": 45.0,
+          "warnings": 67.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 189.0,
+          "points": 188.0,
+          "reg": 112.0,
+          "draw": 152.0,
+          "lead": 527.0,
+          "alert": 45.0,
+          "warnings": 67.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 187.0,
+          "points": 186.5,
+          "reg": 110.0,
+          "draw": 153.0,
+          "lead": 487.0,
+          "alert": 45.0,
+          "warnings": 67.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 188.0,
+          "points": 187.0,
+          "reg": 111.0,
+          "draw": 152.0,
+          "lead": 515.0,
+          "alert": 45.0,
+          "warnings": 67.0
+        },
+        "advance": {
+          "early": 11,
+          "probe": 14,
+          "direct": 0,
+          "win": 187.0,
+          "points": 186.5,
+          "reg": 110.0,
+          "draw": 153.0,
+          "lead": 560.0,
+          "alert": 45.0,
+          "warnings": 67.0
+        },
+        "rush": {
+          "early": 19,
+          "probe": 13,
+          "direct": 0,
+          "win": 188.0,
+          "points": 186.5,
+          "reg": 109.0,
+          "draw": 155.0,
+          "lead": 530.0,
+          "alert": 45.0,
+          "warnings": 67.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 188.0,
+          "points": 187.0,
+          "reg": 111.0,
+          "draw": 152.0,
+          "lead": 515.0,
+          "alert": 45.0,
+          "warnings": 67.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 188.0,
+          "points": 185.5,
+          "reg": 109.0,
+          "draw": 153.0,
+          "lead": 440.0,
+          "alert": 46.0,
+          "warnings": 68.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 18,
+          "plus": 1,
+          "minus": 4
+        },
+        "advance_pulse": {
+          "actions": 11,
+          "plus": 1,
+          "minus": 2
+        },
+        "pulse_old": {
+          "actions": 8,
+          "plus": 0,
+          "minus": 2
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 19,
+          "plus": 3,
+          "minus": 3
+        },
+        "joint_old": {
+          "actions": 12,
+          "plus": 0,
+          "minus": 3
+        },
+        "tree_old": {
+          "actions": 8,
+          "plus": 1,
+          "minus": 2
+        },
+        "pulse_hold": {
+          "actions": 24,
+          "plus": 3,
+          "minus": 1
+        },
+        "advance_hold": {
+          "actions": 24,
+          "plus": 2,
+          "minus": 1
+        },
+        "repeat_hold": {
+          "actions": 314,
+          "plus": 2,
+          "minus": 0
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": -3.0,
+          "pp": -0.9554140127388535,
+          "ci": [
+            -2.5316455696202533,
+            0.3194888178913738
+          ]
+        },
+        "advance_old_points": {
+          "net": -1.5,
+          "pp": -0.47770700636942676,
+          "ci": [
+            -1.7350157728706626,
+            0.4854368932038835
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": -1.0,
+          "pp": -0.3184713375796178,
+          "ci": [
+            -1.5723270440251573,
+            0.6410256410256411
+          ]
+        },
+        "advance_pulse_points": {
+          "net": -0.5,
+          "pp": -0.1592356687898089,
+          "ci": [
+            -1.1021045374283276,
+            0.6349206349206349
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": -2.0,
+          "pp": -0.6369426751592356,
+          "ci": [
+            -1.607717041800643,
+            0.0
+          ]
+        },
+        "pulse_old_points": {
+          "net": -1.0,
+          "pp": -0.3184713375796178,
+          "ci": [
+            -1.126944819002178,
+            0.3184713375796178
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -1.5873015873015872,
+            1.5923566878980893
+          ]
+        },
+        "rush_pulse_points": {
+          "net": -0.5,
+          "pp": -0.1592356687898089,
+          "ci": [
+            -1.5822784810126582,
+            1.2618296529968454
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": -3.0,
+          "pp": -0.9554140127388535,
+          "ci": [
+            -2.229299363057325,
+            0.0
+          ]
+        },
+        "joint_old_points": {
+          "net": -1.5,
+          "pp": -0.47770700636942676,
+          "ci": [
+            -1.4285714285714286,
+            0.1607717041800643
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": -1.0,
+          "pp": -0.3184713375796178,
+          "ci": [
+            -1.3029315960912051,
+            0.6410256410256411
+          ]
+        },
+        "tree_old_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9646302250803859,
+            0.9615384615384616
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 2.0,
+          "pp": 0.6369426751592356,
+          "ci": [
+            -0.6369426751592356,
+            1.910828025477707
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 2.5,
+          "pp": 0.7961783439490446,
+          "ci": [
+            -0.15873015873015872,
+            1.910828025477707
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 1.0,
+          "pp": 0.3184713375796178,
+          "ci": [
+            -0.6451612903225806,
+            1.5723270440251573
+          ]
+        },
+        "advance_hold_points": {
+          "net": 2.0,
+          "pp": 0.6369426751592356,
+          "ci": [
+            0.0,
+            1.4285714285714286
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 2.0,
+          "pp": 0.6369426751592356,
+          "ci": [
+            0.0,
+            1.597444089456869
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 1.0,
+          "pp": 0.3184713375796178,
+          "ci": [
+            0.0,
+            0.7987220447284346
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 1.0,
+          "pp": 0.3184713375796178,
+          "ci": [
+            -0.6410256410256411,
+            1.5822784810126582
+          ]
+        },
+        "worst_0": {
+          "net": -3.0,
+          "pp": -0.9375,
+          "ci": [
+            -2.5,
+            0.3125
+          ]
+        },
+        "worst_1": {
+          "net": -3.0,
+          "pp": -0.9375,
+          "ci": [
+            -2.5,
+            0.3125
+          ]
+        }
+      }
+    },
+    "raid": {
+      "n": 317,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 172.0,
+          "points": 169.5,
+          "reg": 92.0,
+          "draw": 155.0,
+          "lead": 207.0,
+          "alert": 29.0,
+          "warnings": 45.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 19,
+          "direct": 0,
+          "win": 175.0,
+          "points": 172.0,
+          "reg": 91.0,
+          "draw": 162.0,
+          "lead": 248.0,
+          "alert": 29.0,
+          "warnings": 45.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 176.0,
+          "points": 171.0,
+          "reg": 90.0,
+          "draw": 162.0,
+          "lead": 238.0,
+          "alert": 29.0,
+          "warnings": 45.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 25,
+          "direct": 0,
+          "win": 175.0,
+          "points": 172.0,
+          "reg": 91.0,
+          "draw": 162.0,
+          "lead": 250.0,
+          "alert": 29.0,
+          "warnings": 45.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 176.0,
+          "points": 171.0,
+          "reg": 90.0,
+          "draw": 162.0,
+          "lead": 249.0,
+          "alert": 29.0,
+          "warnings": 45.0
+        },
+        "advance": {
+          "early": 18,
+          "probe": 12,
+          "direct": 0,
+          "win": 178.0,
+          "points": 174.5,
+          "reg": 93.0,
+          "draw": 163.0,
+          "lead": 304.0,
+          "alert": 29.0,
+          "warnings": 45.0
+        },
+        "rush": {
+          "early": 17,
+          "probe": 12,
+          "direct": 0,
+          "win": 178.0,
+          "points": 175.0,
+          "reg": 94.0,
+          "draw": 162.0,
+          "lead": 312.0,
+          "alert": 29.0,
+          "warnings": 45.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 176.0,
+          "points": 171.0,
+          "reg": 90.0,
+          "draw": 162.0,
+          "lead": 249.0,
+          "alert": 29.0,
+          "warnings": 45.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 172.0,
+          "points": 169.5,
+          "reg": 92.0,
+          "draw": 155.0,
+          "lead": 201.0,
+          "alert": 30.0,
+          "warnings": 46.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 27,
+          "plus": 7,
+          "minus": 4
+        },
+        "advance_pulse": {
+          "actions": 18,
+          "plus": 4,
+          "minus": 2
+        },
+        "pulse_old": {
+          "actions": 11,
+          "plus": 3,
+          "minus": 2
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 17,
+          "plus": 4,
+          "minus": 2
+        },
+        "joint_old": {
+          "actions": 10,
+          "plus": 1,
+          "minus": 1
+        },
+        "tree_old": {
+          "actions": 11,
+          "plus": 3,
+          "minus": 2
+        },
+        "pulse_hold": {
+          "actions": 24,
+          "plus": 7,
+          "minus": 3
+        },
+        "advance_hold": {
+          "actions": 28,
+          "plus": 11,
+          "minus": 5
+        },
+        "repeat_hold": {
+          "actions": 317,
+          "plus": 1,
+          "minus": 1
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 3.0,
+          "pp": 0.9463722397476341,
+          "ci": [
+            -0.9523809523809523,
+            3.134796238244514
+          ]
+        },
+        "advance_old_points": {
+          "net": 2.5,
+          "pp": 0.7886435331230284,
+          "ci": [
+            -0.9523809523809523,
+            2.6729559748427674
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 2.0,
+          "pp": 0.6309148264984227,
+          "ci": [
+            -0.9404388714733543,
+            2.2082018927444795
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 3.5,
+          "pp": 1.1041009463722398,
+          "ci": [
+            -0.15723270440251572,
+            2.5236593059936907
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 1.0,
+          "pp": 0.31545741324921134,
+          "ci": [
+            -0.9493670886075949,
+            1.6025641025641026
+          ]
+        },
+        "pulse_old_points": {
+          "net": -1.0,
+          "pp": -0.31545741324921134,
+          "ci": [
+            -1.5772870662460567,
+            0.9404388714733543
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 2.0,
+          "pp": 0.6309148264984227,
+          "ci": [
+            -0.9404388714733543,
+            2.2082018927444795
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 4.0,
+          "pp": 1.2618296529968454,
+          "ci": [
+            0.0,
+            2.6729559748427674
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9433962264150944,
+            0.9463722397476341
+          ]
+        },
+        "joint_old_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9433962264150944,
+            0.9463722397476341
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 1.0,
+          "pp": 0.31545741324921134,
+          "ci": [
+            -0.9493670886075949,
+            1.7183493589741607
+          ]
+        },
+        "tree_old_points": {
+          "net": -1.0,
+          "pp": -0.31545741324921134,
+          "ci": [
+            -1.5772870662460567,
+            0.9404388714733543
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 4.0,
+          "pp": 1.2618296529968454,
+          "ci": [
+            -0.6349206349206349,
+            3.481012658227848
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 1.5,
+          "pp": 0.47318611987381703,
+          "ci": [
+            -1.1197340665192101,
+            2.2151898734177213
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 6.0,
+          "pp": 1.8927444794952681,
+          "ci": [
+            -0.6349206349206349,
+            4.73186119873817
+          ]
+        },
+        "advance_hold_points": {
+          "net": 5.0,
+          "pp": 1.5772870662460567,
+          "ci": [
+            -0.6289308176100629,
+            3.9682539682539684
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9433962264150944,
+            0.9433962264150944
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.4716981132075472,
+            0.4716981132075472
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 1.0,
+          "pp": 0.31545741324921134,
+          "ci": [
+            -0.6329113924050633,
+            1.567398119122257
+          ]
+        },
+        "worst_0": {
+          "net": 3.0,
+          "pp": 0.9375,
+          "ci": [
+            -0.9375,
+            3.125
+          ]
+        },
+        "worst_1": {
+          "net": 3.0,
+          "pp": 0.9375,
+          "ci": [
+            -0.9375,
+            3.125
+          ]
+        }
+      }
+    },
+    "br2": {
+      "n": 317,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 181.0,
+          "points": 178.0,
+          "reg": 101.0,
+          "draw": 154.0,
+          "lead": 435.0,
+          "alert": 42.0,
+          "warnings": 61.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 17,
+          "direct": 0,
+          "win": 184.0,
+          "points": 179.5,
+          "reg": 100.0,
+          "draw": 159.0,
+          "lead": 494.0,
+          "alert": 42.0,
+          "warnings": 61.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 19,
+          "direct": 1,
+          "win": 185.0,
+          "points": 182.0,
+          "reg": 101.0,
+          "draw": 162.0,
+          "lead": 505.0,
+          "alert": 42.0,
+          "warnings": 61.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 20,
+          "direct": 0,
+          "win": 182.0,
+          "points": 178.0,
+          "reg": 99.0,
+          "draw": 158.0,
+          "lead": 485.0,
+          "alert": 42.0,
+          "warnings": 61.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 20,
+          "direct": 0,
+          "win": 184.0,
+          "points": 180.5,
+          "reg": 100.0,
+          "draw": 161.0,
+          "lead": 494.0,
+          "alert": 42.0,
+          "warnings": 61.0
+        },
+        "advance": {
+          "early": 12,
+          "probe": 15,
+          "direct": 0,
+          "win": 187.0,
+          "points": 182.0,
+          "reg": 99.0,
+          "draw": 166.0,
+          "lead": 487.0,
+          "alert": 42.0,
+          "warnings": 61.0
+        },
+        "rush": {
+          "early": 23,
+          "probe": 11,
+          "direct": 0,
+          "win": 186.0,
+          "points": 182.5,
+          "reg": 100.0,
+          "draw": 165.0,
+          "lead": 489.0,
+          "alert": 42.0,
+          "warnings": 61.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 20,
+          "direct": 0,
+          "win": 184.0,
+          "points": 180.5,
+          "reg": 100.0,
+          "draw": 161.0,
+          "lead": 494.0,
+          "alert": 42.0,
+          "warnings": 61.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 181.0,
+          "points": 178.5,
+          "reg": 101.0,
+          "draw": 155.0,
+          "lead": 447.0,
+          "alert": 42.0,
+          "warnings": 65.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 18,
+          "plus": 3,
+          "minus": 0
+        },
+        "advance_pulse": {
+          "actions": 12,
+          "plus": 3,
+          "minus": 0
+        },
+        "pulse_old": {
+          "actions": 7,
+          "plus": 1,
+          "minus": 1
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 23,
+          "plus": 5,
+          "minus": 3
+        },
+        "joint_old": {
+          "actions": 5,
+          "plus": 0,
+          "minus": 2
+        },
+        "tree_old": {
+          "actions": 9,
+          "plus": 1,
+          "minus": 0
+        },
+        "pulse_hold": {
+          "actions": 20,
+          "plus": 4,
+          "minus": 1
+        },
+        "advance_hold": {
+          "actions": 23,
+          "plus": 6,
+          "minus": 0
+        },
+        "repeat_hold": {
+          "actions": 317,
+          "plus": 0,
+          "minus": 0
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 3.0,
+          "pp": 0.9463722397476341,
+          "ci": [
+            0.0,
+            2.20125786163522
+          ]
+        },
+        "advance_old_points": {
+          "net": 2.5,
+          "pp": 0.7886435331230284,
+          "ci": [
+            -0.15772870662460567,
+            1.8927444794952681
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 3.0,
+          "pp": 0.9463722397476341,
+          "ci": [
+            0.0,
+            2.20125786163522
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 1.5,
+          "pp": 0.47318611987381703,
+          "ci": [
+            -0.15772870662460567,
+            1.2539184952978057
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9463722397476341,
+            0.9433962264150944
+          ]
+        },
+        "pulse_old_points": {
+          "net": 1.0,
+          "pp": 0.31545741324921134,
+          "ci": [
+            -0.6329113924050633,
+            1.2658227848101267
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 2.0,
+          "pp": 0.6309148264984227,
+          "ci": [
+            -0.9554140127388535,
+            2.5157232704402515
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 2.0,
+          "pp": 0.6309148264984227,
+          "ci": [
+            -0.47619047619047616,
+            1.9047619047619047
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": -2.0,
+          "pp": -0.6309148264984227,
+          "ci": [
+            -1.5822784810126582,
+            0.0
+          ]
+        },
+        "joint_old_points": {
+          "net": -1.5,
+          "pp": -0.47318611987381703,
+          "ci": [
+            -1.2658227848101267,
+            0.0
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 1.0,
+          "pp": 0.31545741324921134,
+          "ci": [
+            0.0,
+            0.9523809523809523
+          ]
+        },
+        "tree_old_points": {
+          "net": 2.5,
+          "pp": 0.7886435331230284,
+          "ci": [
+            0.0,
+            1.740506329113924
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 3.0,
+          "pp": 0.9463722397476341,
+          "ci": [
+            -0.31645569620253167,
+            2.236421725239617
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 2.5,
+          "pp": 0.7886435331230284,
+          "ci": [
+            -0.6329113924050633,
+            2.34375
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 6.0,
+          "pp": 1.8927444794952681,
+          "ci": [
+            0.6289308176100629,
+            3.470031545741325
+          ]
+        },
+        "advance_hold_points": {
+          "net": 4.0,
+          "pp": 1.2618296529968454,
+          "ci": [
+            0.0,
+            2.6813880126182967
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 0.5,
+          "pp": 0.15772870662460567,
+          "ci": [
+            0.0,
+            0.47619047619047616
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -1.2618296529968454,
+            1.2618296529968454
+          ]
+        },
+        "worst_0": {
+          "net": 3.0,
+          "pp": 0.9375,
+          "ci": [
+            0.0,
+            2.1875
+          ]
+        },
+        "worst_1": {
+          "net": 3.0,
+          "pp": 0.9375,
+          "ci": [
+            0.0,
+            2.1875
+          ]
+        }
+      }
+    },
+    "shadow": {
+      "n": 318,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 169.0,
+          "points": 155.5,
+          "reg": 88.0,
+          "draw": 135.0,
+          "lead": -116.0,
+          "alert": 35.0,
+          "warnings": 65.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 176.0,
+          "points": 160.5,
+          "reg": 92.0,
+          "draw": 137.0,
+          "lead": -31.0,
+          "alert": 35.0,
+          "warnings": 65.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 25,
+          "direct": 0,
+          "win": 176.0,
+          "points": 160.5,
+          "reg": 91.0,
+          "draw": 139.0,
+          "lead": -31.0,
+          "alert": 35.0,
+          "warnings": 65.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 26,
+          "direct": 0,
+          "win": 173.0,
+          "points": 158.5,
+          "reg": 89.0,
+          "draw": 139.0,
+          "lead": -49.0,
+          "alert": 35.0,
+          "warnings": 65.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 176.0,
+          "points": 160.5,
+          "reg": 91.0,
+          "draw": 139.0,
+          "lead": -36.0,
+          "alert": 35.0,
+          "warnings": 65.0
+        },
+        "advance": {
+          "early": 14,
+          "probe": 13,
+          "direct": 0,
+          "win": 175.0,
+          "points": 161.0,
+          "reg": 89.0,
+          "draw": 144.0,
+          "lead": 1.0,
+          "alert": 36.0,
+          "warnings": 66.0
+        },
+        "rush": {
+          "early": 24,
+          "probe": 9,
+          "direct": 0,
+          "win": 177.0,
+          "points": 163.0,
+          "reg": 90.0,
+          "draw": 146.0,
+          "lead": 11.0,
+          "alert": 35.0,
+          "warnings": 65.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 24,
+          "direct": 0,
+          "win": 176.0,
+          "points": 160.5,
+          "reg": 91.0,
+          "draw": 139.0,
+          "lead": -36.0,
+          "alert": 35.0,
+          "warnings": 65.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 172.0,
+          "points": 159.0,
+          "reg": 93.0,
+          "draw": 132.0,
+          "lead": -94.0,
+          "alert": 35.0,
+          "warnings": 67.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 18,
+          "plus": 3,
+          "minus": 4
+        },
+        "advance_pulse": {
+          "actions": 14,
+          "plus": 2,
+          "minus": 3
+        },
+        "pulse_old": {
+          "actions": 4,
+          "plus": 1,
+          "minus": 1
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 24,
+          "plus": 4,
+          "minus": 3
+        },
+        "joint_old": {
+          "actions": 8,
+          "plus": 0,
+          "minus": 3
+        },
+        "tree_old": {
+          "actions": 5,
+          "plus": 1,
+          "minus": 1
+        },
+        "pulse_hold": {
+          "actions": 24,
+          "plus": 8,
+          "minus": 1
+        },
+        "advance_hold": {
+          "actions": 25,
+          "plus": 6,
+          "minus": 0
+        },
+        "repeat_hold": {
+          "actions": 318,
+          "plus": 5,
+          "minus": 2
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": -1.0,
+          "pp": -0.31446540880503143,
+          "ci": [
+            -1.8927444794952681,
+            1.2618296529968454
+          ]
+        },
+        "advance_old_points": {
+          "net": 0.5,
+          "pp": 0.15723270440251572,
+          "ci": [
+            -1.09717868338558,
+            1.2658227848101267
+          ]
+        },
+        "advance_old_alert": {
+          "net": 1.0,
+          "pp": 0.31446540880503143,
+          "ci": [
+            0.0,
+            0.9493670886075949
+          ]
+        },
+        "advance_pulse_win": {
+          "net": -1.0,
+          "pp": -0.31446540880503143,
+          "ci": [
+            -1.5873015873015872,
+            0.9493670886075949
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 0.5,
+          "pp": 0.15723270440251572,
+          "ci": [
+            -0.9463722397476341,
+            1.2578616352201257
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 1.0,
+          "pp": 0.31446540880503143,
+          "ci": [
+            0.0,
+            0.9493670886075949
+          ]
+        },
+        "pulse_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9404388714733543,
+            0.9433962264150944
+          ]
+        },
+        "pulse_old_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.4702194357366771,
+            0.4716981132075472
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 1.0,
+          "pp": 0.31446540880503143,
+          "ci": [
+            -1.2618296529968454,
+            1.8987341772151898
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 2.5,
+          "pp": 0.7861635220125787,
+          "ci": [
+            -0.4702194357366771,
+            2.050473186119874
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9433962264150944,
+            0.9433962264150944
+          ]
+        },
+        "joint_old_win": {
+          "net": -3.0,
+          "pp": -0.9433962264150944,
+          "ci": [
+            -2.19435736677116,
+            0.0
+          ]
+        },
+        "joint_old_points": {
+          "net": -2.0,
+          "pp": -0.6289308176100629,
+          "ci": [
+            -1.4240506329113924,
+            0.0
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9404388714733543,
+            0.9433962264150944
+          ]
+        },
+        "tree_old_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.4702194357366771,
+            0.4716981132075472
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 7.0,
+          "pp": 2.20125786163522,
+          "ci": [
+            0.625,
+            4.088050314465409
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 5.0,
+          "pp": 1.5723270440251573,
+          "ci": [
+            0.4702194357366771,
+            2.8391167192429023
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 6.0,
+          "pp": 1.8867924528301887,
+          "ci": [
+            0.6269592476489029,
+            3.459119496855346
+          ]
+        },
+        "advance_hold_points": {
+          "net": 5.5,
+          "pp": 1.729559748427673,
+          "ci": [
+            0.7861635220125787,
+            2.8125
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 1.0,
+          "pp": 0.31446540880503143,
+          "ci": [
+            0.0,
+            0.9493670886075949
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 3.0,
+          "pp": 0.9433962264150944,
+          "ci": [
+            -0.6289308176100629,
+            2.5316455696202533
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 3.5,
+          "pp": 1.10062893081761,
+          "ci": [
+            -0.15723270440251572,
+            2.5157232704402515
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9433962264150944,
+            0.9433962264150944
+          ]
+        },
+        "worst_0": {
+          "net": -1.0,
+          "pp": -0.3125,
+          "ci": [
+            -1.875,
+            1.25
+          ]
+        },
+        "worst_1": {
+          "net": -1.0,
+          "pp": -0.3125,
+          "ci": [
+            -1.875,
+            1.25
+          ]
+        }
+      }
+    },
+    "mirror": {
+      "n": 320,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 227.0,
+          "points": 226.0,
+          "reg": 213.0,
+          "draw": 26.0,
+          "lead": 1627.0,
+          "alert": 3.0,
+          "warnings": 4.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 14,
+          "direct": 0,
+          "win": 229.0,
+          "points": 227.5,
+          "reg": 215.0,
+          "draw": 25.0,
+          "lead": 1656.0,
+          "alert": 3.0,
+          "warnings": 4.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 69,
+          "direct": 114,
+          "win": 240.0,
+          "points": 239.0,
+          "reg": 228.0,
+          "draw": 22.0,
+          "lead": 2043.0,
+          "alert": 3.0,
+          "warnings": 4.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 76,
+          "direct": 57,
+          "win": 236.0,
+          "points": 235.5,
+          "reg": 223.0,
+          "draw": 25.0,
+          "lead": 1933.0,
+          "alert": 3.0,
+          "warnings": 4.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 73,
+          "direct": 99,
+          "win": 238.0,
+          "points": 237.0,
+          "reg": 226.0,
+          "draw": 22.0,
+          "lead": 1986.0,
+          "alert": 3.0,
+          "warnings": 4.0
+        },
+        "advance": {
+          "early": 21,
+          "probe": 68,
+          "direct": 101,
+          "win": 234.0,
+          "points": 233.5,
+          "reg": 223.0,
+          "draw": 21.0,
+          "lead": 1963.0,
+          "alert": 3.0,
+          "warnings": 4.0
+        },
+        "rush": {
+          "early": 22,
+          "probe": 69,
+          "direct": 99,
+          "win": 237.0,
+          "points": 236.0,
+          "reg": 225.0,
+          "draw": 22.0,
+          "lead": 1967.0,
+          "alert": 3.0,
+          "warnings": 4.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 73,
+          "direct": 99,
+          "win": 238.0,
+          "points": 237.0,
+          "reg": 226.0,
+          "draw": 22.0,
+          "lead": 1986.0,
+          "alert": 3.0,
+          "warnings": 4.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 228.0,
+          "points": 227.0,
+          "reg": 214.0,
+          "draw": 26.0,
+          "lead": 1636.0,
+          "alert": 4.0,
+          "warnings": 5.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 168,
+          "plus": 11,
+          "minus": 6
+        },
+        "advance_pulse": {
+          "actions": 21,
+          "plus": 0,
+          "minus": 4
+        },
+        "pulse_old": {
+          "actions": 163,
+          "plus": 11,
+          "minus": 2
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 22,
+          "plus": 1,
+          "minus": 2
+        },
+        "joint_old": {
+          "actions": 124,
+          "plus": 10,
+          "minus": 3
+        },
+        "tree_old": {
+          "actions": 174,
+          "plus": 12,
+          "minus": 1
+        },
+        "pulse_hold": {
+          "actions": 172,
+          "plus": 13,
+          "minus": 2
+        },
+        "advance_hold": {
+          "actions": 174,
+          "plus": 13,
+          "minus": 6
+        },
+        "repeat_hold": {
+          "actions": 320,
+          "plus": 1,
+          "minus": 0
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 5.0,
+          "pp": 1.5625,
+          "ci": [
+            -0.9375,
+            4.0625
+          ]
+        },
+        "advance_old_points": {
+          "net": 6.0,
+          "pp": 1.875,
+          "ci": [
+            -0.625,
+            4.375
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": -4.0,
+          "pp": -1.25,
+          "ci": [
+            -2.8125,
+            0.0
+          ]
+        },
+        "advance_pulse_points": {
+          "net": -3.5,
+          "pp": -1.09375,
+          "ci": [
+            -2.722656249999993,
+            0.0
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 9.0,
+          "pp": 2.8125,
+          "ci": [
+            0.625,
+            5.0
+          ]
+        },
+        "pulse_old_points": {
+          "net": 9.5,
+          "pp": 2.96875,
+          "ci": [
+            0.9375,
+            5.15625
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": -1.0,
+          "pp": -0.3125,
+          "ci": [
+            -1.5625,
+            0.625
+          ]
+        },
+        "rush_pulse_points": {
+          "net": -1.0,
+          "pp": -0.3125,
+          "ci": [
+            -1.5625,
+            0.625
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 7.0,
+          "pp": 2.1875,
+          "ci": [
+            0.3125,
+            4.375
+          ]
+        },
+        "joint_old_points": {
+          "net": 8.0,
+          "pp": 2.5,
+          "ci": [
+            0.46875,
+            4.6875
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 11.0,
+          "pp": 3.4375,
+          "ci": [
+            1.5625,
+            5.625
+          ]
+        },
+        "tree_old_points": {
+          "net": 11.5,
+          "pp": 3.59375,
+          "ci": [
+            1.5625,
+            5.78125
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 11.0,
+          "pp": 3.4375,
+          "ci": [
+            1.25,
+            5.625
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 11.0,
+          "pp": 3.4375,
+          "ci": [
+            1.25,
+            5.78125
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 7.0,
+          "pp": 2.1875,
+          "ci": [
+            -0.625,
+            5.0
+          ]
+        },
+        "advance_hold_points": {
+          "net": 7.5,
+          "pp": 2.34375,
+          "ci": [
+            -0.3125,
+            5.0
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            0.0,
+            0.9375
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            0.0,
+            0.9375
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            0.0,
+            0.9375
+          ]
+        },
+        "worst_0": {
+          "net": 5.0,
+          "pp": 1.5625,
+          "ci": [
+            -0.9375,
+            4.0625
+          ]
+        },
+        "worst_1": {
+          "net": 5.0,
+          "pp": 1.5625,
+          "ci": [
+            -0.9375,
+            4.0625
+          ]
+        }
+      }
+    },
+    "defender": {
+      "n": 316,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 183.0,
+          "points": 179.0,
+          "reg": 152.0,
+          "draw": 54.0,
+          "lead": 232.0,
+          "alert": 7.0,
+          "warnings": 15.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 13,
+          "direct": 0,
+          "win": 185.0,
+          "points": 180.5,
+          "reg": 153.0,
+          "draw": 55.0,
+          "lead": 251.0,
+          "alert": 7.0,
+          "warnings": 15.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 59,
+          "direct": 72,
+          "win": 189.0,
+          "points": 183.5,
+          "reg": 153.0,
+          "draw": 61.0,
+          "lead": 381.0,
+          "alert": 7.0,
+          "warnings": 15.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 81,
+          "direct": 31,
+          "win": 189.0,
+          "points": 183.5,
+          "reg": 154.0,
+          "draw": 59.0,
+          "lead": 360.0,
+          "alert": 7.0,
+          "warnings": 15.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 72,
+          "direct": 55,
+          "win": 186.0,
+          "points": 181.0,
+          "reg": 150.0,
+          "draw": 62.0,
+          "lead": 343.0,
+          "alert": 7.0,
+          "warnings": 15.0
+        },
+        "advance": {
+          "early": 27,
+          "probe": 58,
+          "direct": 59,
+          "win": 188.0,
+          "points": 183.0,
+          "reg": 152.0,
+          "draw": 62.0,
+          "lead": 357.0,
+          "alert": 7.0,
+          "warnings": 15.0
+        },
+        "rush": {
+          "early": 19,
+          "probe": 65,
+          "direct": 55,
+          "win": 183.0,
+          "points": 179.0,
+          "reg": 147.0,
+          "draw": 64.0,
+          "lead": 344.0,
+          "alert": 7.0,
+          "warnings": 15.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 72,
+          "direct": 55,
+          "win": 186.0,
+          "points": 181.0,
+          "reg": 150.0,
+          "draw": 62.0,
+          "lead": 343.0,
+          "alert": 7.0,
+          "warnings": 15.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 183.0,
+          "points": 179.5,
+          "reg": 153.0,
+          "draw": 53.0,
+          "lead": 235.0,
+          "alert": 7.0,
+          "warnings": 15.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 125,
+          "plus": 10,
+          "minus": 7
+        },
+        "advance_pulse": {
+          "actions": 27,
+          "plus": 3,
+          "minus": 1
+        },
+        "pulse_old": {
+          "actions": 116,
+          "plus": 9,
+          "minus": 8
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 19,
+          "plus": 1,
+          "minus": 4
+        },
+        "joint_old": {
+          "actions": 101,
+          "plus": 10,
+          "minus": 6
+        },
+        "tree_old": {
+          "actions": 120,
+          "plus": 10,
+          "minus": 6
+        },
+        "pulse_hold": {
+          "actions": 127,
+          "plus": 11,
+          "minus": 8
+        },
+        "advance_hold": {
+          "actions": 127,
+          "plus": 11,
+          "minus": 6
+        },
+        "repeat_hold": {
+          "actions": 316,
+          "plus": 0,
+          "minus": 0
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 3.0,
+          "pp": 0.9493670886075949,
+          "ci": [
+            -1.5822784810126582,
+            3.481012658227848
+          ]
+        },
+        "advance_old_points": {
+          "net": 2.5,
+          "pp": 0.7911392405063291,
+          "ci": [
+            -1.5822784810126582,
+            3.1746031746031744
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 2.0,
+          "pp": 0.6329113924050633,
+          "ci": [
+            -0.6289308176100629,
+            1.9047619047619047
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 2.0,
+          "pp": 0.6329113924050633,
+          "ci": [
+            -0.47619047619047616,
+            1.910828025477707
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 1.0,
+          "pp": 0.31645569620253167,
+          "ci": [
+            -2.2151898734177213,
+            2.848101265822785
+          ]
+        },
+        "pulse_old_points": {
+          "net": 0.5,
+          "pp": 0.15822784810126583,
+          "ci": [
+            -2.365930599369085,
+            2.65625
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": -3.0,
+          "pp": -0.9493670886075949,
+          "ci": [
+            -2.5157232704402515,
+            0.31746031746031744
+          ]
+        },
+        "rush_pulse_points": {
+          "net": -2.0,
+          "pp": -0.6329113924050633,
+          "ci": [
+            -1.7350157728706626,
+            0.4716981132075472
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 4.0,
+          "pp": 1.2658227848101267,
+          "ci": [
+            -1.2618296529968454,
+            3.7974683544303796
+          ]
+        },
+        "joint_old_points": {
+          "net": 3.0,
+          "pp": 0.9493670886075949,
+          "ci": [
+            -1.4285714285714286,
+            3.3333333333333335
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 4.0,
+          "pp": 1.2658227848101267,
+          "ci": [
+            -1.2618296529968454,
+            3.7854889589905363
+          ]
+        },
+        "tree_old_points": {
+          "net": 3.0,
+          "pp": 0.9493670886075949,
+          "ci": [
+            -1.4150943396226414,
+            3.312302839116719
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 3.0,
+          "pp": 0.9493670886075949,
+          "ci": [
+            -1.6025641025641026,
+            3.761755485893417
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 2.0,
+          "pp": 0.6329113924050633,
+          "ci": [
+            -1.9047619047619047,
+            3.1645569620253164
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 5.0,
+          "pp": 1.5822784810126582,
+          "ci": [
+            -0.9493670886075949,
+            4.113924050632911
+          ]
+        },
+        "advance_hold_points": {
+          "net": 4.0,
+          "pp": 1.2658227848101267,
+          "ci": [
+            -1.1041009463722398,
+            3.6277602523659307
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 0.5,
+          "pp": 0.15822784810126583,
+          "ci": [
+            0.0,
+            0.47770700636942676
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "worst_0": {
+          "net": 3.0,
+          "pp": 0.9375,
+          "ci": [
+            -1.5625,
+            3.4375
+          ]
+        },
+        "worst_1": {
+          "net": 3.0,
+          "pp": 0.9375,
+          "ci": [
+            -1.5625,
+            3.4375
+          ]
+        }
+      }
+    },
+    "read": {
+      "n": 319,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 125.0,
+          "points": 155.0,
+          "reg": 125.0,
+          "draw": 60.0,
+          "lead": -83.0,
+          "alert": 16.0,
+          "warnings": 24.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 20,
+          "direct": 0,
+          "win": 123.0,
+          "points": 154.5,
+          "reg": 123.0,
+          "draw": 63.0,
+          "lead": -95.0,
+          "alert": 16.0,
+          "warnings": 24.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 65,
+          "direct": 32,
+          "win": 128.0,
+          "points": 158.0,
+          "reg": 128.0,
+          "draw": 60.0,
+          "lead": -2.0,
+          "alert": 16.0,
+          "warnings": 24.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 85,
+          "direct": 5,
+          "win": 133.0,
+          "points": 163.0,
+          "reg": 133.0,
+          "draw": 60.0,
+          "lead": 14.0,
+          "alert": 16.0,
+          "warnings": 24.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 74,
+          "direct": 21,
+          "win": 131.0,
+          "points": 160.5,
+          "reg": 131.0,
+          "draw": 59.0,
+          "lead": 22.0,
+          "alert": 16.0,
+          "warnings": 24.0
+        },
+        "advance": {
+          "early": 25,
+          "probe": 69,
+          "direct": 20,
+          "win": 130.0,
+          "points": 159.0,
+          "reg": 130.0,
+          "draw": 58.0,
+          "lead": 27.0,
+          "alert": 16.0,
+          "warnings": 24.0
+        },
+        "rush": {
+          "early": 16,
+          "probe": 67,
+          "direct": 22,
+          "win": 133.0,
+          "points": 161.5,
+          "reg": 133.0,
+          "draw": 57.0,
+          "lead": 44.0,
+          "alert": 16.0,
+          "warnings": 24.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 74,
+          "direct": 21,
+          "win": 131.0,
+          "points": 160.5,
+          "reg": 131.0,
+          "draw": 59.0,
+          "lead": 22.0,
+          "alert": 16.0,
+          "warnings": 24.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 125.0,
+          "points": 154.5,
+          "reg": 125.0,
+          "draw": 59.0,
+          "lead": -90.0,
+          "alert": 17.0,
+          "warnings": 30.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 91,
+          "plus": 11,
+          "minus": 4
+        },
+        "advance_pulse": {
+          "actions": 25,
+          "plus": 1,
+          "minus": 2
+        },
+        "pulse_old": {
+          "actions": 81,
+          "plus": 10,
+          "minus": 2
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 16,
+          "plus": 3,
+          "minus": 1
+        },
+        "joint_old": {
+          "actions": 77,
+          "plus": 11,
+          "minus": 1
+        },
+        "tree_old": {
+          "actions": 81,
+          "plus": 7,
+          "minus": 2
+        },
+        "pulse_hold": {
+          "actions": 95,
+          "plus": 9,
+          "minus": 3
+        },
+        "advance_hold": {
+          "actions": 96,
+          "plus": 10,
+          "minus": 5
+        },
+        "repeat_hold": {
+          "actions": 319,
+          "plus": 0,
+          "minus": 0
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 7.0,
+          "pp": 2.19435736677116,
+          "ci": [
+            0.0,
+            4.430379746835443
+          ]
+        },
+        "advance_old_points": {
+          "net": 4.5,
+          "pp": 1.4106583072100314,
+          "ci": [
+            -0.7836990595611285,
+            3.605015673981191
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": -1.0,
+          "pp": -0.31347962382445144,
+          "ci": [
+            -1.5625,
+            0.6289308176100629
+          ]
+        },
+        "advance_pulse_points": {
+          "net": -1.5,
+          "pp": -0.4702194357366771,
+          "ci": [
+            -1.5625,
+            0.31347962382445144
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 8.0,
+          "pp": 2.5078369905956115,
+          "ci": [
+            0.625,
+            4.702194357366771
+          ]
+        },
+        "pulse_old_points": {
+          "net": 6.0,
+          "pp": 1.8808777429467085,
+          "ci": [
+            0.0,
+            3.9184952978056424
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 2.0,
+          "pp": 0.6269592476489029,
+          "ci": [
+            -0.625,
+            1.8808777429467085
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            -0.6289308176100629,
+            1.2578616352201257
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 10.0,
+          "pp": 3.134796238244514,
+          "ci": [
+            1.25,
+            5.3125
+          ]
+        },
+        "joint_old_points": {
+          "net": 8.5,
+          "pp": 2.664576802507837,
+          "ci": [
+            0.9375,
+            4.6875
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 5.0,
+          "pp": 1.567398119122257,
+          "ci": [
+            -0.3125,
+            3.4482758620689653
+          ]
+        },
+        "tree_old_points": {
+          "net": 3.5,
+          "pp": 1.09717868338558,
+          "ci": [
+            -0.78125,
+            2.9874213836477987
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 6.0,
+          "pp": 1.8808777429467085,
+          "ci": [
+            -0.3125,
+            4.075235109717869
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 5.5,
+          "pp": 1.7241379310344827,
+          "ci": [
+            -0.22379351265822084,
+            3.761755485893417
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 5.0,
+          "pp": 1.567398119122257,
+          "ci": [
+            -0.6309148264984227,
+            4.0625
+          ]
+        },
+        "advance_hold_points": {
+          "net": 4.0,
+          "pp": 1.2539184952978057,
+          "ci": [
+            -0.9404388714733543,
+            3.4482758620689653
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_points": {
+          "net": -0.5,
+          "pp": -0.15673981191222572,
+          "ci": [
+            -0.4716981132075472,
+            0.0
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            0.0,
+            0.9433962264150944
+          ]
+        },
+        "worst_0": {
+          "net": 7.0,
+          "pp": 2.1875,
+          "ci": [
+            0.0,
+            4.375
+          ]
+        },
+        "worst_1": {
+          "net": 7.0,
+          "pp": 2.1875,
+          "ci": [
+            0.0,
+            4.375
+          ]
+        }
+      }
+    },
+    "press": {
+      "n": 318,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 158.0,
+          "points": 178.5,
+          "reg": 158.0,
+          "draw": 41.0,
+          "lead": 537.0,
+          "alert": 10.0,
+          "warnings": 11.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 22,
+          "direct": 0,
+          "win": 158.0,
+          "points": 180.0,
+          "reg": 158.0,
+          "draw": 44.0,
+          "lead": 543.0,
+          "alert": 10.0,
+          "warnings": 11.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 53,
+          "direct": 43,
+          "win": 162.0,
+          "points": 183.5,
+          "reg": 162.0,
+          "draw": 43.0,
+          "lead": 590.0,
+          "alert": 10.0,
+          "warnings": 11.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 92,
+          "direct": 1,
+          "win": 162.0,
+          "points": 184.5,
+          "reg": 162.0,
+          "draw": 45.0,
+          "lead": 628.0,
+          "alert": 10.0,
+          "warnings": 11.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 76,
+          "direct": 22,
+          "win": 161.0,
+          "points": 183.0,
+          "reg": 161.0,
+          "draw": 44.0,
+          "lead": 567.0,
+          "alert": 10.0,
+          "warnings": 11.0
+        },
+        "advance": {
+          "early": 39,
+          "probe": 59,
+          "direct": 22,
+          "win": 162.0,
+          "points": 183.5,
+          "reg": 162.0,
+          "draw": 43.0,
+          "lead": 548.0,
+          "alert": 10.0,
+          "warnings": 11.0
+        },
+        "rush": {
+          "early": 21,
+          "probe": 63,
+          "direct": 23,
+          "win": 160.0,
+          "points": 182.5,
+          "reg": 160.0,
+          "draw": 45.0,
+          "lead": 570.0,
+          "alert": 10.0,
+          "warnings": 11.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 76,
+          "direct": 22,
+          "win": 161.0,
+          "points": 183.0,
+          "reg": 161.0,
+          "draw": 44.0,
+          "lead": 567.0,
+          "alert": 10.0,
+          "warnings": 11.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 158.0,
+          "points": 178.5,
+          "reg": 158.0,
+          "draw": 41.0,
+          "lead": 548.0,
+          "alert": 10.0,
+          "warnings": 11.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 94,
+          "plus": 13,
+          "minus": 9
+        },
+        "advance_pulse": {
+          "actions": 39,
+          "plus": 7,
+          "minus": 6
+        },
+        "pulse_old": {
+          "actions": 78,
+          "plus": 9,
+          "minus": 6
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 21,
+          "plus": 3,
+          "minus": 4
+        },
+        "joint_old": {
+          "actions": 73,
+          "plus": 10,
+          "minus": 6
+        },
+        "tree_old": {
+          "actions": 80,
+          "plus": 9,
+          "minus": 5
+        },
+        "pulse_hold": {
+          "actions": 98,
+          "plus": 10,
+          "minus": 7
+        },
+        "advance_hold": {
+          "actions": 100,
+          "plus": 14,
+          "minus": 10
+        },
+        "repeat_hold": {
+          "actions": 318,
+          "plus": 0,
+          "minus": 0
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 4.0,
+          "pp": 1.2578616352201257,
+          "ci": [
+            -1.5772870662460567,
+            4.088050314465409
+          ]
+        },
+        "advance_old_points": {
+          "net": 3.5,
+          "pp": 1.10062893081761,
+          "ci": [
+            -1.4150943396226414,
+            3.6163522012578615
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 1.0,
+          "pp": 0.31446540880503143,
+          "ci": [
+            -1.8867924528301887,
+            2.5157232704402515
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 0.5,
+          "pp": 0.15723270440251572,
+          "ci": [
+            -1.729559748427673,
+            2.0569620253164556
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 3.0,
+          "pp": 0.9433962264150944,
+          "ci": [
+            -1.5625,
+            3.4482758620689653
+          ]
+        },
+        "pulse_old_points": {
+          "net": 3.0,
+          "pp": 0.9433962264150944,
+          "ci": [
+            -1.2578616352201257,
+            3.1446540880503147
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": -1.0,
+          "pp": -0.31446540880503143,
+          "ci": [
+            -1.8927444794952681,
+            1.2618296529968454
+          ]
+        },
+        "rush_pulse_points": {
+          "net": -0.5,
+          "pp": -0.15723270440251572,
+          "ci": [
+            -1.4150943396226414,
+            1.1041009463722398
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 4.0,
+          "pp": 1.2578616352201257,
+          "ci": [
+            -1.2578616352201257,
+            3.7735849056603774
+          ]
+        },
+        "joint_old_points": {
+          "net": 4.5,
+          "pp": 1.4150943396226414,
+          "ci": [
+            -0.9404388714733543,
+            3.7667829892943665
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 4.0,
+          "pp": 1.2578616352201257,
+          "ci": [
+            -0.9463722397476341,
+            3.492063492063492
+          ]
+        },
+        "tree_old_points": {
+          "net": 3.5,
+          "pp": 1.10062893081761,
+          "ci": [
+            -0.7872175267345197,
+            3.010385272252354
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 3.0,
+          "pp": 0.9433962264150944,
+          "ci": [
+            -1.5723270440251573,
+            3.470031545741325
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 4.5,
+          "pp": 1.4150943396226414,
+          "ci": [
+            -0.9375,
+            3.7735849056603774
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 4.0,
+          "pp": 1.2578616352201257,
+          "ci": [
+            -1.875,
+            4.375
+          ]
+        },
+        "advance_hold_points": {
+          "net": 5.0,
+          "pp": 1.5723270440251573,
+          "ci": [
+            -1.10062893081761,
+            4.272151898734177
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "worst_0": {
+          "net": 4.0,
+          "pp": 1.25,
+          "ci": [
+            -1.5625,
+            4.0625
+          ]
+        },
+        "worst_1": {
+          "net": 4.0,
+          "pp": 1.25,
+          "ci": [
+            -1.5625,
+            4.0625
+          ]
+        }
+      }
+    },
+    "chase": {
+      "n": 320,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 223.0,
+          "points": 245.0,
+          "reg": 223.0,
+          "draw": 44.0,
+          "lead": 2245.0,
+          "alert": 11.0,
+          "warnings": 16.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 9,
+          "direct": 0,
+          "win": 225.0,
+          "points": 248.0,
+          "reg": 225.0,
+          "draw": 46.0,
+          "lead": 2311.0,
+          "alert": 11.0,
+          "warnings": 16.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 8,
+          "direct": 0,
+          "win": 225.0,
+          "points": 248.5,
+          "reg": 225.0,
+          "draw": 47.0,
+          "lead": 2327.0,
+          "alert": 11.0,
+          "warnings": 16.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 10,
+          "direct": 0,
+          "win": 226.0,
+          "points": 249.0,
+          "reg": 226.0,
+          "draw": 46.0,
+          "lead": 2322.0,
+          "alert": 11.0,
+          "warnings": 16.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 8,
+          "direct": 0,
+          "win": 225.0,
+          "points": 248.5,
+          "reg": 225.0,
+          "draw": 47.0,
+          "lead": 2327.0,
+          "alert": 11.0,
+          "warnings": 16.0
+        },
+        "advance": {
+          "early": 7,
+          "probe": 5,
+          "direct": 0,
+          "win": 226.0,
+          "points": 249.5,
+          "reg": 226.0,
+          "draw": 47.0,
+          "lead": 2379.0,
+          "alert": 11.0,
+          "warnings": 16.0
+        },
+        "rush": {
+          "early": 15,
+          "probe": 6,
+          "direct": 0,
+          "win": 225.0,
+          "points": 248.0,
+          "reg": 225.0,
+          "draw": 46.0,
+          "lead": 2358.0,
+          "alert": 11.0,
+          "warnings": 16.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 8,
+          "direct": 0,
+          "win": 225.0,
+          "points": 248.5,
+          "reg": 225.0,
+          "draw": 47.0,
+          "lead": 2327.0,
+          "alert": 11.0,
+          "warnings": 16.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 222.0,
+          "points": 244.0,
+          "reg": 222.0,
+          "draw": 44.0,
+          "lead": 2245.0,
+          "alert": 11.0,
+          "warnings": 16.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 12,
+          "plus": 2,
+          "minus": 1
+        },
+        "advance_pulse": {
+          "actions": 7,
+          "plus": 2,
+          "minus": 1
+        },
+        "pulse_old": {
+          "actions": 5,
+          "plus": 0,
+          "minus": 0
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 15,
+          "plus": 2,
+          "minus": 2
+        },
+        "joint_old": {
+          "actions": 5,
+          "plus": 1,
+          "minus": 0
+        },
+        "tree_old": {
+          "actions": 5,
+          "plus": 0,
+          "minus": 0
+        },
+        "pulse_hold": {
+          "actions": 8,
+          "plus": 2,
+          "minus": 0
+        },
+        "advance_hold": {
+          "actions": 11,
+          "plus": 4,
+          "minus": 1
+        },
+        "repeat_hold": {
+          "actions": 320,
+          "plus": 0,
+          "minus": 1
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            -0.625,
+            1.25
+          ]
+        },
+        "advance_old_points": {
+          "net": 1.5,
+          "pp": 0.46875,
+          "ci": [
+            -0.3125,
+            1.40625
+          ]
+        },
+        "advance_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            -0.625,
+            1.25
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            -0.46875,
+            1.25
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_points": {
+          "net": 0.5,
+          "pp": 0.15625,
+          "ci": [
+            0.0,
+            0.46875
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -1.25,
+            1.25
+          ]
+        },
+        "rush_pulse_points": {
+          "net": -0.5,
+          "pp": -0.15625,
+          "ci": [
+            -1.25,
+            0.9375
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "joint_old_win": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            0.0,
+            0.9375
+          ]
+        },
+        "joint_old_points": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            0.0,
+            0.78125
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_points": {
+          "net": 0.5,
+          "pp": 0.15625,
+          "ci": [
+            0.0,
+            0.46875
+          ]
+        },
+        "tree_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 2.0,
+          "pp": 0.625,
+          "ci": [
+            0.0,
+            1.5625
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 3.5,
+          "pp": 1.09375,
+          "ci": [
+            0.3125,
+            2.1875
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "advance_hold_win": {
+          "net": 3.0,
+          "pp": 0.9375,
+          "ci": [
+            -0.3125,
+            2.1875
+          ]
+        },
+        "advance_hold_points": {
+          "net": 4.5,
+          "pp": 1.40625,
+          "ci": [
+            0.15625,
+            2.8125
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "repeat_hold_win": {
+          "net": -1.0,
+          "pp": -0.3125,
+          "ci": [
+            -0.9375,
+            0.0
+          ]
+        },
+        "repeat_hold_points": {
+          "net": -1.0,
+          "pp": -0.3125,
+          "ci": [
+            -0.9375,
+            0.0
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "worst_0": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            -0.625,
+            1.25
+          ]
+        },
+        "worst_1": {
+          "net": 1.0,
+          "pp": 0.3125,
+          "ci": [
+            -0.625,
+            1.25
+          ]
+        }
+      }
+    },
+    "returner": {
+      "n": 319,
+      "total": 320,
+      "policies": {
+        "hold": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 182.0,
+          "points": 203.0,
+          "reg": 182.0,
+          "draw": 42.0,
+          "lead": 949.0,
+          "alert": 11.0,
+          "warnings": 18.0
+        },
+        "old": {
+          "early": 0,
+          "probe": 57,
+          "direct": 0,
+          "win": 183.0,
+          "points": 204.5,
+          "reg": 183.0,
+          "draw": 43.0,
+          "lead": 1011.0,
+          "alert": 12.0,
+          "warnings": 19.0
+        },
+        "tree": {
+          "early": 0,
+          "probe": 58,
+          "direct": 1,
+          "win": 184.0,
+          "points": 205.5,
+          "reg": 184.0,
+          "draw": 43.0,
+          "lead": 1039.0,
+          "alert": 11.0,
+          "warnings": 18.0
+        },
+        "joint": {
+          "early": 0,
+          "probe": 54,
+          "direct": 1,
+          "win": 182.0,
+          "points": 204.0,
+          "reg": 182.0,
+          "draw": 44.0,
+          "lead": 998.0,
+          "alert": 12.0,
+          "warnings": 19.0
+        },
+        "pulse": {
+          "early": 0,
+          "probe": 56,
+          "direct": 1,
+          "win": 183.0,
+          "points": 205.0,
+          "reg": 183.0,
+          "draw": 44.0,
+          "lead": 1027.0,
+          "alert": 12.0,
+          "warnings": 19.0
+        },
+        "advance": {
+          "early": 40,
+          "probe": 34,
+          "direct": 1,
+          "win": 196.0,
+          "points": 216.5,
+          "reg": 196.0,
+          "draw": 41.0,
+          "lead": 1137.0,
+          "alert": 13.0,
+          "warnings": 20.0
+        },
+        "rush": {
+          "early": 54,
+          "probe": 31,
+          "direct": 1,
+          "win": 196.0,
+          "points": 217.5,
+          "reg": 196.0,
+          "draw": 43.0,
+          "lead": 1132.0,
+          "alert": 13.0,
+          "warnings": 20.0
+        },
+        "reaction": {
+          "early": 0,
+          "probe": 56,
+          "direct": 1,
+          "win": 183.0,
+          "points": 205.0,
+          "reg": 183.0,
+          "draw": 44.0,
+          "lead": 1027.0,
+          "alert": 12.0,
+          "warnings": 19.0
+        },
+        "repeat": {
+          "early": 0,
+          "probe": 0,
+          "direct": 0,
+          "win": 183.0,
+          "points": 203.5,
+          "reg": 183.0,
+          "draw": 41.0,
+          "lead": 996.0,
+          "alert": 11.0,
+          "warnings": 19.0
+        }
+      },
+      "changes": {
+        "advance_old": {
+          "actions": 46,
+          "plus": 17,
+          "minus": 4
+        },
+        "advance_pulse": {
+          "actions": 40,
+          "plus": 17,
+          "minus": 4
+        },
+        "pulse_old": {
+          "actions": 8,
+          "plus": 0,
+          "minus": 0
+        },
+        "reaction_pulse": {
+          "actions": 0,
+          "plus": 0,
+          "minus": 0
+        },
+        "rush_pulse": {
+          "actions": 54,
+          "plus": 19,
+          "minus": 6
+        },
+        "joint_old": {
+          "actions": 12,
+          "plus": 0,
+          "minus": 1
+        },
+        "tree_old": {
+          "actions": 12,
+          "plus": 1,
+          "minus": 0
+        },
+        "pulse_hold": {
+          "actions": 57,
+          "plus": 6,
+          "minus": 5
+        },
+        "advance_hold": {
+          "actions": 60,
+          "plus": 17,
+          "minus": 3
+        },
+        "repeat_hold": {
+          "actions": 319,
+          "plus": 2,
+          "minus": 1
+        }
+      },
+      "effect": {
+        "advance_old_win": {
+          "net": 13.0,
+          "pp": 4.075235109717869,
+          "ci": [
+            1.2618296529968454,
+            6.896551724137931
+          ]
+        },
+        "advance_old_points": {
+          "net": 12.0,
+          "pp": 3.761755485893417,
+          "ci": [
+            1.2539184952978057,
+            6.40625
+          ]
+        },
+        "advance_old_alert": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            0.0,
+            0.9463722397476341
+          ]
+        },
+        "advance_pulse_win": {
+          "net": 13.0,
+          "pp": 4.075235109717869,
+          "ci": [
+            1.2618296529968454,
+            6.896551724137931
+          ]
+        },
+        "advance_pulse_points": {
+          "net": 11.5,
+          "pp": 3.605015673981191,
+          "ci": [
+            1.09717868338558,
+            6.25
+          ]
+        },
+        "advance_pulse_alert": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            0.0,
+            0.9463722397476341
+          ]
+        },
+        "pulse_old_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "pulse_old_points": {
+          "net": 0.5,
+          "pp": 0.15673981191222572,
+          "ci": [
+            0.0,
+            0.4716981132075472
+          ]
+        },
+        "pulse_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "reaction_pulse_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "rush_pulse_win": {
+          "net": 13.0,
+          "pp": 4.075235109717869,
+          "ci": [
+            1.25,
+            7.210031347962382
+          ]
+        },
+        "rush_pulse_points": {
+          "net": 12.5,
+          "pp": 3.9184952978056424,
+          "ci": [
+            1.2539184952978057,
+            6.739811912225705
+          ]
+        },
+        "rush_pulse_alert": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            0.0,
+            0.9463722397476341
+          ]
+        },
+        "joint_old_win": {
+          "net": -1.0,
+          "pp": -0.31347962382445144,
+          "ci": [
+            -0.9433962264150944,
+            0.0
+          ]
+        },
+        "joint_old_points": {
+          "net": -0.5,
+          "pp": -0.15673981191222572,
+          "ci": [
+            -0.9404388714733543,
+            0.46875
+          ]
+        },
+        "joint_old_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "tree_old_win": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            0.0,
+            0.9433962264150944
+          ]
+        },
+        "tree_old_points": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            0.0,
+            0.7861635220125787
+          ]
+        },
+        "tree_old_alert": {
+          "net": -1.0,
+          "pp": -0.31347962382445144,
+          "ci": [
+            -0.9433962264150944,
+            0.0
+          ]
+        },
+        "pulse_hold_win": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            -1.5822784810126582,
+            2.2082018927444795
+          ]
+        },
+        "pulse_hold_points": {
+          "net": 2.0,
+          "pp": 0.6269592476489029,
+          "ci": [
+            -1.2539184952978057,
+            2.5078369905956115
+          ]
+        },
+        "pulse_hold_alert": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            0.0,
+            0.9433962264150944
+          ]
+        },
+        "advance_hold_win": {
+          "net": 14.0,
+          "pp": 4.38871473354232,
+          "ci": [
+            1.875,
+            7.1875
+          ]
+        },
+        "advance_hold_points": {
+          "net": 13.5,
+          "pp": 4.231974921630094,
+          "ci": [
+            1.71875,
+            6.896551724137931
+          ]
+        },
+        "advance_hold_alert": {
+          "net": 2.0,
+          "pp": 0.6269592476489029,
+          "ci": [
+            0.0,
+            1.567398119122257
+          ]
+        },
+        "repeat_hold_win": {
+          "net": 1.0,
+          "pp": 0.31347962382445144,
+          "ci": [
+            -0.6289308176100629,
+            1.5625
+          ]
+        },
+        "repeat_hold_points": {
+          "net": 0.5,
+          "pp": 0.15673981191222572,
+          "ci": [
+            -0.31446540880503143,
+            0.78125
+          ]
+        },
+        "repeat_hold_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.9404388714733543,
+            0.9404388714733543
+          ]
+        },
+        "worst_0": {
+          "net": 13.0,
+          "pp": 4.0625,
+          "ci": [
+            1.25,
+            6.875
+          ]
+        },
+        "worst_1": {
+          "net": 13.0,
+          "pp": 4.0625,
+          "ci": [
+            1.25,
+            6.875
+          ]
+        }
+      }
+    }
+  },
+  "promote": false
+}

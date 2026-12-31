@@ -1,0 +1,884 @@
+{
+  "source": {
+    "main": "c2e03826f266312d5ce506d1c4455eafc42cf8c41456237fadd4510e51a2376e",
+    "random": "11e58b1aa9d82a60c5100def07171652fd30335bb08ec24cc459f17191fb97b5",
+    "report.json": "a564fc28d69a3dfbaf63f6ea583e378700717b67ff1d6edc36b9fd7bd1311084",
+    "predictions.npz": "440585df09883b305e3b74ebb638490e34279764ae235b42c7e92629af377e79",
+    "plan.json": "63d3db30a6507cdec6aae2598fc298883d78f04a5e1d0fc113330ef414f98b03",
+    "fit.json": "3d546ccea785972cc18d3648ca54ad36959e0600565f8ef4089ad1fdf8fc19dc",
+    "scoring": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+    "script": "a447ba9b8dc56cba797d408856e3d9b0d1a76134435349529206a589e9ed9f8d",
+    "follow_script": "a20c5c91d3af65639cfbdcfaea6a25f6cf3433cb1c75440da84e7477e40e5020",
+    "signals": "3423a3506f1d7da37c7882af819fa6d69d38dad85304543f853ad94ce225a300"
+  },
+  "fused": {
+    "summary": {
+      "early": 104,
+      "late": 3,
+      "boards_switched": 22,
+      "wins": 488.0,
+      "risk": 86.0,
+      "delta": 15.0,
+      "main": 11.0,
+      "random": 4.0,
+      "vs_repeat": 16.0,
+      "vs_unchanged": 17.0,
+      "both_gate_sides_boards": 3,
+      "near_boards": 20,
+      "far_boards": 19
+    },
+    "support": {
+      "ppo": {
+        "positive": 10,
+        "negative": 5,
+        "flat": 81,
+        "max": 5.0,
+        "min": -4.0,
+        "top3": 14.0,
+        "net": 15.0,
+        "opponents": {
+          "ppo": 0.0,
+          "br2": 5.0,
+          "br3": 5.0,
+          "raid": 2.0,
+          "buzzer": 3.0
+        },
+        "colors": [
+          19.0,
+          -4.0
+        ]
+      },
+      "unchanged": {
+        "positive": 7,
+        "negative": 3,
+        "flat": 86,
+        "max": 5.0,
+        "min": -5.0,
+        "top3": 14.0,
+        "net": 17.0,
+        "opponents": {
+          "ppo": 4.0,
+          "br2": 3.0,
+          "br3": 5.0,
+          "raid": 2.0,
+          "buzzer": 3.0
+        },
+        "colors": [
+          0.0,
+          17.0
+        ]
+      }
+    },
+    "split": {
+      "near": {
+        "opponents": {
+          "ppo": 1.0,
+          "br2": 6.0,
+          "br3": 5.0,
+          "raid": 2.0,
+          "buzzer": 3.0
+        },
+        "domain": {
+          "main": {
+            "n": 57,
+            "n_boards": 11,
+            "gain": 17,
+            "loss": 6,
+            "net": 11.0
+          },
+          "random": {
+            "n": 47,
+            "n_boards": 9,
+            "gain": 12,
+            "loss": 6,
+            "net": 6.0
+          }
+        }
+      },
+      "far": {
+        "opponents": {
+          "ppo": -4.0,
+          "br2": -3.0,
+          "br3": -5.0,
+          "raid": -2.0,
+          "buzzer": -3.0
+        },
+        "domain": {
+          "main": {
+            "n": 42,
+            "n_boards": 9,
+            "gain": 9,
+            "loss": 9,
+            "net": 0.0
+          },
+          "random": {
+            "n": 45,
+            "n_boards": 10,
+            "gain": 5,
+            "loss": 22,
+            "net": -17.0
+          }
+        }
+      }
+    },
+    "thresholds": {
+      "50": {
+        "early": 32,
+        "late": 3,
+        "boards_switched": 9,
+        "wins": 481.0,
+        "risk": 92.0,
+        "delta": 8.0,
+        "main": 2.0,
+        "random": 6.0,
+        "vs_repeat": 9.0,
+        "vs_unchanged": 10.0
+      },
+      "75": {
+        "early": 67,
+        "late": 3,
+        "boards_switched": 15,
+        "wins": 478.0,
+        "risk": 87.0,
+        "delta": 5.0,
+        "main": 4.0,
+        "random": 1.0,
+        "vs_repeat": 11.0,
+        "vs_unchanged": 7.0
+      },
+      "90": {
+        "early": 94,
+        "late": 3,
+        "boards_switched": 20,
+        "wins": 488.0,
+        "risk": 86.0,
+        "delta": 15.0,
+        "main": 11.0,
+        "random": 4.0,
+        "vs_repeat": 16.0,
+        "vs_unchanged": 17.0
+      },
+      "100": {
+        "early": 104,
+        "late": 3,
+        "boards_switched": 22,
+        "wins": 488.0,
+        "risk": 86.0,
+        "delta": 15.0,
+        "main": 11.0,
+        "random": 4.0,
+        "vs_repeat": 16.0,
+        "vs_unchanged": 17.0
+      },
+      "110": {
+        "early": 117,
+        "late": 3,
+        "boards_switched": 25,
+        "wins": 480.0,
+        "risk": 85.0,
+        "delta": 7.0,
+        "main": 8.0,
+        "random": -1.0,
+        "vs_repeat": 8.0,
+        "vs_unchanged": 9.0
+      },
+      "125": {
+        "early": 121,
+        "late": 3,
+        "boards_switched": 26,
+        "wins": 479.0,
+        "risk": 85.0,
+        "delta": 6.0,
+        "main": 7.0,
+        "random": -1.0,
+        "vs_repeat": 7.0,
+        "vs_unchanged": 8.0
+      },
+      "150": {
+        "early": 126,
+        "late": 3,
+        "boards_switched": 27,
+        "wins": 479.0,
+        "risk": 84.0,
+        "delta": 6.0,
+        "main": 7.0,
+        "random": -1.0,
+        "vs_repeat": 7.0,
+        "vs_unchanged": 8.0
+      }
+    },
+    "age": {
+      "0.16": {
+        "early": 39,
+        "late": 3,
+        "boards_switched": 11,
+        "wins": 477.0,
+        "risk": 88.0,
+        "delta": 4.0,
+        "main": 2.0,
+        "random": 2.0,
+        "vs_repeat": 5.0,
+        "vs_unchanged": 6.0
+      },
+      "0.31": {
+        "early": 74,
+        "late": 3,
+        "boards_switched": 18,
+        "wins": 477.0,
+        "risk": 90.0,
+        "delta": 4.0,
+        "main": 4.0,
+        "random": 0.0,
+        "vs_repeat": 7.0,
+        "vs_unchanged": 6.0
+      },
+      "0.46": {
+        "early": 74,
+        "late": 3,
+        "boards_switched": 18,
+        "wins": 477.0,
+        "risk": 90.0,
+        "delta": 4.0,
+        "main": 4.0,
+        "random": 0.0,
+        "vs_repeat": 7.0,
+        "vs_unchanged": 6.0
+      },
+      "0.61": {
+        "early": 104,
+        "late": 3,
+        "boards_switched": 22,
+        "wins": 488.0,
+        "risk": 86.0,
+        "delta": 15.0,
+        "main": 11.0,
+        "random": 4.0,
+        "vs_repeat": 16.0,
+        "vs_unchanged": 17.0
+      }
+    },
+    "warnings": {
+      "28": {
+        "live": 194,
+        "both_known": 194,
+        "loss": {
+          "n": 194,
+          "target": 118,
+          "alarms": 23,
+          "true": 22,
+          "false": 1,
+          "missed": 96,
+          "other_positive": 171
+        },
+        "late_loss": {
+          "n": 194,
+          "target": 28,
+          "alarms": 23,
+          "true": 3,
+          "false": 20,
+          "missed": 25,
+          "other_positive": 171
+        },
+        "late_rival": {
+          "n": 194,
+          "target": 10,
+          "alarms": 23,
+          "true": 2,
+          "false": 21,
+          "missed": 8,
+          "other_positive": 171
+        }
+      },
+      "32": {
+        "live": 189,
+        "both_known": 189,
+        "loss": {
+          "n": 189,
+          "target": 113,
+          "alarms": 31,
+          "true": 28,
+          "false": 3,
+          "missed": 85,
+          "other_positive": 158
+        },
+        "late_loss": {
+          "n": 189,
+          "target": 28,
+          "alarms": 31,
+          "true": 6,
+          "false": 25,
+          "missed": 22,
+          "other_positive": 158
+        },
+        "late_rival": {
+          "n": 189,
+          "target": 10,
+          "alarms": 31,
+          "true": 0,
+          "false": 31,
+          "missed": 10,
+          "other_positive": 158
+        }
+      },
+      "36": {
+        "live": 184,
+        "both_known": 184,
+        "loss": {
+          "n": 184,
+          "target": 108,
+          "alarms": 35,
+          "true": 28,
+          "false": 7,
+          "missed": 80,
+          "other_positive": 149
+        },
+        "late_loss": {
+          "n": 184,
+          "target": 28,
+          "alarms": 35,
+          "true": 6,
+          "false": 29,
+          "missed": 22,
+          "other_positive": 149
+        },
+        "late_rival": {
+          "n": 184,
+          "target": 10,
+          "alarms": 35,
+          "true": 0,
+          "false": 35,
+          "missed": 10,
+          "other_positive": 149
+        }
+      },
+      "40": {
+        "live": 154,
+        "both_known": 154,
+        "loss": {
+          "n": 154,
+          "target": 97,
+          "alarms": 35,
+          "true": 30,
+          "false": 5,
+          "missed": 67,
+          "other_positive": 119
+        },
+        "late_loss": {
+          "n": 154,
+          "target": 28,
+          "alarms": 35,
+          "true": 13,
+          "false": 22,
+          "missed": 15,
+          "other_positive": 119
+        },
+        "late_rival": {
+          "n": 154,
+          "target": 10,
+          "alarms": 35,
+          "true": 4,
+          "false": 31,
+          "missed": 6,
+          "other_positive": 119
+        }
+      },
+      "44": {
+        "live": 117,
+        "both_known": 117,
+        "loss": {
+          "n": 117,
+          "target": 84,
+          "alarms": 26,
+          "true": 25,
+          "false": 1,
+          "missed": 59,
+          "other_positive": 91
+        },
+        "late_loss": {
+          "n": 117,
+          "target": 28,
+          "alarms": 26,
+          "true": 10,
+          "false": 16,
+          "missed": 18,
+          "other_positive": 91
+        },
+        "late_rival": {
+          "n": 117,
+          "target": 10,
+          "alarms": 26,
+          "true": 3,
+          "false": 23,
+          "missed": 7,
+          "other_positive": 91
+        }
+      },
+      "46": {
+        "live": 103,
+        "both_known": 103,
+        "loss": {
+          "n": 103,
+          "target": 74,
+          "alarms": 26,
+          "true": 23,
+          "false": 3,
+          "missed": 51,
+          "other_positive": 77
+        },
+        "late_loss": {
+          "n": 103,
+          "target": 22,
+          "alarms": 26,
+          "true": 7,
+          "false": 19,
+          "missed": 15,
+          "other_positive": 77
+        },
+        "late_rival": {
+          "n": 103,
+          "target": 10,
+          "alarms": 26,
+          "true": 2,
+          "false": 24,
+          "missed": 8,
+          "other_positive": 77
+        }
+      }
+    }
+  },
+  "vision": {
+    "summary": {
+      "early": 113,
+      "late": 3,
+      "boards_switched": 23,
+      "wins": 487.0,
+      "risk": 82.0,
+      "delta": 14.0,
+      "main": 10.0,
+      "random": 4.0,
+      "vs_repeat": 17.0,
+      "vs_unchanged": 8.0,
+      "both_gate_sides_boards": 2,
+      "near_boards": 21,
+      "far_boards": 21
+    },
+    "support": {
+      "ppo": {
+        "positive": 10,
+        "negative": 6,
+        "flat": 80,
+        "max": 5.0,
+        "min": -4.0,
+        "top3": 14.0,
+        "net": 14.0,
+        "opponents": {
+          "ppo": 0.0,
+          "br2": 5.0,
+          "br3": 6.0,
+          "raid": 1.0,
+          "buzzer": 2.0
+        },
+        "colors": [
+          17.0,
+          -3.0
+        ]
+      },
+      "unchanged": {
+        "positive": 6,
+        "negative": 5,
+        "flat": 85,
+        "max": 5.0,
+        "min": -5.0,
+        "top3": 14.0,
+        "net": 8.0,
+        "opponents": {
+          "ppo": 3.0,
+          "br2": 2.0,
+          "br3": 3.0,
+          "raid": -1.0,
+          "buzzer": 1.0
+        },
+        "colors": [
+          -1.0,
+          9.0
+        ]
+      }
+    },
+    "split": {
+      "near": {
+        "opponents": {
+          "ppo": 1.0,
+          "br2": 6.0,
+          "br3": 5.0,
+          "raid": 1.0,
+          "buzzer": 2.0
+        },
+        "domain": {
+          "main": {
+            "n": 72,
+            "n_boards": 13,
+            "gain": 17,
+            "loss": 7,
+            "net": 10.0
+          },
+          "random": {
+            "n": 41,
+            "n_boards": 8,
+            "gain": 11,
+            "loss": 6,
+            "net": 5.0
+          }
+        }
+      },
+      "far": {
+        "opponents": {
+          "ppo": -3.0,
+          "br2": -2.0,
+          "br3": -3.0,
+          "raid": 1.0,
+          "buzzer": -1.0
+        },
+        "domain": {
+          "main": {
+            "n": 48,
+            "n_boards": 11,
+            "gain": 15,
+            "loss": 5,
+            "net": 10.0
+          },
+          "random": {
+            "n": 46,
+            "n_boards": 10,
+            "gain": 5,
+            "loss": 23,
+            "net": -18.0
+          }
+        }
+      }
+    },
+    "thresholds": {
+      "50": {
+        "early": 38,
+        "late": 3,
+        "boards_switched": 9,
+        "wins": 480.0,
+        "risk": 88.0,
+        "delta": 7.0,
+        "main": 1.0,
+        "random": 6.0,
+        "vs_repeat": 9.0,
+        "vs_unchanged": 1.0
+      },
+      "75": {
+        "early": 78,
+        "late": 3,
+        "boards_switched": 16,
+        "wins": 477.0,
+        "risk": 83.0,
+        "delta": 4.0,
+        "main": 3.0,
+        "random": 1.0,
+        "vs_repeat": 11.0,
+        "vs_unchanged": -2.0
+      },
+      "90": {
+        "early": 103,
+        "late": 3,
+        "boards_switched": 21,
+        "wins": 487.0,
+        "risk": 82.0,
+        "delta": 14.0,
+        "main": 10.0,
+        "random": 4.0,
+        "vs_repeat": 17.0,
+        "vs_unchanged": 8.0
+      },
+      "100": {
+        "early": 113,
+        "late": 3,
+        "boards_switched": 23,
+        "wins": 487.0,
+        "risk": 82.0,
+        "delta": 14.0,
+        "main": 10.0,
+        "random": 4.0,
+        "vs_repeat": 17.0,
+        "vs_unchanged": 8.0
+      },
+      "110": {
+        "early": 126,
+        "late": 3,
+        "boards_switched": 26,
+        "wins": 484.0,
+        "risk": 85.0,
+        "delta": 11.0,
+        "main": 12.0,
+        "random": -1.0,
+        "vs_repeat": 14.0,
+        "vs_unchanged": 5.0
+      },
+      "125": {
+        "early": 130,
+        "late": 3,
+        "boards_switched": 27,
+        "wins": 483.0,
+        "risk": 85.0,
+        "delta": 10.0,
+        "main": 11.0,
+        "random": -1.0,
+        "vs_repeat": 13.0,
+        "vs_unchanged": 4.0
+      },
+      "150": {
+        "early": 137,
+        "late": 3,
+        "boards_switched": 29,
+        "wins": 483.0,
+        "risk": 84.0,
+        "delta": 10.0,
+        "main": 11.0,
+        "random": -1.0,
+        "vs_repeat": 13.0,
+        "vs_unchanged": 4.0
+      }
+    },
+    "age": {
+      "0.16": {
+        "early": 45,
+        "late": 3,
+        "boards_switched": 12,
+        "wins": 476.0,
+        "risk": 85.0,
+        "delta": 3.0,
+        "main": 1.0,
+        "random": 2.0,
+        "vs_repeat": 6.0,
+        "vs_unchanged": -3.0
+      },
+      "0.31": {
+        "early": 78,
+        "late": 3,
+        "boards_switched": 19,
+        "wins": 476.0,
+        "risk": 86.0,
+        "delta": 3.0,
+        "main": 3.0,
+        "random": 0.0,
+        "vs_repeat": 8.0,
+        "vs_unchanged": -3.0
+      },
+      "0.46": {
+        "early": 78,
+        "late": 3,
+        "boards_switched": 19,
+        "wins": 476.0,
+        "risk": 86.0,
+        "delta": 3.0,
+        "main": 3.0,
+        "random": 0.0,
+        "vs_repeat": 8.0,
+        "vs_unchanged": -3.0
+      },
+      "0.61": {
+        "early": 113,
+        "late": 3,
+        "boards_switched": 23,
+        "wins": 487.0,
+        "risk": 82.0,
+        "delta": 14.0,
+        "main": 10.0,
+        "random": 4.0,
+        "vs_repeat": 17.0,
+        "vs_unchanged": 8.0
+      }
+    },
+    "warnings": {
+      "28": {
+        "live": 210,
+        "both_known": 210,
+        "loss": {
+          "n": 210,
+          "target": 128,
+          "alarms": 24,
+          "true": 23,
+          "false": 1,
+          "missed": 105,
+          "other_positive": 186
+        },
+        "late_loss": {
+          "n": 210,
+          "target": 25,
+          "alarms": 24,
+          "true": 3,
+          "false": 21,
+          "missed": 22,
+          "other_positive": 186
+        },
+        "late_rival": {
+          "n": 210,
+          "target": 10,
+          "alarms": 24,
+          "true": 2,
+          "false": 22,
+          "missed": 8,
+          "other_positive": 186
+        }
+      },
+      "32": {
+        "live": 204,
+        "both_known": 204,
+        "loss": {
+          "n": 204,
+          "target": 122,
+          "alarms": 26,
+          "true": 23,
+          "false": 3,
+          "missed": 99,
+          "other_positive": 178
+        },
+        "late_loss": {
+          "n": 204,
+          "target": 25,
+          "alarms": 26,
+          "true": 2,
+          "false": 24,
+          "missed": 23,
+          "other_positive": 178
+        },
+        "late_rival": {
+          "n": 204,
+          "target": 10,
+          "alarms": 26,
+          "true": 0,
+          "false": 26,
+          "missed": 10,
+          "other_positive": 178
+        }
+      },
+      "36": {
+        "live": 200,
+        "both_known": 200,
+        "loss": {
+          "n": 200,
+          "target": 118,
+          "alarms": 36,
+          "true": 29,
+          "false": 7,
+          "missed": 89,
+          "other_positive": 164
+        },
+        "late_loss": {
+          "n": 200,
+          "target": 25,
+          "alarms": 36,
+          "true": 2,
+          "false": 34,
+          "missed": 23,
+          "other_positive": 164
+        },
+        "late_rival": {
+          "n": 200,
+          "target": 10,
+          "alarms": 36,
+          "true": 0,
+          "false": 36,
+          "missed": 10,
+          "other_positive": 164
+        }
+      },
+      "40": {
+        "live": 163,
+        "both_known": 163,
+        "loss": {
+          "n": 163,
+          "target": 100,
+          "alarms": 35,
+          "true": 30,
+          "false": 5,
+          "missed": 70,
+          "other_positive": 128
+        },
+        "late_loss": {
+          "n": 163,
+          "target": 25,
+          "alarms": 35,
+          "true": 10,
+          "false": 25,
+          "missed": 15,
+          "other_positive": 128
+        },
+        "late_rival": {
+          "n": 163,
+          "target": 10,
+          "alarms": 35,
+          "true": 4,
+          "false": 31,
+          "missed": 6,
+          "other_positive": 128
+        }
+      },
+      "44": {
+        "live": 120,
+        "both_known": 120,
+        "loss": {
+          "n": 120,
+          "target": 86,
+          "alarms": 28,
+          "true": 27,
+          "false": 1,
+          "missed": 59,
+          "other_positive": 92
+        },
+        "late_loss": {
+          "n": 120,
+          "target": 25,
+          "alarms": 28,
+          "true": 11,
+          "false": 17,
+          "missed": 14,
+          "other_positive": 92
+        },
+        "late_rival": {
+          "n": 120,
+          "target": 10,
+          "alarms": 28,
+          "true": 3,
+          "false": 25,
+          "missed": 7,
+          "other_positive": 92
+        }
+      },
+      "46": {
+        "live": 106,
+        "both_known": 106,
+        "loss": {
+          "n": 106,
+          "target": 76,
+          "alarms": 22,
+          "true": 19,
+          "false": 3,
+          "missed": 57,
+          "other_positive": 84
+        },
+        "late_loss": {
+          "n": 106,
+          "target": 22,
+          "alarms": 22,
+          "true": 7,
+          "false": 15,
+          "missed": 15,
+          "other_positive": 84
+        },
+        "late_rival": {
+          "n": 106,
+          "target": 10,
+          "alarms": 22,
+          "true": 2,
+          "false": 20,
+          "missed": 8,
+          "other_positive": 84
+        }
+      }
+    }
+  }
+}

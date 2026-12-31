@@ -1,0 +1,44 @@
+{
+  "host": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "python": "3.12.13",
+  "numpy": "2.4.4",
+  "verified": "G11 NumPy verified 6 traces",
+  "bytes": 2740462,
+  "sha256": "eb12726b416ad1d132b8bb3c491c15c2a79cb0a14098d0c4ed084d6d07c63051",
+  "p50_p95_p99_ms": {
+    "20": [
+      1.0113,
+      1.4792,
+      1.725
+    ],
+    "24": [
+      1.0091,
+      1.5018,
+      1.6481
+    ]
+  },
+  "observations": 300,
+  "source": {
+    "strategy_v2/g5_option.py": "1f82cd4a4d15a4ac94a9a112bb26e609592ed3e2a82d44263161f06a585ed36f",
+    "strategy_v2/g7_options.py": "be3fa62f38a2db4ca462e1585d1be9fac9fb9f89da31d829713873df9c89d8f0",
+    "strategy_v2/g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "strategy_v2/g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8",
+    "strategy_v2/g9_inputs.py": "856e7f8ad305bb0eaee989d378b0180557991d689f6d37f01a8c9e7659bbf743",
+    "strategy_v2/g9_live.py": "93c91639c1c446d9cbe7d3d7dba70db83e70e8c0d1c828f5fff518d6aacd9d28",
+    "strategy_v2/g10_live.py": "b6cda96471d9f2d5af35a10ecd2caebff920df32a968552f70bdaba8122ee0d7",
+    "strategy_v2/g10_window.py": "1307ab576720ff57823342babc3962eacf45c74aca94dc400e8fa2260b91b9be",
+    "strategy_v2/g10_lane.py": "a7ebb413da8bb750517d188c770f7fdee6d65109ac22a833a7898142ebfb3e17",
+    "strategy_v2/g10_inputs.py": "3a68e6628d74c3e774f30f414b290fa9db1ea490b571a675510b6e6608bd2b34",
+    "strategy_v2/g10_watch.py": "4d015adc95e249006c54496c0229c9cbbe304365da31ec8e9e2ba8111fd4b299",
+    "strategy_v2/g11_watch.py": "56f8a86b8be29a2d7869c41f35b15105800f87976c7e822114c3c9aefe7c0de0",
+    "strategy_v2/g11_policy.py": "f2833b08925bde614b7be348f6d71e1e94e1455fbaf823e980a4e1d74d3f5169",
+    "strategy_v2/results/g10/window.json": "155d14795ab7f604b9089c28e4d410e9c7d1d56a20062fcc40ff30f351dfe95b",
+    "strategy_v2/results/g10/window_vision.npz": "c2287c1047196dccee1ecf71615e7572a15e319ffe047e56aa666ce33746f6b0",
+    "strategy_v2/results/g10/window_fused.npz": "6b6c71335134ed5ac33f64dccc1b6f70b3d7228c55ae3eb5ce897fd6864aacac",
+    "strategy_v2/results/g10/lane.npz": "1eb65a9be27724e3d96e765c8461253c4e2dc02917d37a0c340704c19f94b715",
+    "strategy_v2/results/g10/event.npz": "fca12c5d52485d25545f8c34fcbda7b88af8a309adf1a3438bb7cb1971ace4f0",
+    "strategy_v2/results/g11/fused_20.npz": "eb8a25862ba5af19eadd34122dcdf31b60a92cb1f111f43c6cbe124a412c8e03",
+    "strategy_v2/results/g11/fused_24.npz": "7e6c9860f851e99186ed451373a72ac522c69d69992ddc06390aa0e02b52febc",
+    "strategy_v2/results/g11/fixtures.json": "9bb83aa9c2f15d98bbe61b5722cf27a771244e7aeca9a70f3a7d4e0a56161118"
+  }
+}

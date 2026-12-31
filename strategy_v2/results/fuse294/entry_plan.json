@@ -1,0 +1,14 @@
+{
+  "source": "7cf8dbb5ca690eeb876f927f78b240d3b780a82533be42ea9bdb0b3aa5c64822",
+  "model": "401c1d693008fa3780b30f006b2505166e7badb6b267514dbed8e7cb07e54bdf",
+  "previous": "47e810f551e202bb654c304f350a126bcb18f14d305e7b1149cca198ea807a86",
+  "primary": "dueling vs whole on all eligible external starts",
+  "route": "At t=36 run the very same decision. If the request is 0, use whole for the rest of the match. Otherwise use dueling for the rest. PPO gold.",
+  "before": "Choice fixed during GPU collection, after seeing shift294, before reviewing any duel match outcomes. No promotion.",
+  "others": [
+    "dueling vs always-eligible dueling",
+    "blind selection vs whole and blind",
+    "GRU and tree on known development boards"
+  ],
+  "method": "As shift294_eval.bootstrap. Paired by board within domain, 16384, seed 470. Descriptive only."
+}

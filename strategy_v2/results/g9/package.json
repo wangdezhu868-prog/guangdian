@@ -1,0 +1,42 @@
+{
+  "isolated": "G9 CPU verified 6 traces, 6 moments, NumPy 2.4.4",
+  "host": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "python": "3.12.13",
+  "bytes": 696279,
+  "sha256": "568c2e8766791e741498ee3369caa1c4c5bff6528d83d831df7a4195b282255c",
+  "files": {
+    "strategy_v2/g5_option.py": "1f82cd4a4d15a4ac94a9a112bb26e609592ed3e2a82d44263161f06a585ed36f",
+    "strategy_v2/g7_options.py": "be3fa62f38a2db4ca462e1585d1be9fac9fb9f89da31d829713873df9c89d8f0",
+    "strategy_v2/g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "strategy_v2/g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8",
+    "strategy_v2/g9_inputs.py": "856e7f8ad305bb0eaee989d378b0180557991d689f6d37f01a8c9e7659bbf743",
+    "strategy_v2/g9_live.py": "93c91639c1c446d9cbe7d3d7dba70db83e70e8c0d1c828f5fff518d6aacd9d28",
+    "strategy_v2/g9_watch.py": "435c7611b347ef84409ddffd4c949b32530548a26aaedc01dfcc74cac6ae828d",
+    "strategy_v2/results/g9/early.npz": "c0cf0ccba1188f897e4b40f3149a6589962ec9d17e666e181c2f9efc360ca3fa",
+    "strategy_v2/results/g9/late.npz": "e320708b68cfdb68aaf70a44bff3579a4a2bf0b0215414c9cc88c4215db17304",
+    "strategy_v2/results/g9/response_0.npz": "6743cd48e3b92ef6b803f4c679b85f97ee00310c599849bbd43ac3e3abe40c63",
+    "strategy_v2/results/g9/response_1.npz": "dab8c2853141a15d6cc3586701f5487c240ebfd7300381b90f3314c2a93c5fad",
+    "strategy_v2/results/g9/diagnostic.npz": "4ab560f387c7fcda8a802260c51eb121e0e8024809e9da7fba7e36af03e35c88",
+    "strategy_v2/results/g9/warning.json": "7fe8d86032d2775ea264ade966fcd3cd1681aafa1211324ed6489b8f97918c52",
+    "strategy_v2/results/g9/fixture.json": "c1157d5c7169c350c1e9a91c9adffe1c686266368f274b66a765d0266187ebc0",
+    "check.py": "0244c04e2d0c25e99e13b7471ac0de623f6e3afb4786fad46b4eea2504960fa8"
+  },
+  "observations": 300,
+  "p50_p95_p99_ms": {
+    "20": [
+      0.4225,
+      0.627,
+      0.7058
+    ],
+    "24": [
+      0.4109,
+      0.5972,
+      0.671
+    ],
+    "28": [
+      0.2128,
+      0.3232,
+      0.3956
+    ]
+  }
+}

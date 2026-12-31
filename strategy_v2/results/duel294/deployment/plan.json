@@ -1,0 +1,84 @@
+{
+  "source": "269a9416ec8427651f2d589097c256e068404ce53004d48d9b22f4972d0b1c51",
+  "files": {
+    "duel294_trial.py": "9bacb8fa456ae7100aa4da4f0c2db74e3cbe19c8c95b1f3c419ffc9f5d1c7893",
+    "duel294_eval.py": "54a5c91de4f6d92693a0f36fce060e609785b695b606b28246bc2d8ae84385ba",
+    "duel294_live.py": "d348f47b489ee3fe43fa7f8eb60f2a5d5a343f422d04e7282deed863d530ceed",
+    "duel294.py": "8e1e995d026eaacee8ff90b2f2b4feed955682ab5e7540c9f0daacbc612f7551",
+    "results/early294/manifest.json": "97dc2edfb6c1d44dd6fc50d786b2317acb1b3ed0c5dfd2e87ca9312a37514df9",
+    "results/duel294/design.json": "533e4e6f320960f5372558c69446be050c2f9210c15b85e06bb7e9b66eebcb14",
+    "results/duel294/dueling.json": "fb478458e762d9e5c9cb3b9981eddb44eb16697778dbd1761e53d54fafa73533",
+    "results/duel294/dueling.onnx": "030b882d180feb215afb48322fd286fc81341daf5e585130b0239cd705ff6b3e",
+    "results/duel294/blind.json": "ea90e9eea887a0e05f8822cac4d1b8c3eca3f0afaa5b6f4ab0000412966d37d2",
+    "results/duel294/blind.onnx": "c2d84df21afcf61e4c2941ef1e24bff349960fe008c21acd5e2f9ead52f9916d"
+  },
+  "sets": {
+    "fixed": [
+      49000000,
+      false,
+      24
+    ],
+    "noise": [
+      49010000,
+      true,
+      24
+    ]
+  },
+  "arms": [
+    "whole",
+    "dueling",
+    "blind",
+    "replay"
+  ],
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender",
+    "read",
+    "press",
+    "chase",
+    "returner"
+  ],
+  "fields": [
+    "rival_x",
+    "rival_y",
+    "own_goal",
+    "other_goal",
+    "ram",
+    "pin",
+    "restart",
+    "x",
+    "y",
+    "rival_cmd_x",
+    "rival_cmd_y",
+    "cmd_x",
+    "cmd_y",
+    "stage",
+    "intent",
+    "draw_hits",
+    "recall_hits",
+    "switches",
+    "flank",
+    "avoidance"
+  ],
+  "ticks": [
+    240,
+    400,
+    600,
+    680,
+    700,
+    740
+  ],
+  "dt": 0.15,
+  "operation": "Per-world random rewind order with a common 36s initial state. Replay target rotates by board, same across all sides and rivals. Full per-tick qpos, qvel and command checks. Additional equal-history checks between active policies. Replay is never a sample.",
+  "decision": "At 36/60/90s choose with current local history and own plan. Apply the existing early294 branch for 64 ticks after each positive decision. No protection if skipped. All four arms use whole294 at 102/105/111, computed live on the actual ancestor.",
+  "outcome": "External 8 roles. Final wins include actual shared PPO gold only on regulation draws. No win for unresolved gold. Match alert includes gold only when played. Internal 4 roles use regulation only. Retain restart incidents.",
+  "intervention": "Whole vs dueling vs blind. Same local tracking input, fresh gate, warning veto, ensemble and action semantics. Blind removes auxiliary opponent supervision and disables the predicted distribution as a valuation input. Opponent measurements remain available.",
+  "primary": "Dueling minus whole actual wins among four-way healthy external games pooled across fixed and randomized domains. Resample paired whole layouts within each domain 16384 times. Report 95% and retain shift294 conservative 97.5% two-sided interval as gate. Require lower bound > 0, no additional net alert games, exact valid replay.",
+  "secondary": "Dueling minus blind and blind minus whole in the same matched games. Both report 97.5% intervals. Also report domain-specific, regulation, internal and pairwise-healthy contrasts descriptively. These contrasts do not authorize promotion."
+}

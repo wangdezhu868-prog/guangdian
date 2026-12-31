@@ -1,0 +1,41 @@
+{
+  "prior": "a564fc28d69a3dfbaf63f6ea583e378700717b67ff1d6edc36b9fd7bd1311084",
+  "training": "3d546ccea785972cc18d3648ca54ad36959e0600565f8ef4089ad1fdf8fc19dc",
+  "code": {
+    "g11_adapt.py": "f6cd484a89b2856ac7c2438bbc43447cc31aa37281919d7fa8a0b6eef72198ca",
+    "g11_adapt_fit.py": "2e55cdc8eff669001119996c9f581c0c48f392f184f68d9106a09797e278ad43"
+  },
+  "note": "Retrospective after primary G11 results. Only G9 examples used to fit. Fixed 0.08 threshold, same features, same OOF target. No domain labels at inference.",
+  "models": {
+    "tag_20": {
+      "n": 1920,
+      "sha256": "3f8b6ef2f373069979364ba87e478de245906049ff188f5418cb09cbc30af489",
+      "error": 6.6108027940714464e-09
+    },
+    "std_20": {
+      "n": 552,
+      "sha256": "3098335a96ed664b757f0ff23c5715b2d920942c0895a8a102cfcbc8354cdf03",
+      "error": 1.5230082084372043e-08
+    },
+    "dr_20": {
+      "n": 704,
+      "sha256": "089be746f147a1b9a3249f85968cbca959e95cb36bec4c8e1512519709d48a1c",
+      "error": 6.620993753259086e-09
+    },
+    "tag_24": {
+      "n": 1920,
+      "sha256": "ae70772061b4940252f9f5824a333b6f140ab6e31e79ae0b13b6b23a1af2ff48",
+      "error": 5.210567755042916e-09
+    },
+    "std_24": {
+      "n": 565,
+      "sha256": "632ad42f883902da9367be07a1e7adf0b5f510941db806e022fd251c23da11de",
+      "error": 7.866332474293358e-09
+    },
+    "dr_24": {
+      "n": 524,
+      "sha256": "ea9617fd6f4f223a4ef29ad6b7852095ee65d3a28da4e4f8430fcccfeb77483f",
+      "error": 6.150074449706722e-09
+    }
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "engine": {
+    "mask": 2,
+    "options": [
+      "CONSTRAINT"
+    ],
+    "versions": {
+      "warp-lang": "1.17.0",
+      "mujoco-warp": "4.0.1",
+      "mujoco": "4.0.1"
+    },
+    "source": "1673e66f20c0813963f61f2d22672b706707213c6abfaad11ee03a42fdb142d7",
+    "arena": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "flags": 11,
+    "solver": "5e03972d7934d1077f75ac36df6f2528f0b3927e8984beae0d50a9576b2db922",
+    "constraint": "5157e4f58c072f81db3a6c96e70c589fbb3a303922f5fc1db84451e43c45538c",
+    "modules": {
+      "stable294_engine": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+      "stable294_sparse": "7e7a1eda54bd78f8df3f2cc384cffc93575646ac009cdfacb0a89dd90d5238ed",
+      "stable294_rows": "59080493607503a5cfb31b3b0ef1170aa4a637bc01b25c287fb407e81202acab",
+      "stable294_capacity": "1f642b482e7ad8b310599cbfb6f9c1a728eb34c610e1511ba4c2ca493dbec9aa",
+      "stable294_guarded": "7e435509442a08fb54e65c276bc942a8e5f2c21a4115bb9c966fb1f342e077e2"
+    },
+    "method": "Standard Newton reassembly; per-world sparse contact row rank by geom and contact coordinates. One contact lane and one Hessian group per world. Raw contact list is not sorted. Bounded force loop min(nefc, allocated rows). Reject capacity flags.",
+    "guarded_version": 1,
+    "guarded_layout": {
+      "xml_sha256": "4de4cfe95a9eb4f129e563bff8eaa3cc52c5a0c1c7722cbfb69533ea211ba2bd",
+      "nv": 100,
+      "geom": 38,
+      "condim": 3,
+      "rows_per_contact": 4,
+      "njmax_per_world": 768,
+      "naconmax_per_batch": "192*nworld",
+      "max_columns": 6,
+      "njmax_nnz_per_world": 4608
+    },
+    "warp_util_sha256": "ad5c10d7bfac46b930faff03a860adeef86a5b588ac0733db09d8d1e9931d142",
+    "geometry": {
+      "full_width_mm": [
+        294,
+        294
+      ],
+      "shape": "box294",
+      "xml": "4de4cfe95a9eb4f129e563bff8eaa3cc52c5a0c1c7722cbfb69533ea211ba2bd",
+      "sources": {
+        "strategy_v2/mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+        "strategy_v2/mini_kernels.py": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89",
+        "strategy_v2/arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+        "win_lab/device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+        "hardware_v3/contact_fit/width.py": "0109fd603b6434a2654be56e9d5ffdbcbb1cdc5b3d95196031c5cb33fadf9861",
+        "win_lab/warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f"
+      },
+      "clamp_min_mm": 147,
+      "near_mm": 309,
+      "touch_mm": 296,
+      "policy_prior_mm": 150
+    }
+  },
+  "planes": {
+    "front": {
+      "frame": "robot",
+      "image_size_px": [
+        320,
+        192
+      ],
+      "image_points": [
+        [
+          0.0,
+          44.524893976242865
+        ],
+        [
+          319.0,
+          44.524893976242865
+        ],
+        [
+          319.0,
+          191.0
+        ],
+        [
+          0.0,
+          191.0
+        ]
+      ],
+      "plane_points_mm": [
+        [
+          1216.0000000000007,
+          -1306.1970576327094
+        ],
+        [
+          1216.0000000000007,
+          1298.0333260225032
+        ],
+        [
+          223.68510937941628,
+          254.21952213918007
+        ],
+        [
+          223.68510937941628,
+          -255.81838705829566
+        ]
+      ],
+      "plane_z_mm": 17.0,
+      "pixels_per_mm": 1.0
+    },
+    "rear": {
+      "frame": "robot",
+      "image_size_px": [
+        320,
+        192
+      ],
+      "image_points": [
+        [
+          0.0,
+          44.524893976242865
+        ],
+        [
+          319.0,
+          44.524893976242865
+        ],
+        [
+          319.0,
+          191.0
+        ],
+        [
+          0.0,
+          191.0
+        ]
+      ],
+      "plane_points_mm": [
+        [
+          -1216.0000000000007,
+          1306.1970576327096
+        ],
+        [
+          -1216.000000000001,
+          -1298.0333260225034
+        ],
+        [
+          -223.68510937941633,
+          -254.21952213918013
+        ],
+        [
+          -223.68510937941628,
+          255.8183870582957
+        ]
+      ],
+      "plane_z_mm": 17.0,
+      "pixels_per_mm": 1.0
+    }
+  },
+  "sha256": {
+    "strategy_v2/mini_optics.py": "62d90b06f2a692ddf167c9a2e537c01a0ace35ff63dcbe6a1da90d2aa8a078ff",
+    "strategy_v2/mini_optics_warp.py": "9adae9e8e7478ccdc49788a071acbcc4d98aa8b155977a6394b44628bcf42b5d",
+    "strategy_v2/mini_race_gpu.py": "556f648b8daef97bd83669c16be75ec1d2150464fbb8018ceedb54c1637264af",
+    "strategy_v2/mini_motion.py": "fbacab6449314aed958133457a291c2a34c1628232ad94ecbc0028b566fc9470",
+    "strategy_v2/mini_kernels.py": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89",
+    "strategy_v2/match_runner.py": "75e51aa4eba49fd231812520d5cc2a1ced8e08c8cc62b1f63bae513c0cecab26",
+    "strategy_v2/strategy_trials.py": "78f6df74f1178c6e2a4150c9567324fdbba9219787b046bdd95819262f2c7510",
+    "strategy_v2/skills.py": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+    "strategy_v2/belief.py": "117231b54c1f4ade032e9045545212c2a19b3092eefe92d9a90191d7c1558487",
+    "strategy_v2/obs_builder.py": "10b67c81bebe6b2fccc40f16ab7794cf897b7a13b189951bd796aa01a2549cbd",
+    "strategy_v2/opponent_model.py": "78809f704b03df92c07008937e1b350ebff5b927d2e5539c70d779705f89fcc6",
+    "strategy_v2/results/ppo_generalist/policy_best.pt": "09b0b5fb98c5ee1eca51222a60c955314e3bbb9d2a17f799e83a31a4ad5e1e72",
+    "strategy_v2/results/psro_league/br_round_2/policy_best.pt": "085d490322f26ab1460baccb7ffe89f8f9adc00f2abefa1bb373ca571aec2bc2",
+    "strategy_v2/results/psro_league/br_round_3/policy_best.pt": "a71d254ef79c3a94d718d18b5706a2e2096ebb1b9b27edf7a1ee5fd3903da48a",
+    "strategy_v2/mini_latency.py": "928f8db0536642c8baec74972f34ce672a1b647218ee391268745c88e87852a3",
+    "hardware_v3/rival/rig.py": "7584c94b6e77c86c973fa36713636c18383f5ab5672be4509196904834b269d4",
+    "hardware_v3/rival/tracker.py": "d250971de4ab2ba10eff3e98ffb31f3c822bbae5baae14e95d8e3423058a27bd",
+    "strategy_v2/mini_dispatch_gpu.py": "df8736d827cae2111e81e114cda8d41375df17fa72cc9f2774c121485b596c17",
+    "strategy_v2/mini_delivery.py": "63ff8cdcfe9abca5edd57bff9ccb0dad2dc667dfc25ec73d4fd3be2474b511c6",
+    "hardware_v3/electronics/delivery.py": "03fe232485537e99b0d38c946e755199d6989fbc74d3684b1e28ef241846b94f",
+    "strategy_v2/mini_gmr.py": "05a26593a00f0145297b1c89be420059d6c6f78a7781b37f49578801e5e8e2fe",
+    "strategy_v2/mini_gmr_kernels.py": "e6fa7f27021764578d327becc0dda8b47054817c3859af16e0265ca5423d77b7",
+    "strategy_v2/mini_gmr_gpu.py": "1aa5753d8889404d6badd138fb09c12d7f62b56829a92611b14f53b4f9a5a7b3",
+    "hardware_v3/electronics/gmr.py": "2292f6296cc4b29fea97928f57f791470ded5e9dac90ee98c4611fe02c8a7ecc",
+    "hardware_v3/electronics/chassis_link.py": "95037733aefbc4a8e3b0c01a6bc5fa35c5adfc7aad4bb141bd740cc39cc6fb75",
+    "strategy_v2/mini_signal.py": "35deda7d88b24ee3b83adcf606c04b3a38d1f036e42a71e7215cd2c267510324",
+    "strategy_v2/mini_yield.py": "cdb4a2e80aaab017145883297a4f660692be63bf1099d17d4d593cb0ca09b5df",
+    "strategy_v2/mini_yield_kernel.py": "968af871368594f8997dd9b9e0b6afcae056ab77e2c831a4b35e4ac08ff8c52c",
+    "strategy_v2/mini_cross.py": "d382c84b7cbefb5cd3b8f206f5b98ab59e8b67e155e35a8e5f882df467eb8aa8",
+    "strategy_v2/mini_cross_kernel.py": "a106a54550068bdd5c1357bd31a7f54a6105caa0716976663d984d363764c4ba",
+    "strategy_v2/mini_plan.py": "1064e56cde6f1822719cf5bbc37f0c1c467969b8645036753cf32add19227a89",
+    "strategy_v2/mini_plan_gen.py": "ae8268fa270cdb870ecb3801f581089b568efd1a80e73d9ee4871dc6e3037b67",
+    "strategy_v2/mini_plan_warp.py": "55ad52456befea4115ce69b4992cc57736c58176e43c8a16cc2eaabd32708003",
+    "strategy_v2/mini_plan_kernel.py": "fd1bdf25018c4accfc79a9d1e60b09bac2256ba6a54b9819041ab4bd38a011ba",
+    "strategy_v2/mini_commit.py": "5b62619352086d1136992eac3bc0cbae7bd093d5c39bd71857390d303197ccae",
+    "strategy_v2/mini_commit_kernel.py": "a66fa5e3189a543e03f2d5b098b23d2155f2d1668ad5452949b0f5877959f1ce",
+    "strategy_v2/mini_pulse.py": "d3ee05248f2ebc84298f05a3c8170a8205da7f206ce17935d9640136b77dad6a",
+    "strategy_v2/mini_pulse_gpu.py": "efe9fec7612e4b3373ae0b41123b89b73e5fff3bc31af6ef8516b85fa5d04349",
+    "strategy_v2/mini_pulse_kernel.py": "23724a399f851c9ec55448249a14e0f49dcd0a62ae61f3b13c4d4b1884642df6",
+    "strategy_v2/mini_heartbeat.py": "7a92def1f8ba02375327d71ccdb5082df2763e9b82d5f31040ad652f82306101",
+    "rival_vision/closed_loop.py": "6a760712d56b710ebd6d9552d9b8713886fb308e979fca99fc0b060ca0f2d524"
+  },
+  "reference": "118b8d93908434cde8df66560766c65c9b97a70c18cbdef149d123f14bfa8fff",
+  "dr_seed": 384737,
+  "seeds": {
+    "fixed": 86100000,
+    "noise": 86200000
+  },
+  "arms": [
+    "lag",
+    "late",
+    "single",
+    "pair",
+    "periodic",
+    "pair_wait",
+    "zero",
+    "pair_zero"
+  ],
+  "schedule": {
+    "86100000": [
+      "d4166361a0b4a46cd24e03fc0859083a1fc9a9b0b87835a427724e246cc227f4",
+      "bdcd238507d18085bcfa8ba10ccc1eaff8acf3dc9c7b66305415af389f48cc5c"
+    ],
+    "86100015": [
+      "a44022238f994055c4184e9b76ef0f8760bdbab8788cea69ed302de5102b0f08",
+      "bdcd238507d18085bcfa8ba10ccc1eaff8acf3dc9c7b66305415af389f48cc5c"
+    ],
+    "86100030": [
+      "5d376771801018660db32cf02c37ce5a9381775253899e5c6584531f48f2c3e2",
+      "bdcd238507d18085bcfa8ba10ccc1eaff8acf3dc9c7b66305415af389f48cc5c"
+    ],
+    "86100045": [
+      "680efb6e8dbb774d4146048f248deb5f0344236bddec151b50e3ff753404e844",
+      "bdcd238507d18085bcfa8ba10ccc1eaff8acf3dc9c7b66305415af389f48cc5c"
+    ],
+    "86200000": [
+      "99fcc475b1642c775af34cc80d5a52e46bcfe9198bb40169b21ba9263fbcb96e",
+      "bdcd238507d18085bcfa8ba10ccc1eaff8acf3dc9c7b66305415af389f48cc5c"
+    ],
+    "86200015": [
+      "51e63afe227d6d03d02d078bd379c86eedeac13fc226d66609bea60e236698cf",
+      "bdcd238507d18085bcfa8ba10ccc1eaff8acf3dc9c7b66305415af389f48cc5c"
+    ],
+    "86200030": [
+      "3987df13a823b3eccc71ae7ad0bb2ee1fc75457ef54cfa8c1af2de3c95727b71",
+      "bdcd238507d18085bcfa8ba10ccc1eaff8acf3dc9c7b66305415af389f48cc5c"
+    ],
+    "86200045": [
+      "2a0de53e3c6774a2efd2afea654b00036f35f8f12dc16998dfdfebacf16131a0",
+      "bdcd238507d18085bcfa8ba10ccc1eaff8acf3dc9c7b66305415af389f48cc5c"
+    ]
+  },
+  "files": {
+    "fixed_86100000.csv": "6ccd21648e853739414a1176050b3e38b7cc4db592f366e683f649e0e92a5281",
+    "fixed_86100015.csv": "4eec89ad4df8cffc6b71e778a1ff142a717064a8316f5113f0c0ffd314c18570",
+    "fixed_86100030.csv": "f7b7fd38a54846ddf28f66d92fa47ca3f8f2a56a3a64f5511cb8dc4f055dccbe",
+    "fixed_86100045.csv": "d701e28f17a83713abb06be856bb2beb062caa2526dd2e78bb787ca8f1a40773",
+    "noise_86200000.csv": "29ae2fd33420470fd2b6fbcf72887ef2687f480d816f8a306076c411685f0ac2",
+    "noise_86200015.csv": "1b3b3dd1a9930df994c8212a8f7329ea2251af6ba53ffb437773e0ffb226bd37",
+    "noise_86200030.csv": "7742c9a8c8c8d12ed76c0e3178abef10926e91204f168564d712a290dd4f9d03",
+    "noise_86200045.csv": "8af170440bfe22db23b9d95a50efc5f9629a41dd584dbb4f933cc1a44461f3a7"
+  },
+  "verified": 120,
+  "primary": [
+    "pair",
+    "lag"
+  ],
+  "compare": [
+    "lag",
+    "lag",
+    "lag",
+    "lag",
+    "lag",
+    "periodic",
+    "lag",
+    "zero"
+  ],
+  "shift_us": 0,
+  "gaps": {
+    "lag": [],
+    "late": [
+      1550,
+      1600
+    ],
+    "single": [
+      350
+    ],
+    "pair": [
+      350,
+      400
+    ],
+    "periodic": [],
+    "pair_wait": [
+      350,
+      400
+    ],
+    "zero": [],
+    "pair_zero": [
+      350,
+      400
+    ]
+  }
+}

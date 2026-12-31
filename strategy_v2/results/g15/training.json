@@ -1,0 +1,55 @@
+{
+  "code": {
+    "g15_fit.py": "3d1752719c24dc4786390aa2a9561d11a744a72df372703280c916ecd1c53b94",
+    "g15_live.py": "46ec70be6d9017f02dc7b5936d892b36001214e36a310c665f8ab74ce1dba9c1",
+    "g11_audit.py": "3b9565f4abc0aeee8fab56f5f4e848c4d79d078b6e8e6dc44f778195ec958943",
+    "g12_audit.py": "a90666e508aba3272ac6406b7b5812b8b6fe5607110e38bb7e9b459a470ba00d",
+    "g8_fit.py": "8fc54b21276e39da55bcd58eb47d46a88edf713307be110b9a75c738ee0e2ab9",
+    "g7_fit.py": "2aab8fa7bd2251f67ba582c1e95e309407ca05987f125ba273e6d933a2aa9ce1",
+    "g11_data.py": "123f9001695d3e026b4cd6934c9f1c3b2727079241001e350ffea5561bfe47ec",
+    "g11_policy.py": "f2833b08925bde614b7be348f6d71e1e94e1455fbaf823e980a4e1d74d3f5169",
+    "g8_live.py": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8",
+    "g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89",
+    "g10_inputs.py": "3a68e6628d74c3e774f30f414b290fa9db1ea490b571a675510b6e6608bd2b34",
+    "g10_data.py": "184b5eca1764d9b2a139360226602ea70f9f6bf7c3087168e0cc182c76bf6af0",
+    "g10_lane.py": "a7ebb413da8bb750517d188c770f7fdee6d65109ac22a833a7898142ebfb3e17",
+    "g10_window.py": "1307ab576720ff57823342babc3962eacf45c74aca94dc400e8fa2260b91b9be",
+    "g7_options.py": "be3fa62f38a2db4ca462e1585d1be9fac9fb9f89da31d829713873df9c89d8f0",
+    "g5_option.py": "1f82cd4a4d15a4ac94a9a112bb26e609592ed3e2a82d44263161f06a585ed36f"
+  },
+  "camera": {
+    "g10/window_vision.npz": "c2287c1047196dccee1ecf71615e7572a15e319ffe047e56aa666ce33746f6b0",
+    "g10/lane.npz": "1eb65a9be27724e3d96e765c8461253c4e2dc02917d37a0c340704c19f94b715",
+    "g10/event.npz": "fca12c5d52485d25545f8c34fcbda7b88af8a309adf1a3438bb7cb1971ace4f0",
+    "g10/window.json": "155d14795ab7f604b9089c28e4d410e9c7d1d56a20062fcc40ff30f351dfe95b",
+    "g11/vision_20.npz": "b138b552cc7c59ca35457d05a0bf53c394c9c9c398abb98363ded9f64eaae773",
+    "g11/vision_24.npz": "be0b8d5d4121047bf529182070c824db38f43181a3a16fd97f27667306419925"
+  },
+  "data": {
+    "g11/main": "20b244233b5b0e6b297eee8d12bfbab34ccc0cecd12b476661fbb3dfb8871627",
+    "g11/random": "ea31b1863913d16d9a18fd13d41f81d9d3bb485ec513adc82f7e3421880dead0",
+    "g12/main_A": "c03d1e9abdd3c58857a34c5515102928772614fb85ade1b3b6211ec30e8039c6",
+    "g12/main_B": "b77ef6d00a30ef2499d279e20482e6c8a667450c081582961db40c90e136e06b",
+    "g12/random_A": "30ae018433f08a2defc3d7ba4c33cae0bc68e46d6ff9c9673b9c7fd827bb1464",
+    "g12/random_B": "0504d4e014f3b6242d3254453a9428eae9b18380738a3d802e23c7f4b902a2c2"
+  },
+  "proposals": "Frozen G11 vision, with G11 own-disc protection. Only learn whether to decline a t20 request. Do not cancel t24.",
+  "target": "First-goal win at t20 race minus delayed G11 vision continuation (late if it would request at t24, else mean of first PPO and replay). Actual intervention endpoints only. Equal weight per proposal.",
+  "split": "board modulo 5, complete layouts held together across colors, domains, mirrors, opponents",
+  "methods": [
+    "forest",
+    "ridge"
+  ],
+  "limits": [
+    0.0,
+    0.025,
+    0.05,
+    0.075
+  ],
+  "algorithms": "Same sklearn G8 export. ExtraTrees 128 trees depth6 leaf15 seed7121, Ridge alpha 800.",
+  "selection": "Veto when fitted gain <= cutoff. At least 40 vetoes and at least 120 retained proposals out of fold. Maximize smaller of the two paired net wins against vision (when deferring to PPO use either first or repeat), minus layout-cluster SE across all layouts of the average gain. Ties prefer fewer flagged games then fewer vetoes. Shadow only if all variants negative.",
+  "versions": [
+    "2.1.3",
+    "1.6.1"
+  ]
+}

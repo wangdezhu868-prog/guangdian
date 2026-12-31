@@ -1,0 +1,4599 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "shape": [
+    176,
+    400,
+    4
+  ],
+  "trajectories": 281600,
+  "clock_sha256": "404ebf686738875698c3044744eeea4f109677d000ccd6f50b7817b5d3691f87",
+  "recorded_prefixes": 128,
+  "checked_cpu": 60,
+  "max_diff": [
+    0.00017565,
+    0.00073018,
+    0.00012504,
+    0.000185,
+    0.00017565,
+    3e-08
+  ],
+  "score": "e4e1b6d6ddf4f91c0f187bf76b44de086f7bc1e8ec13647b6664966cb3109bc7",
+  "table": {
+    "726161_475_continue_native_fixed": {
+      "steps": 196,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        148.374,
+        193.99
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.126
+    },
+    "726161_475_continue_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "726161_475_continue_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 94.231,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        19.909,
+        55.681
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 29.4
+    },
+    "726161_475_continue_once_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "726161_475_continue_burst_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "726161_475_continue_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.109
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 39.836
+    },
+    "726161_475_continue_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        67.261,
+        154.431
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 117.291
+    },
+    "726161_475_continue_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.109
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 39.836
+    },
+    "726161_475_return_native_fixed": {
+      "steps": 196,
+      "start_mm": 475,
+      "worst": 43.899,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        148.374,
+        193.99
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.126
+    },
+    "726161_475_return_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 13.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "726161_475_return_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 91.319,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        19.909,
+        55.681
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 29.4
+    },
+    "726161_475_return_once_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.893,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "726161_475_return_burst_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.893,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "726161_475_return_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.891,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.109
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 39.836
+    },
+    "726161_475_return_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 0.009,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        67.261,
+        154.431
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 117.291
+    },
+    "726161_475_return_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.907,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.106
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 40.175
+    },
+    "738901_475_continue_native_fixed": {
+      "steps": 324,
+      "start_mm": 475,
+      "worst": 127.76,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 185,
+      "reach_mm": [
+        153.42,
+        195.277
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 58.703
+    },
+    "738901_475_continue_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738901_475_continue_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738901_475_continue_once_fixed": {
+      "steps": 324,
+      "start_mm": 475,
+      "worst": 127.76,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 185,
+      "reach_mm": [
+        153.42,
+        195.277
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 58.703
+    },
+    "738901_475_continue_burst_fixed": {
+      "steps": 324,
+      "start_mm": 475,
+      "worst": 127.76,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 185,
+      "reach_mm": [
+        153.42,
+        195.277
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 58.703
+    },
+    "738901_475_continue_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738901_475_continue_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738901_475_continue_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738901_475_return_native_fixed": {
+      "steps": 314,
+      "start_mm": 475,
+      "worst": -34.026,
+      "guard": 1545,
+      "overlap": 50,
+      "depth": 0,
+      "reach_mm": [
+        139.17,
+        181.026
+      ],
+      "by_mode": {
+        "fixed": 400,
+        "brake80": 400,
+        "drive80": 400,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 320,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 265,
+        "zero": 320
+      },
+      "end_shift_max_mm": 58.703
+    },
+    "738901_475_return_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738901_475_return_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738901_475_return_once_fixed": {
+      "steps": 314,
+      "start_mm": 475,
+      "worst": -34.026,
+      "guard": 1545,
+      "overlap": 50,
+      "depth": 0,
+      "reach_mm": [
+        139.17,
+        181.026
+      ],
+      "by_mode": {
+        "fixed": 400,
+        "brake80": 400,
+        "drive80": 400,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 320,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 265,
+        "zero": 320
+      },
+      "end_shift_max_mm": 58.703
+    },
+    "738901_475_return_burst_fixed": {
+      "steps": 314,
+      "start_mm": 475,
+      "worst": -34.026,
+      "guard": 1545,
+      "overlap": 50,
+      "depth": 0,
+      "reach_mm": [
+        139.17,
+        181.026
+      ],
+      "by_mode": {
+        "fixed": 400,
+        "brake80": 400,
+        "drive80": 400,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 320,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 265,
+        "zero": 320
+      },
+      "end_shift_max_mm": 58.703
+    },
+    "738901_475_return_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738901_475_return_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738901_475_return_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738902_475_continue_native_fixed": {
+      "steps": 352,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        151.314,
+        193.202
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 61.752
+    },
+    "738902_475_continue_wait_fixed": {
+      "steps": 352,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        151.314,
+        193.202
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 61.752
+    },
+    "738902_475_continue_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        120.826,
+        162.523
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.416
+    },
+    "738902_475_continue_once_fixed": {
+      "steps": 352,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        151.314,
+        193.202
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 61.752
+    },
+    "738902_475_continue_burst_fixed": {
+      "steps": 352,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        151.314,
+        193.202
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 61.752
+    },
+    "738902_475_continue_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.161
+    },
+    "738902_475_continue_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 45.198
+    },
+    "738902_475_continue_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 45.198
+    },
+    "738902_475_return_native_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 39.095,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        74.827,
+        107.905
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.167
+    },
+    "738902_475_return_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 39.095,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        74.827,
+        107.905
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.167
+    },
+    "738902_475_return_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 81.356,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        21.234,
+        65.644
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 43.303
+    },
+    "738902_475_return_once_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 39.095,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        74.827,
+        107.905
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.167
+    },
+    "738902_475_return_burst_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 39.095,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        74.827,
+        107.905
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.167
+    },
+    "738902_475_return_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.161
+    },
+    "738902_475_return_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.161
+    },
+    "738902_475_return_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.161
+    },
+    "738903_475_continue_native_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "738903_475_continue_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "738903_475_continue_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 39.795
+    },
+    "738903_475_continue_once_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "738903_475_continue_burst_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "738903_475_continue_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 36.609
+    },
+    "738903_475_continue_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 36.609
+    },
+    "738903_475_continue_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.976,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 36.609
+    },
+    "738903_475_return_native_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.893,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "738903_475_return_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.893,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "738903_475_return_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 147.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        0.0,
+        0.0
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 39.795
+    },
+    "738903_475_return_once_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.893,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "738903_475_return_burst_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.893,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 49.61
+    },
+    "738903_475_return_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.893,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 36.609
+    },
+    "738903_475_return_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.893,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 36.609
+    },
+    "738903_475_return_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 104.893,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.153,
+        42.107
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 36.609
+    },
+    "738904_475_continue_native_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 63.886,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.812
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 54.584
+    },
+    "738904_475_continue_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 63.886,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.812
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 54.584
+    },
+    "738904_475_continue_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 107.49,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 34.893
+    },
+    "738904_475_continue_once_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 63.886,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.812
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 54.584
+    },
+    "738904_475_continue_burst_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 63.886,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.812
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 54.584
+    },
+    "738904_475_continue_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 63.886,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.896
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.64
+    },
+    "738904_475_continue_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 63.886,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.896
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.64
+    },
+    "738904_475_continue_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 63.886,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.896
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.64
+    },
+    "738904_475_return_native_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 56.188,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.812
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 54.584
+    },
+    "738904_475_return_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 56.188,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.812
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 54.584
+    },
+    "738904_475_return_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 107.487,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 34.893
+    },
+    "738904_475_return_once_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 56.188,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.812
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 54.584
+    },
+    "738904_475_return_burst_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 56.188,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.812
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 54.584
+    },
+    "738904_475_return_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 56.104,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.896
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.64
+    },
+    "738904_475_return_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 56.104,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.896
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.64
+    },
+    "738904_475_return_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 56.104,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.621,
+        90.896
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.64
+    },
+    "738905_475_continue_native_fixed": {
+      "steps": 196,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        148.374,
+        193.99
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.126
+    },
+    "738905_475_continue_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738905_475_continue_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738905_475_continue_once_fixed": {
+      "steps": 196,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        148.374,
+        193.99
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.126
+    },
+    "738905_475_continue_burst_fixed": {
+      "steps": 196,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        148.374,
+        193.99
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.126
+    },
+    "738905_475_continue_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738905_475_continue_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738905_475_continue_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738905_475_return_native_fixed": {
+      "steps": 196,
+      "start_mm": 475,
+      "worst": 43.899,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        148.374,
+        193.99
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.126
+    },
+    "738905_475_return_wait_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 13.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738905_475_return_early_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 13.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738905_475_return_once_fixed": {
+      "steps": 196,
+      "start_mm": 475,
+      "worst": 43.899,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        148.374,
+        193.99
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.126
+    },
+    "738905_475_return_burst_fixed": {
+      "steps": 196,
+      "start_mm": 475,
+      "worst": 43.899,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        148.374,
+        193.99
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.126
+    },
+    "738905_475_return_watch_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 13.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738905_475_return_back_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 13.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738905_475_return_recover_fixed": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 13.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738906_415_continue_native_fixed": {
+      "steps": 156,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        89.198,
+        134.39
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 43.702
+    },
+    "738906_415_continue_wait_fixed": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738906_415_continue_early_fixed": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738906_415_continue_once_fixed": {
+      "steps": 156,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        89.198,
+        134.39
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 43.702
+    },
+    "738906_415_continue_burst_fixed": {
+      "steps": 156,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        89.198,
+        134.39
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 43.702
+    },
+    "738906_415_continue_watch_fixed": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738906_415_continue_back_fixed": {
+      "steps": 196,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 972,
+      "reach_mm": [
+        67.261,
+        154.271
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 78.83
+    },
+    "738906_415_continue_recover_fixed": {
+      "steps": 196,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 972,
+      "reach_mm": [
+        67.261,
+        154.271
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 78.83
+    },
+    "738906_415_return_native_fixed": {
+      "steps": 156,
+      "start_mm": 415,
+      "worst": 9.218,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        89.198,
+        134.39
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 43.702
+    },
+    "738906_415_return_wait_fixed": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -46.945,
+      "guard": 1380,
+      "overlap": 610,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 345,
+        "brake80": 345,
+        "drive80": 345,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738906_415_return_early_fixed": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -46.945,
+      "guard": 1380,
+      "overlap": 610,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 345,
+        "brake80": 345,
+        "drive80": 345,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738906_415_return_once_fixed": {
+      "steps": 156,
+      "start_mm": 415,
+      "worst": 9.218,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        89.198,
+        134.39
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 43.702
+    },
+    "738906_415_return_burst_fixed": {
+      "steps": 156,
+      "start_mm": 415,
+      "worst": 9.218,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        89.198,
+        134.39
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 43.702
+    },
+    "738906_415_return_watch_fixed": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -46.945,
+      "guard": 1380,
+      "overlap": 610,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 345,
+        "brake80": 345,
+        "drive80": 345,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738906_415_return_back_fixed": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -47.031,
+      "guard": 1380,
+      "overlap": 564,
+      "depth": 752,
+      "reach_mm": [
+        67.261,
+        154.431
+      ],
+      "by_mode": {
+        "fixed": 345,
+        "brake80": 345,
+        "drive80": 345,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 117.291
+    },
+    "738906_415_return_recover_fixed": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -47.031,
+      "guard": 1380,
+      "overlap": 564,
+      "depth": 752,
+      "reach_mm": [
+        67.261,
+        154.431
+      ],
+      "by_mode": {
+        "fixed": 345,
+        "brake80": 345,
+        "drive80": 345,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 117.291
+    },
+    "738907_510_continue_native_fixed": {
+      "steps": 220,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        184.134,
+        229.75
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.127
+    },
+    "738907_510_continue_wait_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738907_510_continue_early_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738907_510_continue_once_fixed": {
+      "steps": 220,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        184.134,
+        229.75
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.127
+    },
+    "738907_510_continue_burst_fixed": {
+      "steps": 220,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        184.134,
+        229.75
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.127
+    },
+    "738907_510_continue_watch_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738907_510_continue_back_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738907_510_continue_recover_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738907_510_return_native_fixed": {
+      "steps": 220,
+      "start_mm": 510,
+      "worst": 23.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        184.134,
+        229.75
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.127
+    },
+    "738907_510_return_wait_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 48.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738907_510_return_early_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 48.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738907_510_return_once_fixed": {
+      "steps": 220,
+      "start_mm": 510,
+      "worst": 23.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        184.134,
+        229.75
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.127
+    },
+    "738907_510_return_burst_fixed": {
+      "steps": 220,
+      "start_mm": 510,
+      "worst": 23.0,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 400,
+      "reach_mm": [
+        184.134,
+        229.75
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 44.127
+    },
+    "738907_510_return_watch_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 48.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738907_510_return_back_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 48.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "738907_510_return_recover_fixed": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 48.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "straight_415_continue_298_300": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 47.516,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_415_continue_298_450": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 14.665,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        85.555
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.441
+    },
+    "straight_415_continue_298_600": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "straight_415_continue_298_750": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 12.193,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 1380,
+      "reach_mm": [
+        104.391,
+        181.63
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 47.419
+    },
+    "straight_415_continue_648_300": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 47.516,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_415_continue_648_450": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 12.045,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        94.902
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.704
+    },
+    "straight_415_continue_648_600": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 8.469,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 1350,
+      "reach_mm": [
+        58.528,
+        206.715
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 81.734
+    },
+    "straight_415_continue_648_750": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 8.469,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 1380,
+      "reach_mm": [
+        104.475,
+        355.116
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 151.858
+    },
+    "straight_415_return_298_300": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 47.487,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_415_return_298_450": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 1.445,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        85.555
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.441
+    },
+    "straight_415_return_298_600": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -46.945,
+      "guard": 1380,
+      "overlap": 610,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 345,
+        "brake80": 345,
+        "drive80": 345,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "straight_415_return_298_750": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -94.63,
+      "guard": 1600,
+      "overlap": 1380,
+      "depth": 1380,
+      "reach_mm": [
+        104.391,
+        181.63
+      ],
+      "by_mode": {
+        "fixed": 400,
+        "brake80": 400,
+        "drive80": 400,
+        "lower": 400
+      },
+      "by_clock": {
+        "drop": 320,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 47.419
+    },
+    "straight_415_return_648_300": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": 47.487,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_415_return_648_450": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -7.902,
+      "guard": 646,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        94.902
+      ],
+      "by_mode": {
+        "fixed": 161,
+        "brake80": 162,
+        "drive80": 161,
+        "lower": 162
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 6,
+        "late": 320,
+        "periodic": 320,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.704
+    },
+    "straight_415_return_648_600": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -119.715,
+      "guard": 1380,
+      "overlap": 1380,
+      "depth": 1350,
+      "reach_mm": [
+        58.528,
+        206.715
+      ],
+      "by_mode": {
+        "fixed": 345,
+        "brake80": 345,
+        "drive80": 345,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 81.734
+    },
+    "straight_415_return_648_750": {
+      "steps": 390,
+      "start_mm": 415,
+      "worst": -268.116,
+      "guard": 1600,
+      "overlap": 1380,
+      "depth": 1380,
+      "reach_mm": [
+        104.475,
+        355.116
+      ],
+      "by_mode": {
+        "fixed": 400,
+        "brake80": 400,
+        "drive80": 400,
+        "lower": 400
+      },
+      "by_clock": {
+        "drop": 320,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 151.858
+    },
+    "straight_475_continue_298_300": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 107.488,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_475_continue_298_450": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 64.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        85.555
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.441
+    },
+    "straight_475_continue_298_600": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "straight_475_continue_298_750": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.838,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        104.391,
+        181.63
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 47.419
+    },
+    "straight_475_continue_648_300": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 107.488,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_475_continue_648_450": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 58.462,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        94.902
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.704
+    },
+    "straight_475_continue_648_600": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 44.75,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 280,
+      "reach_mm": [
+        58.528,
+        206.715
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 81.734
+    },
+    "straight_475_continue_648_750": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 44.75,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 1380,
+      "reach_mm": [
+        104.475,
+        355.116
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 151.858
+    },
+    "straight_475_return_298_300": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 107.487,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_475_return_298_450": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 61.445,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        85.555
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.441
+    },
+    "straight_475_return_298_600": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 13.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "straight_475_return_298_750": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": -34.63,
+      "guard": 1374,
+      "overlap": 80,
+      "depth": 0,
+      "reach_mm": [
+        104.391,
+        181.63
+      ],
+      "by_mode": {
+        "fixed": 342,
+        "brake80": 345,
+        "drive80": 342,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 314,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 47.419
+    },
+    "straight_475_return_648_300": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 107.487,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_475_return_648_450": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": 52.098,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        94.902
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.704
+    },
+    "straight_475_return_648_600": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": -59.715,
+      "guard": 996,
+      "overlap": 564,
+      "depth": 280,
+      "reach_mm": [
+        58.528,
+        206.715
+      ],
+      "by_mode": {
+        "fixed": 167,
+        "brake80": 331,
+        "drive80": 167,
+        "lower": 331
+      },
+      "by_clock": {
+        "drop": 50,
+        "jitter": 146,
+        "late": 320,
+        "periodic": 320,
+        "zero": 160
+      },
+      "end_shift_max_mm": 81.734
+    },
+    "straight_475_return_648_750": {
+      "steps": 390,
+      "start_mm": 475,
+      "worst": -208.116,
+      "guard": 1380,
+      "overlap": 1380,
+      "depth": 1380,
+      "reach_mm": [
+        104.475,
+        355.116
+      ],
+      "by_mode": {
+        "fixed": 345,
+        "brake80": 345,
+        "drive80": 345,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 151.858
+    },
+    "straight_510_continue_298_300": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 142.487,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_510_continue_298_450": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 97.029,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        85.555
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.441
+    },
+    "straight_510_continue_298_600": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "straight_510_continue_298_750": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 77.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        104.391,
+        181.63
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 47.419
+    },
+    "straight_510_continue_648_300": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 142.487,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_510_continue_648_450": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 89.2,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        94.902
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.704
+    },
+    "straight_510_continue_648_600": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 64.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        206.715
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 81.734
+    },
+    "straight_510_continue_648_750": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 64.25,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 1380,
+      "reach_mm": [
+        104.475,
+        355.116
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 151.858
+    },
+    "straight_510_return_298_300": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 142.487,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_510_return_298_450": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 96.445,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        85.555
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.441
+    },
+    "straight_510_return_298_600": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 48.055,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        133.945
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 48.548
+    },
+    "straight_510_return_298_750": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 0.37,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        104.391,
+        181.63
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 47.419
+    },
+    "straight_510_return_648_300": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 142.487,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        8.13,
+        39.513
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 26.373
+    },
+    "straight_510_return_648_450": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": 87.098,
+      "guard": 0,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        47.181,
+        94.902
+      ],
+      "by_mode": {
+        "fixed": 0,
+        "brake80": 0,
+        "drive80": 0,
+        "lower": 0
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 0,
+        "late": 0,
+        "periodic": 0,
+        "zero": 0
+      },
+      "end_shift_max_mm": 35.704
+    },
+    "straight_510_return_648_600": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": -24.715,
+      "guard": 564,
+      "overlap": 0,
+      "depth": 0,
+      "reach_mm": [
+        58.528,
+        206.715
+      ],
+      "by_mode": {
+        "fixed": 140,
+        "brake80": 142,
+        "drive80": 140,
+        "lower": 142
+      },
+      "by_clock": {
+        "drop": 0,
+        "jitter": 4,
+        "late": 320,
+        "periodic": 240,
+        "zero": 0
+      },
+      "end_shift_max_mm": 81.734
+    },
+    "straight_510_return_648_750": {
+      "steps": 390,
+      "start_mm": 510,
+      "worst": -173.116,
+      "guard": 1380,
+      "overlap": 1380,
+      "depth": 1380,
+      "reach_mm": [
+        104.475,
+        355.116
+      ],
+      "by_mode": {
+        "fixed": 345,
+        "brake80": 345,
+        "drive80": 345,
+        "lower": 345
+      },
+      "by_clock": {
+        "drop": 100,
+        "jitter": 320,
+        "late": 320,
+        "periodic": 320,
+        "zero": 320
+      },
+      "end_shift_max_mm": 151.858
+    }
+  }
+}

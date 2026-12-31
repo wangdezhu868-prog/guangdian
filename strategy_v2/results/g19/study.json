@@ -1,0 +1,30 @@
+{
+  "setup": "6f19cf83b6143bded3d22e7bbdac6428a40f0808fd280369e3acca446b6dedae",
+  "hashes": {
+    "g19_data": "151e0c5aa4403da9e7d2168f3fdc4ea9da01f3a0d17c8f8273edf494502d98ae",
+    "g19_net": "4b1469475439d6483a6ff22e2f1575fff0438c6fcd00d86dac3f4ccae3b1a993",
+    "g19_live": "d8dd253fe4b618524b805b6c621d704f482c6883c972546d0b06fd56801bed76",
+    "g19_fit": "efdf19bf590f24b7d622f93294b4cbeb8c8fb6f614bd530e2869985e1fb46e0f",
+    "g7_fit": "2aab8fa7bd2251f67ba582c1e95e309407ca05987f125ba273e6d933a2aa9ce1",
+    "g8_fit": "8fc54b21276e39da55bcd58eb47d46a88edf713307be110b9a75c738ee0e2ab9",
+    "g8_live": "21edc77bc5314f701f4e03ad79d38a3faf899e632d49dff33cc6fb52516e6df8"
+  },
+  "methods": [
+    "joint",
+    "plain",
+    "forest",
+    "ridge"
+  ],
+  "seeds": [
+    1903,
+    1907,
+    1913
+  ],
+  "epochs": 24,
+  "folds": 4,
+  "penalty": 0.75,
+  "input": "6 local frames, 5 preceding own commands, side, previous option and initial history. No future observation, opponent command, role, simulator parameters, raw positions, warning labels or scores.",
+  "supervision": "All 9 terminal paired returns at 3.60s. All 3 terminal returns at 4.80s following each reachable parent. Bonuses only for a real win, warnings as separate paired costs. Neural auxiliary task predicts conditional rival direction in 0.6 and 1.2 seconds.",
+  "rule": "Choose highest net win advantage minus .75 times positive change in risk. Ties follow first index, with continuation at zero. No extra thresholds or later interventions. If stale do not switch.",
+  "choice": "Use four folds by board. For each method take OOF closed-loop decisions with the own parent observation. Maximize net win minus .75 positive extra flags overall, then fewer flag games then fewer requested changes. All models exploratory on old schedules. Compare one chosen policy on new boards to G18 and PPO."
+}

@@ -1,0 +1,13 @@
+{
+  "winner": "progress",
+  "criterion": "Select among names after lane by max pooled pure wins, then fewer risky games, then list order. Confirm vs PPO primary; G3 secondary.",
+  "hashes": {
+    "results\\g4\\dev\\manifest.json": "ee6e8581b96f0c86998a7af38e3fcb1ed0332b4db48e8fb63471095ef7e00b37",
+    "results\\g4\\dev\\standard.json": "6f3fa53415bf75d0aebc25d5957f73778aa0568e1ef3f92be1f067ca07cc1d5a",
+    "results\\g4\\dev\\dr.json": "b0511754c08691680f5096205ae591ec8e682828726611907692a68b1406bc37",
+    "results\\g4\\dev\\summary.json": "7a53ee3f5a9e960be5d482c84e111c83b63333cfe27f45cb12f43f8f59b6b5d8",
+    "g4_report.py": "18b1a1ca05c3153475405bd360dae7db04f36d96e8f466964f2731dfde0d580a",
+    "g3_report.py": "3fca2333b9efa6803822e72a2dbf0bc91f6ad696a51b0c49b1092c071f12419a"
+  },
+  "design": "Two fixed new blocks confirm and extra. Primary = pooled pure wins vs PPO in combined. No reselection or early stopping. 8192 paired resamples within block and domain by layout."
+}

@@ -1,0 +1,1041 @@
+{
+  "sources": {
+    "draw/fixed.npz": "0f9a47f133c8200f4e89e9e0be511724b7220495c756e08aa493c4285647f8e0",
+    "worth/fixed.npz": "1015989a36eaed2c686eb06b3b0ded165e31818feb3bcf3935f1468fd896df85",
+    "fixed/outcomes.npz": "8aa95a4a95718f2e4853dc1acda27e2b7bb80e2d3ca0f80569c2ddb9efc47eca",
+    "fixed/choices.npz": "98baafda49234407b3f15032782b8c91063d39117a28f370e4a912177ae2f7a4",
+    "draw/noise.npz": "caa4af3151281ec9617e0ef0226a1dcba9588ca4715614a9afa886f4f31aeb1b",
+    "worth/noise.npz": "2b05482c0ea27dc6b5fd5b08d8e00bbc084b8e720a88aa932faa085736b6a28f",
+    "noise/outcomes.npz": "60f0a413c4ac2b57264ebfc276f1a19a1748de52a15e97bd5eefeff9bec17f13",
+    "noise/choices.npz": "f9ee32a7c2b0ad96c5cbe2a54de5802e6e5eaf384aceac102f0990d56685708f"
+  },
+  "table": {
+    "fixed": {
+      "total": 1536,
+      "n": 1533,
+      "plans": {
+        "whole": {
+          "win": 923.0,
+          "points": 901.0,
+          "reg": 574.0,
+          "draw": 654.0,
+          "lead": 2820.0,
+          "warnings": 155.0,
+          "alert": 89.0,
+          "all_alert": 355.0,
+          "match_alert": 377.0,
+          "match_warnings": 675.0,
+          "coast": 6.0,
+          "reversed": 1.0,
+          "sequence": [
+            1124,
+            5,
+            5,
+            56,
+            2,
+            2,
+            135,
+            2,
+            4,
+            49,
+            17,
+            14,
+            2,
+            2,
+            1,
+            9,
+            4,
+            1,
+            36,
+            1,
+            17,
+            13,
+            1,
+            9,
+            15,
+            1,
+            6
+          ]
+        },
+        "prior": {
+          "win": 923.0,
+          "points": 901.0,
+          "reg": 574.0,
+          "draw": 654.0,
+          "lead": 2833.0,
+          "warnings": 153.0,
+          "alert": 87.0,
+          "all_alert": 355.0,
+          "match_alert": 377.0,
+          "match_warnings": 673.0,
+          "coast": 6.0,
+          "reversed": 1.0,
+          "sequence": [
+            1123,
+            5,
+            5,
+            55,
+            1,
+            2,
+            139,
+            1,
+            4,
+            50,
+            17,
+            13,
+            2,
+            2,
+            1,
+            8,
+            5,
+            1,
+            36,
+            1,
+            17,
+            13,
+            1,
+            9,
+            15,
+            1,
+            6
+          ]
+        },
+        "personal": {
+          "win": 922.0,
+          "points": 900.5,
+          "reg": 573.0,
+          "draw": 655.0,
+          "lead": 2832.0,
+          "warnings": 154.0,
+          "alert": 88.0,
+          "all_alert": 355.0,
+          "match_alert": 377.0,
+          "match_warnings": 674.0,
+          "coast": 6.0,
+          "reversed": 1.0,
+          "sequence": [
+            1125,
+            5,
+            5,
+            56,
+            1,
+            2,
+            136,
+            1,
+            4,
+            50,
+            17,
+            13,
+            2,
+            2,
+            1,
+            8,
+            5,
+            1,
+            36,
+            1,
+            17,
+            13,
+            1,
+            9,
+            15,
+            1,
+            6
+          ]
+        }
+      },
+      "changes": {
+        "personal_whole": {
+          "moved": 14,
+          "plus": 0,
+          "minus": 1,
+          "added": 0,
+          "cleared": 1
+        },
+        "prior_whole": {
+          "moved": 15,
+          "plus": 1,
+          "minus": 1,
+          "added": 0,
+          "cleared": 2
+        },
+        "personal_prior": {
+          "moved": 3,
+          "plus": 0,
+          "minus": 1,
+          "added": 1,
+          "cleared": 0
+        }
+      },
+      "effects": {
+        "personal_whole_win": {
+          "net": -1.0,
+          "pp": -0.06523157208088715,
+          "ci": [
+            -0.1959503592423253,
+            0.0
+          ]
+        },
+        "personal_whole_alert": {
+          "net": -1.0,
+          "pp": -0.06523157208088715,
+          "ci": [
+            -0.1959503592423253,
+            0.0
+          ]
+        },
+        "personal_whole_points": {
+          "net": -0.5,
+          "pp": -0.03261578604044357,
+          "ci": [
+            -0.19569471624266144,
+            0.09778357235984354
+          ]
+        },
+        "personal_whole_reg": {
+          "net": -1.0,
+          "pp": -0.06523157208088715,
+          "ci": [
+            -0.1959503592423253,
+            0.0
+          ]
+        },
+        "personal_whole_draw": {
+          "net": 1.0,
+          "pp": 0.06523157208088715,
+          "ci": [
+            0.0,
+            0.1959503592423253
+          ]
+        },
+        "personal_whole_all_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_whole_match_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "prior_whole_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.19562136261695118,
+            0.19569471624266144
+          ]
+        },
+        "prior_whole_alert": {
+          "net": -2.0,
+          "pp": -0.1304631441617743,
+          "ci": [
+            -0.3263707571801567,
+            0.0
+          ]
+        },
+        "prior_whole_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.16329196603527107,
+            0.13063357282821686
+          ]
+        },
+        "prior_whole_reg": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.19562136261695118,
+            0.19569471624266144
+          ]
+        },
+        "prior_whole_draw": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.19569471624266144,
+            0.19556714471968709
+          ]
+        },
+        "prior_whole_all_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "prior_whole_match_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_prior_win": {
+          "net": -1.0,
+          "pp": -0.06523157208088715,
+          "ci": [
+            -0.19607843137254902,
+            0.0
+          ]
+        },
+        "personal_prior_alert": {
+          "net": 1.0,
+          "pp": 0.06523157208088715,
+          "ci": [
+            0.0,
+            0.1959503592423253
+          ]
+        },
+        "personal_prior_points": {
+          "net": -0.5,
+          "pp": -0.03261578604044357,
+          "ci": [
+            -0.09803921568627451,
+            0.0
+          ]
+        },
+        "personal_prior_reg": {
+          "net": -1.0,
+          "pp": -0.06523157208088715,
+          "ci": [
+            -0.19607843137254902,
+            0.0
+          ]
+        },
+        "personal_prior_draw": {
+          "net": 1.0,
+          "pp": 0.06523157208088715,
+          "ci": [
+            0.0,
+            0.19607843137254902
+          ]
+        },
+        "personal_prior_all_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_prior_match_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "p_buy": {
+        "personal_whole": [
+          1,
+          0
+        ],
+        "prior_whole": [
+          1,
+          1
+        ],
+        "personal_prior": [
+          1,
+          0
+        ]
+      }
+    },
+    "noise": {
+      "total": 1536,
+      "n": 1534,
+      "plans": {
+        "whole": {
+          "win": 889.0,
+          "points": 864.0,
+          "reg": 613.0,
+          "draw": 502.0,
+          "lead": 1915.0,
+          "warnings": 72.0,
+          "alert": 39.0,
+          "all_alert": 358.0,
+          "match_alert": 399.0,
+          "match_warnings": 772.0,
+          "coast": 6.0,
+          "reversed": 2.0,
+          "sequence": [
+            959,
+            23,
+            20,
+            107,
+            26,
+            41,
+            132,
+            12,
+            13,
+            41,
+            24,
+            10,
+            8,
+            4,
+            2,
+            5,
+            6,
+            1,
+            26,
+            0,
+            12,
+            25,
+            0,
+            12,
+            14,
+            0,
+            11
+          ]
+        },
+        "prior": {
+          "win": 889.0,
+          "points": 864.0,
+          "reg": 610.0,
+          "draw": 508.0,
+          "lead": 1920.0,
+          "warnings": 73.0,
+          "alert": 40.0,
+          "all_alert": 359.0,
+          "match_alert": 400.0,
+          "match_warnings": 774.0,
+          "coast": 6.0,
+          "reversed": 2.0,
+          "sequence": [
+            965,
+            24,
+            18,
+            107,
+            26,
+            39,
+            132,
+            11,
+            11,
+            40,
+            24,
+            10,
+            9,
+            4,
+            2,
+            6,
+            5,
+            1,
+            26,
+            0,
+            12,
+            25,
+            0,
+            12,
+            15,
+            0,
+            10
+          ]
+        },
+        "personal": {
+          "win": 889.0,
+          "points": 864.0,
+          "reg": 610.0,
+          "draw": 508.0,
+          "lead": 1908.0,
+          "warnings": 73.0,
+          "alert": 40.0,
+          "all_alert": 359.0,
+          "match_alert": 400.0,
+          "match_warnings": 774.0,
+          "coast": 6.0,
+          "reversed": 2.0,
+          "sequence": [
+            965,
+            24,
+            17,
+            108,
+            25,
+            39,
+            132,
+            11,
+            12,
+            40,
+            24,
+            10,
+            9,
+            4,
+            2,
+            6,
+            5,
+            1,
+            26,
+            0,
+            12,
+            25,
+            0,
+            12,
+            15,
+            0,
+            10
+          ]
+        }
+      },
+      "changes": {
+        "personal_whole": {
+          "moved": 19,
+          "plus": 1,
+          "minus": 1,
+          "added": 1,
+          "cleared": 0
+        },
+        "prior_whole": {
+          "moved": 21,
+          "plus": 1,
+          "minus": 1,
+          "added": 1,
+          "cleared": 0
+        },
+        "personal_prior": {
+          "moved": 2,
+          "plus": 0,
+          "minus": 0,
+          "added": 0,
+          "cleared": 0
+        }
+      },
+      "effects": {
+        "personal_whole_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.19543973941368079,
+            0.19556714471968709
+          ]
+        },
+        "personal_whole_alert": {
+          "net": 1.0,
+          "pp": 0.0651890482398957,
+          "ci": [
+            0.0,
+            0.195822454308094
+          ]
+        },
+        "personal_whole_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.22786458333333334,
+            0.19556714471968709
+          ]
+        },
+        "personal_whole_reg": {
+          "net": -3.0,
+          "pp": -0.19556714471968709,
+          "ci": [
+            -0.4560260586319218,
+            0.0
+          ]
+        },
+        "personal_whole_draw": {
+          "net": 6.0,
+          "pp": 0.39113428943937417,
+          "ci": [
+            0.13029315960912052,
+            0.7170795306388527
+          ]
+        },
+        "personal_whole_all_alert": {
+          "net": 1.0,
+          "pp": 0.0651890482398957,
+          "ci": [
+            0.0,
+            0.195822454308094
+          ]
+        },
+        "personal_whole_match_alert": {
+          "net": 1.0,
+          "pp": 0.0651890482398957,
+          "ci": [
+            0.0,
+            0.195822454308094
+          ]
+        },
+        "prior_whole_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.19543973941368079,
+            0.19556714471968709
+          ]
+        },
+        "prior_whole_alert": {
+          "net": 1.0,
+          "pp": 0.0651890482398957,
+          "ci": [
+            0.0,
+            0.195822454308094
+          ]
+        },
+        "prior_whole_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.22786458333333334,
+            0.19556714471968709
+          ]
+        },
+        "prior_whole_reg": {
+          "net": -3.0,
+          "pp": -0.19556714471968709,
+          "ci": [
+            -0.4560260586319218,
+            0.0
+          ]
+        },
+        "prior_whole_draw": {
+          "net": 6.0,
+          "pp": 0.39113428943937417,
+          "ci": [
+            0.13029315960912052,
+            0.7170795306388527
+          ]
+        },
+        "prior_whole_all_alert": {
+          "net": 1.0,
+          "pp": 0.0651890482398957,
+          "ci": [
+            0.0,
+            0.195822454308094
+          ]
+        },
+        "prior_whole_match_alert": {
+          "net": 1.0,
+          "pp": 0.0651890482398957,
+          "ci": [
+            0.0,
+            0.195822454308094
+          ]
+        },
+        "personal_prior_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_prior_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_prior_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_prior_reg": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_prior_draw": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_prior_all_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_prior_match_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "p_buy": {
+        "personal_whole": [
+          6,
+          0
+        ],
+        "prior_whole": [
+          6,
+          0
+        ],
+        "personal_prior": [
+          0,
+          0
+        ]
+      }
+    },
+    "combined": {
+      "total": 3072,
+      "n": 3067,
+      "plans": {
+        "whole": {
+          "win": 1812.0,
+          "points": 1765.0,
+          "reg": 1187.0,
+          "draw": 1156.0,
+          "lead": 4735.0,
+          "warnings": 227.0,
+          "alert": 128.0,
+          "all_alert": 713.0,
+          "match_alert": 776.0,
+          "match_warnings": 1447.0,
+          "coast": 12.0,
+          "reversed": 3.0,
+          "sequence": [
+            2083,
+            28,
+            25,
+            163,
+            28,
+            43,
+            267,
+            14,
+            17,
+            90,
+            41,
+            24,
+            10,
+            6,
+            3,
+            14,
+            10,
+            2,
+            62,
+            1,
+            29,
+            38,
+            1,
+            21,
+            29,
+            1,
+            17
+          ]
+        },
+        "prior": {
+          "win": 1812.0,
+          "points": 1765.0,
+          "reg": 1184.0,
+          "draw": 1162.0,
+          "lead": 4753.0,
+          "warnings": 226.0,
+          "alert": 127.0,
+          "all_alert": 714.0,
+          "match_alert": 777.0,
+          "match_warnings": 1447.0,
+          "coast": 12.0,
+          "reversed": 3.0,
+          "sequence": [
+            2088,
+            29,
+            23,
+            162,
+            27,
+            41,
+            271,
+            12,
+            15,
+            90,
+            41,
+            23,
+            11,
+            6,
+            3,
+            14,
+            10,
+            2,
+            62,
+            1,
+            29,
+            38,
+            1,
+            21,
+            30,
+            1,
+            16
+          ]
+        },
+        "personal": {
+          "win": 1811.0,
+          "points": 1764.5,
+          "reg": 1183.0,
+          "draw": 1163.0,
+          "lead": 4740.0,
+          "warnings": 227.0,
+          "alert": 128.0,
+          "all_alert": 714.0,
+          "match_alert": 777.0,
+          "match_warnings": 1448.0,
+          "coast": 12.0,
+          "reversed": 3.0,
+          "sequence": [
+            2090,
+            29,
+            22,
+            164,
+            26,
+            41,
+            268,
+            12,
+            16,
+            90,
+            41,
+            23,
+            11,
+            6,
+            3,
+            14,
+            10,
+            2,
+            62,
+            1,
+            29,
+            38,
+            1,
+            21,
+            30,
+            1,
+            16
+          ]
+        }
+      },
+      "changes": {
+        "personal_whole": {
+          "moved": 33,
+          "plus": 1,
+          "minus": 2,
+          "added": 1,
+          "cleared": 1
+        },
+        "prior_whole": {
+          "moved": 36,
+          "plus": 2,
+          "minus": 2,
+          "added": 1,
+          "cleared": 2
+        },
+        "personal_prior": {
+          "moved": 5,
+          "plus": 0,
+          "minus": 1,
+          "added": 1,
+          "cleared": 0
+        }
+      },
+      "effects": {
+        "personal_whole_win": {
+          "net": -1.0,
+          "pp": -0.032605151613955004,
+          "ci": [
+            -0.13063357282821686,
+            0.06525285481239804
+          ]
+        },
+        "personal_whole_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.09781545484186502,
+            0.09778357235984354
+          ]
+        },
+        "personal_whole_points": {
+          "net": -0.5,
+          "pp": -0.016302575806977502,
+          "ci": [
+            -0.14667535853976532,
+            0.09784735812133072
+          ]
+        },
+        "personal_whole_reg": {
+          "net": -4.0,
+          "pp": -0.13042060645582002,
+          "ci": [
+            -0.2609262883235486,
+            -0.03257328990228013
+          ]
+        },
+        "personal_whole_draw": {
+          "net": 7.0,
+          "pp": 0.22823606129768503,
+          "ci": [
+            0.0652954619653934,
+            0.42331488114620647
+          ]
+        },
+        "personal_whole_all_alert": {
+          "net": 1.0,
+          "pp": 0.032605151613955004,
+          "ci": [
+            0.0,
+            0.097911227154047
+          ]
+        },
+        "personal_whole_match_alert": {
+          "net": 1.0,
+          "pp": 0.032605151613955004,
+          "ci": [
+            0.0,
+            0.097911227154047
+          ]
+        },
+        "prior_whole_win": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.13042060645582002,
+            0.13042060645582002
+          ]
+        },
+        "prior_whole_alert": {
+          "net": -1.0,
+          "pp": -0.032605151613955004,
+          "ci": [
+            -0.16281341582546402,
+            0.06525285481239804
+          ]
+        },
+        "prior_whole_points": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            -0.1304631441617743,
+            0.13033561420658196
+          ]
+        },
+        "prior_whole_reg": {
+          "net": -3.0,
+          "pp": -0.09781545484186502,
+          "ci": [
+            -0.26058631921824105,
+            0.03261578604044357
+          ]
+        },
+        "prior_whole_draw": {
+          "net": 6.0,
+          "pp": 0.19563090968373004,
+          "ci": [
+            0.03259452411994785,
+            0.39113428943937417
+          ]
+        },
+        "prior_whole_all_alert": {
+          "net": 1.0,
+          "pp": 0.032605151613955004,
+          "ci": [
+            0.0,
+            0.097911227154047
+          ]
+        },
+        "prior_whole_match_alert": {
+          "net": 1.0,
+          "pp": 0.032605151613955004,
+          "ci": [
+            0.0,
+            0.097911227154047
+          ]
+        },
+        "personal_prior_win": {
+          "net": -1.0,
+          "pp": -0.032605151613955004,
+          "ci": [
+            -0.097911227154047,
+            0.0
+          ]
+        },
+        "personal_prior_alert": {
+          "net": 1.0,
+          "pp": 0.032605151613955004,
+          "ci": [
+            0.0,
+            0.097911227154047
+          ]
+        },
+        "personal_prior_points": {
+          "net": -0.5,
+          "pp": -0.016302575806977502,
+          "ci": [
+            -0.0489556135770235,
+            0.0
+          ]
+        },
+        "personal_prior_reg": {
+          "net": -1.0,
+          "pp": -0.032605151613955004,
+          "ci": [
+            -0.097911227154047,
+            0.0
+          ]
+        },
+        "personal_prior_draw": {
+          "net": 1.0,
+          "pp": 0.032605151613955004,
+          "ci": [
+            0.0,
+            0.097911227154047
+          ]
+        },
+        "personal_prior_all_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "personal_prior_match_alert": {
+          "net": 0.0,
+          "pp": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "p_buy": {
+        "personal_whole": [
+          7,
+          0
+        ],
+        "prior_whole": [
+          7,
+          1
+        ],
+        "personal_prior": [
+          1,
+          0
+        ]
+      }
+    }
+  },
+  "method": "Old whole action values + (P(gold win | tape, side) - .5) * estimated regulation draw probability difference. Post-hoc only, before independent confirmation. Prior = old aggregate. Predictions not refit on reply294."
+}

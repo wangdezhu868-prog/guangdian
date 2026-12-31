@@ -1,0 +1,57 @@
+{
+  "sets": {
+    "fit": [
+      23000000,
+      true,
+      96
+    ],
+    "fixed": [
+      23010000,
+      false,
+      96
+    ],
+    "noise": [
+      23020000,
+      true,
+      96
+    ]
+  },
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender",
+    "read",
+    "press",
+    "chase",
+    "returner"
+  ],
+  "base": "415b77d16f58385238f27e773016ab721f2455fce89ff36dcd2b5561327fbb1c",
+  "files": {
+    "reserve_protocol.py": "1064aa4e2c0cc5d89a4452365abbe457f202e7cdd4e8db5bb0aec11fb2cb39e3",
+    "reserve_arena.py": "e80d9ff6cad80e91f3e78da1ddd752ba6067356d84a3ed5aa927c0a26329ea30",
+    "relay_rules.py": "4f80f47fbda6a71c349641322d13a267784a16a1cfa7cc5f52e154983fc9546f",
+    "relay_arena.py": "a8ff5357fa929e0ad31cd28e4ba083ad7bec0f138cd6f9e5cd1106c0b111df0c",
+    "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "feint_arena.py": "f7764651c6c1fedff4c752dee40806142072be0d9096829ca52a9e2d9314581d",
+    "flow_features.py": "24173fa9af6947c3b166195f020ed88d81c4764d7ff0a3d397c277fc0c1765fc",
+    "pulse_arena.py": "bc7f6f7970d1f442a58cfd66fcd4d2da8160191cd97d6887bd08472ef7c21a03",
+    "mind_arena.py": "9e5cdabb3c5e1c52611ae7a74ad58156f7521bf89ec8b6451bc64981952d5570",
+    "../win_lab/device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46"
+  },
+  "actions": [
+    "continue",
+    "clear",
+    "deliver"
+  ],
+  "order": "index 3*second+third, index 9 repeats continue from 111.",
+  "scope": "At 102 seconds apply frozen selective entry. At 105 and 111 all fresh observations permit new actions, including after no earlier entry. Apply previous velocity guard after any release.",
+  "primary": "External 8 roles. Fixed and noise combined. Compare frozen reserve controller vs always continue after selective at 102. Use actual selected branches with healthy two-way match, no gain for unresolved tiebreak. Require 95% paired 16384 board cluster lower limit > 0 and no additional games with new warnings since 102.",
+  "exploratory": "Same first decision, GRU vs no delivery vs continuation, late policy and ablations. All 10 leaves healthy separately. Self-play 4 roles use regulation only, no tiebreak.",
+  "training": "Use only fit for new model gradients and calibration. Freeze models, input transformation and play rules before scoring held domains. Do not use branch IDs, points, simulator commands, rival identity or full board as features.",
+  "provenance": "New boards for both regular and external gold. Initial policy, original relay and reaction models frozen. Direction change from paired actions, not mental intent."
+}

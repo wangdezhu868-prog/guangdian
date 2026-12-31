@@ -1,0 +1,74 @@
+{
+  "seed": 15300000,
+  "nworld": 160,
+  "updates": 8,
+  "sensors": "both camera",
+  "shared_localization": true,
+  "phase": "gold",
+  "opponents": [
+    [
+      "self_play",
+      0.5
+    ],
+    [
+      "nn:E:\\guangdian\\strategy_v2\\results\\ppo_generalist\\policy_best.pt",
+      0.25
+    ],
+    [
+      "nn:E:\\guangdian\\strategy_v2\\results\\psro_league\\br_round_3\\policy_best.pt",
+      0.125
+    ],
+    [
+      "v2_stage_buzzer",
+      0.125
+    ]
+  ],
+  "learning_rate": 0.0001,
+  "dr_start_frac": 0.5,
+  "seed_ranges": [
+    [
+      15301000,
+      15301159
+    ],
+    [
+      15302000,
+      15302159
+    ],
+    [
+      15303000,
+      15303159
+    ],
+    [
+      15304000,
+      15304159
+    ],
+    [
+      15305000,
+      15305159
+    ],
+    [
+      15306000,
+      15306159
+    ],
+    [
+      15307000,
+      15307159
+    ],
+    [
+      15308000,
+      15308159
+    ]
+  ],
+  "selection": "fixed last update",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "sha256": {
+    "strategy_v2/g3_train.py": "f034e12600f34dace4401f6ab90587e23f3164b65314f364b7b451407847bdc1",
+    "strategy_v2/ppo_hrl.py": "6be25f97c93df70f19d957767ce1cf3aa4113a9cda3a7ffe611975323bc8b73d",
+    "strategy_v2/arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "strategy_v2/policy_net.py": "f5df3835497bc2fc115517d035c79946e748e933b53ed8fdf11411c6d7ce2bd7",
+    "strategy_v2/skills.py": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+    "strategy_v2/belief.py": "117231b54c1f4ade032e9045545212c2a19b3092eefe92d9a90191d7c1558487",
+    "strategy_v2/results/ppo_generalist/policy_best.pt": "09b0b5fb98c5ee1eca51222a60c955314e3bbb9d2a17f799e83a31a4ad5e1e72",
+    "strategy_v2/results/psro_league/br_round_3/policy_best.pt": "a71d254ef79c3a94d718d18b5706a2e2096ebb1b9b27edf7a1ee5fd3903da48a"
+  }
+}

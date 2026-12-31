@@ -1,0 +1,95 @@
+{
+  "n": 1536,
+  "valid": 1536,
+  "plan": "ad6aa013f3b2bb2777495c25c3288d6d7e4feb65b3abf96acdaddb0c9516be88",
+  "arms": {
+    "draw": {
+      "n": 227,
+      "positive": 8,
+      "negative": 9,
+      "both": 74,
+      "triggered": {
+        "net": -1.0,
+        "delta": -0.004405286343612335,
+        "ci": [
+          -0.03794018837362769,
+          0.03281959516662813
+        ]
+      },
+      "repeated_only": 0,
+      "base_repeat_changes": 0,
+      "action_changes": 38,
+      "read_vs_forced_changed": 3,
+      "mean_4_8s_margin_difference": {
+        "net": -617.0,
+        "delta": -2.7180616740088106,
+        "ci": [
+          -3.5287736794171223,
+          -1.9239481615430984
+        ]
+      },
+      "raw_pair_brier": 0.034144964069128036,
+      "joint_pair_brier": 0.03445630058440944,
+      "brier_diff": {
+        "net": 0.07067341603282462,
+        "delta": 0.00031133663450583535,
+        "ci": [
+          4.851276270643619e-05,
+          0.0006189054326626243
+        ]
+      },
+      "predicted_plus": 7.859748748829588,
+      "predicted_minus": 6.537809657980688
+    },
+    "recall": {
+      "n": 246,
+      "positive": 9,
+      "negative": 6,
+      "both": 49,
+      "triggered": {
+        "net": 3.0,
+        "delta": 0.012195121951219513,
+        "ci": [
+          -0.020161290322580645,
+          0.045662100456621
+        ]
+      },
+      "repeated_only": 0,
+      "base_repeat_changes": 0,
+      "action_changes": 77,
+      "read_vs_forced_changed": 23,
+      "mean_4_8s_margin_difference": {
+        "net": 85.0,
+        "delta": 0.34552845528455284,
+        "ci": [
+          -0.5502902745336988,
+          1.2562148698884754
+        ]
+      },
+      "raw_pair_brier": 0.028914939612150192,
+      "joint_pair_brier": 0.029140949671225786,
+      "brier_diff": {
+        "net": 0.05559848422781018,
+        "delta": 0.00022601009848703324,
+        "ci": [
+          -0.00010234453203421811,
+          0.0005792567316092203
+        ]
+      },
+      "predicted_plus": 11.26659077545628,
+      "predicted_minus": 7.352483445312828
+    }
+  },
+  "base_accuracy": {
+    "new": 0.48046875,
+    "old": 0.427734375,
+    "effect": {
+      "net": 81.0,
+      "delta": 0.052734375,
+      "ci": [
+        0.032552083333333336,
+        0.07291666666666667
+      ]
+    }
+  }
+}

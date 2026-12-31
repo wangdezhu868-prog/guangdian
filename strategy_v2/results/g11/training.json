@@ -1,0 +1,39 @@
+{
+  "data": "63d3db30a6507cdec6aae2598fc298883d78f04a5e1d0fc113330ef414f98b03",
+  "archive": [
+    {
+      "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+      "plan.json": "c062d48e3ea763a0ddff2ceec723f9860186ecc9aa409336a359c368c1d7b792",
+      "train_main.npz": "efe336d0173d050ce4e80114334bb95ecc05dba571d3783ec8fe14897ae5c03a",
+      "train_main.json": "f2e0069cc5a3b30b6f86493d4fc2448cf04e80c4a464221393ca4fada161819b",
+      "train_dr.npz": "169a1f7d0d7772430aa6020865a2cd6b9b729ff18ce04ea007ec15f59388a088",
+      "train_dr.json": "60736c748b0aa3f3e24544684d15668ac459c623fefc1ca3dbfa699b5e392ddf"
+    },
+    {
+      "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+      "plan.json": "c062d48e3ea763a0ddff2ceec723f9860186ecc9aa409336a359c368c1d7b792",
+      "test_main.npz": "679e77ce4a0e6c94d152b9f674316e135949ba79e20063456512f38f4da96c2e",
+      "test_main.json": "f34032ece32b8b2bb7a41af97efb32b2b44724b86a9a80150b494ec9becbbffe",
+      "test_dr.npz": "15afddc8d0bc16e2ff2956c62e7433568cb4088967479e7f6dae0ff523e30764",
+      "test_dr.json": "27203006278dc3ce1dee39c0e8545cce44c184fe9794dbbc3e41ec4bd89523f0"
+    }
+  ],
+  "source": {
+    "g11_data.py": "123f9001695d3e026b4cd6934c9f1c3b2727079241001e350ffea5561bfe47ec",
+    "g11_policy.py": "f2833b08925bde614b7be348f6d71e1e94e1455fbaf823e980a4e1d74d3f5169",
+    "g11_fit.py": "9a77e9e23a2d9565148f7cc76fbea5dc80cc5059388db27b86cfe62befe2fc47",
+    "g8_fit.py": "8fc54b21276e39da55bcd58eb47d46a88edf713307be110b9a75c738ee0e2ab9",
+    "g7_fit.py": "2aab8fa7bd2251f67ba582c1e95e309407ca05987f125ba273e6d933a2aa9ce1"
+  },
+  "g10": {
+    "window_fused.npz": "6b6c71335134ed5ac33f64dccc1b6f70b3d7228c55ae3eb5ce897fd6864aacac",
+    "window_vision.npz": "c2287c1047196dccee1ecf71615e7572a15e319ffe047e56aa666ce33746f6b0",
+    "lane.npz": "1eb65a9be27724e3d96e765c8461253c4e2dc02917d37a0c340704c19f94b715",
+    "event.npz": "fca12c5d52485d25545f8c34fcbda7b88af8a309adf1a3438bb7cb1971ace4f0",
+    "window.json": "155d14795ab7f604b9089c28e4d410e9c7d1d56a20062fcc40ff30f351dfe95b"
+  },
+  "g8": "2d14f94b23ef9f16a61e5324db92179a124f026daaad2cbbaba2e1a49b46b260",
+  "threshold": 0.08,
+  "risk_weight": 0.1,
+  "note": "G9 all 1920 used to fit G11. G10 had prior access to the G9 development set. OOF continuation is a target builder, not an independent score. No G11 test inputs or labels opened."
+}

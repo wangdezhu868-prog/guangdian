@@ -1,0 +1,89 @@
+{
+  "archive": {
+    "fixed_gold.json": "bb22d6f5e0238844bbabf65a57bc1838189eb1d5800a64c9de97ad94d545714e",
+    "noise_gold.json": "add26a639fc63cafa22b678842870a3be00a3ddbfee64e90d8de70da5d3c6c78",
+    "design.json": "2c4ab154a12aeedc47aea53366447bace5f44b8251686540021b806eac75b7f5",
+    "comparison.json": "40159727741c09434f8528d6fc76e70df84c5d0ecefa50c5d902817c4df60f49"
+  },
+  "code": {
+    "stable294_gold": "4fd1f052054e22a90d329ba1f94d57ecd968ab1ded4dd95b9cac6cae0c75cf74",
+    "stable294_gold_gpu": "ebffbb7389df762f70530a4e195cdb88e95a9bcb684d6a338c0f546a1bf80926",
+    "stable294_gold_eval": "340b8e626078de6243d315021b4597c0907ce7b7ff815618eb7316f9796325a8",
+    "stable294_trial": "56c556c082271d560437955f656ac54097585b5e38a1ee3a2322496ef3a7e8f5",
+    "stable294_engine": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+    "arena_v2": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "skills": "86749cff66289aac18e44840ecb40d5121ef23ab4e112fb8f05ad16daf382046",
+    "closing": "0830c1e9222abaaf4bc4838c8b374ec7b1541833ea4eebe247c26bc2141639c8",
+    "pulse_arena": "bc7f6f7970d1f442a58cfd66fcd4d2da8160191cd97d6887bd08472ef7c21a03",
+    "strategy_trials": "78f6df74f1178c6e2a4150c9567324fdbba9219787b046bdd95819262f2c7510",
+    "match_runner": "75e51aa4eba49fd231812520d5cc2a1ced8e08c8cc62b1f63bae513c0cecab26",
+    "g17_live": "d362b9fcb309e0aeb598db7336ceb8f7c929b43adab291913c412ba2cb911cab",
+    "g15_live": "46ec70be6d9017f02dc7b5936d892b36001214e36a310c665f8ab74ce1dba9c1"
+  },
+  "g17": "e6aa3e4feac641caca58b6480735aba0f0382f553b72ebab1f6b2bc3b7f3540e",
+  "weights": {
+    "g10/window_vision.npz": "c2287c1047196dccee1ecf71615e7572a15e319ffe047e56aa666ce33746f6b0",
+    "g10/lane.npz": "1eb65a9be27724e3d96e765c8461253c4e2dc02917d37a0c340704c19f94b715",
+    "g10/event.npz": "fca12c5d52485d25545f8c34fcbda7b88af8a309adf1a3438bb7cb1971ace4f0",
+    "g10/window.json": "155d14795ab7f604b9089c28e4d410e9c7d1d56a20062fcc40ff30f351dfe95b",
+    "g11/vision_20.npz": "b138b552cc7c59ca35457d05a0bf53c394c9c9c398abb98363ded9f64eaae773",
+    "g11/vision_24.npz": "be0b8d5d4121047bf529182070c824db38f43181a3a16fd97f27667306419925"
+  },
+  "engine": {
+    "mask": 2,
+    "options": [
+      "CONSTRAINT"
+    ],
+    "versions": {
+      "warp-lang": "1.17.0",
+      "mujoco-warp": "4.0.1",
+      "mujoco": "4.0.1"
+    },
+    "source": "1673e66f20c0813963f61f2d22672b706707213c6abfaad11ee03a42fdb142d7",
+    "arena": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "flags": 11,
+    "solver": "5e03972d7934d1077f75ac36df6f2528f0b3927e8984beae0d50a9576b2db922",
+    "constraint": "5157e4f58c072f81db3a6c96e70c589fbb3a303922f5fc1db84451e43c45538c",
+    "modules": {
+      "stable294_engine": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+      "stable294_sparse": "7e7a1eda54bd78f8df3f2cc384cffc93575646ac009cdfacb0a89dd90d5238ed",
+      "stable294_rows": "59080493607503a5cfb31b3b0ef1170aa4a637bc01b25c287fb407e81202acab"
+    },
+    "method": "Standard Newton reassembly; per-world sparse contact row rank by geom and contact coordinates. One contact lane and one Hessian group per world. Raw contact list is not sorted."
+  },
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender"
+  ],
+  "sets": {
+    "fixed": [
+      35100000,
+      false,
+      96
+    ],
+    "noise": [
+      35110000,
+      true,
+      96
+    ]
+  },
+  "gold_offset": 800000,
+  "dr_seed": 13850,
+  "worlds": 1536,
+  "boot": [
+    361810,
+    16384
+  ],
+  "scope": "Existing paired stable294 boards, not a new blind trial. No retraining. Independent period reset, 60s first score. Shared localization, camera on candidate, lidar on rival, 294mm. Original trial / ClosingSkills / all 8 roles including BR2 aliases.",
+  "intervention": "Fixed G17 at t20 or, absent early intervention, t24. Every external start rerun as original PPO and G17 separately in unchanged 1536-world batches. No reuse of scores from the other controller.",
+  "audit": "Require exact match with all seven original PPO fields and identical prefix before any change. Check non-intervention trajectories. Reject any divergence, never delete a discrepant pair. Preserve full per-turn motion and both outcomes.",
+  "primary": "Both domains pooled, actual full match pure win difference with whole regulation held fixed and G17 vs PPO on tied regulation only. Count unmatched draws and no goal as nonwins. No auto-deployment. All-regular-valid starts on that same path, with any invalidities and worst-case bounds reported. Full alert = own regular or, on valid regulation draws, own gold flags.",
+  "secondary": "safe_net same comparison, matched whole vs safe_net, shared-regulation-valid, all gold, by domain/role/color, deduplicated six gold roles. Exploratory only. Report all 3072 including invalid status. Any invalid gold result blocks positive conclusion.",
+  "inference": "Cluster on base board within domain. Resample 96 layouts in each domain 16384 times. Never treat the 16 starts per layout or the two regulation plans as independent. 95% paired percentile intervals."
+}

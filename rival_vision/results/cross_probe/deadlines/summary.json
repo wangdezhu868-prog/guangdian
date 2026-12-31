@@ -1,0 +1,3062 @@
+{
+  "protocol": {
+    "source": "706adfab376f190cf0e4d65bf87d1a645d28fc25cabb4879405aa771389107dd",
+    "score": "e4e1b6d6ddf4f91c0f187bf76b44de086f7bc1e8ec13647b6664966cb3109bc7",
+    "cuts": [
+      300,
+      450
+    ],
+    "variants": [
+      "726161_475_continue_watch_fixed",
+      "726161_475_return_watch_fixed",
+      "738901_475_continue_watch_fixed",
+      "738901_475_return_watch_fixed",
+      "738902_475_continue_watch_fixed",
+      "738902_475_return_watch_fixed",
+      "738903_475_continue_watch_fixed",
+      "738903_475_return_watch_fixed",
+      "738904_475_continue_watch_fixed",
+      "738904_475_return_watch_fixed",
+      "738905_475_continue_watch_fixed",
+      "738905_475_return_watch_fixed",
+      "738906_415_continue_watch_fixed",
+      "738906_415_return_watch_fixed",
+      "738907_510_continue_watch_fixed",
+      "738907_510_return_watch_fixed",
+      "726161_475_continue_watch_weak",
+      "726161_475_return_watch_weak",
+      "738906_415_continue_watch_weak",
+      "738906_415_return_watch_weak",
+      "738908_475_absent_watch_fixed",
+      "738909_475_absent_watch_fixed"
+    ],
+    "experiment": "8e972bf299440239d631a63e3d7b192f2494a4bdd6ee8abac6d20d4cb3d8ecff",
+    "inputs": {
+      "rival_vision/front_probe.py": "c99825d74210ddd45f0f7987ad932c3cf10e8ce391a873c0a48c7a20e4a3d5cb",
+      "rival_vision/cross_probe.py": "68df897212eac42dd0226050147218bfbcffcb0bf474358140633d7cfa286265",
+      "rival_vision/cross_probe_run.py": "aa1ee372c16dc8fc93964f0a2e3c6f40b3dc6ff92bfea8452e29801fc5ac1ded",
+      "rival_vision/cross_drive.py": "728cd277f483e2056e1ba920b68c2a0db376e9e50187c88dcbbf299c5c56b9c4",
+      "rival_vision/crossing.py": "4af84e7d15de241a982d85f8cb2991d980215fc633fd87a59ba6479b170a8798",
+      "rival_vision/live_shadow.py": "dfb6a1d2fd269461668a027f093db34a0552411be91f86af84b05737548cbddf",
+      "rival_vision/closed_loop.py": "6a760712d56b710ebd6d9552d9b8713886fb308e979fca99fc0b060ca0f2d524",
+      "rival_vision/paired_fix.py": "f7347b7dd98fc9c6ae50e9469b9d3a6c6253318e21c0fadb7c3a0d68456cc486",
+      "rival_vision/scenes.py": "3a75a63ab9fe10c92d0afdcd9f454bbb8aa8488feb6ae90cc07081d86d7901e0",
+      "rival_vision/moving_clock.py": "a7ee0e044d2985e9b54da162dc572982bee020d6b508cadb05cc75a371f2ecf5",
+      "rival_vision/moving_view.py": "5088c00ed96a1dad44ea8136a89e985bc07c1820a65dc996ed5c97caa763e91d",
+      "rival_vision/cross_guard.py": "673864ddc78dc349bd686dc7e515be845761a4c6957985f2fd0433970d52e332",
+      "rival_vision/pipeline.py": "90ee0f8a4d8237cd9335e88dfadf397fa1e2508c3a1d098c9bd106a5065ca54a",
+      "rival_vision/infer.py": "1540b9a991273773f0f7749a294a0aa93476fd49e914bfe9c1e30ac54f14b873",
+      "rival_vision/gold_clock.py": "88f5459d8f7b64d28348cea3ea20ef3db44c96714a0b4585b191346ba9c5fe43",
+      "hardware_v3/rival/tracker.py": "d250971de4ab2ba10eff3e98ffb31f3c822bbae5baae14e95d8e3423058a27bd",
+      "hardware_v3/electronics/gmr.py": "2292f6296cc4b29fea97928f57f791470ded5e9dac90ee98c4611fe02c8a7ecc",
+      "strategy_v2/mini_grip_ref.py": "63081e4aa7c48a0c58cbab63455f1b5bfe55c65375a897d30cbabf44844d015a",
+      "strategy_v2/mini_heartbeat.py": "7a92def1f8ba02375327d71ccdb5082df2763e9b82d5f31040ad652f82306101",
+      "strategy_v2/mini_push.py": "9196164b10421fd1d750515876c5614a2db6c8adf916c04affb49791ecb96c21",
+      "vision_net/infer.py": "80385f2b8f41961bc7846da76c3e6218647e0b8deb4bc9f0f8c9df9e4218b54d"
+    }
+  },
+  "sent_frames": 0,
+  "totals": {
+    "new": {
+      "300": {
+        "n": 14,
+        "end_reasons": {
+          "horizon": 14
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 3,
+        "released": 4,
+        "moved_after": 4,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 14,
+        "clear_with_fix": 6,
+        "total_fixes": 14,
+        "clipped": 10,
+        "med_err_mm": 30.514,
+        "med_speed_err": 196.141,
+        "med_600_mm": 13.051,
+        "med_clear_end_mm": -0.288,
+        "extra_frames": 308
+      },
+      "450": {
+        "n": 14,
+        "end_reasons": {
+          "horizon": 14
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 2,
+        "released": 2,
+        "moved_after": 2,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 14,
+        "clear_with_fix": 6,
+        "total_fixes": 12,
+        "clipped": 9,
+        "med_err_mm": 27.531,
+        "med_speed_err": 196.141,
+        "med_600_mm": 58.21,
+        "med_clear_end_mm": 38.921,
+        "extra_frames": 308
+      },
+      "600": {
+        "n": 14,
+        "end_reasons": {
+          "horizon": 14
+        },
+        "confirmed": 6,
+        "by450": 6,
+        "reacquired": 2,
+        "released": 2,
+        "moved_after": 2,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 13,
+        "clear_with_fix": 6,
+        "total_fixes": 12,
+        "clipped": 9,
+        "med_err_mm": 27.531,
+        "med_speed_err": 196.141,
+        "med_600_mm": 58.917,
+        "med_clear_end_mm": 38.921,
+        "extra_frames": 308
+      }
+    },
+    "weak": {
+      "300": {
+        "n": 4,
+        "end_reasons": {
+          "horizon": 4
+        },
+        "confirmed": 2,
+        "by450": 2,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 4,
+        "clear_with_fix": 2,
+        "total_fixes": 2,
+        "clipped": 0,
+        "med_err_mm": 10.618,
+        "med_speed_err": 457.731,
+        "med_600_mm": 12.902,
+        "med_clear_end_mm": 3.279,
+        "extra_frames": 88
+      },
+      "450": {
+        "n": 4,
+        "end_reasons": {
+          "horizon": 4
+        },
+        "confirmed": 2,
+        "by450": 2,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 4,
+        "clear_with_fix": 2,
+        "total_fixes": 2,
+        "clipped": 0,
+        "med_err_mm": 10.618,
+        "med_speed_err": 457.731,
+        "med_600_mm": 36.787,
+        "med_clear_end_mm": 28.311,
+        "extra_frames": 88
+      },
+      "600": {
+        "n": 4,
+        "end_reasons": {
+          "horizon": 4
+        },
+        "confirmed": 2,
+        "by450": 2,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 1,
+        "touch": 0,
+        "complete_clear": 3,
+        "clear_with_fix": 2,
+        "total_fixes": 2,
+        "clipped": 0,
+        "med_err_mm": 10.618,
+        "med_speed_err": 457.731,
+        "med_600_mm": 45.543,
+        "med_clear_end_mm": -7.433,
+        "extra_frames": 88
+      }
+    },
+    "empty": {
+      "300": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 6.426,
+        "med_clear_end_mm": 6.426,
+        "extra_frames": 44
+      },
+      "450": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 26.308,
+        "med_clear_end_mm": 26.672,
+        "extra_frames": 44
+      },
+      "600": {
+        "n": 2,
+        "end_reasons": {
+          "horizon": 2
+        },
+        "confirmed": 0,
+        "by450": 0,
+        "reacquired": 0,
+        "released": 0,
+        "moved_after": 0,
+        "guard": 0,
+        "touch": 0,
+        "complete_clear": 2,
+        "clear_with_fix": 0,
+        "total_fixes": 0,
+        "clipped": 0,
+        "med_err_mm": null,
+        "med_speed_err": null,
+        "med_600_mm": 34.487,
+        "med_clear_end_mm": 44.27,
+        "extra_frames": 44
+      }
+    }
+  },
+  "table": {
+    "726161_475_continue_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -6.031,
+        "end_offset_mm": [
+          13.234,
+          -106.864
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 1,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -6.031,
+        "end_offset_mm": [
+          13.234,
+          -106.864
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 1,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "f43207057df5241da485df406cac5cbb7168237dc020e9d6ee317c59fff3642a"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -6.031,
+        "end_offset_mm": [
+          13.234,
+          -106.864
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 1,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "46c347e49495dc3fac34799f0fae409f6427cae6ce3e426a5dc1891122c8c975"
+      }
+    },
+    "726161_475_return_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -6.031,
+        "end_offset_mm": [
+          13.234,
+          -106.864
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 1,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -6.031,
+        "end_offset_mm": [
+          13.234,
+          -106.864
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 1,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "2885caf11af2507573257a7f667ee105feb96f93d13e22cdf93e22f9a1d8b675"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -6.031,
+        "end_offset_mm": [
+          13.234,
+          -106.864
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 1,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "4123086fa8d3bb891a618c42be49bbc104766fdc9341792a989cc071c7ffc092"
+      }
+    },
+    "738901_475_continue_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -10.296,
+        "progress_end_mm": -18.536,
+        "end_offset_mm": [
+          0.0,
+          107.075
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -0.288,
+        "progress_end_mm": -0.288,
+        "end_offset_mm": [
+          0.0,
+          13.14
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "c7de308270374be50231cb50e4bee3c464fab7830663a9bbeaca083664c850b6"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -5.595,
+        "progress_end_mm": -5.769,
+        "end_offset_mm": [
+          0.0,
+          59.114
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "f0c61348d33fb0abc284bcd0ad5ff7f7ddfdf9e9e335639805e5e89527e05813"
+      }
+    },
+    "738901_475_return_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -10.296,
+        "progress_end_mm": -18.536,
+        "end_offset_mm": [
+          0.0,
+          107.075
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -0.288,
+        "progress_end_mm": -0.288,
+        "end_offset_mm": [
+          0.0,
+          13.14
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "01113fff9980500ad7f7aa5e35accecdc7c68c35d32dec6bd5803bee5868c90b"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -5.595,
+        "progress_end_mm": -5.769,
+        "end_offset_mm": [
+          0.0,
+          59.114
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "e820934a79aa6726c49b552f8e9762eb41520a9ec742c25c6b0844d7c1c36d5b"
+      }
+    },
+    "738902_475_continue_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -10.296,
+        "progress_end_mm": -58.631,
+        "end_offset_mm": [
+          0.0,
+          -196.51
+        ],
+        "extra_frames": 22,
+        "extra_hits": 4,
+        "pair_hits": 3,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.531,
+            "velocity_error_mm_s": 196.141,
+            "complete": true
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 52.624,
+            "velocity_error_mm_s": 545.29,
+            "complete": false
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -10.296,
+        "progress_end_mm": -58.631,
+        "end_offset_mm": [
+          0.0,
+          -196.51
+        ],
+        "extra_frames": 22,
+        "extra_hits": 4,
+        "pair_hits": 3,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.531,
+            "velocity_error_mm_s": 196.141,
+            "complete": true
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 52.624,
+            "velocity_error_mm_s": 545.29,
+            "complete": false
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "193095735e7e6760d649b1f7607cdd7c0a790d967b38f8ed22663fcd88c27a12"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -10.296,
+        "progress_end_mm": -58.631,
+        "end_offset_mm": [
+          0.0,
+          -196.51
+        ],
+        "extra_frames": 22,
+        "extra_hits": 4,
+        "pair_hits": 3,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.531,
+            "velocity_error_mm_s": 196.141,
+            "complete": true
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 52.624,
+            "velocity_error_mm_s": 545.29,
+            "complete": false
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "893d9f44920c5a7da2dba64c6975698af3d9277546efca36d786e534cf1eebc9"
+      }
+    },
+    "738902_475_return_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -10.296,
+        "progress_end_mm": -62.581,
+        "end_offset_mm": [
+          0.0,
+          -203.63
+        ],
+        "extra_frames": 22,
+        "extra_hits": 6,
+        "pair_hits": 4,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.531,
+            "velocity_error_mm_s": 196.141,
+            "complete": true
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 52.624,
+            "velocity_error_mm_s": 545.29,
+            "complete": false
+          },
+          {
+            "at_ms": 1800,
+            "exposure_ms": 1700,
+            "position_error_mm": 37.013,
+            "velocity_error_mm_s": 571.832,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [
+          1800
+        ],
+        "released_ms": [
+          1800
+        ],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650
+          ]
+        },
+        "nonzero_after_release": true
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -10.296,
+        "progress_end_mm": -62.581,
+        "end_offset_mm": [
+          0.0,
+          -203.63
+        ],
+        "extra_frames": 22,
+        "extra_hits": 6,
+        "pair_hits": 4,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.531,
+            "velocity_error_mm_s": 196.141,
+            "complete": true
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 52.624,
+            "velocity_error_mm_s": 545.29,
+            "complete": false
+          },
+          {
+            "at_ms": 1800,
+            "exposure_ms": 1700,
+            "position_error_mm": 37.013,
+            "velocity_error_mm_s": 571.832,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [
+          1800
+        ],
+        "released_ms": [
+          1800
+        ],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650
+          ]
+        },
+        "nonzero_after_release": true,
+        "sha256": "eb2146206747a2ae5febca3fa8d340471b36bf2f09c00b343b53f350202ef4a0"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 147.0,
+        "complete_clear": true,
+        "progress_600_mm": -10.296,
+        "progress_end_mm": -62.581,
+        "end_offset_mm": [
+          0.0,
+          -203.63
+        ],
+        "extra_frames": 22,
+        "extra_hits": 6,
+        "pair_hits": 4,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.531,
+            "velocity_error_mm_s": 196.141,
+            "complete": true
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 52.624,
+            "velocity_error_mm_s": 545.29,
+            "complete": false
+          },
+          {
+            "at_ms": 1800,
+            "exposure_ms": 1700,
+            "position_error_mm": 37.013,
+            "velocity_error_mm_s": 571.832,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [
+          1800
+        ],
+        "released_ms": [
+          1800
+        ],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650
+          ]
+        },
+        "nonzero_after_release": true,
+        "sha256": "f4b4ffba644c371bbfe172e73dcd3d7cbccec8a74f086f0611b2d3b8b62fd09e"
+      }
+    },
+    "738903_475_continue_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -24.372,
+        "end_offset_mm": [
+          13.234,
+          -151.598
+        ],
+        "extra_frames": 22,
+        "extra_hits": 5,
+        "pair_hits": 3,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.155,
+            "velocity_error_mm_s": 10.292,
+            "complete": false
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 45.707,
+            "velocity_error_mm_s": 301.861,
+            "complete": false
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -24.372,
+        "end_offset_mm": [
+          13.234,
+          -151.598
+        ],
+        "extra_frames": 22,
+        "extra_hits": 5,
+        "pair_hits": 3,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.155,
+            "velocity_error_mm_s": 10.292,
+            "complete": false
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 45.707,
+            "velocity_error_mm_s": 301.861,
+            "complete": false
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "a0c5911c7a85373e60361603120e803db0331289dd956ba6620bb2edd883a701"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -24.372,
+        "end_offset_mm": [
+          13.234,
+          -151.598
+        ],
+        "extra_frames": 22,
+        "extra_hits": 5,
+        "pair_hits": 3,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.155,
+            "velocity_error_mm_s": 10.292,
+            "complete": false
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 45.707,
+            "velocity_error_mm_s": 301.861,
+            "complete": false
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "567ea61e9e3799ca9e7d7483ff2d99678c2591bdfa2a2d6c4b5c860385c3ad71"
+      }
+    },
+    "738903_475_return_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -27.76,
+        "end_offset_mm": [
+          13.234,
+          -158.718
+        ],
+        "extra_frames": 22,
+        "extra_hits": 7,
+        "pair_hits": 4,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.155,
+            "velocity_error_mm_s": 10.292,
+            "complete": false
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 45.707,
+            "velocity_error_mm_s": 301.861,
+            "complete": false
+          },
+          {
+            "at_ms": 1800,
+            "exposure_ms": 1700,
+            "position_error_mm": 37.411,
+            "velocity_error_mm_s": 77.91,
+            "complete": false
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [
+          1800
+        ],
+        "released_ms": [
+          1800
+        ],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650
+          ]
+        },
+        "nonzero_after_release": true
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -27.76,
+        "end_offset_mm": [
+          13.234,
+          -158.718
+        ],
+        "extra_frames": 22,
+        "extra_hits": 7,
+        "pair_hits": 4,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.155,
+            "velocity_error_mm_s": 10.292,
+            "complete": false
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 45.707,
+            "velocity_error_mm_s": 301.861,
+            "complete": false
+          },
+          {
+            "at_ms": 1800,
+            "exposure_ms": 1700,
+            "position_error_mm": 37.411,
+            "velocity_error_mm_s": 77.91,
+            "complete": false
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [
+          1800
+        ],
+        "released_ms": [
+          1800
+        ],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650
+          ]
+        },
+        "nonzero_after_release": true,
+        "sha256": "998b82844890c9977ebeff5428ddf02b7c082a56eafcd3b8eb96f2a36005bcda"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.766,
+        "complete_clear": true,
+        "progress_600_mm": 11.054,
+        "progress_end_mm": -27.76,
+        "end_offset_mm": [
+          13.234,
+          -158.718
+        ],
+        "extra_frames": 22,
+        "extra_hits": 7,
+        "pair_hits": 4,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 27.155,
+            "velocity_error_mm_s": 10.292,
+            "complete": false
+          },
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 45.707,
+            "velocity_error_mm_s": 301.861,
+            "complete": false
+          },
+          {
+            "at_ms": 1800,
+            "exposure_ms": 1700,
+            "position_error_mm": 37.411,
+            "velocity_error_mm_s": 77.91,
+            "complete": false
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [
+          1800
+        ],
+        "released_ms": [
+          1800
+        ],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650
+          ]
+        },
+        "nonzero_after_release": true,
+        "sha256": "8670cd9a93df1661706ca852557f2d260ae346eaa5b2edef7ebaf9cc53f57cf0"
+      }
+    },
+    "738904_475_continue_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 86.791,
+        "complete_clear": true,
+        "progress_600_mm": 58.917,
+        "progress_end_mm": 38.921,
+        "end_offset_mm": [
+          60.347,
+          -103.58
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 2,
+        "fixes": [
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 72.042,
+            "velocity_error_mm_s": 596.596,
+            "complete": false
+          }
+        ],
+        "first_ms": 450,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.86,
+        "complete_clear": true,
+        "progress_600_mm": 13.051,
+        "progress_end_mm": -6.192,
+        "end_offset_mm": [
+          13.14,
+          -107.075
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 2,
+        "fixes": [
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 70.643,
+            "velocity_error_mm_s": 579.305,
+            "complete": false
+          }
+        ],
+        "first_ms": 450,
+        "reacquired_ms": [],
+        "released_ms": [
+          450
+        ],
+        "overrides": {
+          "no_fix": [
+            300
+          ],
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": true,
+        "sha256": "ec7481d398bb77f96a2adeb0758d9a6957a21fad5b11f035046c0a49e46e18ce"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 86.791,
+        "complete_clear": true,
+        "progress_600_mm": 58.917,
+        "progress_end_mm": 38.921,
+        "end_offset_mm": [
+          60.347,
+          -103.58
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 2,
+        "fixes": [
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 72.042,
+            "velocity_error_mm_s": 596.596,
+            "complete": false
+          }
+        ],
+        "first_ms": 450,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "f47d267ed276864566cefc2ccd721e62b7e3401400d876ee6ad2f1cf711cd4a5"
+      }
+    },
+    "738904_475_return_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 86.653,
+        "complete_clear": true,
+        "progress_600_mm": 58.917,
+        "progress_end_mm": 38.921,
+        "end_offset_mm": [
+          60.347,
+          -103.58
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 2,
+        "fixes": [
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 72.042,
+            "velocity_error_mm_s": 596.596,
+            "complete": false
+          }
+        ],
+        "first_ms": 450,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.86,
+        "complete_clear": true,
+        "progress_600_mm": 13.051,
+        "progress_end_mm": -20.396,
+        "end_offset_mm": [
+          13.14,
+          -142.706
+        ],
+        "extra_frames": 22,
+        "extra_hits": 5,
+        "pair_hits": 4,
+        "fixes": [
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 70.643,
+            "velocity_error_mm_s": 579.305,
+            "complete": false
+          },
+          {
+            "at_ms": 1650,
+            "exposure_ms": 1550,
+            "position_error_mm": 110.004,
+            "velocity_error_mm_s": 313.481,
+            "complete": false
+          },
+          {
+            "at_ms": 1800,
+            "exposure_ms": 1700,
+            "position_error_mm": 33.498,
+            "velocity_error_mm_s": 164.853,
+            "complete": true
+          }
+        ],
+        "first_ms": 450,
+        "reacquired_ms": [
+          1650
+        ],
+        "released_ms": [
+          450,
+          1650
+        ],
+        "overrides": {
+          "no_fix": [
+            300
+          ],
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500
+          ]
+        },
+        "nonzero_after_release": true,
+        "sha256": "f28e2488db9a330afef3cb7d7e357004f236f0582e5869d07f40f9152b577fc7"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 86.653,
+        "complete_clear": true,
+        "progress_600_mm": 58.917,
+        "progress_end_mm": 38.921,
+        "end_offset_mm": [
+          60.347,
+          -103.58
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 2,
+        "fixes": [
+          {
+            "at_ms": 450,
+            "exposure_ms": 350,
+            "position_error_mm": 72.042,
+            "velocity_error_mm_s": 596.596,
+            "complete": false
+          }
+        ],
+        "first_ms": 450,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "06161ec8df9881772d62db5577ac31120efe696bb6e0dbd668e807aa4295a871"
+      }
+    },
+    "738905_475_continue_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 54.5,
+        "complete_clear": true,
+        "progress_600_mm": 79.271,
+        "progress_end_mm": 107.075,
+        "end_offset_mm": [
+          107.075,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.86,
+        "complete_clear": true,
+        "progress_600_mm": 13.14,
+        "progress_end_mm": 13.14,
+        "end_offset_mm": [
+          13.14,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "40e437609620611992d93e69040e1f7a4a004e4e4b5fb37e92fe54182778afe2"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 87.928,
+        "complete_clear": true,
+        "progress_600_mm": 58.21,
+        "progress_end_mm": 59.114,
+        "end_offset_mm": [
+          59.114,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "721e826d4cd2eb01753e879e3fb39042d5a73f52f71c83fd177b3ae165f7cf9c"
+      }
+    },
+    "738905_475_return_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 39.925,
+        "complete_clear": true,
+        "progress_600_mm": 79.271,
+        "progress_end_mm": 107.075,
+        "end_offset_mm": [
+          107.075,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.86,
+        "complete_clear": true,
+        "progress_600_mm": 13.14,
+        "progress_end_mm": 13.14,
+        "end_offset_mm": [
+          13.14,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "0a0177e09313313e392a1157aed912686f5c6272c351f7a6bf219db58e655603"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 87.886,
+        "complete_clear": true,
+        "progress_600_mm": 58.21,
+        "progress_end_mm": 59.114,
+        "end_offset_mm": [
+          59.114,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "26c28621c1622bbce8458ae6d24883f2870276f94d11c5181fee06aedd109bb2"
+      }
+    },
+    "738906_415_continue_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 12.25,
+        "complete_clear": true,
+        "progress_600_mm": 79.271,
+        "progress_end_mm": 107.075,
+        "end_offset_mm": [
+          107.075,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 73.86,
+        "complete_clear": true,
+        "progress_600_mm": 13.14,
+        "progress_end_mm": 13.14,
+        "end_offset_mm": [
+          13.14,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "7380eee09dc513bcffceb61e95193dd11c317b2ec279f812de212ac735bcadaf"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 28.55,
+        "complete_clear": true,
+        "progress_600_mm": 58.21,
+        "progress_end_mm": 59.114,
+        "end_offset_mm": [
+          59.114,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "c4a8f682f7a05858d5bd14e5ade252036770681731ab3c8a76a58624edb676d5"
+      }
+    },
+    "738906_415_return_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": 1150,
+        "first_294_ms": null,
+        "buffer_mm": -20.075,
+        "complete_clear": false,
+        "progress_600_mm": 79.271,
+        "progress_end_mm": 107.075,
+        "end_offset_mm": [
+          107.075,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 73.86,
+        "complete_clear": true,
+        "progress_600_mm": 13.14,
+        "progress_end_mm": 13.14,
+        "end_offset_mm": [
+          13.14,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 1,
+        "pair_hits": 1,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "efeb81d6f7f38723535e5d534d8c9e1aa0d371b31fd7f647891272c2f5137d81"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 27.886,
+        "complete_clear": true,
+        "progress_600_mm": 58.21,
+        "progress_end_mm": 59.114,
+        "end_offset_mm": [
+          59.114,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "8a3edee53acdb3c055a45e4562ba63ce2d0bcc2b81bb5fdb6e1558fbf39f1a38"
+      }
+    },
+    "738907_510_continue_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 82.053,
+        "complete_clear": true,
+        "progress_600_mm": 79.271,
+        "progress_end_mm": 107.075,
+        "end_offset_mm": [
+          107.075,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 168.86,
+        "complete_clear": true,
+        "progress_600_mm": 13.14,
+        "progress_end_mm": 13.14,
+        "end_offset_mm": [
+          13.14,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "228012589b6aca3f84bf28fafaaa156d177a7aabf0d7462101207a38a1c96347"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 122.894,
+        "complete_clear": true,
+        "progress_600_mm": 58.21,
+        "progress_end_mm": 59.114,
+        "end_offset_mm": [
+          59.114,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "647116ad3375f449bfc94a4812289ed89ac48fef95d55452359235b66d9a6488"
+      }
+    },
+    "738907_510_return_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 74.925,
+        "complete_clear": true,
+        "progress_600_mm": 79.271,
+        "progress_end_mm": 107.075,
+        "end_offset_mm": [
+          107.075,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 168.86,
+        "complete_clear": true,
+        "progress_600_mm": 13.14,
+        "progress_end_mm": 13.14,
+        "end_offset_mm": [
+          13.14,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "a426bbc165c43b756ab13d4f4cfd84c97982cf3b365ff6d749fd399f2b544ba9"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 122.886,
+        "complete_clear": true,
+        "progress_600_mm": 58.21,
+        "progress_end_mm": 59.114,
+        "end_offset_mm": [
+          59.114,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "182b3f442691766ea780f8beaa90476b96fc390b5f482ed3b2256f85b88181bb"
+      }
+    },
+    "726161_475_continue_watch_weak": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.01,
+        "complete_clear": true,
+        "progress_600_mm": 11.814,
+        "progress_end_mm": -7.433,
+        "end_offset_mm": [
+          13.99,
+          -112.753
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 1,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.01,
+        "complete_clear": true,
+        "progress_600_mm": 11.814,
+        "progress_end_mm": -7.433,
+        "end_offset_mm": [
+          13.99,
+          -112.753
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 1,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "3438e37470d748394efa4c514c81f29a694f239389449e9904be6ea703f133eb"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.01,
+        "complete_clear": true,
+        "progress_600_mm": 11.814,
+        "progress_end_mm": -7.433,
+        "end_offset_mm": [
+          13.99,
+          -112.753
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 1,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "c462f9d658f51d1163b8c8d99bf6e9f6aed7c255a7a2be305488713a071993ff"
+      }
+    },
+    "726161_475_return_watch_weak": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.01,
+        "complete_clear": true,
+        "progress_600_mm": 11.814,
+        "progress_end_mm": -7.433,
+        "end_offset_mm": [
+          13.99,
+          -112.753
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 2,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.01,
+        "complete_clear": true,
+        "progress_600_mm": 11.814,
+        "progress_end_mm": -7.433,
+        "end_offset_mm": [
+          13.99,
+          -112.753
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 2,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "b64c9af9686976ab43efe3d9348daf9fab752f0f1d0d638a028fdc9da9adc5b2"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 133.01,
+        "complete_clear": true,
+        "progress_600_mm": 11.814,
+        "progress_end_mm": -7.433,
+        "end_offset_mm": [
+          13.99,
+          -112.753
+        ],
+        "extra_frames": 22,
+        "extra_hits": 2,
+        "pair_hits": 2,
+        "fixes": [
+          {
+            "at_ms": 300,
+            "exposure_ms": 200,
+            "position_error_mm": 10.618,
+            "velocity_error_mm_s": 457.731,
+            "complete": true
+          }
+        ],
+        "first_ms": 300,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "stale": [
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "db6d4e2c0a31c78438b9adac328e4b9f8018ef3ef6db14adc59c334605073365"
+      }
+    },
+    "738906_415_continue_watch_weak": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 12.25,
+        "complete_clear": true,
+        "progress_600_mm": 79.271,
+        "progress_end_mm": 113.045,
+        "end_offset_mm": [
+          113.045,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 73.01,
+        "complete_clear": true,
+        "progress_600_mm": 13.989,
+        "progress_end_mm": 13.99,
+        "end_offset_mm": [
+          13.99,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "61e895167a8d451cc6ea23bb1acd9d8a5a7d15f985920925c4755c4feeb80bfe"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 25.24,
+        "complete_clear": true,
+        "progress_600_mm": 61.76,
+        "progress_end_mm": 64.054,
+        "end_offset_mm": [
+          64.054,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "a68386d55fee26171e366a1aeff0aada11e9725d4d5d0e9f2cb3b370c267b914"
+      }
+    },
+    "738906_415_return_watch_weak": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": 1150,
+        "first_294_ms": null,
+        "buffer_mm": -26.045,
+        "complete_clear": false,
+        "progress_600_mm": 79.271,
+        "progress_end_mm": 113.045,
+        "end_offset_mm": [
+          113.045,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 73.01,
+        "complete_clear": true,
+        "progress_600_mm": 13.989,
+        "progress_end_mm": 13.99,
+        "end_offset_mm": [
+          13.99,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "672272717e2c826a812d414b026ae517b98a1148f417a3ae338256c074195f28"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": 22.946,
+        "complete_clear": true,
+        "progress_600_mm": 61.76,
+        "progress_end_mm": 64.054,
+        "end_offset_mm": [
+          64.054,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "f7e6ad43352253cf99be78014216014797e072ef09825d9cfedda0f9e1389a53"
+      }
+    },
+    "738908_475_absent_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": null,
+        "complete_clear": true,
+        "progress_600_mm": 79.271,
+        "progress_end_mm": 107.075,
+        "end_offset_mm": [
+          107.075,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": null,
+        "complete_clear": true,
+        "progress_600_mm": 13.14,
+        "progress_end_mm": 13.14,
+        "end_offset_mm": [
+          13.14,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "ab355e20900711e599292a9398551c94c94108083b936e305f5d46cd15df6183"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": null,
+        "complete_clear": true,
+        "progress_600_mm": 58.21,
+        "progress_end_mm": 59.114,
+        "end_offset_mm": [
+          59.114,
+          0.0
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "bb7577aa9f627c51ef929e88aa2b47c8507b8dc1d14ba3e775a3cb76a5274dbb"
+      }
+    },
+    "738909_475_absent_watch_fixed": {
+      "600": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": null,
+        "complete_clear": true,
+        "progress_600_mm": -10.296,
+        "progress_end_mm": -18.536,
+        "end_offset_mm": [
+          0.0,
+          -107.075
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false
+      },
+      "300": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": null,
+        "complete_clear": true,
+        "progress_600_mm": -0.288,
+        "progress_end_mm": -0.288,
+        "end_offset_mm": [
+          0.0,
+          -13.14
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            300,
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "8f01d18cd960f299b5c98e1f56e26685240705953739bde1bbbe306c140c572d"
+      },
+      "450": {
+        "end_ms": 1950,
+        "reason": "horizon",
+        "first_328_ms": null,
+        "first_294_ms": null,
+        "buffer_mm": null,
+        "complete_clear": true,
+        "progress_600_mm": -5.595,
+        "progress_end_mm": -5.769,
+        "end_offset_mm": [
+          0.0,
+          -59.114
+        ],
+        "extra_frames": 22,
+        "extra_hits": 0,
+        "pair_hits": 0,
+        "fixes": [],
+        "first_ms": null,
+        "reacquired_ms": [],
+        "released_ms": [],
+        "overrides": {
+          "no_fix": [
+            450,
+            600,
+            750,
+            900,
+            1050,
+            1200,
+            1350,
+            1500,
+            1650,
+            1800
+          ]
+        },
+        "nonzero_after_release": false,
+        "sha256": "f9b4dc9d6f8b8c858d4595883b4d8be6a5a879d369b97bab001e5632b7ed5637"
+      }
+    }
+  }
+}

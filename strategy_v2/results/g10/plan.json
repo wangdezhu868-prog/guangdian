@@ -1,0 +1,34 @@
+{
+  "note": "G9 reuse, exploratory before deployment, G9 test outcomes previously known. No new GPU matches.",
+  "sources": {
+    "geometry.json": "a998e7004bfb58e446ada2b4aa2ba5c4c0cb351bf9bf6c1ba2e48cfb84469450",
+    "plan.json": "c062d48e3ea763a0ddff2ceec723f9860186ecc9aa409336a359c368c1d7b792",
+    "train_main.npz": "efe336d0173d050ce4e80114334bb95ecc05dba571d3783ec8fe14897ae5c03a",
+    "train_main.json": "f2e0069cc5a3b30b6f86493d4fc2448cf04e80c4a464221393ca4fada161819b",
+    "train_dr.npz": "169a1f7d0d7772430aa6020865a2cd6b9b729ff18ce04ea007ec15f59388a088",
+    "train_dr.json": "60736c748b0aa3f3e24544684d15668ac459c623fefc1ca3dbfa699b5e392ddf"
+  },
+  "code": {
+    "g10_fit.py": "b9e159bcd237a52c683de2fef97ad79ac91b3805dd5f1b05513b0151dea8052d",
+    "g10_live.py": "b6cda96471d9f2d5af35a10ecd2caebff920df32a968552f70bdaba8122ee0d7",
+    "g10_inputs.py": "3a68e6628d74c3e774f30f414b290fa9db1ea490b571a675510b6e6608bd2b34",
+    "g10_data.py": "184b5eca1764d9b2a139360226602ea70f9f6bf7c3087168e0cc182c76bf6af0",
+    "g9_data.py": "9b12b0f107a6ca58265a0258366d713f482ea6c74c7472264ccfd8e4c640fbdc",
+    "g9_inputs.py": "856e7f8ad305bb0eaee989d378b0180557991d689f6d37f01a8c9e7659bbf743",
+    "g8_inputs.py": "4cb697cb6d3f30291895742353337caac4a8cf1a1a244e41c12896a3e7db4a89"
+  },
+  "seeds": [
+    77,
+    307
+  ],
+  "epochs": 26,
+  "hidden": 48,
+  "batch": 96,
+  "inputs": "PPO only, tick 13 to 40 camera and previous commands with optional delayed bits, no hidden state.",
+  "split": "Board %4==0 to tune global F1 on six reference instants. Refit both modes on all train. No fit or selection on test.",
+  "primary": "Current own contact, slow contact, and progress Brier at t=28 vs visual GRU and frozen G9 forest. Paired cluster bootstrap.",
+  "additional": "Forecast next sample and new rival-side 600ms contact event, rival displacement, command and response. No navigation overrides.",
+  "transfer": "One seed trained on each single physics domain for opposite-domain evaluation only.",
+  "torch": "2.13.0+cu126",
+  "numpy": "2.4.4"
+}

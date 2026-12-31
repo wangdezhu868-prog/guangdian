@@ -1,0 +1,171 @@
+{
+  "winner": {
+    "family": "local",
+    "alpha": 5000.0,
+    "temperature": 0.2000132770686795,
+    "accuracy": 0.31361607142857145,
+    "nll": 1.79037798606621
+  },
+  "grid": [
+    {
+      "family": "local",
+      "alpha": 1.0,
+      "temperature": 0.6324765245741212,
+      "accuracy": 0.26674107142857145,
+      "nll": 1.97072316174424
+    },
+    {
+      "family": "local",
+      "alpha": 100.0,
+      "temperature": 0.5220516584116224,
+      "accuracy": 0.27566964285714285,
+      "nll": 1.9495363152189928
+    },
+    {
+      "family": "local",
+      "alpha": 1000.0,
+      "temperature": 0.293576093494311,
+      "accuracy": 0.30245535714285715,
+      "nll": 1.8693149540028062
+    },
+    {
+      "family": "local",
+      "alpha": 5000.0,
+      "temperature": 0.2000132770686795,
+      "accuracy": 0.31361607142857145,
+      "nll": 1.79037798606621
+    },
+    {
+      "family": "local",
+      "alpha": 20000.0,
+      "temperature": 0.1362689670251627,
+      "accuracy": 0.29464285714285715,
+      "nll": 1.762425793091436
+    },
+    {
+      "family": "local",
+      "alpha": 100000.0,
+      "temperature": 0.11247759792100855,
+      "accuracy": 0.2700892857142857,
+      "nll": 1.7853025294110665
+    },
+    {
+      "family": "rival",
+      "alpha": 1.0,
+      "temperature": 0.6324765245741212,
+      "accuracy": 0.27120535714285715,
+      "nll": 1.9730313809712816
+    },
+    {
+      "family": "rival",
+      "alpha": 100.0,
+      "temperature": 0.5220516584116224,
+      "accuracy": 0.27901785714285715,
+      "nll": 1.9494637507107218
+    },
+    {
+      "family": "rival",
+      "alpha": 1000.0,
+      "temperature": 0.32313660114268616,
+      "accuracy": 0.28013392857142855,
+      "nll": 1.8817874678078101
+    },
+    {
+      "family": "rival",
+      "alpha": 5000.0,
+      "temperature": 0.2000132770686795,
+      "accuracy": 0.2734375,
+      "nll": 1.8179342231054423
+    },
+    {
+      "family": "rival",
+      "alpha": 20000.0,
+      "temperature": 0.14999004285949855,
+      "accuracy": 0.28013392857142855,
+      "nll": 1.7913825041395366
+    },
+    {
+      "family": "rival",
+      "alpha": 100000.0,
+      "temperature": 0.1238030939927085,
+      "accuracy": 0.27232142857142855,
+      "nll": 1.8076961844982773
+    },
+    {
+      "family": "motion",
+      "alpha": 1.0,
+      "temperature": 0.6324765245741212,
+      "accuracy": 0.26785714285714285,
+      "nll": 1.9738764632779622
+    },
+    {
+      "family": "motion",
+      "alpha": 100.0,
+      "temperature": 0.5220516584116224,
+      "accuracy": 0.2845982142857143,
+      "nll": 1.9400036495717103
+    },
+    {
+      "family": "motion",
+      "alpha": 1000.0,
+      "temperature": 0.293576093494311,
+      "accuracy": 0.2935267857142857,
+      "nll": 1.858236707686031
+    },
+    {
+      "family": "motion",
+      "alpha": 5000.0,
+      "temperature": 0.2000132770686795,
+      "accuracy": 0.29464285714285715,
+      "nll": 1.7900030906413689
+    },
+    {
+      "family": "motion",
+      "alpha": 20000.0,
+      "temperature": 0.14999004285949855,
+      "accuracy": 0.3002232142857143,
+      "nll": 1.765433804742425
+    },
+    {
+      "family": "motion",
+      "alpha": 100000.0,
+      "temperature": 0.1238030939927085,
+      "accuracy": 0.29910714285714285,
+      "nll": 1.7848278297726934
+    }
+  ],
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender"
+  ],
+  "payoff": [
+    0.021739130434782608,
+    -0.020833333333333332,
+    0.0,
+    0.07777777777777778,
+    -0.11702127659574468,
+    0.0851063829787234,
+    0.07291666666666667,
+    0.15625
+  ],
+  "source": "b1bdc86318c2731db01c91461a6aa654b796add62bf851dbf7f3f9256d6af75a",
+  "route": "d16265642f89d0e3573f40dd5337c252b3ace0c750e70b07803f9f8d5a18e288",
+  "fit": "e61b2af6a7238dced15e81388b554d98fca7b54c7b45c879f0ac51d9a2eff379",
+  "core": "a0d731989b58d468e8c8267dba84b5475cda6fd0498b0ed8eaff3b13a47d8740",
+  "criterion": "Max validation pooled accuracy then minimum calibrated validation NLL, one shared alpha, feature family and temperature for all seven prefix-specific ridge models.",
+  "artifacts": {
+    "head_134.npz": "38217ec53c4a593986706a2d44d2037afb63b216cb23caf69fd10472bfe6020f",
+    "head_176.npz": "dc282a53012c281ace4b69a937cc9abc204d97b6a4d09b7612e3786594d6517f",
+    "head_224.npz": "9740617bc39f3dc17a127b7dcd6a6447e4da9d1b0aa964d06367f697fd4c72c2",
+    "head_296.npz": "1e54879b9870c80f2de051731cf92fbce04b324966fee3275454d740d017ed02",
+    "head_376.npz": "dec0dcc32b3ed772e294d34a1d0793cbde5db32baa63fcff3e26866324d25b0a",
+    "head_472.npz": "7ba4e91901c1fb872cc628bb2183950ad9ad0b6538828c286b579dcb3436baf7",
+    "head_632.npz": "2393b00ace2f0507b7178c87d3f72b17d704a879283d5d7168c38aa0ae8730c9"
+  }
+}

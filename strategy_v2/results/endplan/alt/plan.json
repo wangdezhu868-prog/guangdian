@@ -1,0 +1,21 @@
+{
+  "source": "658841064368b1b0d121621c99b92f1be0df4e90584fde8d2ca2a97c24167e55",
+  "end_net": "470e779a9162c94752e2d8b430fe03f50fd5457072951efe56f0a213b8a4b0c4",
+  "end_report": "d4d42aa0ff61502f2956a40182e378fe0999772fa08d3446126c263ce5da9943",
+  "parent": "d2e795f8c24f1a300c7f72e4bc8fdc98721a58a4d2900586caf651edf93d8ff0",
+  "designs": {
+    "train": "3abdee3624a2be5ceef52188d445ac3d568f6982c67a7163759d252e605b338b",
+    "random": "80dc39fac2d942b72fd7f5900572464ca5b951630e71707052175c9205832cc4"
+  },
+  "primary": "holdout final win rate, ExtraTrees vs training-selected fixed plan",
+  "secondary": "vs read/read; Ridge and ablations descriptive only. No candidate selection on validation or holdout.",
+  "cohort": "Both domains, 80 boards each, 8 opponents and both sides. All 9 leaves valid. Split board % 10: 0..6 train, 7 validation, 8..9 holdout.",
+  "features": "Raw local x or reached child y only. Latest, latest-minus-oldest, mean of four earliest, then all other observable features. No GRU prior.",
+  "fixed": "Joint highest train-only win count. Row-major ties.",
+  "training": "Multioutput regression on action 1 and 2 paired final win differences to action 0. Full cross-fit by (board % 10000) % 3, same splits for both methods. Refit second on training cohort only.",
+  "extra": "128 ExtraTrees, 30 random variables per split, leaf>=32, depth<=9, no bootstrap",
+  "ridge": "Ridge, train-only scaling floor .035, alpha=0.3*training rows, cholesky",
+  "abstain": "Keep action 0 unless predicted advantage strictly above 0.015",
+  "infer": "Second action only at reached node. Final wins only, shared PPO tiebreak, unresolved draw counts as zero wins.",
+  "interval": "Same end_report.strata bootstrap: paired board resampling within domain, 16384 draws with seed 810040. No multiplicity claim."
+}

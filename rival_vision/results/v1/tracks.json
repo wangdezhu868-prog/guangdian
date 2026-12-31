@@ -1,0 +1,116 @@
+{
+  "model_threshold": 0.45,
+  "scope": "synthetic, one camera, mm, 20 Hz simulated time, nominal intrinsics, fixed known pose",
+  "standard": [
+    {
+      "sigma": 1300.0,
+      "total": 1280,
+      "visible": 1199,
+      "called": 933,
+      "fixes": 876,
+      "matched": 875,
+      "clipped_fixes": 1,
+      "sequences": 20,
+      "recovered_sequences": 20,
+      "accepted_within150": 872,
+      "paired_raw_mm": [
+        26.039,
+        61.951,
+        74.878
+      ],
+      "filtered_mm": [
+        40.649,
+        79.502,
+        90.598
+      ],
+      "worst_gap_per_sequence_s": [
+        0.225,
+        1.855,
+        2.37
+      ]
+    },
+    {
+      "sigma": 4500.0,
+      "total": 1280,
+      "visible": 1199,
+      "called": 933,
+      "fixes": 876,
+      "matched": 875,
+      "clipped_fixes": 1,
+      "sequences": 20,
+      "recovered_sequences": 20,
+      "accepted_within150": 874,
+      "paired_raw_mm": [
+        26.039,
+        61.951,
+        74.878
+      ],
+      "filtered_mm": [
+        26.436,
+        60.715,
+        73.981
+      ],
+      "worst_gap_per_sequence_s": [
+        0.225,
+        1.855,
+        2.37
+      ]
+    }
+  ],
+  "novel": [
+    {
+      "sigma": 1300.0,
+      "total": 1280,
+      "visible": 1190,
+      "called": 178,
+      "fixes": 82,
+      "matched": 77,
+      "clipped_fixes": 5,
+      "sequences": 20,
+      "recovered_sequences": 13,
+      "accepted_within150": 77,
+      "paired_raw_mm": [
+        59.513,
+        98.478,
+        103.587
+      ],
+      "filtered_mm": [
+        58.681,
+        98.912,
+        108.535
+      ],
+      "worst_gap_per_sequence_s": [
+        1.9,
+        3.25,
+        3.25
+      ]
+    },
+    {
+      "sigma": 4500.0,
+      "total": 1280,
+      "visible": 1190,
+      "called": 178,
+      "fixes": 82,
+      "matched": 77,
+      "clipped_fixes": 5,
+      "sequences": 20,
+      "recovered_sequences": 13,
+      "accepted_within150": 77,
+      "paired_raw_mm": [
+        59.513,
+        98.478,
+        103.587
+      ],
+      "filtered_mm": [
+        60.923,
+        97.732,
+        106.061
+      ],
+      "worst_gap_per_sequence_s": [
+        1.9,
+        3.25,
+        3.25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "held": {
+    "attempted": 110,
+    "triggered": 71,
+    "branches": 355,
+    "clear": 262,
+    "overlap": 65,
+    "mixed": 48,
+    "policies": {
+      "expire": {
+        "released": 0,
+        "clear": 0,
+        "overlap": 0,
+        "missed_clear": 262
+      },
+      "latest": {
+        "released": 55,
+        "clear": 47,
+        "overlap": 5,
+        "missed_clear": 215
+      },
+      "predict": {
+        "released": 230,
+        "clear": 189,
+        "overlap": 25,
+        "missed_clear": 73
+      },
+      "relative": {
+        "released": 315,
+        "clear": 244,
+        "overlap": 48,
+        "missed_clear": 18
+      },
+      "guard": {
+        "released": 0,
+        "clear": 0,
+        "overlap": 0,
+        "missed_clear": 262
+      },
+      "reach_0": {
+        "released": 5,
+        "clear": 5,
+        "overlap": 0,
+        "missed_clear": 257
+      },
+      "reach_12": {
+        "released": 0,
+        "clear": 0,
+        "overlap": 0,
+        "missed_clear": 262
+      },
+      "reach_24": {
+        "released": 0,
+        "clear": 0,
+        "overlap": 0,
+        "missed_clear": 262
+      }
+    },
+    "example": {
+      "y": 240,
+      "v": 350,
+      "age": 0.15,
+      "actions": {
+        "expire": false,
+        "latest": false,
+        "predict": false,
+        "relative": true,
+        "guard": false,
+        "reach_0": false,
+        "reach_12": false,
+        "reach_24": false
+      },
+      "branches": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    }
+  },
+  "missing": {
+    "attempted": 110,
+    "triggered": 71,
+    "branches": 355,
+    "clear": 248,
+    "overlap": 92,
+    "mixed": 66,
+    "policies": {
+      "expire": {
+        "released": 0,
+        "clear": 0,
+        "overlap": 0,
+        "missed_clear": 248
+      },
+      "latest": {
+        "released": 55,
+        "clear": 43,
+        "overlap": 10,
+        "missed_clear": 205
+      },
+      "predict": {
+        "released": 325,
+        "clear": 233,
+        "overlap": 80,
+        "missed_clear": 15
+      },
+      "relative": {
+        "released": 340,
+        "clear": 242,
+        "overlap": 86,
+        "missed_clear": 6
+      },
+      "guard": {
+        "released": 0,
+        "clear": 0,
+        "overlap": 0,
+        "missed_clear": 248
+      },
+      "reach_0": {
+        "released": 0,
+        "clear": 0,
+        "overlap": 0,
+        "missed_clear": 248
+      },
+      "reach_12": {
+        "released": 0,
+        "clear": 0,
+        "overlap": 0,
+        "missed_clear": 248
+      },
+      "reach_24": {
+        "released": 0,
+        "clear": 0,
+        "overlap": 0,
+        "missed_clear": 248
+      }
+    },
+    "example": {
+      "y": 240,
+      "v": 250,
+      "age": 0.3,
+      "actions": {
+        "expire": false,
+        "latest": false,
+        "predict": false,
+        "relative": true,
+        "guard": false,
+        "reach_0": false,
+        "reach_12": false,
+        "reach_24": false
+      },
+      "branches": [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    }
+  }
+}

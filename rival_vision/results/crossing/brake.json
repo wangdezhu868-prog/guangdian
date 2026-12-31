@@ -1,0 +1,5920 @@
+{
+  "schema": "crossing_brake_1",
+  "input_sha256": "ad931020e2cdd8b007e0ac948785411d6a0dde5d9f61db061a12471e8ff48275",
+  "sent_frames": 0,
+  "source": "synthetic_open_loop",
+  "start_ms": 600,
+  "end_ms": 1800,
+  "step_ms": 5,
+  "direct_m_s": [
+    0.65,
+    0.0
+  ],
+  "sidestep_m_s": [
+    0.0,
+    -0.38
+  ],
+  "pulse_ms": {
+    "sidestep": 150,
+    "one": 150,
+    "two": 300,
+    "keep": null
+  },
+  "goal_mm": 300.0,
+  "profiles": {
+    "nominal": [
+      "fixed",
+      "nominal"
+    ],
+    "brake80": [
+      "fixed",
+      "brake_all"
+    ],
+    "lower_brake80": [
+      "lower",
+      "brake_all"
+    ]
+  },
+  "cases": [
+    {
+      "profile": "nominal",
+      "initial": "rest",
+      "budget": 0.3,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 870,
+            "post_clear_mm": [
+              0.0,
+              -4.8177
+            ],
+            "at750_mm": [
+              0.0,
+              -8.3226
+            ],
+            "at900_mm": [
+              0.0,
+              -13.0887
+            ],
+            "at1200_mm": [
+              0.0,
+              -13.1403
+            ],
+            "at1800_mm": [
+              0.0,
+              -13.1403
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 870,
+            "post_clear_mm": [
+              4.8177,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              13.0887,
+              0.0
+            ],
+            "at1200_mm": [
+              13.1403,
+              0.0
+            ],
+            "at1800_mm": [
+              13.1403,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.2879,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.1403,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.1403,
+              "progress_mm": 13.1403,
+              "gain_over_sidestep_mm": 13.1403
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 461.8597,
+              "closest_sample_ms": 1790,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.1403,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.1403,
+              "progress_mm": 13.1403,
+              "gain_over_sidestep_mm": 13.1403
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1100,
+            "post_clear_mm": [
+              20.787,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3266,
+              0.0
+            ],
+            "at1200_mm": [
+              59.1071,
+              0.0
+            ],
+            "at1800_mm": [
+              59.1136,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 59.1136,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 59.1136,
+              "progress_mm": 59.1136,
+              "gain_over_sidestep_mm": 59.1136
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 415.8864,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 59.1136,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 59.1136,
+              "progress_mm": 59.1136,
+              "gain_over_sidestep_mm": 59.1136
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3266,
+              0.0
+            ],
+            "at1200_mm": [
+              126.9401,
+              0.0
+            ],
+            "at1800_mm": [
+              305.74,
+              0.0
+            ],
+            "end_mm_s": [
+              297.9999,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 169.26,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1270,
+              "progress_before_328_mm": 146.31,
+              "entry_294_by_ms": 1385,
+              "progress_before_294_mm": 180.58,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "nominal",
+      "initial": "rest",
+      "budget": 0.3,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 880,
+            "post_clear_mm": [
+              0.0,
+              -4.8177
+            ],
+            "at750_mm": [
+              0.0,
+              -7.1197
+            ],
+            "at900_mm": [
+              0.0,
+              -13.0701
+            ],
+            "at1200_mm": [
+              0.0,
+              -13.1403
+            ],
+            "at1800_mm": [
+              0.0,
+              -13.1403
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 880,
+            "post_clear_mm": [
+              4.8177,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              13.0701,
+              0.0
+            ],
+            "at1200_mm": [
+              13.1403,
+              0.0
+            ],
+            "at1800_mm": [
+              13.1403,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 465.1087,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.1403,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.1403,
+              "progress_mm": 13.1403,
+              "gain_over_sidestep_mm": 13.1403
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 461.8597,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.1403,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.1403,
+              "progress_mm": 13.1403,
+              "gain_over_sidestep_mm": 13.1403
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1110,
+            "post_clear_mm": [
+              20.787,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              59.1047,
+              0.0
+            ],
+            "at1800_mm": [
+              59.1136,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 59.1136,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 59.1136,
+              "progress_mm": 59.1136,
+              "gain_over_sidestep_mm": 59.1136
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 415.8864,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 59.1136,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 59.1136,
+              "progress_mm": 59.1136,
+              "gain_over_sidestep_mm": 59.1136
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              123.9601,
+              0.0
+            ],
+            "at1800_mm": [
+              302.76,
+              0.0
+            ],
+            "end_mm_s": [
+              297.9999,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 172.24,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1280,
+              "progress_before_328_mm": 146.31,
+              "entry_294_by_ms": 1395,
+              "progress_before_294_mm": 180.58,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "nominal",
+      "initial": "rest",
+      "budget": 0.65,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 870,
+            "post_clear_mm": [
+              0.0,
+              -4.8177
+            ],
+            "at750_mm": [
+              0.0,
+              -8.3226
+            ],
+            "at900_mm": [
+              0.0,
+              -13.0887
+            ],
+            "at1200_mm": [
+              0.0,
+              -13.1403
+            ],
+            "at1800_mm": [
+              0.0,
+              -13.1403
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 870,
+            "post_clear_mm": [
+              4.8177,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              13.0887,
+              0.0
+            ],
+            "at1200_mm": [
+              13.1403,
+              0.0
+            ],
+            "at1800_mm": [
+              13.1403,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.2879,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.1403,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.1403,
+              "progress_mm": 13.1403,
+              "gain_over_sidestep_mm": 13.1403
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 461.8597,
+              "closest_sample_ms": 1790,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.1403,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.1403,
+              "progress_mm": 13.1403,
+              "gain_over_sidestep_mm": 13.1403
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1100,
+            "post_clear_mm": [
+              20.8666,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3307,
+              0.0
+            ],
+            "at1200_mm": [
+              59.1907,
+              0.0
+            ],
+            "at1800_mm": [
+              59.1972,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 59.1972,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 59.1972,
+              "progress_mm": 59.1972,
+              "gain_over_sidestep_mm": 59.1972
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 415.8028,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 59.1972,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 59.1972,
+              "progress_mm": 59.1972,
+              "gain_over_sidestep_mm": 59.1972
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3307,
+              0.0
+            ],
+            "at1200_mm": [
+              165.8307,
+              0.0
+            ],
+            "at1800_mm": [
+              551.4399,
+              0.0
+            ],
+            "end_mm_s": [
+              647.9998,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 7.8001,
+              "closest_sample_ms": 1670,
+              "entry_328_by_ms": 1170,
+              "progress_before_328_mm": 146.3192,
+              "entry_294_by_ms": 1230,
+              "progress_before_294_mm": 180.5192,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "nominal",
+      "initial": "rest",
+      "budget": 0.65,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 880,
+            "post_clear_mm": [
+              0.0,
+              -4.8177
+            ],
+            "at750_mm": [
+              0.0,
+              -7.1197
+            ],
+            "at900_mm": [
+              0.0,
+              -13.0701
+            ],
+            "at1200_mm": [
+              0.0,
+              -13.1403
+            ],
+            "at1800_mm": [
+              0.0,
+              -13.1403
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 880,
+            "post_clear_mm": [
+              4.8177,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              13.0701,
+              0.0
+            ],
+            "at1200_mm": [
+              13.1403,
+              0.0
+            ],
+            "at1800_mm": [
+              13.1403,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 465.1087,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.1403,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.1403,
+              "progress_mm": 13.1403,
+              "gain_over_sidestep_mm": 13.1403
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 461.8597,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.1403,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.1403,
+              "progress_mm": 13.1403,
+              "gain_over_sidestep_mm": 13.1403
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1110,
+            "post_clear_mm": [
+              20.8666,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              59.1883,
+              0.0
+            ],
+            "at1800_mm": [
+              59.1972,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 59.1972,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 59.1972,
+              "progress_mm": 59.1972,
+              "gain_over_sidestep_mm": 59.1972
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 415.8028,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 59.1972,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 59.1972,
+              "progress_mm": 59.1972,
+              "gain_over_sidestep_mm": 59.1972
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              160.1307,
+              0.0
+            ],
+            "at1800_mm": [
+              544.9599,
+              0.0
+            ],
+            "end_mm_s": [
+              647.9998,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 11.0401,
+              "closest_sample_ms": 1675,
+              "entry_328_by_ms": 1180,
+              "progress_before_328_mm": 146.3192,
+              "entry_294_by_ms": 1240,
+              "progress_before_294_mm": 180.5192,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "nominal",
+      "initial": "cruise",
+      "budget": 0.3,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 860,
+            "post_clear_mm": [
+              1.9335,
+              -3.4325
+            ],
+            "at750_mm": [
+              24.6856,
+              -4.8125
+            ],
+            "at900_mm": [
+              26.5993,
+              -8.2098
+            ],
+            "at1200_mm": [
+              26.6191,
+              -8.245
+            ],
+            "at1800_mm": [
+              26.6191,
+              -8.245
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 450.5804,
+              "closest_sample_ms": 745,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 26.6191,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 26.6191,
+              "progress_mm": 26.6191,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 448.3809,
+              "closest_sample_ms": 1785,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 26.6191,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 26.6191,
+              "progress_mm": 26.6191,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 965,
+            "post_clear_mm": [
+              24.87,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              68.5309,
+              0.0
+            ],
+            "at1200_mm": [
+              69.5699,
+              0.0
+            ],
+            "at1800_mm": [
+              69.57,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 69.57,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 69.57,
+              "progress_mm": 69.57,
+              "gain_over_sidestep_mm": 42.9509
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 405.43,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 69.57,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 69.57,
+              "progress_mm": 69.57,
+              "gain_over_sidestep_mm": 42.9509
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1115,
+            "post_clear_mm": [
+              24.87,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              114.2598,
+              0.0
+            ],
+            "at1800_mm": [
+              114.27,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 114.27,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 114.27,
+              "progress_mm": 114.27,
+              "gain_over_sidestep_mm": 87.6509
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 360.73,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 114.27,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 114.27,
+              "progress_mm": 114.27,
+              "gain_over_sidestep_mm": 87.6509
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              178.8,
+              0.0
+            ],
+            "at1800_mm": [
+              357.6,
+              0.0
+            ],
+            "end_mm_s": [
+              298.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 273.3809
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 117.4,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 162.41,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 180.29,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "nominal",
+      "initial": "cruise",
+      "budget": 0.3,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 870,
+            "post_clear_mm": [
+              1.9335,
+              -3.4325
+            ],
+            "at750_mm": [
+              27.1024,
+              -3.9004
+            ],
+            "at900_mm": [
+              29.5721,
+              -8.1971
+            ],
+            "at1200_mm": [
+              29.5991,
+              -8.245
+            ],
+            "at1800_mm": [
+              29.5991,
+              -8.245
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 448.2258,
+              "closest_sample_ms": 745,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 29.5991,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 29.5991,
+              "progress_mm": 29.5991,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 445.4009,
+              "closest_sample_ms": 1795,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 29.5991,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 29.5991,
+              "progress_mm": 29.5991,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 975,
+            "post_clear_mm": [
+              24.87,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              71.1357,
+              0.0
+            ],
+            "at1200_mm": [
+              72.5499,
+              0.0
+            ],
+            "at1800_mm": [
+              72.55,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 72.55,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 72.55,
+              "progress_mm": 72.55,
+              "gain_over_sidestep_mm": 42.9509
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 402.45,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 72.55,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 72.55,
+              "progress_mm": 72.55,
+              "gain_over_sidestep_mm": 42.9509
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1125,
+            "post_clear_mm": [
+              24.87,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              117.2361,
+              0.0
+            ],
+            "at1800_mm": [
+              117.25,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 117.25,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 117.25,
+              "progress_mm": 117.25,
+              "gain_over_sidestep_mm": 87.6509
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 357.75,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 117.25,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 117.25,
+              "progress_mm": 117.25,
+              "gain_over_sidestep_mm": 87.6509
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              178.8,
+              0.0
+            ],
+            "at1800_mm": [
+              357.6,
+              0.0
+            ],
+            "end_mm_s": [
+              298.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 270.4009
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 117.4,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 162.41,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 180.29,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "nominal",
+      "initial": "cruise",
+      "budget": 0.65,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 1015,
+            "post_clear_mm": [
+              40.6489,
+              -4.0506
+            ],
+            "at750_mm": [
+              76.416,
+              -1.9904
+            ],
+            "at900_mm": [
+              112.8393,
+              -5.6199
+            ],
+            "at1200_mm": [
+              117.0645,
+              -6.041
+            ],
+            "at1800_mm": [
+              117.0649,
+              -6.041
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 418.9513,
+              "closest_sample_ms": 705,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 117.0649,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 117.0649,
+              "progress_mm": 117.0649,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 357.9351,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 117.0649,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 117.0649,
+              "progress_mm": 117.0649,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 1160,
+            "post_clear_mm": [
+              115.965,
+              0.0
+            ],
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              173.475,
+              0.0
+            ],
+            "at1200_mm": [
+              213.1249,
+              0.0
+            ],
+            "at1800_mm": [
+              213.165,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 213.165,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 213.165,
+              "progress_mm": 213.165,
+              "gain_over_sidestep_mm": 96.1001
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 261.835,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 212.9466,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 213.1306,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1310,
+            "post_clear_mm": [
+              115.965,
+              0.0
+            ],
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              194.4,
+              0.0
+            ],
+            "at1200_mm": [
+              306.45,
+              0.0
+            ],
+            "at1800_mm": [
+              310.365,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 182.9351
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 164.635,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 298.035,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              194.4,
+              0.0
+            ],
+            "at1200_mm": [
+              388.8,
+              0.0
+            ],
+            "at1800_mm": [
+              777.6,
+              0.0
+            ],
+            "end_mm_s": [
+              648.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 182.9351
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 107.6944,
+              "closest_sample_ms": 1495,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "nominal",
+      "initial": "cruise",
+      "budget": 0.65,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 1025,
+            "post_clear_mm": [
+              40.6489,
+              -4.0506
+            ],
+            "at750_mm": [
+              79.0365,
+              -1.6228
+            ],
+            "at900_mm": [
+              118.1449,
+              -5.5029
+            ],
+            "at1200_mm": [
+              123.5443,
+              -6.0409
+            ],
+            "at1800_mm": [
+              123.5449,
+              -6.041
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 417.8764,
+              "closest_sample_ms": 700,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 123.5449,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 123.5449,
+              "progress_mm": 123.5449,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 351.4551,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 123.5449,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 123.5449,
+              "progress_mm": 123.5449,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 1170,
+            "post_clear_mm": [
+              115.965,
+              0.0
+            ],
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              176.13,
+              0.0
+            ],
+            "at1200_mm": [
+              219.5904,
+              0.0
+            ],
+            "at1800_mm": [
+              219.645,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 219.645,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 219.645,
+              "progress_mm": 219.645,
+              "gain_over_sidestep_mm": 96.1001
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 255.355,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 219.3477,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 219.5982,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1320,
+            "post_clear_mm": [
+              115.965,
+              0.0
+            ],
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              194.4,
+              0.0
+            ],
+            "at1200_mm": [
+              311.805,
+              0.0
+            ],
+            "at1800_mm": [
+              316.845,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 176.4551
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 158.155,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              194.4,
+              0.0
+            ],
+            "at1200_mm": [
+              388.8,
+              0.0
+            ],
+            "at1800_mm": [
+              777.6,
+              0.0
+            ],
+            "end_mm_s": [
+              648.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 176.4551
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 107.6944,
+              "closest_sample_ms": 1495,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "brake80",
+      "initial": "rest",
+      "budget": 0.3,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 880,
+            "post_clear_mm": [
+              0.0,
+              -5.6672
+            ],
+            "at750_mm": [
+              0.0,
+              -8.3226
+            ],
+            "at900_mm": [
+              0.0,
+              -13.9203
+            ],
+            "at1200_mm": [
+              0.0,
+              -13.9899
+            ],
+            "at1800_mm": [
+              0.0,
+              -13.9899
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 880,
+            "post_clear_mm": [
+              5.6672,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              13.9203,
+              0.0
+            ],
+            "at1200_mm": [
+              13.9899,
+              0.0
+            ],
+            "at1800_mm": [
+              13.9899,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.1529,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.9899,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.9899,
+              "progress_mm": 13.9899,
+              "gain_over_sidestep_mm": 13.9899
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 461.0101,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.9899,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.9899,
+              "progress_mm": 13.9899,
+              "gain_over_sidestep_mm": 13.9899
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1130,
+            "post_clear_mm": [
+              25.7272,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3266,
+              0.0
+            ],
+            "at1200_mm": [
+              64.0372,
+              0.0
+            ],
+            "at1800_mm": [
+              64.0539,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 64.0539,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 64.0539,
+              "progress_mm": 64.0539,
+              "gain_over_sidestep_mm": 64.0539
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 410.9461,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 64.0539,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 64.0539,
+              "progress_mm": 64.0539,
+              "gain_over_sidestep_mm": 64.0539
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3266,
+              0.0
+            ],
+            "at1200_mm": [
+              126.9401,
+              0.0
+            ],
+            "at1800_mm": [
+              305.74,
+              0.0
+            ],
+            "end_mm_s": [
+              297.9999,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 169.26,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1270,
+              "progress_before_328_mm": 146.31,
+              "entry_294_by_ms": 1385,
+              "progress_before_294_mm": 180.58,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "brake80",
+      "initial": "rest",
+      "budget": 0.3,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 890,
+            "post_clear_mm": [
+              0.0,
+              -5.6672
+            ],
+            "at750_mm": [
+              0.0,
+              -7.1197
+            ],
+            "at900_mm": [
+              0.0,
+              -13.8952
+            ],
+            "at1200_mm": [
+              0.0,
+              -13.9898
+            ],
+            "at1800_mm": [
+              0.0,
+              -13.9899
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 890,
+            "post_clear_mm": [
+              5.6672,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              13.8952,
+              0.0
+            ],
+            "at1200_mm": [
+              13.9898,
+              0.0
+            ],
+            "at1800_mm": [
+              13.9899,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 465.0547,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.9899,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.9899,
+              "progress_mm": 13.9899,
+              "gain_over_sidestep_mm": 13.9899
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 461.0101,
+              "closest_sample_ms": 1790,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.9899,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.9899,
+              "progress_mm": 13.9899,
+              "gain_over_sidestep_mm": 13.9899
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1140,
+            "post_clear_mm": [
+              25.7272,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              64.0312,
+              0.0
+            ],
+            "at1800_mm": [
+              64.0539,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 64.0539,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 64.0539,
+              "progress_mm": 64.0539,
+              "gain_over_sidestep_mm": 64.0539
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 410.9461,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 64.0539,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 64.0539,
+              "progress_mm": 64.0539,
+              "gain_over_sidestep_mm": 64.0539
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              123.9601,
+              0.0
+            ],
+            "at1800_mm": [
+              302.76,
+              0.0
+            ],
+            "end_mm_s": [
+              297.9999,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 172.24,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1280,
+              "progress_before_328_mm": 146.31,
+              "entry_294_by_ms": 1395,
+              "progress_before_294_mm": 180.58,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "brake80",
+      "initial": "rest",
+      "budget": 0.65,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 880,
+            "post_clear_mm": [
+              0.0,
+              -5.6672
+            ],
+            "at750_mm": [
+              0.0,
+              -8.3226
+            ],
+            "at900_mm": [
+              0.0,
+              -13.9203
+            ],
+            "at1200_mm": [
+              0.0,
+              -13.9899
+            ],
+            "at1800_mm": [
+              0.0,
+              -13.9899
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 880,
+            "post_clear_mm": [
+              5.6672,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              13.9203,
+              0.0
+            ],
+            "at1200_mm": [
+              13.9899,
+              0.0
+            ],
+            "at1800_mm": [
+              13.9899,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.1529,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.9899,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.9899,
+              "progress_mm": 13.9899,
+              "gain_over_sidestep_mm": 13.9899
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 461.0101,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.9899,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.9899,
+              "progress_mm": 13.9899,
+              "gain_over_sidestep_mm": 13.9899
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1130,
+            "post_clear_mm": [
+              25.8254,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3307,
+              0.0
+            ],
+            "at1200_mm": [
+              64.1392,
+              0.0
+            ],
+            "at1800_mm": [
+              64.1561,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 64.1561,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 64.1561,
+              "progress_mm": 64.1561,
+              "gain_over_sidestep_mm": 64.1561
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 410.8439,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 64.1561,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 64.1561,
+              "progress_mm": 64.1561,
+              "gain_over_sidestep_mm": 64.1561
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3307,
+              0.0
+            ],
+            "at1200_mm": [
+              165.8307,
+              0.0
+            ],
+            "at1800_mm": [
+              551.4399,
+              0.0
+            ],
+            "end_mm_s": [
+              647.9998,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 7.8001,
+              "closest_sample_ms": 1670,
+              "entry_328_by_ms": 1170,
+              "progress_before_328_mm": 146.3192,
+              "entry_294_by_ms": 1230,
+              "progress_before_294_mm": 180.5192,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "brake80",
+      "initial": "rest",
+      "budget": 0.65,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 890,
+            "post_clear_mm": [
+              0.0,
+              -5.6672
+            ],
+            "at750_mm": [
+              0.0,
+              -7.1197
+            ],
+            "at900_mm": [
+              0.0,
+              -13.8952
+            ],
+            "at1200_mm": [
+              0.0,
+              -13.9898
+            ],
+            "at1800_mm": [
+              0.0,
+              -13.9899
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 890,
+            "post_clear_mm": [
+              5.6672,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              13.8952,
+              0.0
+            ],
+            "at1200_mm": [
+              13.9898,
+              0.0
+            ],
+            "at1800_mm": [
+              13.9899,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 465.0547,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.9899,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.9899,
+              "progress_mm": 13.9899,
+              "gain_over_sidestep_mm": 13.9899
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 461.0101,
+              "closest_sample_ms": 1790,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 13.9899,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 13.9899,
+              "progress_mm": 13.9899,
+              "gain_over_sidestep_mm": 13.9899
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1140,
+            "post_clear_mm": [
+              25.8254,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              64.1332,
+              0.0
+            ],
+            "at1800_mm": [
+              64.1561,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 64.1561,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 64.1561,
+              "progress_mm": 64.1561,
+              "gain_over_sidestep_mm": 64.1561
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 410.8439,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 64.1561,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 64.1561,
+              "progress_mm": 64.1561,
+              "gain_over_sidestep_mm": 64.1561
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              160.1307,
+              0.0
+            ],
+            "at1800_mm": [
+              544.9599,
+              0.0
+            ],
+            "end_mm_s": [
+              647.9998,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 11.0401,
+              "closest_sample_ms": 1675,
+              "entry_328_by_ms": 1180,
+              "progress_before_328_mm": 146.3192,
+              "entry_294_by_ms": 1240,
+              "progress_before_294_mm": 180.5192,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "brake80",
+      "initial": "cruise",
+      "budget": 0.3,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 865,
+            "post_clear_mm": [
+              3.146,
+              -3.201
+            ],
+            "at750_mm": [
+              27.9628,
+              -4.3705
+            ],
+            "at900_mm": [
+              31.0757,
+              -7.5378
+            ],
+            "at1200_mm": [
+              31.1087,
+              -7.5715
+            ],
+            "at1800_mm": [
+              31.1087,
+              -7.5715
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 447.896,
+              "closest_sample_ms": 740,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 31.1087,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 31.1087,
+              "progress_mm": 31.1087,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 443.8913,
+              "closest_sample_ms": 1775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 31.1087,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 31.1087,
+              "progress_mm": 31.1087,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 1000,
+            "post_clear_mm": [
+              30.85,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              72.66,
+              0.0
+            ],
+            "at1200_mm": [
+              75.5497,
+              0.0
+            ],
+            "at1800_mm": [
+              75.55,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 75.55,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 75.55,
+              "progress_mm": 75.55,
+              "gain_over_sidestep_mm": 44.4413
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 399.45,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 75.55,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 75.55,
+              "progress_mm": 75.55,
+              "gain_over_sidestep_mm": 44.4413
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1150,
+            "post_clear_mm": [
+              30.85,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              120.2207,
+              0.0
+            ],
+            "at1800_mm": [
+              120.25,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 120.25,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 120.25,
+              "progress_mm": 120.25,
+              "gain_over_sidestep_mm": 89.1413
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 354.75,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 120.25,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 120.25,
+              "progress_mm": 120.25,
+              "gain_over_sidestep_mm": 89.1413
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              178.8,
+              0.0
+            ],
+            "at1800_mm": [
+              357.6,
+              0.0
+            ],
+            "end_mm_s": [
+              298.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 268.8913
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 117.4,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 162.41,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 180.29,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "brake80",
+      "initial": "cruise",
+      "budget": 0.3,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 875,
+            "post_clear_mm": [
+              3.146,
+              -3.201
+            ],
+            "at750_mm": [
+              30.084,
+              -3.5606
+            ],
+            "at900_mm": [
+              34.0437,
+              -7.5257
+            ],
+            "at1200_mm": [
+              34.0887,
+              -7.5715
+            ],
+            "at1800_mm": [
+              34.0887,
+              -7.5715
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 445.916,
+              "closest_sample_ms": 740,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 34.0887,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 34.0887,
+              "progress_mm": 34.0887,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 440.9113,
+              "closest_sample_ms": 1795,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 34.0887,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 34.0887,
+              "progress_mm": 34.0887,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 1010,
+            "post_clear_mm": [
+              30.85,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              74.784,
+              0.0
+            ],
+            "at1200_mm": [
+              78.5296,
+              0.0
+            ],
+            "at1800_mm": [
+              78.53,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 78.53,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 78.53,
+              "progress_mm": 78.53,
+              "gain_over_sidestep_mm": 44.4413
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 396.47,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 78.53,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 78.53,
+              "progress_mm": 78.53,
+              "gain_over_sidestep_mm": 44.4413
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1160,
+            "post_clear_mm": [
+              30.85,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              123.1902,
+              0.0
+            ],
+            "at1800_mm": [
+              123.23,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 123.23,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 123.23,
+              "progress_mm": 123.23,
+              "gain_over_sidestep_mm": 89.1413
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 351.77,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 123.23,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 123.23,
+              "progress_mm": 123.23,
+              "gain_over_sidestep_mm": 89.1413
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              178.8,
+              0.0
+            ],
+            "at1800_mm": [
+              357.6,
+              0.0
+            ],
+            "end_mm_s": [
+              298.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 265.9113
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 117.4,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 162.41,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 180.29,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "brake80",
+      "initial": "cruise",
+      "budget": 0.65,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 1090,
+            "post_clear_mm": [
+              64.476,
+              -4.7199
+            ],
+            "at750_mm": [
+              80.46,
+              -1.9027
+            ],
+            "at900_mm": [
+              128.52,
+              -5.6181
+            ],
+            "at1200_mm": [
+              144.9309,
+              -6.6224
+            ],
+            "at1800_mm": [
+              144.9359,
+              -6.6227
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 417.76,
+              "closest_sample_ms": 700,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 144.9359,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 144.9359,
+              "progress_mm": 144.9359,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 330.0641,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 144.9359,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 144.9359,
+              "progress_mm": 144.9359,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 1240,
+            "post_clear_mm": [
+              144.9359,
+              0.0
+            ],
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              177.66,
+              0.0
+            ],
+            "at1200_mm": [
+              241.622,
+              0.0
+            ],
+            "at1800_mm": [
+              242.1359,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 242.1359,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 242.1359,
+              "progress_mm": 242.1359,
+              "gain_over_sidestep_mm": 97.2
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 232.8641,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 239.4,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 241.6954,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1390,
+            "post_clear_mm": [
+              144.9359,
+              0.0
+            ],
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              194.4,
+              0.0
+            ],
+            "at1200_mm": [
+              322.92,
+              0.0
+            ],
+            "at1800_mm": [
+              339.3359,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 155.0641
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 135.6641,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              194.4,
+              0.0
+            ],
+            "at1200_mm": [
+              388.8,
+              0.0
+            ],
+            "at1800_mm": [
+              777.6,
+              0.0
+            ],
+            "end_mm_s": [
+              648.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 155.0641
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 107.6944,
+              "closest_sample_ms": 1495,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "brake80",
+      "initial": "cruise",
+      "budget": 0.65,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 1100,
+            "post_clear_mm": [
+              64.476,
+              -4.7199
+            ],
+            "at750_mm": [
+              82.584,
+              -1.5566
+            ],
+            "at900_mm": [
+              132.804,
+              -5.4646
+            ],
+            "at1200_mm": [
+              151.4091,
+              -6.6223
+            ],
+            "at1800_mm": [
+              151.4159,
+              -6.6227
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 416.356,
+              "closest_sample_ms": 700,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 151.4159,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 151.4159,
+              "progress_mm": 151.4159,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 323.5841,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1165,
+              "progress_before_328_mm": 151.3924,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 151.4159,
+              "progress_mm": 151.4159,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 1250,
+            "post_clear_mm": [
+              144.9359,
+              0.0
+            ],
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              179.784,
+              0.0
+            ],
+            "at1200_mm": [
+              247.9164,
+              0.0
+            ],
+            "at1800_mm": [
+              248.6159,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 248.6159,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 248.6159,
+              "progress_mm": 248.6159,
+              "gain_over_sidestep_mm": 97.2
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 226.3841,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 245.052,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 248.0163,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1400,
+            "post_clear_mm": [
+              144.9359,
+              0.0
+            ],
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              194.4,
+              0.0
+            ],
+            "at1200_mm": [
+              327.204,
+              0.0
+            ],
+            "at1800_mm": [
+              345.8159,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 148.5841
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 129.1841,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              648.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              97.2,
+              0.0
+            ],
+            "at900_mm": [
+              194.4,
+              0.0
+            ],
+            "at1200_mm": [
+              388.8,
+              0.0
+            ],
+            "at1800_mm": [
+              777.6,
+              0.0
+            ],
+            "end_mm_s": [
+              648.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 413.44,
+              "closest_sample_ms": 695,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 148.5841
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 107.6944,
+              "closest_sample_ms": 1495,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "lower_brake80",
+      "initial": "rest",
+      "budget": 0.3,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 930,
+            "post_clear_mm": [
+              0.0,
+              -7.8223
+            ],
+            "at750_mm": [
+              0.0,
+              -7.3332
+            ],
+            "at900_mm": [
+              0.0,
+              -14.7873
+            ],
+            "at1200_mm": [
+              0.0,
+              -15.1551
+            ],
+            "at1800_mm": [
+              0.0,
+              -15.1555
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 890,
+            "post_clear_mm": [
+              6.8228,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              15.038,
+              0.0
+            ],
+            "at1200_mm": [
+              15.1454,
+              0.0
+            ],
+            "at1800_mm": [
+              15.1454,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.0449,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 15.1454,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 15.1454,
+              "progress_mm": 15.1454,
+              "gain_over_sidestep_mm": 15.1454
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 459.8546,
+              "closest_sample_ms": 1795,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 15.1454,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 15.1454,
+              "progress_mm": 15.1454,
+              "gain_over_sidestep_mm": 15.1454
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1170,
+            "post_clear_mm": [
+              31.9866,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3266,
+              0.0
+            ],
+            "at1200_mm": [
+              70.2561,
+              0.0
+            ],
+            "at1800_mm": [
+              70.3132,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 70.3132,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 70.3132,
+              "progress_mm": 70.3132,
+              "gain_over_sidestep_mm": 70.3132
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 404.6868,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 70.3132,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 70.3132,
+              "progress_mm": 70.3132,
+              "gain_over_sidestep_mm": 70.3132
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3266,
+              0.0
+            ],
+            "at1200_mm": [
+              126.9401,
+              0.0
+            ],
+            "at1800_mm": [
+              305.74,
+              0.0
+            ],
+            "end_mm_s": [
+              297.9999,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 169.26,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1270,
+              "progress_before_328_mm": 146.31,
+              "entry_294_by_ms": 1385,
+              "progress_before_294_mm": 180.58,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "lower_brake80",
+      "initial": "rest",
+      "budget": 0.3,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 940,
+            "post_clear_mm": [
+              0.0,
+              -7.8223
+            ],
+            "at750_mm": [
+              0.0,
+              -6.2359
+            ],
+            "at900_mm": [
+              0.0,
+              -14.6936
+            ],
+            "at1200_mm": [
+              0.0,
+              -15.155
+            ],
+            "at1800_mm": [
+              0.0,
+              -15.1555
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 900,
+            "post_clear_mm": [
+              6.8228,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              14.9991,
+              0.0
+            ],
+            "at1200_mm": [
+              15.1454,
+              0.0
+            ],
+            "at1800_mm": [
+              15.1454,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 465.0115,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 15.1454,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 15.1454,
+              "progress_mm": 15.1454,
+              "gain_over_sidestep_mm": 15.1454
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 459.8546,
+              "closest_sample_ms": 1795,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 15.1454,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 15.1454,
+              "progress_mm": 15.1454,
+              "gain_over_sidestep_mm": 15.1454
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1180,
+            "post_clear_mm": [
+              31.9866,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              70.2355,
+              0.0
+            ],
+            "at1800_mm": [
+              70.3132,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 70.3132,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 70.3132,
+              "progress_mm": 70.3132,
+              "gain_over_sidestep_mm": 70.3132
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 404.6868,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 70.3132,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 70.3132,
+              "progress_mm": 70.3132,
+              "gain_over_sidestep_mm": 70.3132
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              123.9601,
+              0.0
+            ],
+            "at1800_mm": [
+              302.76,
+              0.0
+            ],
+            "end_mm_s": [
+              297.9999,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 172.24,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1280,
+              "progress_before_328_mm": 146.31,
+              "entry_294_by_ms": 1395,
+              "progress_before_294_mm": 180.58,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "lower_brake80",
+      "initial": "rest",
+      "budget": 0.65,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 930,
+            "post_clear_mm": [
+              0.0,
+              -7.8223
+            ],
+            "at750_mm": [
+              0.0,
+              -7.3332
+            ],
+            "at900_mm": [
+              0.0,
+              -14.7873
+            ],
+            "at1200_mm": [
+              0.0,
+              -15.1551
+            ],
+            "at1800_mm": [
+              0.0,
+              -15.1555
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 890,
+            "post_clear_mm": [
+              6.8228,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              15.038,
+              0.0
+            ],
+            "at1200_mm": [
+              15.1454,
+              0.0
+            ],
+            "at1800_mm": [
+              15.1454,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.0449,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 15.1454,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 15.1454,
+              "progress_mm": 15.1454,
+              "gain_over_sidestep_mm": 15.1454
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 459.8546,
+              "closest_sample_ms": 1795,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 15.1454,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 15.1454,
+              "progress_mm": 15.1454,
+              "gain_over_sidestep_mm": 15.1454
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1170,
+            "post_clear_mm": [
+              32.1113,
+              0.0
+            ],
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3307,
+              0.0
+            ],
+            "at1200_mm": [
+              70.384,
+              0.0
+            ],
+            "at1800_mm": [
+              70.442,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 70.442,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 70.442,
+              "progress_mm": 70.442,
+              "gain_over_sidestep_mm": 70.442
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 404.558,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 70.442,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 70.442,
+              "progress_mm": 70.442,
+              "gain_over_sidestep_mm": 70.442
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              8.3226,
+              0.0
+            ],
+            "at900_mm": [
+              38.3307,
+              0.0
+            ],
+            "at1200_mm": [
+              165.1778,
+              0.0
+            ],
+            "at1800_mm": [
+              494.9999,
+              0.0
+            ],
+            "end_mm_s": [
+              549.9998,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 463.75,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 32.0556,
+              "closest_sample_ms": 1710,
+              "entry_328_by_ms": 1170,
+              "progress_before_328_mm": 146.2731,
+              "entry_294_by_ms": 1230,
+              "progress_before_294_mm": 178.8322,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "lower_brake80",
+      "initial": "rest",
+      "budget": 0.65,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 940,
+            "post_clear_mm": [
+              0.0,
+              -7.8223
+            ],
+            "at750_mm": [
+              0.0,
+              -6.2359
+            ],
+            "at900_mm": [
+              0.0,
+              -14.6936
+            ],
+            "at1200_mm": [
+              0.0,
+              -15.155
+            ],
+            "at1800_mm": [
+              0.0,
+              -15.1555
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 475.0,
+              "closest_sample_ms": 600,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 0.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 0.0,
+              "progress_mm": 0.0,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 900,
+            "post_clear_mm": [
+              6.8228,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              14.9991,
+              0.0
+            ],
+            "at1200_mm": [
+              15.1454,
+              0.0
+            ],
+            "at1800_mm": [
+              15.1454,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 465.0115,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 15.1454,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 15.1454,
+              "progress_mm": 15.1454,
+              "gain_over_sidestep_mm": 15.1454
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 459.8546,
+              "closest_sample_ms": 1795,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 15.1454,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 15.1454,
+              "progress_mm": 15.1454,
+              "gain_over_sidestep_mm": 15.1454
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1180,
+            "post_clear_mm": [
+              32.1113,
+              0.0
+            ],
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              70.3631,
+              0.0
+            ],
+            "at1800_mm": [
+              70.442,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 70.442,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 70.442,
+              "progress_mm": 70.442,
+              "gain_over_sidestep_mm": 70.442
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 404.558,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 70.442,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 70.442,
+              "progress_mm": 70.442,
+              "gain_over_sidestep_mm": 70.442
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              0.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              7.1197,
+              0.0
+            ],
+            "at900_mm": [
+              35.6307,
+              0.0
+            ],
+            "at1200_mm": [
+              159.742,
+              0.0
+            ],
+            "at1800_mm": [
+              489.4999,
+              0.0
+            ],
+            "end_mm_s": [
+              549.9998,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 464.6859,
+              "closest_sample_ms": 775,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 300.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 35.0001,
+              "closest_sample_ms": 1710,
+              "entry_328_by_ms": 1180,
+              "progress_before_328_mm": 146.2731,
+              "entry_294_by_ms": 1240,
+              "progress_before_294_mm": 178.8322,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "lower_brake80",
+      "initial": "cruise",
+      "budget": 0.3,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 905,
+            "post_clear_mm": [
+              7.1159,
+              -3.3133
+            ],
+            "at750_mm": [
+              31.3092,
+              -2.6461
+            ],
+            "at900_mm": [
+              38.3093,
+              -5.8175
+            ],
+            "at1200_mm": [
+              38.4251,
+              -5.9593
+            ],
+            "at1800_mm": [
+              38.4251,
+              -5.9595
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 444.9728,
+              "closest_sample_ms": 740,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 38.4251,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 38.4251,
+              "progress_mm": 38.4251,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 436.5749,
+              "closest_sample_ms": 1795,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 38.4251,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 38.4251,
+              "progress_mm": 38.4251,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 1045,
+            "post_clear_mm": [
+              38.406,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              76.008,
+              0.0
+            ],
+            "at1200_mm": [
+              83.1048,
+              0.0
+            ],
+            "at1800_mm": [
+              83.106,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 83.106,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 83.106,
+              "progress_mm": 83.106,
+              "gain_over_sidestep_mm": 44.6809
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 391.894,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 83.106,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 83.106,
+              "progress_mm": 83.106,
+              "gain_over_sidestep_mm": 44.6809
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1195,
+            "post_clear_mm": [
+              38.406,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              127.6907,
+              0.0
+            ],
+            "at1800_mm": [
+              127.806,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 127.806,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 127.806,
+              "progress_mm": 127.806,
+              "gain_over_sidestep_mm": 89.3809
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 347.194,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 127.806,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 127.806,
+              "progress_mm": 127.806,
+              "gain_over_sidestep_mm": 89.3809
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              178.8,
+              0.0
+            ],
+            "at1800_mm": [
+              357.6,
+              0.0
+            ],
+            "end_mm_s": [
+              298.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 261.5749
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 117.4,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 162.41,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 180.29,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "lower_brake80",
+      "initial": "cruise",
+      "budget": 0.3,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              298
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 915,
+            "post_clear_mm": [
+              7.1159,
+              -3.3133
+            ],
+            "at750_mm": [
+              33.0072,
+              -2.1581
+            ],
+            "at900_mm": [
+              41.2475,
+              -5.7814
+            ],
+            "at1200_mm": [
+              41.405,
+              -5.9593
+            ],
+            "at1800_mm": [
+              41.4051,
+              -5.9595
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 443.3888,
+              "closest_sample_ms": 740,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 41.4051,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 41.4051,
+              "progress_mm": 41.4051,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 433.5949,
+              "closest_sample_ms": 1795,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 41.4051,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 41.4051,
+              "progress_mm": 41.4051,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 1055,
+            "post_clear_mm": [
+              38.406,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              77.7072,
+              0.0
+            ],
+            "at1200_mm": [
+              86.0844,
+              0.0
+            ],
+            "at1800_mm": [
+              86.086,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 86.086,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 86.086,
+              "progress_mm": 86.086,
+              "gain_over_sidestep_mm": 44.6809
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 388.914,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 86.086,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 86.086,
+              "progress_mm": 86.086,
+              "gain_over_sidestep_mm": 44.6809
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1205,
+            "post_clear_mm": [
+              38.406,
+              0.0
+            ],
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              130.6291,
+              0.0
+            ],
+            "at1800_mm": [
+              130.786,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 130.786,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 130.786,
+              "progress_mm": 130.786,
+              "gain_over_sidestep_mm": 89.3809
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 344.214,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 130.786,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 130.786,
+              "progress_mm": 130.786,
+              "gain_over_sidestep_mm": 89.3809
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              298,
+              0
+            ],
+            "initial_mm_s": [
+              298.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              44.7,
+              0.0
+            ],
+            "at900_mm": [
+              89.4,
+              0.0
+            ],
+            "at1200_mm": [
+              178.8,
+              0.0
+            ],
+            "at1800_mm": [
+              357.6,
+              0.0
+            ],
+            "end_mm_s": [
+              298.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 436.26,
+              "closest_sample_ms": 730,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 258.5949
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 117.4,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 162.41,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 180.29,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "lower_brake80",
+      "initial": "cruise",
+      "budget": 0.65,
+      "delay_ms": 0,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              550.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 1115,
+            "post_clear_mm": [
+              61.4186,
+              -4.3993
+            ],
+            "at750_mm": [
+              69.108,
+              -1.3696
+            ],
+            "at900_mm": [
+              112.2959,
+              -4.3812
+            ],
+            "at1200_mm": [
+              130.5171,
+              -5.7651
+            ],
+            "at1800_mm": [
+              130.5266,
+              -5.7689
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 422.057,
+              "closest_sample_ms": 710,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 130.5266,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 130.5266,
+              "progress_mm": 130.5266,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 344.4734,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 130.5266,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 130.5266,
+              "progress_mm": 130.5266,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              550.0,
+              -0.0
+            ],
+            "clear_ms": 750,
+            "rest_ms": 1265,
+            "post_clear_mm": [
+              130.5266,
+              0.0
+            ],
+            "at750_mm": [
+              82.5,
+              0.0
+            ],
+            "at900_mm": [
+              151.608,
+              0.0
+            ],
+            "at1200_mm": [
+              212.0659,
+              0.0
+            ],
+            "at1800_mm": [
+              213.0266,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 418.25,
+              "closest_sample_ms": 705,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 213.0266,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 213.0266,
+              "progress_mm": 213.0266,
+              "gain_over_sidestep_mm": 82.5
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 261.9734,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 208.7418,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 212.2031,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              550.0,
+              -0.0
+            ],
+            "clear_ms": 900,
+            "rest_ms": 1415,
+            "post_clear_mm": [
+              130.5266,
+              0.0
+            ],
+            "at750_mm": [
+              82.5,
+              0.0
+            ],
+            "at900_mm": [
+              165.0,
+              0.0
+            ],
+            "at1200_mm": [
+              277.2959,
+              0.0
+            ],
+            "at1800_mm": [
+              295.5266,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 418.25,
+              "closest_sample_ms": 705,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 295.5266,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 295.5266,
+              "progress_mm": 295.5266,
+              "gain_over_sidestep_mm": 165.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 179.4734,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 264.4699,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 278.2891,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              550.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              82.5,
+              0.0
+            ],
+            "at900_mm": [
+              165.0,
+              0.0
+            ],
+            "at1200_mm": [
+              330.0,
+              0.0
+            ],
+            "at1800_mm": [
+              660.0,
+              0.0
+            ],
+            "end_mm_s": [
+              550.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 418.25,
+              "closest_sample_ms": 705,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 169.4734
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 58.9444,
+              "closest_sample_ms": 1570,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 299.75,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "profile": "lower_brake80",
+      "initial": "cruise",
+      "budget": 0.65,
+      "delay_ms": 10,
+      "trials": {
+        "sidestep": {
+          "free": {
+            "body_request_mm_s": [
+              0,
+              380
+            ],
+            "initial_mm_s": [
+              550.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 1125,
+            "post_clear_mm": [
+              61.4186,
+              -4.3993
+            ],
+            "at750_mm": [
+              70.8072,
+              -1.1193
+            ],
+            "at900_mm": [
+              115.7231,
+              -4.2334
+            ],
+            "at1200_mm": [
+              136.0137,
+              -5.7641
+            ],
+            "at1800_mm": [
+              136.0266,
+              -5.7689
+            ],
+            "end_mm_s": [
+              0.0,
+              -0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 421.9242,
+              "closest_sample_ms": 710,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 136.0266,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 136.0266,
+              "progress_mm": 136.0266,
+              "gain_over_sidestep_mm": 0.0
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 338.9734,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 136.0266,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 136.0266,
+              "progress_mm": 136.0266,
+              "gain_over_sidestep_mm": 0.0
+            }
+          }
+        },
+        "one": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              550.0,
+              -0.0
+            ],
+            "clear_ms": 760,
+            "rest_ms": 1275,
+            "post_clear_mm": [
+              130.5266,
+              0.0
+            ],
+            "at750_mm": [
+              82.5,
+              0.0
+            ],
+            "at900_mm": [
+              153.3072,
+              0.0
+            ],
+            "at1200_mm": [
+              217.219,
+              0.0
+            ],
+            "at1800_mm": [
+              218.5266,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 418.25,
+              "closest_sample_ms": 705,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 218.5266,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 218.5266,
+              "progress_mm": 218.5266,
+              "gain_over_sidestep_mm": 82.5
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 256.4734,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 213.2634,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 217.4058,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "two": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              550.0,
+              -0.0
+            ],
+            "clear_ms": 910,
+            "rest_ms": 1425,
+            "post_clear_mm": [
+              130.5266,
+              0.0
+            ],
+            "at750_mm": [
+              82.5,
+              0.0
+            ],
+            "at900_mm": [
+              165.0,
+              0.0
+            ],
+            "at1200_mm": [
+              280.7231,
+              0.0
+            ],
+            "at1800_mm": [
+              301.0266,
+              0.0
+            ],
+            "end_mm_s": [
+              0.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 418.25,
+              "closest_sample_ms": 705,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 163.9734
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 173.9734,
+              "closest_sample_ms": 1800,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 267.2635,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 281.7739,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        },
+        "keep": {
+          "free": {
+            "body_request_mm_s": [
+              648,
+              0
+            ],
+            "initial_mm_s": [
+              550.0,
+              -0.0
+            ],
+            "clear_ms": null,
+            "rest_ms": null,
+            "post_clear_mm": null,
+            "at750_mm": [
+              82.5,
+              0.0
+            ],
+            "at900_mm": [
+              165.0,
+              0.0
+            ],
+            "at1200_mm": [
+              330.0,
+              0.0
+            ],
+            "at1800_mm": [
+              660.0,
+              0.0
+            ],
+            "end_mm_s": [
+              550.0,
+              0.0
+            ]
+          },
+          "risk": {
+            "continue": {
+              "min_sampled_axis_max_mm": 418.25,
+              "closest_sample_ms": 705,
+              "entry_328_by_ms": null,
+              "progress_before_328_mm": 300.0,
+              "entry_294_by_ms": null,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": 300.0,
+              "gain_over_sidestep_mm": 163.9734
+            },
+            "return": {
+              "min_sampled_axis_max_mm": 58.9444,
+              "closest_sample_ms": 1570,
+              "entry_328_by_ms": 1150,
+              "progress_before_328_mm": 299.75,
+              "entry_294_by_ms": 1210,
+              "progress_before_294_mm": 300.0,
+              "progress_mm": null,
+              "gain_over_sidestep_mm": null
+            }
+          }
+        }
+      }
+    }
+  ]
+}

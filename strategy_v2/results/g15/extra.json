@@ -1,0 +1,282 @@
+{
+  "plan": "00678db3df6f47e495fedeed2dafd7ba18587ab1ac33f577bf743fc3a026500c",
+  "weights": "ea582142d5721e98c3dd9e68b54956f22ab8749feea9f12b1cd4dbc93d95e2a6",
+  "oof": "e5dbfcfa7b8621a5e32d89b64ae24ecebf7b8acd3166dc57bd8b07547eddee0e",
+  "selected": {
+    "method": "forest",
+    "residual": false,
+    "cutoff": 0.02,
+    "added": 395,
+    "veto": 168,
+    "net": [
+      12.0,
+      15.0
+    ],
+    "risk": [
+      8.0,
+      7.0
+    ],
+    "se": 21.013107797294033,
+    "score": -9.013107797294033,
+    "domain": [
+      -23,
+      35
+    ]
+  },
+  "methods": [
+    {
+      "method": "forest",
+      "residual": false,
+      "cutoff": 0.02,
+      "added": 395,
+      "veto": 168,
+      "net": [
+        12.0,
+        15.0
+      ],
+      "risk": [
+        8.0,
+        7.0
+      ],
+      "se": 21.013107797294033,
+      "score": -9.013107797294033,
+      "domain": [
+        -23,
+        35
+      ]
+    },
+    {
+      "method": "forest",
+      "residual": false,
+      "cutoff": 0.05,
+      "added": 306,
+      "veto": 232,
+      "net": [
+        12.0,
+        6.0
+      ],
+      "risk": [
+        -4.0,
+        -5.0
+      ],
+      "se": 20.428794980019365,
+      "score": -14.428794980019365,
+      "domain": [
+        -15,
+        27
+      ]
+    },
+    {
+      "method": "forest",
+      "residual": false,
+      "cutoff": 0.08,
+      "added": 206,
+      "veto": 297,
+      "net": [
+        -7.0,
+        -15.0
+      ],
+      "risk": [
+        -7.0,
+        -6.0
+      ],
+      "se": 20.458896196188924,
+      "score": -35.458896196188924,
+      "domain": [
+        -27,
+        20
+      ]
+    },
+    {
+      "method": "forest",
+      "residual": false,
+      "cutoff": 0.11,
+      "added": 125,
+      "veto": 355,
+      "net": [
+        -19.0,
+        -28.0
+      ],
+      "risk": [
+        -6.0,
+        -7.0
+      ],
+      "se": 22.177250045495263,
+      "score": -50.17725004549526,
+      "domain": [
+        -42,
+        23
+      ]
+    },
+    {
+      "method": "forest",
+      "residual": true,
+      "cutoff": 0.02,
+      "added": 331,
+      "veto": 76,
+      "net": [
+        -4.0,
+        -8.0
+      ],
+      "risk": [
+        6.0,
+        -2.0
+      ],
+      "se": 16.09499770266995,
+      "score": -24.09499770266995,
+      "domain": [
+        -24,
+        20
+      ]
+    },
+    {
+      "method": "forest",
+      "residual": true,
+      "cutoff": 0.05,
+      "added": 217,
+      "veto": 136,
+      "net": [
+        5.0,
+        -2.0
+      ],
+      "risk": [
+        3.0,
+        -5.0
+      ],
+      "se": 15.714620603097636,
+      "score": -17.714620603097636,
+      "domain": [
+        -15,
+        20
+      ]
+    },
+    {
+      "method": "forest",
+      "residual": true,
+      "cutoff": 0.08,
+      "added": 138,
+      "veto": 173,
+      "net": [
+        -7.0,
+        -17.0
+      ],
+      "risk": [
+        5.0,
+        0.0
+      ],
+      "se": 16.4890300469164,
+      "score": -33.4890300469164,
+      "domain": [
+        -11,
+        4
+      ]
+    },
+    {
+      "method": "forest",
+      "residual": true,
+      "cutoff": 0.11,
+      "added": 82,
+      "veto": 258,
+      "net": [
+        1.0,
+        -9.0
+      ],
+      "risk": [
+        17.0,
+        16.0
+      ],
+      "se": 16.068037160207783,
+      "score": -25.068037160207783,
+      "domain": [
+        -13,
+        14
+      ]
+    },
+    {
+      "method": "ridge",
+      "residual": true,
+      "cutoff": 0.02,
+      "added": 348,
+      "veto": 74,
+      "net": [
+        5.0,
+        -1.0
+      ],
+      "risk": [
+        6.0,
+        0.0
+      ],
+      "se": 16.117574996761263,
+      "score": -17.117574996761263,
+      "domain": [
+        -6,
+        11
+      ]
+    },
+    {
+      "method": "ridge",
+      "residual": true,
+      "cutoff": 0.05,
+      "added": 274,
+      "veto": 122,
+      "net": [
+        -13.0,
+        -20.0
+      ],
+      "risk": [
+        -6.0,
+        -9.0
+      ],
+      "se": 15.83033955256963,
+      "score": -35.830339552569626,
+      "domain": [
+        -26,
+        13
+      ]
+    },
+    {
+      "method": "ridge",
+      "residual": true,
+      "cutoff": 0.08,
+      "added": 165,
+      "veto": 160,
+      "net": [
+        -3.0,
+        -16.0
+      ],
+      "risk": [
+        -7.0,
+        -11.0
+      ],
+      "se": 14.476832226998809,
+      "score": -30.47683222699881,
+      "domain": [
+        -20,
+        17
+      ]
+    },
+    {
+      "method": "ridge",
+      "residual": true,
+      "cutoff": 0.11,
+      "added": 107,
+      "veto": 252,
+      "net": [
+        4.0,
+        -8.0
+      ],
+      "risk": [
+        -9.0,
+        -13.0
+      ],
+      "se": 16.685490535360188,
+      "score": -24.685490535360188,
+      "domain": [
+        -22,
+        26
+      ]
+    }
+  ],
+  "training": 1814,
+  "error": 4.482719528908774e-09
+}

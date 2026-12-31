@@ -1,0 +1,185 @@
+{
+  "scope": "Post hoc 4.8s endpoint; not full game. All eligible snapshots including idle and repeated states.",
+  "sources": "502a781fa046956dc21fbfe7c6164121a612efd2f5cf98f87ae3c1cd630440ee",
+  "draw": {
+    "all": {
+      "base": {
+        "n": 487,
+        "boards": 18,
+        "difference": 0.004106776180698152,
+        "ci": [
+          -0.023493726257626336,
+          0.03497942386831276
+        ],
+        "success": 188,
+        "baseline": 186,
+        "only_tactic": 29,
+        "only_ref": 27
+      },
+      "direct": {
+        "n": 487,
+        "boards": 18,
+        "difference": -0.008213552361396304,
+        "ci": [
+          -0.03917525773195876,
+          0.028060981574379848
+        ],
+        "success": 188,
+        "baseline": 192,
+        "only_tactic": 24,
+        "only_ref": 28
+      }
+    },
+    "evidence": {
+      "base": {
+        "n": 129,
+        "boards": 18,
+        "difference": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "success": 2,
+        "baseline": 2,
+        "only_tactic": 0,
+        "only_ref": 0
+      },
+      "direct": {
+        "n": 129,
+        "boards": 18,
+        "difference": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "success": 2,
+        "baseline": 2,
+        "only_tactic": 0,
+        "only_ref": 0
+      }
+    },
+    "weak": {
+      "base": {
+        "n": 358,
+        "boards": 18,
+        "difference": 0.00558659217877095,
+        "ci": [
+          -0.032916508754642616,
+          0.04594594594594595
+        ],
+        "success": 186,
+        "baseline": 184,
+        "only_tactic": 29,
+        "only_ref": 27
+      },
+      "direct": {
+        "n": 358,
+        "boards": 18,
+        "difference": -0.0111731843575419,
+        "ci": [
+          -0.05413105413105413,
+          0.037037037037037035
+        ],
+        "success": 186,
+        "baseline": 190,
+        "only_tactic": 24,
+        "only_ref": 28
+      }
+    }
+  },
+  "recall": {
+    "all": {
+      "base": {
+        "n": 723,
+        "boards": 18,
+        "difference": -0.0013831258644536654,
+        "ci": [
+          -0.02066756910800798,
+          0.017082785808147174
+        ],
+        "success": 106,
+        "baseline": 107,
+        "only_tactic": 34,
+        "only_ref": 35
+      },
+      "direct": {
+        "n": 723,
+        "boards": 18,
+        "difference": -0.009681881051175657,
+        "ci": [
+          -0.02420822102425876,
+          0.002881844380403458
+        ],
+        "success": 106,
+        "baseline": 113,
+        "only_tactic": 16,
+        "only_ref": 23
+      }
+    },
+    "evidence": {
+      "base": {
+        "n": 165,
+        "boards": 18,
+        "difference": -0.012121212121212121,
+        "ci": [
+          -0.05806451612903226,
+          0.03079059829059824
+        ],
+        "success": 19,
+        "baseline": 21,
+        "only_tactic": 7,
+        "only_ref": 9
+      },
+      "direct": {
+        "n": 165,
+        "boards": 18,
+        "difference": -0.024242424242424242,
+        "ci": [
+          -0.05517241379310345,
+          0.0
+        ],
+        "success": 19,
+        "baseline": 23,
+        "only_tactic": 2,
+        "only_ref": 6
+      }
+    },
+    "weak": {
+      "base": {
+        "n": 558,
+        "boards": 18,
+        "difference": 0.0017921146953405018,
+        "ci": [
+          -0.0198896263851156,
+          0.02277606230989029
+        ],
+        "success": 87,
+        "baseline": 86,
+        "only_tactic": 27,
+        "only_ref": 26
+      },
+      "direct": {
+        "n": 558,
+        "boards": 18,
+        "difference": -0.005376344086021506,
+        "ci": [
+          -0.025594149908592323,
+          0.013299003322259112
+        ],
+        "success": 87,
+        "baseline": 90,
+        "only_tactic": 14,
+        "only_ref": 17
+      }
+    }
+  },
+  "without_mirror_defender": {
+    "n": 1080,
+    "boards": 18,
+    "difference": -0.0033505558242083043,
+    "ci": [
+      -0.006622148501723367,
+      -0.00010728222331787714
+    ]
+  }
+}

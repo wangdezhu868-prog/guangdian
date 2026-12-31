@@ -1,0 +1,83 @@
+{
+  "source": {
+    "watch_net.py": "5faaa7410e037d82822bf7d4345ab38124a6d4eeef50699707f5473c7c557652",
+    "watch_data.py": "11ab571fac7d2095405ef67fc3670b972ad65ae5ed474b0950d063f148f365e2",
+    "watch_rule.py": "51c63820df6d1dee8257d4c6a239458851701d114299fe1082db2b76fde6c43c"
+  },
+  "sim": {
+    "geometry": {
+      "full_width_mm": [
+        294,
+        294
+      ],
+      "shape": "box294",
+      "xml": "4de4cfe95a9eb4f129e563bff8eaa3cc52c5a0c1c7722cbfb69533ea211ba2bd",
+      "sources": {
+        "strategy_v2/mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+        "strategy_v2/mini_kernels.py": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89",
+        "strategy_v2/arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+        "win_lab/device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+        "hardware_v3/contact_fit/width.py": "0109fd603b6434a2654be56e9d5ffdbcbb1cdc5b3d95196031c5cb33fadf9861",
+        "win_lab/warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f"
+      },
+      "clamp_min_mm": 147,
+      "near_mm": 309,
+      "touch_mm": 296,
+      "policy_prior_mm": 150
+    },
+    "logic": {
+      "end_actions.py": "db8088cb270a0c1e578de1d085c21c4360e90cc1d70e144903de65a8b01cc247",
+      "end_collect.py": "f4c274fd0f5f02dab6214bc4721224850a52a81cf321194667f159dc4597e971",
+      "mind_arena.py": "9e5cdabb3c5e1c52611ae7a74ad58156f7521bf89ec8b6451bc64981952d5570",
+      "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+      "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae"
+    },
+    "source": "21f1612b565230739246f5aa9323841b80bb015ed7597fc53ef12382747a4e2d",
+    "trigger": "0e2dd02f0c6886e01e8f5a6c3bebad60d18d13e8c74ca6fc5c9cc0f94e75e742",
+    "rivals": [
+      "buzzer",
+      "br3",
+      "ppo",
+      "raid",
+      "br2",
+      "shadow",
+      "mirror",
+      "defender",
+      "read",
+      "press"
+    ]
+  },
+  "seeds": [
+    361,
+    472,
+    583
+  ],
+  "epochs": 22,
+  "validation": "board%5=0, complete trees",
+  "terms": "Lead/tie/behind every 0.6s with true score and dense observations only in loss. Other heads at 102s. No labels used during inference.",
+  "control": "Veto the prior 102s release unless P(lead)<0.30 and P(behind)>P(lead). Secondary: swing. Frozen before holdout.",
+  "horizon": [
+    1.2,
+    3.0,
+    6.0
+  ],
+  "commands": [
+    "stop",
+    "home",
+    "attack",
+    "up",
+    "down"
+  ],
+  "actions": [
+    "read",
+    "probe",
+    "direct"
+  ],
+  "status": [
+    "behind",
+    "tied",
+    "ahead"
+  ],
+  "loss": "dense status CE, 102s status CE, conditional terminal WDL CE, three command CE, change and contact BCE, dense score regression",
+  "baseline": "same body without temporal recurrence, independently fitted; prior flow from the last row"
+}

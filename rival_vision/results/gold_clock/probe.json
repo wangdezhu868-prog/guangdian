@@ -1,0 +1,1180 @@
+[
+  {
+    "clock": "synthetic_ns",
+    "boot": "synthetic",
+    "run_id": "shadow-red-88901375000000",
+    "source": "synthetic",
+    "team": "red",
+    "golden": false,
+    "timed_gold": false,
+    "start_ns": 88901375000000,
+    "deadline_ns": 89021375000000,
+    "phase_ms": 50.0,
+    "alternate_chess": true,
+    "shadow_only": true,
+    "sent_frames": 0,
+    "first_use_ms": {
+      "p50": 156.0,
+      "p95": 176.2,
+      "p99": 177.64,
+      "max": 178.0
+    },
+    "fresh": 13,
+    "fixes": 10,
+    "counters": {
+      "skipped_ticks": 0,
+      "processed": 14
+    },
+    "rejected": {
+      "skew": 0
+    },
+    "windows": [],
+    "rows": [
+      {
+        "tick_ns": 88901437000000,
+        "done_ns": 88901437000000,
+        "observation": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null
+      },
+      {
+        "tick_ns": 88901578000000,
+        "done_ns": 88901578000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88901425000000,
+            "rear": 88901425000000
+          },
+          "begin_ns": 88901437000000,
+          "ready_ns": 88901531000000,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null
+      },
+      {
+        "tick_ns": 88901734000000,
+        "done_ns": 88901750000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88901575000000,
+            "rear": 88901575000000
+          },
+          "begin_ns": 88901593000000,
+          "ready_ns": 88901687000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.2,
+            "xy": [
+              1288.9532343355636,
+              871.3939532112432
+            ],
+            "velocity": [
+              -26.488407899585166,
+              48.091755142969824
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              38.518266846465174,
+              31.090640302500013
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.009,
+          "camera": 0.159,
+          "radar": 0.159
+        }
+      },
+      {
+        "tick_ns": 88901875000000,
+        "done_ns": 88901875000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88901725000000,
+            "rear": 88901725000000
+          },
+          "begin_ns": 88901750000000,
+          "ready_ns": 88901843000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.35,
+            "xy": [
+              1257.4952536162386,
+              888.6490835576036
+            ],
+            "velocity": [
+              -203.18922529193938,
+              115.5156650688952
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.77439407765175,
+              30.20616694768013
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.15,
+          "radar": 0.15
+        }
+      },
+      {
+        "tick_ns": 88902031000000,
+        "done_ns": 88902046000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88901875000000,
+            "rear": 88901875000000
+          },
+          "begin_ns": 88901890000000,
+          "ready_ns": 88901984000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.5,
+            "xy": [
+              1251.4408258277979,
+              897.663486128585
+            ],
+            "velocity": [
+              -40.362958355793666,
+              58.11268780739833
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.241627094688674,
+              30.038215975491344
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.006,
+          "camera": 0.156,
+          "radar": 0.156
+        }
+      },
+      {
+        "tick_ns": 88902203000000,
+        "done_ns": 88902203000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88902025000000,
+            "rear": 88902025000000
+          },
+          "begin_ns": 88902046000000,
+          "ready_ns": 88902140000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.65,
+            "xy": [
+              1249.850339260746,
+              905.198315606948
+            ],
+            "velocity": [
+              -10.485027568097276,
+              49.99250563336283
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.861674337132285,
+              29.89478890530766
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.028,
+          "camera": 0.178,
+          "radar": 0.178
+        }
+      },
+      {
+        "tick_ns": 88902328000000,
+        "done_ns": 88902328000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88902175000000,
+            "rear": 88902175000000
+          },
+          "begin_ns": 88902187000000,
+          "ready_ns": 88902281000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.8,
+            "xy": [
+              1243.3502639963413,
+              912.3309888350084
+            ],
+            "velocity": [
+              -43.726647123751576,
+              47.058957278481344
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              37.866365618369855,
+              30.41239659622828
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.053,
+          "camera": 0.153,
+          "radar": 0.153
+        }
+      },
+      {
+        "tick_ns": 88902484000000,
+        "done_ns": 88902484000000,
+        "observation": null,
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.009,
+          "camera": 0.309,
+          "radar": 0.309
+        }
+      },
+      {
+        "tick_ns": 88902625000000,
+        "done_ns": 88902625000000,
+        "observation": null,
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null
+      },
+      {
+        "tick_ns": 88902781000000,
+        "done_ns": 88902781000000,
+        "observation": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null
+      },
+      {
+        "tick_ns": 88902953000000,
+        "done_ns": 88902953000000,
+        "observation": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null
+      },
+      {
+        "tick_ns": 88903078000000,
+        "done_ns": 88903078000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88902925000000,
+            "rear": 88902925000000
+          },
+          "begin_ns": 88902937000000,
+          "ready_ns": 88903015000000,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "stop",
+        "reason": "radar_timeout",
+        "ages_s": null
+      },
+      {
+        "tick_ns": 88903234000000,
+        "done_ns": 88903250000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88903075000000,
+            "rear": 88903075000000
+          },
+          "begin_ns": 88903109000000,
+          "ready_ns": 88903203000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.7,
+            "xy": [
+              1200.3979601865599,
+              966.9996339723294
+            ],
+            "velocity": [
+              -55.247361285778425,
+              36.20602500218995
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              32.990017094428985,
+              28.841633589492602
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.009,
+          "camera": 0.159,
+          "radar": 0.159
+        }
+      },
+      {
+        "tick_ns": 88903375000000,
+        "done_ns": 88903375000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88903225000000,
+            "rear": 88903225000000
+          },
+          "begin_ns": 88903250000000,
+          "ready_ns": 88903343000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.85,
+            "xy": [
+              1199.5268039243122,
+              977.0994131840091
+            ],
+            "velocity": [
+              -4.564674915402591,
+              69.8983507291592
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.75561437005185,
+              29.223926548230608
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.15,
+          "radar": 0.15
+        }
+      },
+      {
+        "tick_ns": 88903531000000,
+        "done_ns": 88903531000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88903375000000,
+            "rear": 88903375000000
+          },
+          "begin_ns": 88903390000000,
+          "ready_ns": 88903484000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.0,
+            "xy": [
+              1201.4244346816936,
+              999.7015340686482
+            ],
+            "velocity": [
+              13.055720197405414,
+              157.37838293614521
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              42.46710844422745,
+              31.019799829346017
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.006,
+          "camera": 0.156,
+          "radar": 0.156
+        }
+      },
+      {
+        "tick_ns": 88903687000000,
+        "done_ns": 88903687000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88903525000000,
+            "rear": 88903525000000
+          },
+          "begin_ns": 88903562000000,
+          "ready_ns": 88903656000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.15,
+            "xy": [
+              1193.0247610308277,
+              1006.0291651503455
+            ],
+            "velocity": [
+              -50.54288614827991,
+              35.81483843631605
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              30.876149890283035,
+              28.367974841101912
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.012,
+          "camera": 0.162,
+          "radar": 0.162
+        }
+      },
+      {
+        "tick_ns": 88903828000000,
+        "done_ns": 88903828000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88903675000000,
+            "rear": 88903675000000
+          },
+          "begin_ns": 88903687000000,
+          "ready_ns": 88903796000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.3,
+            "xy": [
+              1180.8046581418623,
+              1011.155845364772
+            ],
+            "velocity": [
+              -83.64618119922005,
+              34.027399604670286
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.09432337956095,
+              29.12200948530989
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.053,
+          "camera": 0.153,
+          "radar": 0.153
+        }
+      },
+      {
+        "tick_ns": 88903984000000,
+        "done_ns": 88903984000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88903825000000,
+            "rear": 88903825000000
+          },
+          "begin_ns": 88903843000000,
+          "ready_ns": 88903937000000,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": "continue",
+        "ages_s": {
+          "pose": 0.009,
+          "camera": 0.159,
+          "radar": 0.309
+        }
+      },
+      {
+        "tick_ns": 88904078000000,
+        "done_ns": 88904078000000,
+        "observation": null,
+        "action": "stop",
+        "reason": "end",
+        "ages_s": null
+      }
+    ]
+  },
+  {
+    "clock": "synthetic_ns",
+    "boot": "synthetic",
+    "run_id": "shadow-red-88904453000000",
+    "source": "synthetic",
+    "team": "red",
+    "golden": true,
+    "timed_gold": true,
+    "start_ns": 88904453000000,
+    "deadline_ns": 88964453000000,
+    "phase_ms": 50.0,
+    "alternate_chess": true,
+    "shadow_only": true,
+    "sent_frames": 0,
+    "first_use_ms": {
+      "p50": 156.0,
+      "p95": 163.2,
+      "p99": 164.64,
+      "max": 165.0
+    },
+    "fresh": 13,
+    "fixes": 10,
+    "counters": {
+      "skipped_ticks": 0,
+      "processed": 14
+    },
+    "rejected": {
+      "skew": 0
+    },
+    "windows": [],
+    "rows": [
+      {
+        "tick_ns": 88904515000000,
+        "done_ns": 88904515000000,
+        "observation": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "gold_clock": null
+      },
+      {
+        "tick_ns": 88904656000000,
+        "done_ns": 88904656000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88904503000000,
+            "rear": 88904503000000
+          },
+          "begin_ns": 88904531000000,
+          "ready_ns": 88904609000000,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.003,
+          "camera": 0.153
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": null
+        }
+      },
+      {
+        "tick_ns": 88904812000000,
+        "done_ns": 88904812000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88904653000000,
+            "rear": 88904653000000
+          },
+          "begin_ns": 88904671000000,
+          "ready_ns": 88904765000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.2,
+            "xy": [
+              1288.9532343355636,
+              871.3939532112432
+            ],
+            "velocity": [
+              -26.488407899585166,
+              48.091755142969824
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              38.518266846465174,
+              31.090640302500013
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.009,
+          "camera": 0.159
+        },
+        "gold_clock": {
+          "used_s": 0.2,
+          "last_age_ms": 159.0
+        }
+      },
+      {
+        "tick_ns": 88904953000000,
+        "done_ns": 88904953000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88904803000000,
+            "rear": 88904803000000
+          },
+          "begin_ns": 88904828000000,
+          "ready_ns": 88904906000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.35,
+            "xy": [
+              1257.4952536162386,
+              888.6490835576036
+            ],
+            "velocity": [
+              -203.18922529193938,
+              115.5156650688952
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.77439407765175,
+              30.20616694768013
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.05,
+          "camera": 0.15
+        },
+        "gold_clock": {
+          "used_s": 0.35,
+          "last_age_ms": 150.0
+        }
+      },
+      {
+        "tick_ns": 88905109000000,
+        "done_ns": 88905109000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88904953000000,
+            "rear": 88904953000000
+          },
+          "begin_ns": 88904968000000,
+          "ready_ns": 88905046000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.5,
+            "xy": [
+              1251.4408258277979,
+              897.663486128585
+            ],
+            "velocity": [
+              -40.362958355793666,
+              58.11268780739833
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.241627094688674,
+              30.038215975491344
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.006,
+          "camera": 0.156
+        },
+        "gold_clock": {
+          "used_s": 0.5,
+          "last_age_ms": 156.0
+        }
+      },
+      {
+        "tick_ns": 88905265000000,
+        "done_ns": 88905265000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88905103000000,
+            "rear": 88905103000000
+          },
+          "begin_ns": 88905125000000,
+          "ready_ns": 88905203000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.65,
+            "xy": [
+              1249.850339260746,
+              905.198315606948
+            ],
+            "velocity": [
+              -10.485027568097276,
+              49.99250563336283
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.861674337132285,
+              29.89478890530766
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.012,
+          "camera": 0.162
+        },
+        "gold_clock": {
+          "used_s": 0.65,
+          "last_age_ms": 162.0
+        }
+      },
+      {
+        "tick_ns": 88905406000000,
+        "done_ns": 88905406000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88905253000000,
+            "rear": 88905253000000
+          },
+          "begin_ns": 88905265000000,
+          "ready_ns": 88905343000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 0.8,
+            "xy": [
+              1243.3502639963413,
+              912.3309888350084
+            ],
+            "velocity": [
+              -43.726647123751576,
+              47.058957278481344
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              37.866365618369855,
+              30.41239659622828
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.003,
+          "camera": 0.153
+        },
+        "gold_clock": {
+          "used_s": 0.8,
+          "last_age_ms": 153.0
+        }
+      },
+      {
+        "tick_ns": 88905562000000,
+        "done_ns": 88905562000000,
+        "observation": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.059,
+          "camera": 0.309
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": 309.0
+        }
+      },
+      {
+        "tick_ns": 88905703000000,
+        "done_ns": 88905703000000,
+        "observation": null,
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.05,
+          "camera": 0.45
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": 450.0
+        }
+      },
+      {
+        "tick_ns": 88905859000000,
+        "done_ns": 88905859000000,
+        "observation": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "gold_clock": null
+      },
+      {
+        "tick_ns": 88906031000000,
+        "done_ns": 88906031000000,
+        "observation": null,
+        "action": "stop",
+        "reason": "camera_timeout",
+        "ages_s": null,
+        "gold_clock": null
+      },
+      {
+        "tick_ns": 88906156000000,
+        "done_ns": 88906156000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88906003000000,
+            "rear": 88906003000000
+          },
+          "begin_ns": 88906015000000,
+          "ready_ns": 88906093000000,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.003,
+          "camera": 0.153
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": null
+        }
+      },
+      {
+        "tick_ns": 88906312000000,
+        "done_ns": 88906312000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88906153000000,
+            "rear": 88906153000000
+          },
+          "begin_ns": 88906187000000,
+          "ready_ns": 88906265000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.7,
+            "xy": [
+              1200.3979601865599,
+              966.9996339723294
+            ],
+            "velocity": [
+              -55.247361285778425,
+              36.20602500218995
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              32.990017094428985,
+              28.841633589492602
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.059,
+          "camera": 0.159
+        },
+        "gold_clock": {
+          "used_s": 1.7,
+          "last_age_ms": 159.0
+        }
+      },
+      {
+        "tick_ns": 88906453000000,
+        "done_ns": 88906468000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88906303000000,
+            "rear": 88906303000000
+          },
+          "begin_ns": 88906328000000,
+          "ready_ns": 88906406000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 1.85,
+            "xy": [
+              1199.5268039243122,
+              977.0994131840091
+            ],
+            "velocity": [
+              -4.564674915402591,
+              69.8983507291592
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              34.75561437005185,
+              29.223926548230608
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.0,
+          "camera": 0.15
+        },
+        "gold_clock": {
+          "used_s": 1.85,
+          "last_age_ms": 150.0
+        }
+      },
+      {
+        "tick_ns": 88906609000000,
+        "done_ns": 88906609000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88906453000000,
+            "rear": 88906453000000
+          },
+          "begin_ns": 88906468000000,
+          "ready_ns": 88906562000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.0,
+            "xy": [
+              1201.4244346816936,
+              999.7015340686482
+            ],
+            "velocity": [
+              13.055720197405414,
+              157.37838293614521
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              42.46710844422745,
+              31.019799829346017
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.006,
+          "camera": 0.156
+        },
+        "gold_clock": {
+          "used_s": 2.0,
+          "last_age_ms": 156.0
+        }
+      },
+      {
+        "tick_ns": 88906765000000,
+        "done_ns": 88906765000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88906603000000,
+            "rear": 88906603000000
+          },
+          "begin_ns": 88906625000000,
+          "ready_ns": 88906718000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.15,
+            "xy": [
+              1193.0247610308277,
+              1006.0291651503455
+            ],
+            "velocity": [
+              -50.54288614827991,
+              35.81483843631605
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              30.876149890283035,
+              28.367974841101912
+            ]
+          },
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.012,
+          "camera": 0.162
+        },
+        "gold_clock": {
+          "used_s": 2.15,
+          "last_age_ms": 162.0
+        }
+      },
+      {
+        "tick_ns": 88906906000000,
+        "done_ns": 88906906000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88906753000000,
+            "rear": 88906753000000
+          },
+          "begin_ns": 88906765000000,
+          "ready_ns": 88906843000000,
+          "pieces": 0,
+          "fix": {
+            "time_s": 2.3,
+            "xy": [
+              1180.8046581418623,
+              1011.155845364772
+            ],
+            "velocity": [
+              -83.64618119922005,
+              34.027399604670286
+            ],
+            "cameras": [
+              "front"
+            ],
+            "sigma_mm": [
+              35.09432337956095,
+              29.12200948530989
+            ]
+          },
+          "chess_views": [
+            "rear"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.003,
+          "camera": 0.153
+        },
+        "gold_clock": {
+          "used_s": 2.3,
+          "last_age_ms": 153.0
+        }
+      },
+      {
+        "tick_ns": 88907062000000,
+        "done_ns": 88907062000000,
+        "observation": {
+          "exposure_ns": {
+            "front": 88906903000000,
+            "rear": 88906903000000
+          },
+          "begin_ns": 88906921000000,
+          "ready_ns": 88907000000000,
+          "pieces": 0,
+          "fix": null,
+          "chess_views": [
+            "front"
+          ]
+        },
+        "action": "active_recon_raid",
+        "reason": null,
+        "ages_s": {
+          "pose": 0.009,
+          "camera": 0.159
+        },
+        "gold_clock": {
+          "used_s": null,
+          "last_age_ms": 309.0
+        }
+      },
+      {
+        "tick_ns": 88907156000000,
+        "done_ns": 88907156000000,
+        "observation": null,
+        "action": "stop",
+        "reason": "end",
+        "ages_s": null
+      }
+    ]
+  }
+]

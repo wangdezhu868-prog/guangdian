@@ -1,0 +1,51 @@
+{
+  "frame_wh": [
+    640,
+    360
+  ],
+  "frames": 36,
+  "warmup": 4,
+  "scope": "Paired CPU NearStack.infer_golden. Excludes capture, lens correction, tracking, policy and communication.",
+  "parity": true,
+  "all": {
+    "n": 1152,
+    "centers": 1152,
+    "unknown": 226,
+    "correct": 868,
+    "wrong": 58,
+    "kings": 72,
+    "correct_kings": 58,
+    "false_kings": 8
+  },
+  "contact": {
+    "n": 180,
+    "centers": 180,
+    "unknown": 36,
+    "correct": 136,
+    "wrong": 8,
+    "kings": 12,
+    "correct_kings": 10,
+    "false_kings": 0
+  },
+  "extra": 0,
+  "false_opponent": 0,
+  "timing": {
+    "serial": {
+      "ms": [
+        68.18955000198912,
+        74.2237250051403,
+        77.83589999598917
+      ],
+      "over150": 0
+    },
+    "parallel": {
+      "ms": [
+        47.54049999610288,
+        52.5719999895955,
+        53.643000006559305
+      ],
+      "over150": 0
+    }
+  },
+  "script": "1a2f38ca880d6a0b5d87c8f1d1e774c2c7e9020f49f4f6a45f3e08a9189f301e"
+}

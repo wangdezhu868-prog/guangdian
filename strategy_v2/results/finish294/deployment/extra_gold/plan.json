@@ -1,0 +1,18 @@
+{
+  "code": "0efa0b35453f68d300206cb8594e209150271e8e57d1a018784bcb10914b2c78",
+  "seeds": {
+    "fixed": 56110000,
+    "noise": 56120000
+  },
+  "layouts": 48,
+  "inputs": "a4cf972324ae703610a7f8b88de64f345b8920ee656d1dcc85ea42e224d5e207",
+  "summary": "f82a57e0aa249dfa27fd6fbd7b9e8694e00b68562f5504cbd039a7d60e78bd30",
+  "seal": "d38d9f673a9c3b00adab5678b9bdeaed411f5bcae196f2acadd8501737b71554",
+  "tools": {
+    "shift294_trial": "0bd7a94bf537efb26660378ffaebe099a57f9729ab473d182510a78aed7b8cee",
+    "strategy_trials": "78f6df74f1178c6e2a4150c9567324fdbba9219787b046bdd95819262f2c7510",
+    "finish294_recheck": "02c024b34f0460dd40644ebeac9ba050af8b8dfa161545cf7bc71e48f433ffe2",
+    "finish294_extra": "27344c78f040e8f3f7a0688f1943547178780958e0a2effceaa943cc3e7bfd0d"
+  },
+  "policy": "Shared original PPO gold in each exact domain x role x color stratum. Two fresh boards for each of the 24 regular boards, offsets 0 and 24. Keep original 764 matched games. Reuse the entire pool separately for a uniform expectation. Repeat full gold batches once. Require valid and identical reruns. Conditioning on a fixed pool excludes its uncertainty. No new regular games or revised promotion gate."
+}

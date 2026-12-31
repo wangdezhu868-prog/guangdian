@@ -1,0 +1,1134 @@
+{
+  "schema": 1,
+  "bootstrap": 16384,
+  "primary": "empty",
+  "reference": "lag",
+  "clocks": {
+    "pairs": 120,
+    "same_cost_vectors": 0,
+    "same_offset_vectors": 0,
+    "same_delay": 99,
+    "distinct_domain_phases": 120
+  },
+  "sources": [
+    "a4ff0c76ad8140d7ac7321dfb8b67ff9f1491222cc30a3f130169ecb558e64e0",
+    "bff5a16e58de862a1a51aaffc37e2df7ce1a559f648890d1228f03a4bea70e51"
+  ],
+  "studies": {
+    "discovery": {
+      "arms": {
+        "empty": {
+          "added": 6,
+          "lost": 4,
+          "net": 2,
+          "per_board": {
+            "-1": 4,
+            "0": 111,
+            "1": 4,
+            "2": 1
+          },
+          "positive": 5,
+          "negative": 4,
+          "cancelling": 0,
+          "leave_one_out_net": [
+            0,
+            3
+          ],
+          "min_removals_to_erase_sign": 1,
+          "example_removals": [
+            84200010
+          ],
+          "role": {
+            "ppo": {
+              "added": 1,
+              "lost": 0,
+              "net": 1
+            },
+            "br2": {
+              "added": 1,
+              "lost": 0,
+              "net": 1
+            },
+            "br3": {
+              "added": 0,
+              "lost": 0,
+              "net": 0
+            },
+            "raid": {
+              "added": 4,
+              "lost": 4,
+              "net": 0
+            }
+          },
+          "side": {
+            "red": {
+              "added": 4,
+              "lost": 2,
+              "net": 2
+            },
+            "white": {
+              "added": 2,
+              "lost": 2,
+              "net": 0
+            }
+          },
+          "different_opponents_same_side": {
+            "same": 1,
+            "opposite": 0,
+            "either": 29,
+            "pairs": 1440
+          },
+          "opposite_sides_same_opponent": {
+            "same": 0,
+            "opposite": 0,
+            "either": 10,
+            "pairs": 480
+          },
+          "strata": {
+            "fixed_0": {
+              "boards": 60,
+              "interventions": 10,
+              "added": 0,
+              "lost": 1,
+              "net": -1
+            },
+            "noise_0": {
+              "boards": 44,
+              "interventions": 17,
+              "added": 4,
+              "lost": 3,
+              "net": 1
+            },
+            "noise_1": {
+              "boards": 16,
+              "interventions": 8,
+              "added": 2,
+              "lost": 0,
+              "net": 2
+            }
+          },
+          "interventions": 35,
+          "different_request_after_end": 0
+        },
+        "now": {
+          "added": 41,
+          "lost": 51,
+          "net": -10,
+          "per_board": {
+            "-4": 2,
+            "-3": 6,
+            "-2": 2,
+            "-1": 16,
+            "0": 74,
+            "1": 11,
+            "2": 4,
+            "3": 3,
+            "4": 2
+          },
+          "positive": 20,
+          "negative": 26,
+          "cancelling": 0,
+          "leave_one_out_net": [
+            -14,
+            -6
+          ],
+          "min_removals_to_erase_sign": 3,
+          "example_removals": [
+            84200008,
+            84200025,
+            84100019
+          ],
+          "role": {
+            "ppo": {
+              "added": 7,
+              "lost": 10,
+              "net": -3
+            },
+            "br2": {
+              "added": 8,
+              "lost": 9,
+              "net": -1
+            },
+            "br3": {
+              "added": 9,
+              "lost": 14,
+              "net": -5
+            },
+            "raid": {
+              "added": 17,
+              "lost": 18,
+              "net": -1
+            }
+          },
+          "side": {
+            "red": {
+              "added": 12,
+              "lost": 22,
+              "net": -10
+            },
+            "white": {
+              "added": 29,
+              "lost": 29,
+              "net": 0
+            }
+          },
+          "different_opponents_same_side": {
+            "same": 68,
+            "opposite": 6,
+            "either": 202,
+            "pairs": 1440
+          },
+          "opposite_sides_same_opponent": {
+            "same": 0,
+            "opposite": 3,
+            "either": 89,
+            "pairs": 480
+          },
+          "strata": {
+            "fixed_0": {
+              "boards": 60,
+              "interventions": 174,
+              "added": 17,
+              "lost": 17,
+              "net": 0
+            },
+            "noise_0": {
+              "boards": 44,
+              "interventions": 106,
+              "added": 17,
+              "lost": 23,
+              "net": -6
+            },
+            "noise_1": {
+              "boards": 16,
+              "interventions": 50,
+              "added": 7,
+              "lost": 11,
+              "net": -4
+            }
+          },
+          "interventions": 330,
+          "different_request_after_end": 0
+        },
+        "occupied": {
+          "added": 32,
+          "lost": 49,
+          "net": -17,
+          "per_board": {
+            "-4": 2,
+            "-3": 6,
+            "-2": 2,
+            "-1": 14,
+            "0": 81,
+            "1": 9,
+            "2": 2,
+            "3": 2,
+            "4": 2
+          },
+          "positive": 15,
+          "negative": 24,
+          "cancelling": 1,
+          "leave_one_out_net": [
+            -21,
+            -13
+          ],
+          "min_removals_to_erase_sign": 5,
+          "example_removals": [
+            84200008,
+            84200025,
+            84100019,
+            84200000,
+            84200006
+          ],
+          "role": {
+            "ppo": {
+              "added": 5,
+              "lost": 10,
+              "net": -5
+            },
+            "br2": {
+              "added": 5,
+              "lost": 9,
+              "net": -4
+            },
+            "br3": {
+              "added": 7,
+              "lost": 13,
+              "net": -6
+            },
+            "raid": {
+              "added": 15,
+              "lost": 17,
+              "net": -2
+            }
+          },
+          "side": {
+            "red": {
+              "added": 10,
+              "lost": 21,
+              "net": -11
+            },
+            "white": {
+              "added": 22,
+              "lost": 28,
+              "net": -6
+            }
+          },
+          "different_opponents_same_side": {
+            "same": 61,
+            "opposite": 4,
+            "either": 178,
+            "pairs": 1440
+          },
+          "opposite_sides_same_opponent": {
+            "same": 0,
+            "opposite": 3,
+            "either": 78,
+            "pairs": 480
+          },
+          "strata": {
+            "fixed_0": {
+              "boards": 60,
+              "interventions": 163,
+              "added": 15,
+              "lost": 17,
+              "net": -2
+            },
+            "noise_0": {
+              "boards": 44,
+              "interventions": 96,
+              "added": 14,
+              "lost": 23,
+              "net": -9
+            },
+            "noise_1": {
+              "boards": 16,
+              "interventions": 45,
+              "added": 3,
+              "lost": 9,
+              "net": -6
+            }
+          },
+          "interventions": 304,
+          "different_request_after_end": 0
+        },
+        "glide": {
+          "added": 25,
+          "lost": 45,
+          "net": -20,
+          "per_board": {
+            "-4": 3,
+            "-3": 5,
+            "-2": 2,
+            "-1": 11,
+            "0": 88,
+            "1": 6,
+            "2": 2,
+            "4": 3
+          },
+          "positive": 11,
+          "negative": 21,
+          "cancelling": 0,
+          "leave_one_out_net": [
+            -24,
+            -16
+          ],
+          "min_removals_to_erase_sign": 6,
+          "example_removals": [
+            84100003,
+            84200008,
+            84200025,
+            84100019,
+            84200000,
+            84200006
+          ],
+          "role": {
+            "ppo": {
+              "added": 5,
+              "lost": 10,
+              "net": -5
+            },
+            "br2": {
+              "added": 5,
+              "lost": 10,
+              "net": -5
+            },
+            "br3": {
+              "added": 5,
+              "lost": 9,
+              "net": -4
+            },
+            "raid": {
+              "added": 10,
+              "lost": 16,
+              "net": -6
+            }
+          },
+          "side": {
+            "red": {
+              "added": 10,
+              "lost": 21,
+              "net": -11
+            },
+            "white": {
+              "added": 15,
+              "lost": 24,
+              "net": -9
+            }
+          },
+          "different_opponents_same_side": {
+            "same": 59,
+            "opposite": 9,
+            "either": 142,
+            "pairs": 1440
+          },
+          "opposite_sides_same_opponent": {
+            "same": 0,
+            "opposite": 0,
+            "either": 70,
+            "pairs": 480
+          },
+          "strata": {
+            "fixed_0": {
+              "boards": 60,
+              "interventions": 118,
+              "added": 8,
+              "lost": 17,
+              "net": -9
+            },
+            "noise_0": {
+              "boards": 44,
+              "interventions": 84,
+              "added": 13,
+              "lost": 20,
+              "net": -7
+            },
+            "noise_1": {
+              "boards": 16,
+              "interventions": 37,
+              "added": 4,
+              "lost": 8,
+              "net": -4
+            }
+          },
+          "interventions": 239,
+          "different_request_after_end": 0
+        }
+      },
+      "overlap": {
+        "same_first": {
+          "n": 174,
+          "occupied": {
+            "added": 22,
+            "lost": 37,
+            "net": -15
+          },
+          "glide": {
+            "added": 21,
+            "lost": 37,
+            "net": -16
+          },
+          "same": 56,
+          "opposite": 0,
+          "either": 61,
+          "pairs": 174
+        },
+        "different_first": {
+          "n": 63,
+          "occupied": {
+            "added": 6,
+            "lost": 8,
+            "net": -2
+          },
+          "glide": {
+            "added": 4,
+            "lost": 8,
+            "net": -4
+          },
+          "same": 4,
+          "opposite": 0,
+          "either": 22,
+          "pairs": 63
+        },
+        "occupied_only": {
+          "n": 67,
+          "occupied": {
+            "added": 4,
+            "lost": 4,
+            "net": 0
+          },
+          "glide": {
+            "added": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "same": 0,
+          "opposite": 0,
+          "either": 8,
+          "pairs": 67
+        },
+        "glide_only": {
+          "n": 2,
+          "occupied": {
+            "added": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "glide": {
+            "added": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "same": 0,
+          "opposite": 0,
+          "either": 0,
+          "pairs": 2
+        }
+      }
+    },
+    "replication": {
+      "arms": {
+        "empty": {
+          "added": 8,
+          "lost": 6,
+          "net": 2,
+          "per_board": {
+            "-4": 1,
+            "-1": 2,
+            "0": 113,
+            "1": 2,
+            "3": 2
+          },
+          "positive": 4,
+          "negative": 3,
+          "cancelling": 0,
+          "leave_one_out_net": [
+            -1,
+            6
+          ],
+          "min_removals_to_erase_sign": 1,
+          "example_removals": [
+            85200050
+          ],
+          "role": {
+            "ppo": {
+              "added": 1,
+              "lost": 1,
+              "net": 0
+            },
+            "br2": {
+              "added": 2,
+              "lost": 1,
+              "net": 1
+            },
+            "br3": {
+              "added": 3,
+              "lost": 2,
+              "net": 1
+            },
+            "raid": {
+              "added": 2,
+              "lost": 2,
+              "net": 0
+            }
+          },
+          "side": {
+            "red": {
+              "added": 4,
+              "lost": 1,
+              "net": 3
+            },
+            "white": {
+              "added": 4,
+              "lost": 5,
+              "net": -1
+            }
+          },
+          "different_opponents_same_side": {
+            "same": 12,
+            "opposite": 0,
+            "either": 30,
+            "pairs": 1440
+          },
+          "opposite_sides_same_opponent": {
+            "same": 0,
+            "opposite": 0,
+            "either": 14,
+            "pairs": 480
+          },
+          "strata": {
+            "fixed_0": {
+              "boards": 60,
+              "interventions": 19,
+              "added": 0,
+              "lost": 6,
+              "net": -6
+            },
+            "noise_0": {
+              "boards": 39,
+              "interventions": 10,
+              "added": 0,
+              "lost": 0,
+              "net": 0
+            },
+            "noise_1": {
+              "boards": 21,
+              "interventions": 17,
+              "added": 8,
+              "lost": 0,
+              "net": 8
+            }
+          },
+          "interventions": 46,
+          "different_request_after_end": 0
+        },
+        "now": {
+          "added": 59,
+          "lost": 37,
+          "net": 22,
+          "per_board": {
+            "-4": 2,
+            "-3": 1,
+            "-2": 2,
+            "-1": 15,
+            "0": 70,
+            "1": 18,
+            "2": 5,
+            "3": 4,
+            "4": 3
+          },
+          "positive": 30,
+          "negative": 20,
+          "cancelling": 3,
+          "leave_one_out_net": [
+            18,
+            26
+          ],
+          "min_removals_to_erase_sign": 7,
+          "example_removals": [
+            85100008,
+            85200023,
+            85200041,
+            85100047,
+            85100052,
+            85200016,
+            85200059
+          ],
+          "role": {
+            "ppo": {
+              "added": 7,
+              "lost": 8,
+              "net": -1
+            },
+            "br2": {
+              "added": 10,
+              "lost": 5,
+              "net": 5
+            },
+            "br3": {
+              "added": 14,
+              "lost": 7,
+              "net": 7
+            },
+            "raid": {
+              "added": 28,
+              "lost": 17,
+              "net": 11
+            }
+          },
+          "side": {
+            "red": {
+              "added": 22,
+              "lost": 15,
+              "net": 7
+            },
+            "white": {
+              "added": 37,
+              "lost": 22,
+              "net": 15
+            }
+          },
+          "different_opponents_same_side": {
+            "same": 60,
+            "opposite": 5,
+            "either": 223,
+            "pairs": 1440
+          },
+          "opposite_sides_same_opponent": {
+            "same": 1,
+            "opposite": 3,
+            "either": 92,
+            "pairs": 480
+          },
+          "strata": {
+            "fixed_0": {
+              "boards": 60,
+              "interventions": 143,
+              "added": 27,
+              "lost": 18,
+              "net": 9
+            },
+            "noise_0": {
+              "boards": 39,
+              "interventions": 113,
+              "added": 19,
+              "lost": 11,
+              "net": 8
+            },
+            "noise_1": {
+              "boards": 21,
+              "interventions": 86,
+              "added": 13,
+              "lost": 8,
+              "net": 5
+            }
+          },
+          "interventions": 342,
+          "different_request_after_end": 0
+        },
+        "occupied": {
+          "added": 58,
+          "lost": 33,
+          "net": 25,
+          "per_board": {
+            "-4": 2,
+            "-3": 1,
+            "-2": 1,
+            "-1": 15,
+            "0": 70,
+            "1": 19,
+            "2": 5,
+            "3": 4,
+            "4": 3
+          },
+          "positive": 31,
+          "negative": 19,
+          "cancelling": 1,
+          "leave_one_out_net": [
+            21,
+            29
+          ],
+          "min_removals_to_erase_sign": 8,
+          "example_removals": [
+            85100008,
+            85200023,
+            85200041,
+            85100047,
+            85100052,
+            85200016,
+            85200059,
+            85100005
+          ],
+          "role": {
+            "ppo": {
+              "added": 7,
+              "lost": 6,
+              "net": 1
+            },
+            "br2": {
+              "added": 10,
+              "lost": 4,
+              "net": 6
+            },
+            "br3": {
+              "added": 14,
+              "lost": 5,
+              "net": 9
+            },
+            "raid": {
+              "added": 27,
+              "lost": 18,
+              "net": 9
+            }
+          },
+          "side": {
+            "red": {
+              "added": 22,
+              "lost": 15,
+              "net": 7
+            },
+            "white": {
+              "added": 36,
+              "lost": 18,
+              "net": 18
+            }
+          },
+          "different_opponents_same_side": {
+            "same": 57,
+            "opposite": 1,
+            "either": 215,
+            "pairs": 1440
+          },
+          "opposite_sides_same_opponent": {
+            "same": 1,
+            "opposite": 4,
+            "either": 86,
+            "pairs": 480
+          },
+          "strata": {
+            "fixed_0": {
+              "boards": 60,
+              "interventions": 129,
+              "added": 27,
+              "lost": 16,
+              "net": 11
+            },
+            "noise_0": {
+              "boards": 39,
+              "interventions": 108,
+              "added": 19,
+              "lost": 10,
+              "net": 9
+            },
+            "noise_1": {
+              "boards": 21,
+              "interventions": 79,
+              "added": 12,
+              "lost": 7,
+              "net": 5
+            }
+          },
+          "interventions": 316,
+          "different_request_after_end": 0
+        },
+        "glide": {
+          "added": 56,
+          "lost": 30,
+          "net": 26,
+          "per_board": {
+            "-4": 1,
+            "-3": 1,
+            "-2": 3,
+            "-1": 12,
+            "0": 76,
+            "1": 16,
+            "2": 3,
+            "3": 4,
+            "4": 3,
+            "5": 1
+          },
+          "positive": 27,
+          "negative": 17,
+          "cancelling": 2,
+          "leave_one_out_net": [
+            21,
+            30
+          ],
+          "min_removals_to_erase_sign": 7,
+          "example_removals": [
+            85200008,
+            85200016,
+            85200023,
+            85200041,
+            85100017,
+            85100052,
+            85200019
+          ],
+          "role": {
+            "ppo": {
+              "added": 9,
+              "lost": 5,
+              "net": 4
+            },
+            "br2": {
+              "added": 13,
+              "lost": 6,
+              "net": 7
+            },
+            "br3": {
+              "added": 15,
+              "lost": 5,
+              "net": 10
+            },
+            "raid": {
+              "added": 19,
+              "lost": 14,
+              "net": 5
+            }
+          },
+          "side": {
+            "red": {
+              "added": 25,
+              "lost": 18,
+              "net": 7
+            },
+            "white": {
+              "added": 31,
+              "lost": 12,
+              "net": 19
+            }
+          },
+          "different_opponents_same_side": {
+            "same": 53,
+            "opposite": 1,
+            "either": 204,
+            "pairs": 1440
+          },
+          "opposite_sides_same_opponent": {
+            "same": 4,
+            "opposite": 3,
+            "either": 79,
+            "pairs": 480
+          },
+          "strata": {
+            "fixed_0": {
+              "boards": 60,
+              "interventions": 101,
+              "added": 19,
+              "lost": 10,
+              "net": 9
+            },
+            "noise_0": {
+              "boards": 39,
+              "interventions": 87,
+              "added": 19,
+              "lost": 9,
+              "net": 10
+            },
+            "noise_1": {
+              "boards": 21,
+              "interventions": 71,
+              "added": 18,
+              "lost": 11,
+              "net": 7
+            }
+          },
+          "interventions": 259,
+          "different_request_after_end": 0
+        }
+      },
+      "overlap": {
+        "same_first": {
+          "n": 163,
+          "occupied": {
+            "added": 33,
+            "lost": 15,
+            "net": 18
+          },
+          "glide": {
+            "added": 34,
+            "lost": 13,
+            "net": 21
+          },
+          "same": 43,
+          "opposite": 0,
+          "either": 52,
+          "pairs": 163
+        },
+        "different_first": {
+          "n": 92,
+          "occupied": {
+            "added": 16,
+            "lost": 10,
+            "net": 6
+          },
+          "glide": {
+            "added": 22,
+            "lost": 16,
+            "net": 6
+          },
+          "same": 15,
+          "opposite": 0,
+          "either": 49,
+          "pairs": 92
+        },
+        "occupied_only": {
+          "n": 61,
+          "occupied": {
+            "added": 9,
+            "lost": 8,
+            "net": 1
+          },
+          "glide": {
+            "added": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "same": 0,
+          "opposite": 0,
+          "either": 17,
+          "pairs": 61
+        },
+        "glide_only": {
+          "n": 4,
+          "occupied": {
+            "added": 0,
+            "lost": 0,
+            "net": 0
+          },
+          "glide": {
+            "added": 0,
+            "lost": 1,
+            "net": -1
+          },
+          "same": 0,
+          "opposite": 0,
+          "either": 1,
+          "pairs": 4
+        }
+      }
+    }
+  },
+  "shift": {
+    "empty": {
+      "shift_pp": 0.0,
+      "independent_board_interval95_pp": [
+        -1.458,
+        1.354
+      ],
+      "phase_comparisons": {
+        "fixed_0_0": {
+          "pairs": 60,
+          "old": -1,
+          "new": -6
+        },
+        "noise_0_0": {
+          "pairs": 31,
+          "old": 0,
+          "new": 0
+        },
+        "noise_0_1": {
+          "pairs": 13,
+          "old": 1,
+          "new": 8
+        },
+        "noise_1_0": {
+          "pairs": 8,
+          "old": 1,
+          "new": 0
+        },
+        "noise_1_1": {
+          "pairs": 8,
+          "old": 1,
+          "new": 0
+        }
+      },
+      "phase_signs": {
+        "same": 0,
+        "opposite": 0,
+        "either": 16,
+        "pairs": 120
+      }
+    },
+    "now": {
+      "shift_pp": 3.333,
+      "independent_board_interval95_pp": [
+        -0.625,
+        7.292
+      ],
+      "phase_comparisons": {
+        "fixed_0_0": {
+          "pairs": 60,
+          "old": 0,
+          "new": 9
+        },
+        "noise_0_0": {
+          "pairs": 31,
+          "old": 1,
+          "new": 3
+        },
+        "noise_0_1": {
+          "pairs": 13,
+          "old": -7,
+          "new": 8
+        },
+        "noise_1_0": {
+          "pairs": 8,
+          "old": -3,
+          "new": 5
+        },
+        "noise_1_1": {
+          "pairs": 8,
+          "old": -1,
+          "new": -3
+        }
+      },
+      "phase_signs": {
+        "same": 7,
+        "opposite": 11,
+        "either": 78,
+        "pairs": 120
+      }
+    },
+    "occupied": {
+      "shift_pp": 4.375,
+      "independent_board_interval95_pp": [
+        0.521,
+        8.229
+      ],
+      "phase_comparisons": {
+        "fixed_0_0": {
+          "pairs": 60,
+          "old": -2,
+          "new": 11
+        },
+        "noise_0_0": {
+          "pairs": 31,
+          "old": 0,
+          "new": 4
+        },
+        "noise_0_1": {
+          "pairs": 13,
+          "old": -9,
+          "new": 8
+        },
+        "noise_1_0": {
+          "pairs": 8,
+          "old": -4,
+          "new": 5
+        },
+        "noise_1_1": {
+          "pairs": 8,
+          "old": -2,
+          "new": -3
+        }
+      },
+      "phase_signs": {
+        "same": 6,
+        "opposite": 11,
+        "either": 72,
+        "pairs": 120
+      }
+    },
+    "glide": {
+      "shift_pp": 4.792,
+      "independent_board_interval95_pp": [
+        1.042,
+        8.646
+      ],
+      "phase_comparisons": {
+        "fixed_0_0": {
+          "pairs": 60,
+          "old": -9,
+          "new": 9
+        },
+        "noise_0_0": {
+          "pairs": 31,
+          "old": 0,
+          "new": 3
+        },
+        "noise_0_1": {
+          "pairs": 13,
+          "old": -7,
+          "new": 12
+        },
+        "noise_1_0": {
+          "pairs": 8,
+          "old": -1,
+          "new": 7
+        },
+        "noise_1_1": {
+          "pairs": 8,
+          "old": -3,
+          "new": -5
+        }
+      },
+      "phase_signs": {
+        "same": 3,
+        "opposite": 7,
+        "either": 66,
+        "pairs": 120
+      }
+    }
+  }
+}

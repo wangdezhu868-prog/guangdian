@@ -1,0 +1,608 @@
+{
+  "total": 1536,
+  "groups": {
+    "all": {
+      "n": 1536,
+      "scheduled": 1536,
+      "offers": 289,
+      "early": 217,
+      "late": 5,
+      "wins": {
+        "totals": [
+          863,
+          873
+        ],
+        "plus": 50,
+        "minus": 40,
+        "net": 10,
+        "pp": 0.651042,
+        "ci": [
+          -1.302083,
+          2.604167
+        ]
+      },
+      "flags": {
+        "totals": [
+          140,
+          133
+        ],
+        "plus": 16,
+        "minus": 23,
+        "net": -7,
+        "pp": -0.455729,
+        "ci": [
+          -2.083333,
+          0.976562
+        ]
+      }
+    },
+    "fixed": {
+      "n": 768,
+      "scheduled": 768,
+      "offers": 196,
+      "early": 178,
+      "late": 0,
+      "wins": {
+        "totals": [
+          440,
+          452
+        ],
+        "plus": 42,
+        "minus": 30,
+        "net": 12,
+        "pp": 1.5625,
+        "ci": [
+          -1.953125,
+          5.208333
+        ]
+      },
+      "flags": {
+        "totals": [
+          56,
+          53
+        ],
+        "plus": 15,
+        "minus": 18,
+        "net": -3,
+        "pp": -0.390625,
+        "ci": [
+          -3.515625,
+          2.34375
+        ]
+      }
+    },
+    "noise": {
+      "n": 768,
+      "scheduled": 768,
+      "offers": 93,
+      "early": 39,
+      "late": 5,
+      "wins": {
+        "totals": [
+          423,
+          421
+        ],
+        "plus": 8,
+        "minus": 10,
+        "net": -2,
+        "pp": -0.260417,
+        "ci": [
+          -1.953125,
+          1.432292
+        ]
+      },
+      "flags": {
+        "totals": [
+          84,
+          80
+        ],
+        "plus": 1,
+        "minus": 5,
+        "net": -4,
+        "pp": -0.520833,
+        "ci": [
+          -1.692708,
+          0.260417
+        ]
+      }
+    },
+    "red": {
+      "n": 768,
+      "scheduled": 768,
+      "offers": 193,
+      "early": 131,
+      "late": 4,
+      "wins": {
+        "totals": [
+          470,
+          475
+        ],
+        "plus": 27,
+        "minus": 22,
+        "net": 5,
+        "pp": 0.651042,
+        "ci": [
+          -2.473958,
+          3.776042
+        ]
+      },
+      "flags": {
+        "totals": [
+          67,
+          68
+        ],
+        "plus": 11,
+        "minus": 10,
+        "net": 1,
+        "pp": 0.130208,
+        "ci": [
+          -1.953125,
+          2.213542
+        ]
+      }
+    },
+    "white": {
+      "n": 768,
+      "scheduled": 768,
+      "offers": 96,
+      "early": 86,
+      "late": 1,
+      "wins": {
+        "totals": [
+          393,
+          398
+        ],
+        "plus": 23,
+        "minus": 18,
+        "net": 5,
+        "pp": 0.651042,
+        "ci": [
+          -2.34375,
+          3.645833
+        ]
+      },
+      "flags": {
+        "totals": [
+          73,
+          65
+        ],
+        "plus": 5,
+        "minus": 13,
+        "net": -8,
+        "pp": -1.041667,
+        "ci": [
+          -2.994792,
+          0.520833
+        ]
+      }
+    },
+    "ppo": {
+      "n": 384,
+      "scheduled": 384,
+      "offers": 75,
+      "early": 56,
+      "late": 2,
+      "wins": {
+        "totals": [
+          207,
+          204
+        ],
+        "plus": 10,
+        "minus": 13,
+        "net": -3,
+        "pp": -0.78125,
+        "ci": [
+          -3.125,
+          1.5625
+        ]
+      },
+      "flags": {
+        "totals": [
+          33,
+          28
+        ],
+        "plus": 2,
+        "minus": 7,
+        "net": -5,
+        "pp": -1.302083,
+        "ci": [
+          -3.125,
+          0.260417
+        ]
+      }
+    },
+    "br2": {
+      "n": 384,
+      "scheduled": 384,
+      "offers": 69,
+      "early": 55,
+      "late": 1,
+      "wins": {
+        "totals": [
+          222,
+          225
+        ],
+        "plus": 13,
+        "minus": 10,
+        "net": 3,
+        "pp": 0.78125,
+        "ci": [
+          -1.5625,
+          3.125
+        ]
+      },
+      "flags": {
+        "totals": [
+          32,
+          30
+        ],
+        "plus": 3,
+        "minus": 5,
+        "net": -2,
+        "pp": -0.520833,
+        "ci": [
+          -2.34375,
+          1.041667
+        ]
+      }
+    },
+    "br3": {
+      "n": 384,
+      "scheduled": 384,
+      "offers": 70,
+      "early": 53,
+      "late": 1,
+      "wins": {
+        "totals": [
+          223,
+          224
+        ],
+        "plus": 12,
+        "minus": 11,
+        "net": 1,
+        "pp": 0.260417,
+        "ci": [
+          -2.083333,
+          2.604167
+        ]
+      },
+      "flags": {
+        "totals": [
+          33,
+          32
+        ],
+        "plus": 5,
+        "minus": 6,
+        "net": -1,
+        "pp": -0.260417,
+        "ci": [
+          -2.083333,
+          1.5625
+        ]
+      }
+    },
+    "raid": {
+      "n": 384,
+      "scheduled": 384,
+      "offers": 75,
+      "early": 53,
+      "late": 1,
+      "wins": {
+        "totals": [
+          211,
+          220
+        ],
+        "plus": 15,
+        "minus": 6,
+        "net": 9,
+        "pp": 2.34375,
+        "ci": [
+          0.260417,
+          4.6875
+        ]
+      },
+      "flags": {
+        "totals": [
+          42,
+          43
+        ],
+        "plus": 6,
+        "minus": 5,
+        "net": 1,
+        "pp": 0.260417,
+        "ci": [
+          -1.5625,
+          2.083333
+        ]
+      }
+    }
+  },
+  "drift": [
+    0,
+    0
+  ],
+  "free_pass": 1314,
+  "rejected": 67,
+  "criteria": {
+    "complete": true,
+    "repeat": true,
+    "capacity": true,
+    "interval": false,
+    "flags": true,
+    "strata": false
+  },
+  "review": false,
+  "proof": {
+    "fixed": {
+      "ppo": {
+        "protocol": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+        "arm": "ppo",
+        "tag": "fixed",
+        "order": 0,
+        "digest": "9a13b30203855863f36123842dd1938b0058a538e28d6cc24ea4ff9bb0f911ea",
+        "engine": "5f8fb98411a300eb038f63dfba4e729654dbb14cc358924ae67188c34d1a61f3",
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "valid": 768,
+        "peaks": [
+          12875,
+          140,
+          0
+        ],
+        "requested": 0,
+        "seconds": 38.656,
+        "bounded": true,
+        "difference": {
+          "board": 0,
+          "side": 0,
+          "role": 0,
+          "params": 0,
+          "delay": 0,
+          "sensors": 0,
+          "qpos": 0,
+          "cmd": 0,
+          "skill": 0,
+          "active": 0,
+          "state": 0,
+          "tracks": 0,
+          "local": 0,
+          "score": 0,
+          "winner": 0,
+          "valid": 0,
+          "health": 0,
+          "foul_counts": 0,
+          "gold_time": 0,
+          "skill_usage": 0,
+          "gold_mask": 0,
+          "settled_q": 0,
+          "estimate": 0,
+          "route": 0
+        },
+        "repeat_wins": 440,
+        "repeat_flagged": 56
+      },
+      "ppo_repeat": {
+        "protocol": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+        "arm": "ppo_repeat",
+        "tag": "fixed",
+        "order": 3,
+        "digest": "9a13b30203855863f36123842dd1938b0058a538e28d6cc24ea4ff9bb0f911ea",
+        "engine": "5f8fb98411a300eb038f63dfba4e729654dbb14cc358924ae67188c34d1a61f3",
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "valid": 768,
+        "peaks": [
+          12875,
+          140,
+          0
+        ],
+        "requested": 0,
+        "seconds": 35.282,
+        "bounded": true
+      },
+      "g18": {
+        "protocol": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+        "arm": "g18",
+        "tag": "fixed",
+        "order": 1,
+        "digest": "cedffbe830be6967e68451532a54f08bd311d8cc10efed6090f753936514cdf2",
+        "engine": "5f8fb98411a300eb038f63dfba4e729654dbb14cc358924ae67188c34d1a61f3",
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "valid": 768,
+        "peaks": [
+          12778,
+          140,
+          0
+        ],
+        "requested": 178,
+        "seconds": 35.781,
+        "bounded": true,
+        "difference": {
+          "board": 0,
+          "side": 0,
+          "role": 0,
+          "params": 0,
+          "delay": 0,
+          "sensors": 0,
+          "qpos": 0,
+          "cmd": 0,
+          "skill": 0,
+          "active": 0,
+          "state": 0,
+          "tracks": 0,
+          "local": 0,
+          "score": 0,
+          "winner": 0,
+          "valid": 0,
+          "health": 0,
+          "foul_counts": 0,
+          "gold_time": 0,
+          "skill_usage": 0,
+          "gold_mask": 0,
+          "settled_q": 0,
+          "estimate": 0,
+          "route": 0,
+          "offered": 0,
+          "fast": 0,
+          "response": 0,
+          "expected": 0
+        },
+        "repeat_wins": 452,
+        "repeat_flagged": 53
+      },
+      "g18_repeat": {
+        "protocol": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+        "arm": "g18_repeat",
+        "tag": "fixed",
+        "order": 2,
+        "digest": "cedffbe830be6967e68451532a54f08bd311d8cc10efed6090f753936514cdf2",
+        "engine": "5f8fb98411a300eb038f63dfba4e729654dbb14cc358924ae67188c34d1a61f3",
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "valid": 768,
+        "peaks": [
+          12778,
+          140,
+          0
+        ],
+        "requested": 178,
+        "seconds": 35.219,
+        "bounded": true
+      }
+    },
+    "noise": {
+      "ppo": {
+        "protocol": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+        "arm": "ppo",
+        "tag": "noise",
+        "order": 1,
+        "digest": "96ad398fe1123ee82f7e7742bfce9c87c690b9fa6a57754e0e5f50063b1e9575",
+        "engine": "5f8fb98411a300eb038f63dfba4e729654dbb14cc358924ae67188c34d1a61f3",
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "valid": 768,
+        "peaks": [
+          11653,
+          160,
+          0
+        ],
+        "requested": 0,
+        "seconds": 38.937,
+        "bounded": true,
+        "difference": {
+          "board": 0,
+          "side": 0,
+          "role": 0,
+          "params": 0,
+          "delay": 0,
+          "sensors": 0,
+          "qpos": 0,
+          "cmd": 0,
+          "skill": 0,
+          "active": 0,
+          "state": 0,
+          "tracks": 0,
+          "local": 0,
+          "score": 0,
+          "winner": 0,
+          "valid": 0,
+          "health": 0,
+          "foul_counts": 0,
+          "gold_time": 0,
+          "skill_usage": 0,
+          "gold_mask": 0,
+          "settled_q": 0,
+          "estimate": 0,
+          "route": 0
+        },
+        "repeat_wins": 423,
+        "repeat_flagged": 84
+      },
+      "ppo_repeat": {
+        "protocol": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+        "arm": "ppo_repeat",
+        "tag": "noise",
+        "order": 2,
+        "digest": "96ad398fe1123ee82f7e7742bfce9c87c690b9fa6a57754e0e5f50063b1e9575",
+        "engine": "5f8fb98411a300eb038f63dfba4e729654dbb14cc358924ae67188c34d1a61f3",
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "valid": 768,
+        "peaks": [
+          11653,
+          160,
+          0
+        ],
+        "requested": 0,
+        "seconds": 38.844,
+        "bounded": true
+      },
+      "g18": {
+        "protocol": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+        "arm": "g18",
+        "tag": "noise",
+        "order": 0,
+        "digest": "d790ba63ac29a1fcd0e74e279b47daa43a91c6fc7f3af2c6296e20b7d70ed7da",
+        "engine": "5f8fb98411a300eb038f63dfba4e729654dbb14cc358924ae67188c34d1a61f3",
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "valid": 768,
+        "peaks": [
+          11696,
+          160,
+          0
+        ],
+        "requested": 44,
+        "seconds": 40.422,
+        "bounded": true,
+        "difference": {
+          "board": 0,
+          "side": 0,
+          "role": 0,
+          "params": 0,
+          "delay": 0,
+          "sensors": 0,
+          "qpos": 0,
+          "cmd": 0,
+          "skill": 0,
+          "active": 0,
+          "state": 0,
+          "tracks": 0,
+          "local": 0,
+          "score": 0,
+          "winner": 0,
+          "valid": 0,
+          "health": 0,
+          "foul_counts": 0,
+          "gold_time": 0,
+          "skill_usage": 0,
+          "gold_mask": 0,
+          "settled_q": 0,
+          "estimate": 0,
+          "route": 0,
+          "offered": 0,
+          "fast": 0,
+          "response": 0,
+          "expected": 0
+        },
+        "repeat_wins": 421,
+        "repeat_flagged": 80
+      },
+      "g18_repeat": {
+        "protocol": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+        "arm": "g18_repeat",
+        "tag": "noise",
+        "order": 3,
+        "digest": "d790ba63ac29a1fcd0e74e279b47daa43a91c6fc7f3af2c6296e20b7d70ed7da",
+        "engine": "5f8fb98411a300eb038f63dfba4e729654dbb14cc358924ae67188c34d1a61f3",
+        "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "valid": 768,
+        "peaks": [
+          11696,
+          160,
+          0
+        ],
+        "requested": 44,
+        "seconds": 40.75,
+        "bounded": true
+      }
+    }
+  },
+  "protocol": "dd13f441b5c5281fbc675b428bb724be49de420ab7b854fc8c940fff5b4473a5",
+  "engine": "5f8fb98411a300eb038f63dfba4e729654dbb14cc358924ae67188c34d1a61f3",
+  "rows": "79b4585762c94c159cc93d190f4a8a004748fd49d9bc8e02a034feb036772884"
+}

@@ -1,0 +1,88 @@
+{
+  "sets": {
+    "standard": [
+      22000000,
+      false,
+      96
+    ],
+    "random": [
+      22010000,
+      true,
+      96
+    ]
+  },
+  "versions": {
+    "relay_protocol.py": "d91912a07c3bf757f3d3ebb4882f06c7a4025dbefe6a5448e76b3ef35fabc11b",
+    "pulse_arena.py": "bc7f6f7970d1f442a58cfd66fcd4d2da8160191cd97d6887bd08472ef7c21a03",
+    "pulse_forest.py": "e79b56aa991e7221c73720f86b4c76d95cb077d16b6aaea69c5d382e7c6fab18",
+    "watch_alt.py": "2ab13bc4e60a8857dd9f23a6c63254da09099912b05a1beb352931d1927d7638",
+    "end_actions.py": "db8088cb270a0c1e578de1d085c21c4360e90cc1d70e144903de65a8b01cc247",
+    "mind_features.py": "e815c9bf0eae22bd268965add87f9e52d7b78b66e795b67d799ef2ba7f793656",
+    "watch_metric.py": "c6d6411227858a1d4d265cee1c73adfa4823df5ecf9c8ced92d79eef8c1b126a"
+  },
+  "parent": "aa61ab87a1bf76937fe6ea28b670cb161c909d44ca1cf289cef40a506ef5f92e",
+  "observer": "fda034d6c75ced23bb790947e138ffb6a294177053ea881142746ceb41ca69a7",
+  "evidence": "d4085653d49acc358f2db3112fa1507863d904eaefc5ca2857c6573b8c10139b",
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender",
+    "read",
+    "press",
+    "chase",
+    "returner"
+  ],
+  "arms": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "original": "At 102s old fresh guarding score margin less than -.14 forces probe. Otherwise untouched.",
+  "treatment": "If and only if original would stay, guarding and fresh, and frozen original tree argmax is direct with positive gain at 102, replace stay by direct. Everything else unchanged. No intervention at 78. No second override for either main policy. Both use the same DWA on release.",
+  "primary": "External mixed both sets. Shared actual gold on regulation ties. Matched positive wins on all valid old and direct-control pairs. Identical action shares exact branch. Board-stratified paired bootstrap 16384, 95%. Require lower>0 and no increase in games with added warning since 102s. Repeat-stay drift and per-environment separately.",
+  "secondary": "Read, old and selective. Internal 4 roles, use regulation points only. On complete eight forks, also evaluate future decisions. Train continuation on standard only. Never use random results to fit.",
+  "times": [
+    102.0,
+    105.0
+  ],
+  "second": [
+    "continue",
+    "raid",
+    "deliver"
+  ],
+  "labels": "Opponent direction and turn under each option at +1.2/3/6s. Real logs, commands and scores held out of action selection."
+}

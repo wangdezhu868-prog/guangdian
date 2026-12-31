@@ -1,0 +1,98 @@
+{
+  "gate": "tree_safe",
+  "ranking": {
+    "static": {
+      "gain": 0.0,
+      "exits": 0,
+      "eligible": true
+    },
+    "timer90": {
+      "gain": -7.0,
+      "exits": 152,
+      "eligible": false
+    },
+    "timer99": {
+      "gain": -4.5,
+      "exits": 153,
+      "eligible": false
+    },
+    "timer105": {
+      "gain": -9.5,
+      "exits": 155,
+      "eligible": false
+    },
+    "timer108": {
+      "gain": -18.0,
+      "exits": 155,
+      "eligible": false
+    },
+    "timer110.4": {
+      "gain": -16.0,
+      "exits": 155,
+      "eligible": false
+    },
+    "timer112.5": {
+      "gain": -29.0,
+      "exits": 156,
+      "eligible": false
+    },
+    "depleted": {
+      "gain": 8.0,
+      "exits": 50,
+      "eligible": true
+    },
+    "returns": {
+      "gain": 3.0,
+      "exits": 37,
+      "eligible": false
+    },
+    "posterior": {
+      "gain": 4.0,
+      "exits": 25,
+      "eligible": false
+    },
+    "logistic": {
+      "gain": -2.0,
+      "exits": 85,
+      "eligible": false
+    },
+    "tree": {
+      "gain": 10.0,
+      "exits": 55,
+      "eligible": true
+    },
+    "logistic_safe": {
+      "gain": 1.0,
+      "exits": 17,
+      "eligible": true
+    },
+    "tree_safe": {
+      "gain": 11.0,
+      "exits": 53,
+      "eligible": true
+    },
+    "lsm": {
+      "gain": -6.0,
+      "exits": 73,
+      "eligible": false
+    },
+    "lsm_safe": {
+      "gain": -3.0,
+      "exits": 18,
+      "eligible": false
+    }
+  },
+  "weights_sha256": "65503494b5690f033a2de756c2faf23f57f64fb6aaac7fc2d86b4dfabcf052d1",
+  "code": {
+    "exit_gates": "bd665c5ac59fd194db6abedc86f20c6e6cbfe07397d0ac1ce7ea4236c5309452",
+    "exit_fit": "f8e8b0d008991b5f6467788710591f775e126c6a3d925f0265d08ab6561b363a",
+    "exit_decide": "491c4f01054920a43a87e3a7ae97a9b7a641557234b79d2e665d2c892e38c3ef",
+    "exit_stats": "5d4f58b9974cf21528eb160053702405b44ec1582198002effab51b7075f0735"
+  },
+  "inputs": {
+    "train": "dfc135a1a1fbca6ea55ba2d939d51ae2343cb27260ad4dc4e2b7bc53921d374d",
+    "train_dr": "256bc8d05024317b755ce006075210f2960f8cbedac85869093048272c9f47a6",
+    "select": "d0a19393db06cb6923e3c3a13626849d204dacbfb5d64b3f71a07e40e3154611",
+    "select_dr": "1851845763bdbbbbb2b922e0faa3657941c81f1d81b7c9949b3c15150aba7c3b"
+  }
+}

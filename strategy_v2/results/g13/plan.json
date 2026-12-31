@@ -1,0 +1,78 @@
+{
+  "seeds": {
+    "main_A": 29710000,
+    "main_B": 29710000,
+    "random_A": 29710000,
+    "random_B": 29710000
+  },
+  "domains": [
+    "main",
+    "random"
+  ],
+  "bases": [
+    "ppo",
+    "vision"
+  ],
+  "dr": 29719003,
+  "starts": 480,
+  "layouts": 48,
+  "opponents": [
+    "ppo",
+    "br2",
+    "br3",
+    "raid",
+    "buzzer"
+  ],
+  "arms": [
+    "baseline",
+    "repeat",
+    "spoil"
+  ],
+  "decision_tick": 28,
+  "skill": 11,
+  "inputs": [
+    "known",
+    "warn",
+    "geometry",
+    "both",
+    "feasible",
+    "fresh",
+    "request"
+  ],
+  "scheme": "A/B x same 48 base boards in both domains x 5 opponents x 2 roles. 294 mm square, fixed heading, shared localization and camera rival. G12 reset and first-goal rules.",
+  "primary": "Pure PPO. At 4.20s, intervene once if live, observed rival leads nearest own-color disk distance to scoring rectangle by >100mm, the frozen G12 geometry warning is present, skill11 feasible in best_aff AND policy mask, neither active nor already proposed. Reuse existing route and executor. Next tick restore normal policy. Compare pure wins by 60 s to FIRST baseline, with unchanged starts inheriting that result.",
+  "secondary": "Separate run with G11 visual prefix, no G12 veto: t20 OR t24 reroute at most once before fork. Exact same 4.20s test within its own baseline. Never use a secondary result as the primary.",
+  "estimand": "Paired pure-win change across ALL starts. Also check reference repeat on requests and raw branch drift. Any own simulation foul flag counts once per game. Report A/B, colors, physics, opponent and rotated A-red/B-white and B-red/A-white contrasts.",
+  "inference": {
+    "cluster": "Complete base seed across both domains, both orientations, every role/rival and all 3 arms. Exclude entire seed if incomplete.",
+    "seed": 240129,
+    "draws": 16384,
+    "quantile": [
+      0.025,
+      0.975
+    ]
+  },
+  "eligibility": "Primary only, no auto deployment. 48 complete seeds, paired 95% lower >0, positive standard, randomized, red, white, A and B gains, no increase in total flagged games and nonnegative versus repeat where requested.",
+  "simulator": "4d6eea026bec0d91c6d9881da62247182f407246176d38257e21d1672462db67",
+  "files": {
+    "g13_plan.py": "1dec29316f4d18c8ce270ac3028c9eb9db31b22e51b3579db6b1e1029f3fda5d",
+    "g13_policy.py": "60545c750a6b87b1eb0011a11a72f87ee5662418921237de9507034f250bb38f",
+    "g13_gpu.py": "29800a02825e707a3e978e455c15fae27a6cadcb0bbc12558000f9bcefb5c1c6",
+    "g13_audit.py": "16791803a717a2abb980162ad7d282c06c436b46b929645d5e5b6ab038ac48f7",
+    "g13_report.py": "15e5ca01c67495860768d75b2c76b8307793ba2dfc1ee028699834f3915e7797",
+    "g13_check.py": "4361579442fc3fa124385ccdf9a009de9310938909352a57d46003a1b9b208c9",
+    "g13_run.py": "caf5aa69a92a344f3d7e3f2d31c2e385433918b647b0a4bc0c4e4c7ec18b807d",
+    "g13_preflight.py": "e5b51acd2f5b9216cc11013d093052343b3bd8a6db474d87a5dffd66035b564c",
+    "g12_audit.py": "a90666e508aba3272ac6406b7b5812b8b6fe5607110e38bb7e9b459a470ba00d",
+    "g12_report.py": "52d7eab759b5a97efe54b53d6ea19568060e4ae5bed2c4a2ef9473854a0c03da",
+    "g9_gpu.py": "99dafb6587b6534d5c3d12fc74612bd8c5851f232fe99be3fb249fb4313e8128",
+    "g11_policy.py": "f2833b08925bde614b7be348f6d71e1e94e1455fbaf823e980a4e1d74d3f5169",
+    "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+    "results/g12/brief/prior.json": "868b72976442ec10ea14821aeb7a0f859257e4dfa464a065b75f4cbdd365381a",
+    "results/g11_audit/mirror.py": "3eeaaf102b6d01c153e0b2c924dffa19095a698d850784370313aefab6ab38f8",
+    "g13_portable.py": "14c50d19ca15a992a311a889a315eba7eb13c5bcc3a2c004d1fa6b2a9915d7fe",
+    "portable/skills.py": "bfd3f150ca2ca2ea73444066fa74fa963c999b7f1fdc4de83bda5d3acdf022b4",
+    "portable/obs_builder.py": "aa69f08641cdbf2117ccec69d00334a9a02ffe77c7979388b508bd5a4410dc3c",
+    "portable/belief.py": "9b2338427a750ab2b49e0a891d6a023e4a0df4a5022c37bc57b49642155e80d3"
+  }
+}

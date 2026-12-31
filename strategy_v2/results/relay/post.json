@@ -1,0 +1,1310 @@
+{
+  "source": "80baaacbf68947a4cb50f34f17398998b0adcce2d7170c8b53045aa69ae4ff1e",
+  "report": "1dc742b14d139593954b64a29e47c222551b91b5abed78ce70c5aae33d182af0",
+  "warning": "Post-hoc only. Changed direction at 108 s uses both simulator branches, unavailable in deployment.",
+  "groups": {
+    "all": {
+      "n": 152,
+      "flip": 12,
+      "plus": 18,
+      "minus": 20,
+      "gain": -2.0,
+      "predicted": 8.195934295654297,
+      "net": -2
+    },
+    "probe": {
+      "n": 90,
+      "flip": 12,
+      "plus": 17,
+      "minus": 17,
+      "gain": 0.0,
+      "predicted": 5.847365379333496,
+      "net": 0
+    },
+    "direct": {
+      "n": 62,
+      "flip": 0,
+      "plus": 1,
+      "minus": 3,
+      "gain": -2.0,
+      "predicted": 2.348569631576538,
+      "net": -2
+    },
+    "clear": {
+      "n": 122,
+      "flip": 9,
+      "plus": 17,
+      "minus": 16,
+      "gain": 1.5,
+      "predicted": 6.589051723480225,
+      "net": 1
+    },
+    "deliver": {
+      "n": 30,
+      "flip": 3,
+      "plus": 1,
+      "minus": 4,
+      "gain": -3.5,
+      "predicted": 1.6068832874298096,
+      "net": -3
+    },
+    "first_changed": {
+      "n": 36,
+      "flip": 6,
+      "plus": 6,
+      "minus": 7,
+      "gain": 0.0,
+      "predicted": 2.5456016063690186,
+      "net": -1
+    },
+    "first_same": {
+      "n": 116,
+      "flip": 6,
+      "plus": 12,
+      "minus": 13,
+      "gain": -2.0,
+      "predicted": 5.650333881378174,
+      "net": -1
+    },
+    "second_changed": {
+      "n": 12,
+      "flip": 12,
+      "plus": 2,
+      "minus": 5,
+      "gain": -3.0,
+      "predicted": 0.7342425584793091,
+      "net": -3
+    },
+    "second_same": {
+      "n": 140,
+      "flip": 0,
+      "plus": 16,
+      "minus": 15,
+      "gain": 1.0,
+      "predicted": 7.461692810058594,
+      "net": 1
+    },
+    "high_shift": {
+      "n": 0,
+      "flip": 0,
+      "plus": 0,
+      "minus": 0,
+      "gain": 0.0,
+      "predicted": 0.0,
+      "net": 0
+    },
+    "low_shift": {
+      "n": 152,
+      "flip": 12,
+      "plus": 18,
+      "minus": 20,
+      "gain": -2.0,
+      "predicted": 8.195934295654297,
+      "net": -2
+    },
+    "early_draw": {
+      "n": 15,
+      "flip": 1,
+      "plus": 1,
+      "minus": 3,
+      "gain": -1.0,
+      "predicted": 0.8295106291770935,
+      "net": -2
+    },
+    "late_draw": {
+      "n": 29,
+      "flip": 3,
+      "plus": 9,
+      "minus": 3,
+      "gain": 5.0,
+      "predicted": 1.855963945388794,
+      "net": 6
+    },
+    "1_1": {
+      "n": 75,
+      "flip": 9,
+      "plus": 16,
+      "minus": 15,
+      "gain": 1.5,
+      "predicted": 4.92043399810791,
+      "net": 1
+    },
+    "1_2": {
+      "n": 15,
+      "flip": 3,
+      "plus": 1,
+      "minus": 2,
+      "gain": -1.5,
+      "predicted": 0.9269312024116516,
+      "net": -1
+    },
+    "2_1": {
+      "n": 47,
+      "flip": 0,
+      "plus": 1,
+      "minus": 1,
+      "gain": 0.0,
+      "predicted": 1.6686174869537354,
+      "net": 0
+    },
+    "2_2": {
+      "n": 15,
+      "flip": 0,
+      "plus": 0,
+      "minus": 2,
+      "gain": -2.0,
+      "predicted": 0.6799521446228027,
+      "net": -2
+    }
+  },
+  "transitions": {
+    "win_lose": 14,
+    "lose_tie": 9,
+    "win_tie": 3,
+    "tie_lose": 3,
+    "lose_win": 8,
+    "tie_win": 1
+  },
+  "rows": [
+    {
+      "board": 22010000,
+      "role": "buzzer",
+      "side": 1,
+      "first": 1,
+      "next": 2,
+      "delta": -1,
+      "estimated": 0.09070814400911331,
+      "prior_direction": 1,
+      "actual_direction": 4,
+      "next_stay": 2,
+      "next_changed": 1,
+      "predicted_change": 0.3438614308834076,
+      "keep": {
+        "score": [
+          24,
+          14
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          22,
+          27
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010013,
+      "role": "buzzer",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.07531736046075821,
+      "prior_direction": 3,
+      "actual_direction": 4,
+      "next_stay": 3,
+      "next_changed": 1,
+      "predicted_change": 0.17470355331897736,
+      "keep": {
+        "score": [
+          0,
+          17
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010014,
+      "role": "buzzer",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.12549017369747162,
+      "prior_direction": 3,
+      "actual_direction": 2,
+      "next_stay": 4,
+      "next_changed": 4,
+      "predicted_change": 0.06915292888879776,
+      "keep": {
+        "score": [
+          2,
+          0
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": false,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010040,
+      "role": "buzzer",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.06918253004550934,
+      "prior_direction": 4,
+      "actual_direction": 4,
+      "next_stay": 1,
+      "next_changed": 1,
+      "predicted_change": 0.2239670753479004,
+      "keep": {
+        "score": [
+          6,
+          0
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          6,
+          6
+        ],
+        "win": false,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010041,
+      "role": "buzzer",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.036102041602134705,
+      "prior_direction": 4,
+      "actual_direction": 4,
+      "next_stay": 4,
+      "next_changed": 0,
+      "predicted_change": 0.13177300989627838,
+      "keep": {
+        "score": [
+          3,
+          0
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          17
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010059,
+      "role": "buzzer",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.09231884777545929,
+      "prior_direction": 2,
+      "actual_direction": 2,
+      "next_stay": 3,
+      "next_changed": 3,
+      "predicted_change": 0.058748286217451096,
+      "keep": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      },
+      "switch": {
+        "score": [
+          0,
+          9
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010072,
+      "role": "buzzer",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.050390150398015976,
+      "prior_direction": 4,
+      "actual_direction": 4,
+      "next_stay": 1,
+      "next_changed": 1,
+      "predicted_change": 0.18703286349773407,
+      "keep": {
+        "score": [
+          3,
+          22
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          5,
+          0
+        ],
+        "win": true,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010085,
+      "role": "buzzer",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.037826862186193466,
+      "prior_direction": 4,
+      "actual_direction": 4,
+      "next_stay": 4,
+      "next_changed": 4,
+      "predicted_change": 0.10827037692070007,
+      "keep": {
+        "score": [
+          11,
+          0
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          8
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010088,
+      "role": "buzzer",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.0798591822385788,
+      "prior_direction": 2,
+      "actual_direction": 3,
+      "next_stay": 0,
+      "next_changed": 1,
+      "predicted_change": 0.1563856601715088,
+      "keep": {
+        "score": [
+          1,
+          0
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          1,
+          5
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010095,
+      "role": "buzzer",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.13915054500102997,
+      "prior_direction": 2,
+      "actual_direction": 2,
+      "next_stay": 4,
+      "next_changed": 4,
+      "predicted_change": 0.05765031650662422,
+      "keep": {
+        "score": [
+          0,
+          3
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010005,
+      "role": "br3",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.11995961517095566,
+      "prior_direction": 3,
+      "actual_direction": 2,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.12585382163524628,
+      "keep": {
+        "score": [
+          3,
+          0
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          16
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010014,
+      "role": "br3",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.0933738574385643,
+      "prior_direction": 2,
+      "actual_direction": 2,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.05059698224067688,
+      "keep": {
+        "score": [
+          0,
+          3
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          7,
+          3
+        ],
+        "win": true,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010033,
+      "role": "br3",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.0505780428647995,
+      "prior_direction": 1,
+      "actual_direction": 1,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.27086585760116577,
+      "keep": {
+        "score": [
+          3,
+          0
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          20
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010049,
+      "role": "br3",
+      "side": 1,
+      "first": 1,
+      "next": 2,
+      "delta": -1,
+      "estimated": 0.04099109023809433,
+      "prior_direction": 2,
+      "actual_direction": 4,
+      "next_stay": 2,
+      "next_changed": 3,
+      "predicted_change": 0.21903903782367706,
+      "keep": {
+        "score": [
+          8,
+          7
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          8
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010063,
+      "role": "br3",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.06495048850774765,
+      "prior_direction": 3,
+      "actual_direction": 3,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.24363787472248077,
+      "keep": {
+        "score": [
+          0,
+          0
+        ],
+        "win": false,
+        "draw": true
+      },
+      "switch": {
+        "score": [
+          20,
+          1
+        ],
+        "win": true,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010072,
+      "role": "br3",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.04239705204963684,
+      "prior_direction": 1,
+      "actual_direction": 1,
+      "next_stay": 4,
+      "next_changed": 4,
+      "predicted_change": 0.08662842959165573,
+      "keep": {
+        "score": [
+          0,
+          6
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010006,
+      "role": "ppo",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.12843945622444153,
+      "prior_direction": 4,
+      "actual_direction": 2,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.04693834111094475,
+      "keep": {
+        "score": [
+          11,
+          12
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          11,
+          0
+        ],
+        "win": true,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010007,
+      "role": "ppo",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.028759796172380447,
+      "prior_direction": 1,
+      "actual_direction": 1,
+      "next_stay": 3,
+      "next_changed": 3,
+      "predicted_change": 0.11177171021699905,
+      "keep": {
+        "score": [
+          0,
+          10
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010013,
+      "role": "ppo",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.06057993695139885,
+      "prior_direction": 2,
+      "actual_direction": 3,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.14922980964183807,
+      "keep": {
+        "score": [
+          0,
+          15
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010020,
+      "role": "ppo",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.030697960406541824,
+      "prior_direction": 1,
+      "actual_direction": 1,
+      "next_stay": 4,
+      "next_changed": 4,
+      "predicted_change": 0.12835514545440674,
+      "keep": {
+        "score": [
+          4,
+          0
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          2,
+          11
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010045,
+      "role": "ppo",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.09776648879051208,
+      "prior_direction": 2,
+      "actual_direction": 2,
+      "next_stay": 2,
+      "next_changed": 3,
+      "predicted_change": 0.12130734324455261,
+      "keep": {
+        "score": [
+          0,
+          11
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          18,
+          11
+        ],
+        "win": true,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010095,
+      "role": "ppo",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.02766386605799198,
+      "prior_direction": 2,
+      "actual_direction": 2,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.10496362298727036,
+      "keep": {
+        "score": [
+          1,
+          11
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          3,
+          3
+        ],
+        "win": true,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010033,
+      "role": "raid",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.06724561005830765,
+      "prior_direction": 4,
+      "actual_direction": 4,
+      "next_stay": 1,
+      "next_changed": 1,
+      "predicted_change": 0.09484168887138367,
+      "keep": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      },
+      "switch": {
+        "score": [
+          0,
+          1
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010076,
+      "role": "raid",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.04754524305462837,
+      "prior_direction": 4,
+      "actual_direction": 4,
+      "next_stay": 0,
+      "next_changed": 1,
+      "predicted_change": 0.21372966468334198,
+      "keep": {
+        "score": [
+          2,
+          1
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          4
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010087,
+      "role": "raid",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.17147094011306763,
+      "prior_direction": 2,
+      "actual_direction": 2,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.09149616211652756,
+      "keep": {
+        "score": [
+          0,
+          3
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010006,
+      "role": "br2",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.10158878564834595,
+      "prior_direction": 2,
+      "actual_direction": 2,
+      "next_stay": 4,
+      "next_changed": 4,
+      "predicted_change": 0.06962650269269943,
+      "keep": {
+        "score": [
+          6,
+          0
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": false,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010018,
+      "role": "br2",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.0358249731361866,
+      "prior_direction": 4,
+      "actual_direction": 1,
+      "next_stay": 4,
+      "next_changed": 4,
+      "predicted_change": 0.12649554014205933,
+      "keep": {
+        "score": [
+          4,
+          8
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          4,
+          2
+        ],
+        "win": true,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010037,
+      "role": "br2",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.12663821876049042,
+      "prior_direction": 1,
+      "actual_direction": 2,
+      "next_stay": 1,
+      "next_changed": 1,
+      "predicted_change": 0.11839649081230164,
+      "keep": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      },
+      "switch": {
+        "score": [
+          2,
+          8
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010082,
+      "role": "br2",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.12284546345472336,
+      "prior_direction": 3,
+      "actual_direction": 2,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.08429848402738571,
+      "keep": {
+        "score": [
+          5,
+          17
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          5,
+          0
+        ],
+        "win": true,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010041,
+      "role": "shadow",
+      "side": 1,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.03055894561111927,
+      "prior_direction": 2,
+      "actual_direction": 4,
+      "next_stay": 4,
+      "next_changed": 4,
+      "predicted_change": 0.17654545605182648,
+      "keep": {
+        "score": [
+          7,
+          5
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          7,
+          11
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010058,
+      "role": "shadow",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.06138350069522858,
+      "prior_direction": 2,
+      "actual_direction": 2,
+      "next_stay": 3,
+      "next_changed": 3,
+      "predicted_change": 0.04329415038228035,
+      "keep": {
+        "score": [
+          0,
+          14
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          16,
+          0
+        ],
+        "win": true,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010065,
+      "role": "shadow",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.10151904821395874,
+      "prior_direction": 2,
+      "actual_direction": 2,
+      "next_stay": 2,
+      "next_changed": 2,
+      "predicted_change": 0.05847722291946411,
+      "keep": {
+        "score": [
+          12,
+          4
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          4
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010001,
+      "role": "mirror",
+      "side": 0,
+      "first": 2,
+      "next": 2,
+      "delta": -1,
+      "estimated": 0.0801706314086914,
+      "prior_direction": 0,
+      "actual_direction": 0,
+      "next_stay": 0,
+      "next_changed": 0,
+      "predicted_change": 0.008620381355285645,
+      "keep": {
+        "score": [
+          14,
+          8
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          4,
+          8
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010020,
+      "role": "mirror",
+      "side": 1,
+      "first": 2,
+      "next": 2,
+      "delta": -1,
+      "estimated": 0.044528283178806305,
+      "prior_direction": 0,
+      "actual_direction": 0,
+      "next_stay": 0,
+      "next_changed": 0,
+      "predicted_change": 0.004668941255658865,
+      "keep": {
+        "score": [
+          9,
+          7
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          4,
+          7
+        ],
+        "win": false,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010008,
+      "role": "defender",
+      "side": 1,
+      "first": 1,
+      "next": 2,
+      "delta": 1,
+      "estimated": 0.11235640197992325,
+      "prior_direction": 3,
+      "actual_direction": 2,
+      "next_stay": 3,
+      "next_changed": 3,
+      "predicted_change": 0.19724972546100616,
+      "keep": {
+        "score": [
+          0,
+          7
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010036,
+      "role": "defender",
+      "side": 1,
+      "first": 2,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.029966946691274643,
+      "prior_direction": 0,
+      "actual_direction": 0,
+      "next_stay": 0,
+      "next_changed": 0,
+      "predicted_change": 0.0031889677047729492,
+      "keep": {
+        "score": [
+          12,
+          20
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          19,
+          18
+        ],
+        "win": true,
+        "draw": false
+      }
+    },
+    {
+      "board": 22010080,
+      "role": "defender",
+      "side": 0,
+      "first": 1,
+      "next": 1,
+      "delta": 1,
+      "estimated": 0.028813567012548447,
+      "prior_direction": 1,
+      "actual_direction": 1,
+      "next_stay": 4,
+      "next_changed": 4,
+      "predicted_change": 0.15112607181072235,
+      "keep": {
+        "score": [
+          0,
+          1
+        ],
+        "win": false,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          0,
+          0
+        ],
+        "win": true,
+        "draw": true
+      }
+    },
+    {
+      "board": 22010081,
+      "role": "defender",
+      "side": 1,
+      "first": 2,
+      "next": 1,
+      "delta": -1,
+      "estimated": 0.036786504089832306,
+      "prior_direction": 0,
+      "actual_direction": 0,
+      "next_stay": 0,
+      "next_changed": 0,
+      "predicted_change": 0.004983296152204275,
+      "keep": {
+        "score": [
+          21,
+          12
+        ],
+        "win": true,
+        "draw": false
+      },
+      "switch": {
+        "score": [
+          11,
+          12
+        ],
+        "win": false,
+        "draw": false
+      }
+    }
+  ]
+}

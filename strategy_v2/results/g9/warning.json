@@ -1,0 +1,105 @@
+{
+  "design": "Supplementary. Max F1 on pooled 3..6s training OOF (4 layout folds), .01 grid. No navigation overrides.",
+  "data": "265e4931188f909bef5a43034dd2144a5336bc228d735c39b502472bfee4da28",
+  "code": "1a1241396c48c0cca363b922a57473da191e3472ce1a06779eccc8bfff6b32ca",
+  "fused": {
+    "own_now": {
+      "cut": 0.41,
+      "n": 5161,
+      "positives": 2219,
+      "alarms": 2490,
+      "tp": 1915,
+      "fp": 575,
+      "fn": 304,
+      "precision": 0.769076,
+      "recall": 0.863001,
+      "f1": 0.813336
+    },
+    "own_advanced": {
+      "cut": 0.53,
+      "n": 5161,
+      "positives": 576,
+      "alarms": 620,
+      "tp": 517,
+      "fp": 103,
+      "fn": 59,
+      "precision": 0.833871,
+      "recall": 0.897569,
+      "f1": 0.864548
+    },
+    "same_but_slow": {
+      "cut": 0.11,
+      "n": 5161,
+      "positives": 226,
+      "alarms": 514,
+      "tp": 181,
+      "fp": 333,
+      "fn": 45,
+      "precision": 0.35214,
+      "recall": 0.800885,
+      "f1": 0.489189
+    },
+    "advance_next": {
+      "cut": 0.38,
+      "n": 5161,
+      "positives": 657,
+      "alarms": 664,
+      "tp": 521,
+      "fp": 143,
+      "fn": 136,
+      "precision": 0.784639,
+      "recall": 0.792998,
+      "f1": 0.788796
+    }
+  },
+  "vision": {
+    "own_now": {
+      "cut": 0.38,
+      "n": 5161,
+      "positives": 2219,
+      "alarms": 2624,
+      "tp": 1942,
+      "fp": 682,
+      "fn": 277,
+      "precision": 0.740091,
+      "recall": 0.875169,
+      "f1": 0.801982
+    },
+    "own_advanced": {
+      "cut": 0.34,
+      "n": 5161,
+      "positives": 576,
+      "alarms": 613,
+      "tp": 499,
+      "fp": 114,
+      "fn": 77,
+      "precision": 0.814029,
+      "recall": 0.866319,
+      "f1": 0.839361
+    },
+    "same_but_slow": {
+      "cut": 0.1,
+      "n": 5161,
+      "positives": 226,
+      "alarms": 441,
+      "tp": 83,
+      "fp": 358,
+      "fn": 143,
+      "precision": 0.188209,
+      "recall": 0.367257,
+      "f1": 0.248876
+    },
+    "advance_next": {
+      "cut": 0.36,
+      "n": 5161,
+      "positives": 657,
+      "alarms": 733,
+      "tp": 559,
+      "fp": 174,
+      "fn": 98,
+      "precision": 0.762619,
+      "recall": 0.850837,
+      "f1": 0.804317
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "primary": "both",
+  "paths": [
+    "both",
+    "both_no_score",
+    "both_no_turn",
+    "both_result",
+    "both_cap",
+    "both_commit",
+    "both_guard",
+    "whole",
+    "reply"
+  ],
+  "checksum": {
+    "both294.py": "008669bc831722b4465cbf8c8db3379f67e79d32f49afcca5df61de5ff031b75",
+    "both294_data.py": "697cb3c6740574168e0afe5894c609346b4fc010c2429897f55c63afc2adddb3",
+    "both294_train.py": "10da092349d3cc9b118a7501bd25e849e0fade4f0fd0f56b8440520ceb017b80",
+    "both294_eval.py": "a29895b83d8f697c543ae7e206eefd433c4e31acf76ce5e06ad11a6a1b5ff247",
+    "both294_guard.py": "d96b2c161504fcfe1939c96aec3a9aee8cc844093b6b5a41582c5e7f64455fb3",
+    "reserve_inputs.py": "f4992e44047dee28a24754edbb9e728112c9b2b231c800c7d5fffad4dc7f3d70",
+    "flow_features.py": "24173fa9af6947c3b166195f020ed88d81c4764d7ff0a3d397c277fc0c1765fc",
+    "reply294_policy.py": "22f7b3e19ae78e542ee89bf5f7594f324b3f72f6b399b0d446ed18141d506d66",
+    "reserve_tree.py": "bd4ba88c0604b4319283fb9893d320d894a3ad0ca828a48ff7bf7e3c18902fc8",
+    "relay_tree.py": "c44271144f8d08e3945563c26ac17a3cb93fc555e53553cbfa6095f002b1cce3",
+    "reserve_backward.py": "c13ab90273af2b8b15e8e9d77fe60f9bdb2fd810eba03f89fce14ec9531c318a",
+    "results/both294/model.json": "816ba56847b7a75e6cd526552cbd9ed6e96adbea8fc3019446016349bc6b9178",
+    "results/reply294/model/full.json": "7f89762256407f5f0396677a771613f1f20f16dc62c36ca7d7d6378d4f8f60df",
+    "results/reply294/model/full.onnx": "e22d726e1094dc58a3a0e5df071b94420a695d0ab98de57e160116c7342631c2",
+    "results/reserve/model/back.json": "ca3e3343da052e757a6d518cc18f6d6370a5db193b5959a6efc7482a43d42c95",
+    "results/reserve/model/back_greedy.npz": "98413d292247aaad91da94ae86cdecf20ae725fa09034156b91f8e8a4a00cfa5",
+    "results/reserve/model/back_late.npz": "b936532467ca9309792048622418830d46d0febfea5c76000ed2d93e51b061af"
+  },
+  "scope": "102 selector unchanged, 105 branch plus one reachable 111 continuation per method",
+  "controls": "whole and reply from frozen models. No opponent identity, future observations or scores."
+}

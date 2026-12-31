@@ -1,0 +1,82 @@
+{
+  "features": [
+    "seconds_left",
+    "entry_score",
+    "home_estimate",
+    "visible_enemy",
+    "phantom",
+    "held_duration",
+    "rival_home",
+    "rival_away",
+    "rival_x",
+    "rival_flank",
+    "rival_forward",
+    "rival_speed",
+    "home_visits",
+    "away_visits",
+    "home_dwell",
+    "away_dwell",
+    "raid_posterior",
+    "guard_posterior",
+    "switch_alert",
+    "return_runs",
+    "own_shift",
+    "last_return_age"
+  ],
+  "times": [
+    90.0,
+    99.0,
+    105.0,
+    108.0,
+    110.4,
+    112.5
+  ],
+  "logistic": {
+    "weights": [
+      0.4041592841929902,
+      -0.5218420185651987,
+      -1.386409515309259,
+      0.0008678148540270426,
+      1.7346256660924364,
+      1.384529138197786,
+      -0.17254864801788136,
+      0.04422958229317591,
+      -0.2635193214925319,
+      -0.330701230562154,
+      -0.08765543239900625,
+      -0.03880144477680696,
+      0.35920746033397777,
+      0.09057246127786206,
+      2.3916436499990046,
+      1.4939609727087844,
+      -0.2590662114420451,
+      -2.0693639041077754,
+      -0.08812371828539403,
+      -0.026574724992716105,
+      -0.3583689347030731,
+      0.5599592661358566
+    ],
+    "bias": -3.080817384955128
+  },
+  "objective": "P(own score < opponent score at decision)",
+  "n_rows": 1753,
+  "positives": 626,
+  "diagnostics": {
+    "select": {
+      "samples": 503,
+      "behind": 186,
+      "high": 32,
+      "high_behind": 15,
+      "brier": 0.22408865669938616,
+      "constant_brier": 0.2332038554783542
+    },
+    "select_dr": {
+      "samples": 424,
+      "behind": 170,
+      "high": 23,
+      "high_behind": 15,
+      "brier": 0.21669225868055844,
+      "constant_brier": 0.2421098475683077
+    }
+  }
+}

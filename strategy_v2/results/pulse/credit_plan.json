@@ -1,0 +1,29 @@
+{
+  "base": "aa61ab87a1bf76937fe6ea28b670cb161c909d44ca1cf289cef40a506ef5f92e",
+  "source": "0246f58ca3e26dc6eb2f5e22891f9d4681a309a944bf9b3d787c4d6e4865277c",
+  "forecast": "e17dd748491c2ca2c83d2302903b049b7ac1d367db6fcef75f97456004a7148e",
+  "fit": "main only, external eligible, all leaves valid with shared gold",
+  "test": "noise only, external all complete, compare credit vs pulse and old as secondary",
+  "targets": [
+    "delta_win",
+    "delta_regular",
+    "delta_alert",
+    "turn_1.2",
+    "turn_3",
+    "turn_6",
+    "return_only_3",
+    "leave_only_3",
+    "both_win",
+    "only_probe",
+    "only_wait"
+  ],
+  "policy": "78s optimize 0.75 final win + 0.25 regulation points - 0.1 alert. Change only if expected advantage > 0.01. Continue with frozen pulse at 102 s on either child.",
+  "settings": {
+    "n_estimators": 192,
+    "min_samples_leaf": 12,
+    "max_depth": 8,
+    "max_features": 0.45,
+    "n_jobs": 2,
+    "random_state": 4281
+  }
+}

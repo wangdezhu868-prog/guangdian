@@ -1,0 +1,3500 @@
+{
+  "source": "3f699f2c14e47610b76e5fb8072d68bfa97d0ac77421533901bc03a71cd505e2",
+  "script": "29347c6697530e13a926c7bab873691a2116d8518a0633e8d9471e90e018140f",
+  "modes": [
+    "edge",
+    "timer"
+  ],
+  "totals": {
+    "reference_continue": {
+      "watch": {
+        "n": 3,
+        "clear": 3,
+        "contact": 0,
+        "min_margin": 73.767,
+        "has_fix": 3,
+        "total_fixes": 4,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 3
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 3,
+        "delta_mm": 0.0
+      },
+      "edge": {
+        "n": 3,
+        "clear": 3,
+        "contact": 0,
+        "min_margin": 73.767,
+        "has_fix": 3,
+        "total_fixes": 4,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 3
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 3,
+        "delta_mm": 0.0
+      },
+      "timer": {
+        "n": 3,
+        "clear": 3,
+        "contact": 0,
+        "min_margin": 73.767,
+        "has_fix": 3,
+        "total_fixes": 4,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 3
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 3,
+        "delta_mm": 0.0
+      }
+    },
+    "reference_return": {
+      "watch": {
+        "n": 3,
+        "clear": 0,
+        "contact": 1,
+        "min_margin": -33.491,
+        "has_fix": 3,
+        "total_fixes": 4,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 3,
+        "flow_in": 0,
+        "reasons": {
+          "contact": 1,
+          "horizon": 2
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 0,
+        "delta_mm": null
+      },
+      "edge": {
+        "n": 3,
+        "clear": 0,
+        "contact": 1,
+        "min_margin": -33.491,
+        "has_fix": 3,
+        "total_fixes": 4,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 3,
+        "flow_in": 0,
+        "reasons": {
+          "contact": 1,
+          "horizon": 2
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 0,
+        "delta_mm": null
+      },
+      "timer": {
+        "n": 3,
+        "clear": 0,
+        "contact": 1,
+        "min_margin": -33.491,
+        "has_fix": 3,
+        "total_fixes": 4,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 3,
+        "flow_in": 0,
+        "reasons": {
+          "contact": 1,
+          "horizon": 2
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 0,
+        "delta_mm": null
+      }
+    },
+    "new_continue": {
+      "watch": {
+        "n": 12,
+        "clear": 12,
+        "contact": 0,
+        "min_margin": 12.25,
+        "has_fix": 4,
+        "total_fixes": 4,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 12
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 12,
+        "delta_mm": 0.0
+      },
+      "edge": {
+        "n": 12,
+        "clear": 12,
+        "contact": 0,
+        "min_margin": 73.767,
+        "has_fix": 4,
+        "total_fixes": 4,
+        "triggered": 8,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 12
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 12,
+        "delta_mm": -53.275
+      },
+      "timer": {
+        "n": 12,
+        "clear": 12,
+        "contact": 0,
+        "min_margin": 73.767,
+        "has_fix": 4,
+        "total_fixes": 4,
+        "triggered": 8,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 12
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 12,
+        "delta_mm": -53.275
+      }
+    },
+    "new_return": {
+      "watch": {
+        "n": 12,
+        "clear": 2,
+        "contact": 5,
+        "min_margin": -33.491,
+        "has_fix": 4,
+        "total_fixes": 4,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 7,
+        "flow_in": 0,
+        "reasons": {
+          "camera_depth": 3,
+          "horizon": 4,
+          "contact": 5
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 2,
+        "delta_mm": 0.0
+      },
+      "edge": {
+        "n": 12,
+        "clear": 4,
+        "contact": 4,
+        "min_margin": -33.491,
+        "has_fix": 4,
+        "total_fixes": 4,
+        "triggered": 8,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 12,
+        "flow_in": 0,
+        "reasons": {
+          "contact": 4,
+          "horizon": 8
+        },
+        "gained": 2,
+        "lost": 0,
+        "clear_pairs": 2,
+        "delta_mm": 0.0
+      },
+      "timer": {
+        "n": 12,
+        "clear": 4,
+        "contact": 4,
+        "min_margin": -33.491,
+        "has_fix": 4,
+        "total_fixes": 4,
+        "triggered": 8,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 12,
+        "flow_in": 0,
+        "reasons": {
+          "contact": 4,
+          "horizon": 8
+        },
+        "gained": 2,
+        "lost": 0,
+        "clear_pairs": 2,
+        "delta_mm": 0.0
+      }
+    },
+    "weak_continue": {
+      "watch": {
+        "n": 1,
+        "clear": 1,
+        "contact": 0,
+        "min_margin": 73.011,
+        "has_fix": 1,
+        "total_fixes": 1,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 1
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 1,
+        "delta_mm": 0.0
+      },
+      "edge": {
+        "n": 1,
+        "clear": 1,
+        "contact": 0,
+        "min_margin": 73.011,
+        "has_fix": 1,
+        "total_fixes": 1,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 1
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 1,
+        "delta_mm": 0.0
+      },
+      "timer": {
+        "n": 1,
+        "clear": 1,
+        "contact": 0,
+        "min_margin": 73.011,
+        "has_fix": 1,
+        "total_fixes": 1,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 1
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 1,
+        "delta_mm": 0.0
+      }
+    },
+    "weak_return": {
+      "watch": {
+        "n": 1,
+        "clear": 0,
+        "contact": 1,
+        "min_margin": -33.119,
+        "has_fix": 1,
+        "total_fixes": 1,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 1,
+        "flow_in": 0,
+        "reasons": {
+          "contact": 1
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 0,
+        "delta_mm": null
+      },
+      "edge": {
+        "n": 1,
+        "clear": 0,
+        "contact": 1,
+        "min_margin": -33.119,
+        "has_fix": 1,
+        "total_fixes": 1,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 1,
+        "flow_in": 0,
+        "reasons": {
+          "contact": 1
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 0,
+        "delta_mm": null
+      },
+      "timer": {
+        "n": 1,
+        "clear": 0,
+        "contact": 1,
+        "min_margin": -33.119,
+        "has_fix": 1,
+        "total_fixes": 1,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 1,
+        "flow_in": 0,
+        "reasons": {
+          "contact": 1
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 0,
+        "delta_mm": null
+      }
+    },
+    "empty_absent": {
+      "watch": {
+        "n": 2,
+        "clear": 2,
+        "contact": 0,
+        "min_margin": null,
+        "has_fix": 0,
+        "total_fixes": 0,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 2
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 2,
+        "delta_mm": 0.0
+      },
+      "edge": {
+        "n": 2,
+        "clear": 2,
+        "contact": 0,
+        "min_margin": null,
+        "has_fix": 0,
+        "total_fixes": 0,
+        "triggered": 0,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 2
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 2,
+        "delta_mm": 0.0
+      },
+      "timer": {
+        "n": 2,
+        "clear": 2,
+        "contact": 0,
+        "min_margin": null,
+        "has_fix": 0,
+        "total_fixes": 0,
+        "triggered": 2,
+        "requested": 0,
+        "reversed": 0,
+        "edge_in": 0,
+        "flow_in": 0,
+        "reasons": {
+          "horizon": 2
+        },
+        "gained": 0,
+        "lost": 0,
+        "clear_pairs": 2,
+        "delta_mm": -37.843
+      }
+    }
+  },
+  "table": {
+    "8130000_415_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.767,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.767,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.767,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8130000_415_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.491,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.491,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.491,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8130009_445_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.767,
+        "contact": false,
+        "clear": true,
+        "progress": -24.372,
+        "end_xy": [
+          463.2336,
+          848.4015
+        ],
+        "fixes": [
+          300,
+          450
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.767,
+        "contact": false,
+        "clear": true,
+        "progress": -24.372,
+        "end_xy": [
+          463.2336,
+          848.4015
+        ],
+        "fixes": [
+          300,
+          450
+        ]
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.767,
+        "contact": false,
+        "clear": true,
+        "progress": -24.372,
+        "end_xy": [
+          463.2336,
+          848.4015
+        ],
+        "fixes": [
+          300,
+          450
+        ]
+      }
+    },
+    "8130009_445_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.293,
+        "contact": false,
+        "clear": false,
+        "progress": -24.372,
+        "end_xy": [
+          463.2336,
+          848.4015
+        ],
+        "fixes": [
+          300,
+          450
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.293,
+        "contact": false,
+        "clear": false,
+        "progress": -24.372,
+        "end_xy": [
+          463.2336,
+          848.4015
+        ],
+        "fixes": [
+          300,
+          450
+        ]
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.293,
+        "contact": false,
+        "clear": false,
+        "progress": -24.372,
+        "end_xy": [
+          463.2336,
+          848.4015
+        ],
+        "fixes": [
+          300,
+          450
+        ]
+      }
+    },
+    "8130011_510_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 121.694,
+        "contact": false,
+        "clear": true,
+        "progress": 53.997,
+        "end_xy": [
+          510.362,
+          944.4026
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 121.694,
+        "contact": false,
+        "clear": true,
+        "progress": 53.997,
+        "end_xy": [
+          510.362,
+          944.4026
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 121.694,
+        "contact": false,
+        "clear": true,
+        "progress": 53.997,
+        "end_xy": [
+          510.362,
+          944.4026
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8130011_510_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1940,
+        "margin": -1.421,
+        "contact": false,
+        "clear": false,
+        "progress": 53.997,
+        "end_xy": [
+          510.362,
+          944.4026
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1940,
+        "margin": -1.421,
+        "contact": false,
+        "clear": false,
+        "progress": 53.997,
+        "end_xy": [
+          510.362,
+          944.4026
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1940,
+        "margin": -1.421,
+        "contact": false,
+        "clear": false,
+        "progress": 53.997,
+        "end_xy": [
+          510.362,
+          944.4026
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240000_415_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 12.25,
+        "contact": false,
+        "clear": true,
+        "progress": 107.075,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240000_415_return_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1080,
+        "reason": "camera_depth",
+        "guard_ms": null,
+        "margin": 10.07,
+        "contact": false,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          557.0752,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": 1350,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.398,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": 1350,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.398,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240001_445_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.767,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.767,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.767,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240001_445_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.293,
+        "contact": false,
+        "clear": false,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.293,
+        "contact": false,
+        "clear": false,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.293,
+        "contact": false,
+        "clear": false,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240002_510_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.766,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.766,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.766,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240002_510_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1650,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.707,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": 1650,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.707,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": 1650,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.707,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240003_415_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 12.25,
+        "contact": false,
+        "clear": true,
+        "progress": 107.075,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240003_415_return_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1080,
+        "reason": "camera_depth",
+        "guard_ms": null,
+        "margin": 10.07,
+        "contact": false,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          557.0752,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": 1350,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.398,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": 1350,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.398,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240004_445_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 33.309,
+        "contact": false,
+        "clear": true,
+        "progress": 107.075,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240004_445_return_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1240,
+        "reason": "contact",
+        "guard_ms": 1155,
+        "margin": -32.996,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.2,
+        "contact": false,
+        "clear": false,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.2,
+        "contact": false,
+        "clear": false,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240005_510_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.766,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.766,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.766,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240005_510_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.707,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.707,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.707,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240006_415_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.767,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.767,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.767,
+        "contact": false,
+        "clear": true,
+        "progress": -6.031,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240006_415_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.491,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.491,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.491,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.2336,
+          893.1359
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8240007_445_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 117.0,
+        "contact": false,
+        "clear": true,
+        "progress": -18.536,
+        "end_xy": [
+          450.0,
+          1107.0753
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 117.0,
+        "contact": false,
+        "clear": true,
+        "progress": -0.288,
+        "end_xy": [
+          450.0,
+          1013.1403
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 117.0,
+        "contact": false,
+        "clear": true,
+        "progress": -0.288,
+        "end_xy": [
+          450.0,
+          1013.1403
+        ],
+        "fixes": []
+      }
+    },
+    "8240007_445_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1900,
+        "margin": -6.059,
+        "contact": false,
+        "clear": false,
+        "progress": -18.536,
+        "end_xy": [
+          450.0,
+          1107.0753
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": 1650,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1900,
+        "margin": -6.059,
+        "contact": false,
+        "clear": false,
+        "progress": -0.288,
+        "end_xy": [
+          450.0,
+          1013.1403
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": 1650,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1900,
+        "margin": -6.059,
+        "contact": false,
+        "clear": false,
+        "progress": -0.288,
+        "end_xy": [
+          450.0,
+          1013.1403
+        ],
+        "fixes": []
+      }
+    },
+    "8240008_510_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 82.053,
+        "contact": false,
+        "clear": true,
+        "progress": 107.075,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240008_510_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1350,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1820,
+        "reason": "contact",
+        "guard_ms": 1525,
+        "margin": -33.461,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": 1650,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.8,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": 1650,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.8,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240009_415_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 12.25,
+        "contact": false,
+        "clear": true,
+        "progress": 107.075,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240009_415_return_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1080,
+        "reason": "camera_depth",
+        "guard_ms": null,
+        "margin": 10.07,
+        "contact": false,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          557.0752,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.398,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1810,
+        "reason": "contact",
+        "guard_ms": 1515,
+        "margin": -33.398,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240010_445_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 33.309,
+        "contact": false,
+        "clear": true,
+        "progress": 107.075,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 103.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240010_445_return_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1240,
+        "reason": "contact",
+        "guard_ms": 1155,
+        "margin": -32.996,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.2,
+        "contact": false,
+        "clear": false,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": 1780,
+        "margin": -19.2,
+        "contact": false,
+        "clear": false,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240011_510_continue_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 82.053,
+        "contact": false,
+        "clear": true,
+        "progress": 107.075,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 168.86,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8240011_510_return_watch_fixed": {
+      "watch": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1820,
+        "reason": "contact",
+        "guard_ms": 1525,
+        "margin": -33.461,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "edge",
+        "timer": "edge"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.8,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 45.8,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    },
+    "8130000_415_continue_watch_weak": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.011,
+        "contact": false,
+        "clear": true,
+        "progress": -7.433,
+        "end_xy": [
+          463.9899,
+          887.2473
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.011,
+        "contact": false,
+        "clear": true,
+        "progress": -7.433,
+        "end_xy": [
+          463.9899,
+          887.2473
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": 73.011,
+        "contact": false,
+        "clear": true,
+        "progress": -7.433,
+        "end_xy": [
+          463.9899,
+          887.2473
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8130000_415_return_watch_weak": {
+      "watch": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1800,
+        "reason": "contact",
+        "guard_ms": 1510,
+        "margin": -33.119,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.9899,
+          887.2473
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "watch"
+      },
+      "edge": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1800,
+        "reason": "contact",
+        "guard_ms": 1510,
+        "margin": -33.119,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.9899,
+          887.2473
+        ],
+        "fixes": [
+          300
+        ]
+      },
+      "timer": {
+        "edge_in": 1500,
+        "flow_in": null,
+        "edge_out": 300,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1800,
+        "reason": "contact",
+        "guard_ms": 1510,
+        "margin": -33.119,
+        "contact": true,
+        "clear": false,
+        "progress": null,
+        "end_xy": [
+          463.9899,
+          887.2473
+        ],
+        "fixes": [
+          300
+        ]
+      }
+    },
+    "8241000_475_absent_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": null,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": null,
+        "contact": false,
+        "clear": true,
+        "progress": -18.536,
+        "end_xy": [
+          450.0,
+          1107.0753
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "timer"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": null,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": null,
+        "contact": false,
+        "clear": true,
+        "progress": -18.536,
+        "end_xy": [
+          450.0,
+          1107.0753
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": null,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": null,
+        "contact": false,
+        "clear": true,
+        "progress": -0.288,
+        "end_xy": [
+          450.0,
+          1013.1403
+        ],
+        "fixes": []
+      }
+    },
+    "8241001_475_absent_watch_fixed": {
+      "watch": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": null,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": null,
+        "contact": false,
+        "clear": true,
+        "progress": 107.075,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "reuse": {
+        "edge": "watch",
+        "timer": "timer"
+      },
+      "edge": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": null,
+        "actions": {},
+        "room": [],
+        "brake": [],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": null,
+        "contact": false,
+        "clear": true,
+        "progress": 107.075,
+        "end_xy": [
+          557.0753,
+          1000.0
+        ],
+        "fixes": []
+      },
+      "timer": {
+        "edge_in": null,
+        "flow_in": null,
+        "edge_out": null,
+        "actions": {
+          "300": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          },
+          "450": {
+            "action": "brake",
+            "age_ms": null,
+            "candidate": false
+          }
+        },
+        "room": [],
+        "brake": [
+          300,
+          450
+        ],
+        "reverse_latency_ms": null,
+        "retreat_mm": null,
+        "end_ms": 1950,
+        "reason": "horizon",
+        "guard_ms": null,
+        "margin": null,
+        "contact": false,
+        "clear": true,
+        "progress": 13.14,
+        "end_xy": [
+          463.1403,
+          1000.0
+        ],
+        "fixes": []
+      }
+    }
+  },
+  "files": {
+    "edge_8240000_415_continue_watch_fixed.json.gz": "c68d2ae688bcc81640b026a220735afbd3781c6abde42f33abb1a2bc43d6216b",
+    "edge_8240000_415_return_watch_fixed.json.gz": "368577a4889623776f33ca954db945138f5fde0172fcef98463e36248766d674",
+    "edge_8240003_415_continue_watch_fixed.json.gz": "a0b09bb795ba49980856741349daa0421607a1f21091d9f3b2bd461d75e13c48",
+    "edge_8240003_415_return_watch_fixed.json.gz": "57d1af54db49811bbf0ab32682a43ea7ffacc6f4b93bb55a779f546c066cb3bf",
+    "edge_8240004_445_continue_watch_fixed.json.gz": "15785322f290e27f5dd5eba4c1e4012ffd29fe90b5c80bb79b0c71ff89541159",
+    "edge_8240004_445_return_watch_fixed.json.gz": "d3b4446999042470bd2420fe4adf4095924d8043f06d85005b2ecd20600f4e66",
+    "edge_8240007_445_continue_watch_fixed.json.gz": "3bedb1d988797040a459dfd389f6d0c80ac01583d46a991f04b13c08f5d3a88f",
+    "edge_8240007_445_return_watch_fixed.json.gz": "e6aaff6ea20b2db89d196f39e18f40fa99d2c35bb8e810daf699877e51988b2c",
+    "edge_8240008_510_continue_watch_fixed.json.gz": "10eae0cc7d942aa2b983012ea5e5aefaee7eaa1a3ec4aeecfa248e4aafbc89f8",
+    "edge_8240008_510_return_watch_fixed.json.gz": "eef5803879b0255a6623ad44214e1984834fb112c40c020cca3ee9b69a3199c8",
+    "edge_8240009_415_continue_watch_fixed.json.gz": "c0b42e1b38c5578eba8374b78e8e3b3c9bfe33b0230890d37cd139fb0a37a441",
+    "edge_8240009_415_return_watch_fixed.json.gz": "2bb7aca6c97f0df612379e4ad74d379accb1daa136b92d1b2c79c5c99afa3c10",
+    "edge_8240010_445_continue_watch_fixed.json.gz": "07c468ef02607f78f2313d8a9d109da6cb88419c914ce5bc4fb796ae4e472daf",
+    "edge_8240010_445_return_watch_fixed.json.gz": "9e8a63f10dff622d6ee8cb15cfcc5e033513cee043665e5f06d1ea0a5dda902e",
+    "edge_8240011_510_continue_watch_fixed.json.gz": "5a83c71fc1983b9348aa59afa1defa722e97014410d7a5735cb2f4917a633962",
+    "edge_8240011_510_return_watch_fixed.json.gz": "7082efb3f2fc23bbefc5c91a736c8accca8e84adc5b76fa85a3802d6d95ead43",
+    "timer_8241000_475_absent_watch_fixed.json.gz": "58b9458f60fd7fad380e99b9e0b204a0af21dc04abda3d03fc4b6a9cd87347d7",
+    "timer_8241001_475_absent_watch_fixed.json.gz": "88a0162dfae537bec0e668591dc330e990dee1062ac8e07c079fb52d3c6b3487"
+  },
+  "sent_frames": 0
+}

@@ -1,0 +1,62 @@
+{
+  "baseline": "ppo",
+  "gold_folder": null,
+  "gold_model": null,
+  "arms": {
+    "ppo": {
+      "valid": 192,
+      "wins": 102,
+      "losses": 90,
+      "ties": 0,
+      "pct": 53.12,
+      "contact_games": 29,
+      "contact_counts": [
+        73,
+        11,
+        0
+      ],
+      "own_score_sum": 402,
+      "own_scored": 102,
+      "win_median_s": 5.96,
+      "by_opponent": {
+        "buzzer": {
+          "period": {
+            "valid": 48,
+            "wins": 26,
+            "losses": 22,
+            "ties": 0,
+            "pct": 54.17
+          }
+        },
+        "br3": {
+          "period": {
+            "valid": 48,
+            "wins": 26,
+            "losses": 22,
+            "ties": 0,
+            "pct": 54.17
+          }
+        },
+        "ppo": {
+          "period": {
+            "valid": 48,
+            "wins": 24,
+            "losses": 24,
+            "ties": 0,
+            "pct": 50.0
+          }
+        },
+        "raid": {
+          "period": {
+            "valid": 48,
+            "wins": 26,
+            "losses": 22,
+            "ties": 0,
+            "pct": 54.17
+          }
+        }
+      }
+    }
+  },
+  "paired_vs_baseline": {}
+}

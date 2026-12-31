@@ -1,0 +1,111 @@
+{
+  "files": {
+    "stable294_trial.py": "56c556c082271d560437955f656ac54097585b5e38a1ee3a2322496ef3a7e8f5",
+    "stable294_data.py": "eefcea23b1b2705fa808c4d3fc8505c071c1606168f7d8fe53b42af3e0c67c99",
+    "stable294_net.py": "2471d45f1944d0a86454def052fc862ec6b15c1b97b9df42613f63af2494f47b",
+    "stable294_policy.py": "32fe27829e888983dd63f706e2f78896f6933481d8ada11b39bedcc27c25ff2a",
+    "results/stable294/model/net.json": "4f6d2569196ebcd0c2a98df37b80145c42668eb2af401f11dfbfb55a537f9533",
+    "results/stable294/model/fit.json": "3e856b78a5ebf658f1855152bbf7acd68fd38559dfffb17c99a56638861c7eaa",
+    "results/reply294/protocol.json": "24a1117e5eb783b0da164671394d922c23b02de1b68f0d8147464c7840a11b64",
+    "results/both294/seal.json": "4538b71a61fe0c3ef0cee0519abaf03900443f99b2c81e79289cba84fca056bc",
+    "reserve_data.py": "a1677b0c54609c53cc1262ccd94ce31e31e0685f7474f03250fd2af67680b445",
+    "reserve_arena.py": "0a8d579c2a4a3e69c3b0de65c43fab964fd4a6a799a1c5072a971c65a7ac5519",
+    "watch_metric.py": "c6d6411227858a1d4d265cee1c73adfa4823df5ecf9c8ced92d79eef8c1b126a",
+    "whole294_metrics.py": "357bac5b0e4955563e649644191f365d53a86f1e68e04cf6b5bb6408f7e480dc",
+    "reserve_report.py": "14efda23ce31fcc9d216efe017fa2dea6966b25330fd9ccbca0d8c338a98211d",
+    "pulse_arena.py": "bc7f6f7970d1f442a58cfd66fcd4d2da8160191cd97d6887bd08472ef7c21a03"
+  },
+  "engine": {
+    "mask": 2,
+    "options": [
+      "CONSTRAINT"
+    ],
+    "versions": {
+      "warp-lang": "1.17.0",
+      "mujoco-warp": "4.0.1",
+      "mujoco": "4.0.1"
+    },
+    "source": "1673e66f20c0813963f61f2d22672b706707213c6abfaad11ee03a42fdb142d7",
+    "arena": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "flags": 11,
+    "solver": "5e03972d7934d1077f75ac36df6f2528f0b3927e8984beae0d50a9576b2db922",
+    "constraint": "5157e4f58c072f81db3a6c96e70c589fbb3a303922f5fc1db84451e43c45538c",
+    "modules": {
+      "stable294_engine": "e64679be465f44e8db53458c7119fe31e64b5ec587497a8cb02edcc8d539a136",
+      "stable294_sparse": "7e7a1eda54bd78f8df3f2cc384cffc93575646ac009cdfacb0a89dd90d5238ed",
+      "stable294_rows": "59080493607503a5cfb31b3b0ef1170aa4a637bc01b25c287fb407e81202acab"
+    },
+    "method": "Standard Newton reassembly; per-world sparse contact row rank by geom and contact coordinates. One contact lane and one Hessian group per world. Raw contact list is not sorted."
+  },
+  "geometry": {
+    "geometry": {
+      "full_width_mm": [
+        294,
+        294
+      ],
+      "shape": "box294",
+      "xml": "4de4cfe95a9eb4f129e563bff8eaa3cc52c5a0c1c7722cbfb69533ea211ba2bd",
+      "sources": {
+        "strategy_v2/mini_geometry.py": "77769af291c0f63323c875d11f46b73885d16c7c2f1d7788463f923847132065",
+        "strategy_v2/mini_kernels.py": "d6f6da8be656503b61fa0209b86638369ad191e2777cd36df6940bb27af6bb89",
+        "strategy_v2/arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+        "win_lab/device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+        "hardware_v3/contact_fit/width.py": "0109fd603b6434a2654be56e9d5ffdbcbb1cdc5b3d95196031c5cb33fadf9861",
+        "win_lab/warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f"
+      },
+      "clamp_min_mm": 147,
+      "near_mm": 309,
+      "touch_mm": 296,
+      "policy_prior_mm": 150
+    },
+    "logic": {
+      "end_actions.py": "db8088cb270a0c1e578de1d085c21c4360e90cc1d70e144903de65a8b01cc247",
+      "end_collect.py": "f4c274fd0f5f02dab6214bc4721224850a52a81cf321194667f159dc4597e971",
+      "mind_arena.py": "9e5cdabb3c5e1c52611ae7a74ad58156f7521bf89ec8b6451bc64981952d5570",
+      "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+      "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae"
+    },
+    "source": "21f1612b565230739246f5aa9323841b80bb015ed7597fc53ef12382747a4e2d",
+    "trigger": "0e2dd02f0c6886e01e8f5a6c3bebad60d18d13e8c74ca6fc5c9cc0f94e75e742",
+    "rivals": [
+      "buzzer",
+      "br3",
+      "ppo",
+      "raid",
+      "br2",
+      "shadow",
+      "mirror",
+      "defender",
+      "read",
+      "press"
+    ]
+  },
+  "roles": [
+    "buzzer",
+    "br3",
+    "ppo",
+    "raid",
+    "br2",
+    "shadow",
+    "mirror",
+    "defender",
+    "read",
+    "press",
+    "chase",
+    "returner"
+  ],
+  "sets": {
+    "fixed": [
+      35100000,
+      false,
+      96
+    ],
+    "noise": [
+      35110000,
+      true,
+      96
+    ]
+  },
+  "primary": "both versus whole, actual win includes shared PPO gold for external draws. Planned secondary both_guard and safe_net versus whole. Same 102 opener. Fixed plus DR. Board clusters, 16384 stratified percentile resamples. No promotion if 95% lower <= 0, increased games with warnings after t102, or replay drift.",
+  "secondary": "All other contrasts descriptive only. Require a positive 98.34% lower interval bound for the corresponding win contrast within the family of three (Bonferroni) for promotion, no increase in full-match alert games. Siblings regulation only. Report all-healthy and pair-specific."
+}

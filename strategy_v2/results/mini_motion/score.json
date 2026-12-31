@@ -1,0 +1,568 @@
+{
+  "digests": {
+    "gold/fixed.csv": "fa58e0ae0ad54f17ea21b9973b7d34ed9d03e9fc169194cb9b700ac458779593",
+    "gold/noise.csv": "6fb7645aac2be1cbf3f5c87176332e915e21c1dc4ddf212972e0103e4f9e8ae9",
+    "gold/protocol.json": "4ad06600a2f44ef922301528526d7affa1518c4892cce68bf39b8eed9c854524",
+    "whole/fixed.csv": "4ef5626168a295e585a26a16d74527a7ccee982d1b68ed6e9d5add29067bbaac",
+    "whole/noise.csv": "38350e8cf125e330452c547619f33d65e0a0bd3a009b08a55addc9a9d8f891f2",
+    "whole/protocol.json": "2c652dd3f70186a451fa8ec5fa922972cca967c229c3a57ff28b7ab28c33fe66"
+  },
+  "gold": {
+    "starts": 384,
+    "paired": 384,
+    "mismatch": 0,
+    "totals": {
+      "legacy": {
+        "wins": 220,
+        "draws": 0,
+        "alerts": 34
+      },
+      "serial": {
+        "wins": 188,
+        "draws": 0,
+        "alerts": 49
+      },
+      "project": {
+        "wins": 179,
+        "draws": 1,
+        "alerts": 22
+      }
+    },
+    "groups": {
+      "fixed": {
+        "n": 192,
+        "legacy": {
+          "wins": 120,
+          "draws": 0,
+          "alerts": 14
+        },
+        "serial": {
+          "wins": 101,
+          "draws": 0,
+          "alerts": 18
+        },
+        "project": {
+          "wins": 96,
+          "draws": 0,
+          "alerts": 4
+        }
+      },
+      "noise": {
+        "n": 192,
+        "legacy": {
+          "wins": 100,
+          "draws": 0,
+          "alerts": 20
+        },
+        "serial": {
+          "wins": 87,
+          "draws": 0,
+          "alerts": 31
+        },
+        "project": {
+          "wins": 83,
+          "draws": 1,
+          "alerts": 18
+        }
+      },
+      "ppo": {
+        "n": 96,
+        "legacy": {
+          "wins": 51,
+          "draws": 0,
+          "alerts": 8
+        },
+        "serial": {
+          "wins": 41,
+          "draws": 0,
+          "alerts": 12
+        },
+        "project": {
+          "wins": 40,
+          "draws": 0,
+          "alerts": 4
+        }
+      },
+      "br2": {
+        "n": 96,
+        "legacy": {
+          "wins": 55,
+          "draws": 0,
+          "alerts": 8
+        },
+        "serial": {
+          "wins": 48,
+          "draws": 0,
+          "alerts": 12
+        },
+        "project": {
+          "wins": 44,
+          "draws": 0,
+          "alerts": 3
+        }
+      },
+      "br3": {
+        "n": 96,
+        "legacy": {
+          "wins": 57,
+          "draws": 0,
+          "alerts": 8
+        },
+        "serial": {
+          "wins": 51,
+          "draws": 0,
+          "alerts": 11
+        },
+        "project": {
+          "wins": 48,
+          "draws": 0,
+          "alerts": 4
+        }
+      },
+      "raid": {
+        "n": 96,
+        "legacy": {
+          "wins": 57,
+          "draws": 0,
+          "alerts": 10
+        },
+        "serial": {
+          "wins": 48,
+          "draws": 0,
+          "alerts": 14
+        },
+        "project": {
+          "wins": 47,
+          "draws": 1,
+          "alerts": 11
+        }
+      },
+      "0": {
+        "n": 192,
+        "legacy": {
+          "wins": 131,
+          "draws": 0,
+          "alerts": 14
+        },
+        "serial": {
+          "wins": 90,
+          "draws": 0,
+          "alerts": 10
+        },
+        "project": {
+          "wins": 88,
+          "draws": 0,
+          "alerts": 12
+        }
+      },
+      "1": {
+        "n": 192,
+        "legacy": {
+          "wins": 89,
+          "draws": 0,
+          "alerts": 20
+        },
+        "serial": {
+          "wins": 98,
+          "draws": 0,
+          "alerts": 39
+        },
+        "project": {
+          "wins": 91,
+          "draws": 1,
+          "alerts": 10
+        }
+      }
+    },
+    "serial_vs_legacy": {
+      "added": 54,
+      "lost": 86,
+      "delta_pp": -8.333,
+      "ci97_5_pp": [
+        -20.312,
+        3.385
+      ]
+    },
+    "project_vs_serial": {
+      "added": 52,
+      "lost": 61,
+      "delta_pp": -2.344,
+      "ci97_5_pp": [
+        -12.76,
+        8.594
+      ]
+    }
+  },
+  "regular": {
+    "starts": 384,
+    "paired": 383,
+    "mismatch": 0,
+    "totals": {
+      "legacy": {
+        "wins": 136,
+        "draws": 175,
+        "alerts": 94
+      },
+      "serial": {
+        "wins": 130,
+        "draws": 193,
+        "alerts": 117
+      },
+      "project": {
+        "wins": 133,
+        "draws": 151,
+        "alerts": 85
+      }
+    },
+    "groups": {
+      "fixed": {
+        "n": 191,
+        "legacy": {
+          "wins": 61,
+          "draws": 99,
+          "alerts": 52
+        },
+        "serial": {
+          "wins": 65,
+          "draws": 109,
+          "alerts": 56
+        },
+        "project": {
+          "wins": 63,
+          "draws": 85,
+          "alerts": 48
+        }
+      },
+      "noise": {
+        "n": 192,
+        "legacy": {
+          "wins": 75,
+          "draws": 76,
+          "alerts": 42
+        },
+        "serial": {
+          "wins": 65,
+          "draws": 84,
+          "alerts": 61
+        },
+        "project": {
+          "wins": 70,
+          "draws": 66,
+          "alerts": 37
+        }
+      },
+      "ppo": {
+        "n": 96,
+        "legacy": {
+          "wins": 40,
+          "draws": 42,
+          "alerts": 21
+        },
+        "serial": {
+          "wins": 38,
+          "draws": 44,
+          "alerts": 27
+        },
+        "project": {
+          "wins": 35,
+          "draws": 32,
+          "alerts": 20
+        }
+      },
+      "br2": {
+        "n": 96,
+        "legacy": {
+          "wins": 35,
+          "draws": 41,
+          "alerts": 25
+        },
+        "serial": {
+          "wins": 36,
+          "draws": 43,
+          "alerts": 34
+        },
+        "project": {
+          "wins": 42,
+          "draws": 34,
+          "alerts": 21
+        }
+      },
+      "br3": {
+        "n": 95,
+        "legacy": {
+          "wins": 29,
+          "draws": 47,
+          "alerts": 23
+        },
+        "serial": {
+          "wins": 35,
+          "draws": 47,
+          "alerts": 29
+        },
+        "project": {
+          "wins": 30,
+          "draws": 40,
+          "alerts": 22
+        }
+      },
+      "raid": {
+        "n": 96,
+        "legacy": {
+          "wins": 32,
+          "draws": 45,
+          "alerts": 25
+        },
+        "serial": {
+          "wins": 21,
+          "draws": 59,
+          "alerts": 27
+        },
+        "project": {
+          "wins": 26,
+          "draws": 45,
+          "alerts": 22
+        }
+      },
+      "0": {
+        "n": 191,
+        "legacy": {
+          "wins": 61,
+          "draws": 91,
+          "alerts": 47
+        },
+        "serial": {
+          "wins": 67,
+          "draws": 86,
+          "alerts": 55
+        },
+        "project": {
+          "wins": 64,
+          "draws": 77,
+          "alerts": 52
+        }
+      },
+      "1": {
+        "n": 192,
+        "legacy": {
+          "wins": 75,
+          "draws": 84,
+          "alerts": 47
+        },
+        "serial": {
+          "wins": 63,
+          "draws": 107,
+          "alerts": 62
+        },
+        "project": {
+          "wins": 69,
+          "draws": 74,
+          "alerts": 33
+        }
+      }
+    },
+    "serial_vs_legacy": {
+      "added": 83,
+      "lost": 89,
+      "delta_pp": -1.567,
+      "ci97_5_pp": [
+        -11.03,
+        7.833
+      ]
+    },
+    "project_vs_serial": {
+      "added": 82,
+      "lost": 79,
+      "delta_pp": 0.783,
+      "ci97_5_pp": [
+        -6.806,
+        8.333
+      ]
+    }
+  },
+  "match": {
+    "starts": 384,
+    "paired": 383,
+    "mismatch": 0,
+    "totals": {
+      "legacy": {
+        "wins": 243,
+        "draws": 0,
+        "alerts": 110
+      },
+      "serial": {
+        "wins": 228,
+        "draws": 0,
+        "alerts": 133
+      },
+      "project": {
+        "wins": 212,
+        "draws": 1,
+        "alerts": 89
+      }
+    },
+    "groups": {
+      "fixed": {
+        "n": 191,
+        "legacy": {
+          "wins": 127,
+          "draws": 0,
+          "alerts": 59
+        },
+        "serial": {
+          "wins": 124,
+          "draws": 0,
+          "alerts": 66
+        },
+        "project": {
+          "wins": 112,
+          "draws": 0,
+          "alerts": 49
+        }
+      },
+      "noise": {
+        "n": 192,
+        "legacy": {
+          "wins": 116,
+          "draws": 0,
+          "alerts": 51
+        },
+        "serial": {
+          "wins": 104,
+          "draws": 0,
+          "alerts": 67
+        },
+        "project": {
+          "wins": 100,
+          "draws": 1,
+          "alerts": 40
+        }
+      },
+      "ppo": {
+        "n": 96,
+        "legacy": {
+          "wins": 66,
+          "draws": 0,
+          "alerts": 27
+        },
+        "serial": {
+          "wins": 59,
+          "draws": 0,
+          "alerts": 29
+        },
+        "project": {
+          "wins": 51,
+          "draws": 0,
+          "alerts": 20
+        }
+      },
+      "br2": {
+        "n": 96,
+        "legacy": {
+          "wins": 58,
+          "draws": 0,
+          "alerts": 28
+        },
+        "serial": {
+          "wins": 59,
+          "draws": 0,
+          "alerts": 38
+        },
+        "project": {
+          "wins": 64,
+          "draws": 0,
+          "alerts": 21
+        }
+      },
+      "br3": {
+        "n": 95,
+        "legacy": {
+          "wins": 58,
+          "draws": 0,
+          "alerts": 26
+        },
+        "serial": {
+          "wins": 60,
+          "draws": 0,
+          "alerts": 33
+        },
+        "project": {
+          "wins": 51,
+          "draws": 0,
+          "alerts": 22
+        }
+      },
+      "raid": {
+        "n": 96,
+        "legacy": {
+          "wins": 61,
+          "draws": 0,
+          "alerts": 29
+        },
+        "serial": {
+          "wins": 50,
+          "draws": 0,
+          "alerts": 33
+        },
+        "project": {
+          "wins": 46,
+          "draws": 1,
+          "alerts": 26
+        }
+      },
+      "0": {
+        "n": 191,
+        "legacy": {
+          "wins": 125,
+          "draws": 0,
+          "alerts": 55
+        },
+        "serial": {
+          "wins": 114,
+          "draws": 0,
+          "alerts": 59
+        },
+        "project": {
+          "wins": 103,
+          "draws": 0,
+          "alerts": 54
+        }
+      },
+      "1": {
+        "n": 192,
+        "legacy": {
+          "wins": 118,
+          "draws": 0,
+          "alerts": 55
+        },
+        "serial": {
+          "wins": 114,
+          "draws": 0,
+          "alerts": 74
+        },
+        "project": {
+          "wins": 109,
+          "draws": 1,
+          "alerts": 35
+        }
+      }
+    },
+    "serial_vs_legacy": {
+      "added": 71,
+      "lost": 86,
+      "delta_pp": -3.916,
+      "ci97_5_pp": [
+        -14.099,
+        6.009
+      ]
+    },
+    "project_vs_serial": {
+      "added": 79,
+      "lost": 95,
+      "delta_pp": -4.178,
+      "ci97_5_pp": [
+        -15.625,
+        7.311
+      ]
+    }
+  }
+}

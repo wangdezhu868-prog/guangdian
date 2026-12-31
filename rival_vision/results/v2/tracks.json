@@ -1,0 +1,116 @@
+{
+  "model_threshold": 0.8,
+  "scope": "synthetic, one camera, mm, 20 Hz simulated time, nominal intrinsics, fixed known pose",
+  "standard": [
+    {
+      "sigma": 1300.0,
+      "total": 1280,
+      "visible": 1199,
+      "called": 313,
+      "fixes": 275,
+      "matched": 275,
+      "clipped_fixes": 0,
+      "sequences": 20,
+      "recovered_sequences": 14,
+      "accepted_within150": 275,
+      "paired_raw_mm": [
+        21.777,
+        51.992,
+        66.034
+      ],
+      "filtered_mm": [
+        34.255,
+        66.093,
+        74.19
+      ],
+      "worst_gap_per_sequence_s": [
+        1.45,
+        3.25,
+        3.25
+      ]
+    },
+    {
+      "sigma": 4500.0,
+      "total": 1280,
+      "visible": 1199,
+      "called": 313,
+      "fixes": 275,
+      "matched": 275,
+      "clipped_fixes": 0,
+      "sequences": 20,
+      "recovered_sequences": 14,
+      "accepted_within150": 275,
+      "paired_raw_mm": [
+        21.777,
+        51.992,
+        66.034
+      ],
+      "filtered_mm": [
+        25.778,
+        50.44,
+        57.949
+      ],
+      "worst_gap_per_sequence_s": [
+        1.45,
+        3.25,
+        3.25
+      ]
+    }
+  ],
+  "novel": [
+    {
+      "sigma": 1300.0,
+      "total": 1280,
+      "visible": 1190,
+      "called": 152,
+      "fixes": 128,
+      "matched": 128,
+      "clipped_fixes": 0,
+      "sequences": 20,
+      "recovered_sequences": 9,
+      "accepted_within150": 128,
+      "paired_raw_mm": [
+        25.306,
+        47.16,
+        58.522
+      ],
+      "filtered_mm": [
+        30.825,
+        49.487,
+        59.423
+      ],
+      "worst_gap_per_sequence_s": [
+        3.25,
+        3.25,
+        3.25
+      ]
+    },
+    {
+      "sigma": 4500.0,
+      "total": 1280,
+      "visible": 1190,
+      "called": 152,
+      "fixes": 128,
+      "matched": 128,
+      "clipped_fixes": 0,
+      "sequences": 20,
+      "recovered_sequences": 9,
+      "accepted_within150": 128,
+      "paired_raw_mm": [
+        25.306,
+        47.16,
+        58.522
+      ],
+      "filtered_mm": [
+        23.454,
+        45.229,
+        51.41
+      ],
+      "worst_gap_per_sequence_s": [
+        3.25,
+        3.25,
+        3.25
+      ]
+    }
+  ]
+}
