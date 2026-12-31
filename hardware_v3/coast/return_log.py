@@ -15,12 +15,12 @@ To retain minimal evidence on an existing record-only LiveShadow instead:
                        error_mm, yaw_tolerance_deg):
         if live.source != "pi" or live.team != "red" or live.start is not None:
             raise ValueError("need a new west-home Pi observer")
-        pose_handle = subscribe_pose(live.pose)
+        token = subscribe_pose(live.pose)
         try:
             with capture(live) as tap:
                 shadow = live.capture(args)  # starts and joins its own workers
         finally:
-            unsubscribe_pose(pose_handle)
+            unsubscribe_pose(token)
         archive = tap.finish(shadow)
         return archive, analyze(archive, error_mm=error_mm,
                                 yaw_tolerance_deg=yaw_tolerance_deg)

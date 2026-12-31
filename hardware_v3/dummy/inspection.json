@@ -1,0 +1,189 @@
+{
+  "target": {
+    "solids": 22,
+    "envelope_mm": [
+      294.0,
+      294.0,
+      260.0
+    ],
+    "pairs": 231,
+    "ID6_mm": [
+      0,
+      0,
+      260
+    ],
+    "frontal_mm": [
+      294,
+      207
+    ],
+    "bottom_mm": 3,
+    "top_mm": 210,
+    "card_side_mm": 66.6667,
+    "budget": {
+      "dummy_sheet_m2": 0.432244,
+      "cases": [
+        {
+          "surface_g_m2": 300,
+          "sheet_g": 129.67,
+          "I4_top_g": 1.92,
+          "board_only_com_mm": [
+            1.15,
+            0.0,
+            116.24
+          ]
+        },
+        {
+          "surface_g_m2": 500,
+          "sheet_g": 216.12,
+          "I4_top_g": 3.2,
+          "board_only_com_mm": [
+            1.15,
+            0.0,
+            116.24
+          ]
+        },
+        {
+          "surface_g_m2": 700,
+          "sheet_g": 302.57,
+          "I4_top_g": 4.48,
+          "board_only_com_mm": [
+            1.15,
+            0.0,
+            116.24
+          ]
+        }
+      ],
+      "feet_mm3": 10800.0,
+      "foot_center_half_span_mm": 118
+    }
+  },
+  "low": {
+    "solids": 18,
+    "envelope_mm": [
+      294.0,
+      294.0,
+      245.0
+    ],
+    "pairs": 153,
+    "ID6_mm": [
+      0,
+      0,
+      240
+    ],
+    "budget": {
+      "dummy_sheet_m2": 0.424644,
+      "cases": [
+        {
+          "surface_g_m2": 300,
+          "sheet_g": 127.39,
+          "I4_top_g": 1.92,
+          "board_only_com_mm": [
+            1.17,
+            0.0,
+            113.46
+          ]
+        },
+        {
+          "surface_g_m2": 500,
+          "sheet_g": 212.32,
+          "I4_top_g": 3.2,
+          "board_only_com_mm": [
+            1.17,
+            0.0,
+            113.46
+          ]
+        },
+        {
+          "surface_g_m2": 700,
+          "sheet_g": 297.25,
+          "I4_top_g": 4.48,
+          "board_only_com_mm": [
+            1.17,
+            0.0,
+            113.46
+          ]
+        }
+      ],
+      "feet_mm3": 10800.0,
+      "foot_center_half_span_mm": 118
+    }
+  },
+  "prints": {
+    "D01_ID4_arch": {
+      "STL_mm": [
+        177.0,
+        111.0,
+        8.0
+      ],
+      "PETG_g": 16.27,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 40,
+      "minimum_mm2": 1587.639
+    },
+    "D01_sample": {
+      "STL_mm": [
+        14.0,
+        15.0,
+        8.0
+      ],
+      "PETG_g": 0.835,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 40,
+      "minimum_mm2": 75.319
+    },
+    "D02_guide": {
+      "STL_mm": [
+        156.0,
+        23.0,
+        2.4
+      ],
+      "PETG_g": 6.956,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 12,
+      "minimum_mm2": 2282.0
+    }
+  },
+  "owner": {
+    "solids": 52,
+    "envelope_mm": [
+      294.0,
+      294.0,
+      260.0
+    ],
+    "changed_pairs": 126,
+    "extra_reserved_checks": 21,
+    "camera_bolt_axes": 4,
+    "new_fov_occlusion_px2": {
+      "M31": 0.0,
+      "D54": 0.0,
+      "rear": 0.0
+    },
+    "added_posts_bearing_deg_left_positive": [
+      [
+        -175.601,
+        -169.357
+      ],
+      [
+        160.761,
+        167.005
+      ],
+      [
+        -10.643,
+        -4.399
+      ],
+      [
+        12.995,
+        19.239
+      ]
+    ],
+    "ID4_mm": [
+      0,
+      0,
+      260
+    ],
+    "stock_holes_measured": false
+  }
+}

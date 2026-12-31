@@ -1,0 +1,33 @@
+{
+  "source": "synthetic",
+  "start_seed": 42800,
+  "hidden_opponent_pairs": 24,
+  "indistinguishable_truth_differences": [
+    5,
+    -5
+  ],
+  "verified_leads": 0,
+  "pairs_with_visible_own_rook": 24,
+  "forecast_input": "Fixed example only. p(lead)=0.72, p(behind)=0.18.",
+  "stale_lead_alerts": {
+    "56": {
+      "exposure_s": 2.806,
+      "trials": 24,
+      "own_rook_inside": 24,
+      "warnings": 0
+    },
+    "60": {
+      "exposure_s": 3.006,
+      "trials": 24,
+      "own_rook_inside": 0,
+      "warnings": 0
+    },
+    "66": {
+      "exposure_s": 3.306,
+      "trials": 24,
+      "own_rook_inside": 0,
+      "warnings": 24
+    }
+  },
+  "warning": "No complete score, no model-performance claim."
+}

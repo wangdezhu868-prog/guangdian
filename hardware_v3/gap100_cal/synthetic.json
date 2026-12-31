@@ -1,0 +1,105 @@
+{
+  "source": "synthetic",
+  "rendered_pdf": true,
+  "model": "102x67 native, 98x63 rectified canvas",
+  "camera": [
+    {
+      "camera": "front",
+      "source": "synthetic",
+      "valid_samples": 234813,
+      "outside_rect": 12029,
+      "truth_p95_mm": 0.06014,
+      "truth_max_mm": 0.10908,
+      "fit": 66,
+      "holdout_global": {
+        "n": 18,
+        "median_mm": 0.03353318065402462,
+        "p95_mm": 0.08173076764472924,
+        "max_mm": 0.08526559914252185
+      },
+      "holdout_grid": {
+        "n": 18,
+        "median_mm": 0.037936029672900606,
+        "p95_mm": 0.08179442442819124,
+        "max_mm": 0.10568022489338139
+      }
+    },
+    {
+      "camera": "left",
+      "source": "synthetic",
+      "valid_samples": 190165,
+      "outside_rect": 16207,
+      "truth_p95_mm": 0.06176,
+      "truth_max_mm": 0.13738,
+      "fit": 66,
+      "holdout_global": {
+        "n": 16,
+        "median_mm": 0.023406861027219214,
+        "p95_mm": 0.04840991024758365,
+        "max_mm": 0.04925651585127235
+      },
+      "holdout_grid": {
+        "n": 16,
+        "median_mm": 0.033378505292423186,
+        "p95_mm": 0.05171561009619584,
+        "max_mm": 0.05896183440767527
+      }
+    },
+    {
+      "camera": "rear",
+      "source": "synthetic",
+      "valid_samples": 234813,
+      "outside_rect": 12029,
+      "truth_p95_mm": 0.0702,
+      "truth_max_mm": 0.10908,
+      "fit": 66,
+      "holdout_global": {
+        "n": 18,
+        "median_mm": 0.03389100847318502,
+        "p95_mm": 0.0793822363685682,
+        "max_mm": 0.08250520548793233
+      },
+      "holdout_grid": {
+        "n": 18,
+        "median_mm": 0.03890395552611002,
+        "p95_mm": 0.07873034772866806,
+        "max_mm": 0.08523476782432
+      }
+    },
+    {
+      "camera": "right",
+      "source": "synthetic",
+      "valid_samples": 190165,
+      "outside_rect": 16207,
+      "truth_p95_mm": 0.0635,
+      "truth_max_mm": 0.13738,
+      "fit": 66,
+      "holdout_global": {
+        "n": 16,
+        "median_mm": 0.024075655521829255,
+        "p95_mm": 0.053620217564340655,
+        "max_mm": 0.06500770166999995
+      },
+      "holdout_grid": {
+        "n": 16,
+        "median_mm": 0.03568394020224804,
+        "p95_mm": 0.057683526018624004,
+        "max_mm": 0.07902393357617923
+      }
+    }
+  ],
+  "groups": {
+    "99": {
+      "native_center": 48,
+      "native_rim_360": 22,
+      "rect_center": 48,
+      "rect_rim_360": 18
+    },
+    "100": {
+      "native_center": 48,
+      "native_rim_360": 36,
+      "rect_center": 48,
+      "rect_rim_360": 18
+    }
+  }
+}

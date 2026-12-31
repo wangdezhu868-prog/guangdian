@@ -1,0 +1,51 @@
+{
+  "mm": true,
+  "DECK": 140.0,
+  "parts": {
+    "sonar": {
+      "count": 4,
+      "volume_cm3": 4.231,
+      "extent_mm": [
+        20.0,
+        52.0,
+        28.4
+      ],
+      "watertight": true
+    },
+    "emergency": {
+      "count": 1,
+      "volume_cm3": 22.897,
+      "extent_mm": [
+        45.0,
+        34.0,
+        35.0
+      ],
+      "watertight": true
+    },
+    "optics_tray": {
+      "count": 1,
+      "volume_cm3": 18.91,
+      "extent_mm": [
+        72.0,
+        26.0,
+        21.0
+      ],
+      "watertight": true
+    },
+    "optics_lid": {
+      "count": 1,
+      "volume_cm3": 6.292,
+      "extent_mm": [
+        72.0,
+        26.0,
+        16.5
+      ],
+      "watertight": true
+    }
+  },
+  "assembled_prints": 7,
+  "sonar_assumed_face_x": 145.0,
+  "sonar_center_z": 157.4,
+  "total_solid_mass_g_at_1p27": 82.58,
+  "checks": "BRep valid, STL watertight, mesh volume agreement, nominal prints disjoint, optical barrel clearance. No tolerance, cables, or fastener fit proof."
+}

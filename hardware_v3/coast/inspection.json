@@ -1,0 +1,356 @@
+{
+  "parameters_mm": {
+    "wall_x": [
+      1020,
+      1050,
+      1120,
+      1240,
+      1320,
+      1360
+    ],
+    "wall_center_y": 428,
+    "wall_width": 600,
+    "wall_thickness": 6,
+    "carrier_thickness": 9,
+    "heights": [
+      60,
+      300
+    ],
+    "guide_width": 18,
+    "guide_height": 12,
+    "bumper": 2,
+    "piece_d": 67,
+    "piece_h": 17,
+    "label_outer": 42.666666666666664
+  },
+  "printed": {
+    "C01": {
+      "STL_mm": [
+        20.5,
+        42.0,
+        66.0
+      ],
+      "PETG_g": 35.662,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 330,
+      "minimum_mm2": 236.427
+    },
+    "C02": {
+      "STL_mm": [
+        96.0,
+        38.0,
+        50.0
+      ],
+      "PETG_g": 57.185,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 250,
+      "minimum_mm2": 266.0
+    },
+    "C03": {
+      "STL_mm": [
+        84.0,
+        83.996,
+        19.85
+      ],
+      "PETG_g": 53.879,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 99,
+      "minimum_mm2": 1906.234
+    },
+    "C04": {
+      "STL_mm": [
+        70.0,
+        60.0,
+        23.0
+      ],
+      "PETG_g": 17.816,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 115,
+      "minimum_mm2": 181.17
+    }
+  },
+  "plate_petg_g": 278.914,
+  "label_jig": {
+    "checks": {
+      "pairs": 1,
+      "boolean_operations": 1
+    },
+    "solids": 2,
+    "size_mm": [
+      84.0,
+      84.0,
+      19.85
+    ]
+  },
+  "release": {
+    "checks": {
+      "pairs": 844,
+      "boolean_operations": 9
+    },
+    "solids": 110,
+    "size_mm": [
+      709.0,
+      378.85,
+      256.104
+    ]
+  },
+  "foam_gap_mm": 0.0,
+  "limit": {
+    "pairs": 627,
+    "boolean_operations": 9
+  },
+  "walls": [
+    {
+      "height": 60,
+      "face_mm": 1020,
+      "wall_contact_x_mm": 986.5,
+      "nominal_free_run_mm": 36.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    },
+    {
+      "height": 60,
+      "face_mm": 1050,
+      "wall_contact_x_mm": 1016.5,
+      "nominal_free_run_mm": 66.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    },
+    {
+      "height": 60,
+      "face_mm": 1120,
+      "wall_contact_x_mm": 1086.5,
+      "nominal_free_run_mm": 136.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      },
+      "solids": 135,
+      "size_mm": [
+        951.0,
+        676.0,
+        256.104
+      ]
+    },
+    {
+      "height": 60,
+      "face_mm": 1240,
+      "wall_contact_x_mm": 1206.5,
+      "nominal_free_run_mm": 256.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    },
+    {
+      "height": 60,
+      "face_mm": 1320,
+      "wall_contact_x_mm": 1286.5,
+      "nominal_free_run_mm": 336.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    },
+    {
+      "height": 60,
+      "face_mm": 1360,
+      "wall_contact_x_mm": 1326.5,
+      "nominal_free_run_mm": 376.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    },
+    {
+      "height": 300,
+      "face_mm": 1020,
+      "wall_contact_x_mm": 986.5,
+      "nominal_free_run_mm": 36.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    },
+    {
+      "height": 300,
+      "face_mm": 1050,
+      "wall_contact_x_mm": 1016.5,
+      "nominal_free_run_mm": 66.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    },
+    {
+      "height": 300,
+      "face_mm": 1120,
+      "wall_contact_x_mm": 1086.5,
+      "nominal_free_run_mm": 136.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      },
+      "solids": 135,
+      "size_mm": [
+        951.0,
+        676.0,
+        300.0
+      ]
+    },
+    {
+      "height": 300,
+      "face_mm": 1240,
+      "wall_contact_x_mm": 1206.5,
+      "nominal_free_run_mm": 256.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    },
+    {
+      "height": 300,
+      "face_mm": 1320,
+      "wall_contact_x_mm": 1286.5,
+      "nominal_free_run_mm": 336.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    },
+    {
+      "height": 300,
+      "face_mm": 1360,
+      "wall_contact_x_mm": 1326.5,
+      "nominal_free_run_mm": 376.0,
+      "inner": {
+        "pairs": 300,
+        "boolean_operations": 40
+      },
+      "slide": {
+        "pairs": 3159,
+        "boolean_operations": 40
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "target_x": 1050,
+      "offset_y": -20,
+      "first_center_x": 986.0547108850074,
+      "nominal_free_run_mm": 35.55471088500735,
+      "checks": {
+        "pairs": 219,
+        "boolean_operations": 1
+      }
+    },
+    {
+      "target_x": 1050,
+      "offset_y": 0,
+      "first_center_x": 983.0,
+      "nominal_free_run_mm": 32.5,
+      "checks": {
+        "pairs": 219,
+        "boolean_operations": 0
+      }
+    },
+    {
+      "target_x": 1050,
+      "offset_y": 20,
+      "first_center_x": 986.0547108850074,
+      "nominal_free_run_mm": 35.55471088500735,
+      "checks": {
+        "pairs": 219,
+        "boolean_operations": 1
+      }
+    },
+    {
+      "target_x": 1110,
+      "offset_y": -20,
+      "first_center_x": 1046.0547108850074,
+      "nominal_free_run_mm": 95.55471088500735,
+      "checks": {
+        "pairs": 219,
+        "boolean_operations": 1
+      }
+    },
+    {
+      "target_x": 1110,
+      "offset_y": 0,
+      "first_center_x": 1043.0,
+      "nominal_free_run_mm": 92.5,
+      "checks": {
+        "pairs": 219,
+        "boolean_operations": 0
+      }
+    },
+    {
+      "target_x": 1110,
+      "offset_y": 20,
+      "first_center_x": 1046.0547108850074,
+      "nominal_free_run_mm": 95.55471088500735,
+      "checks": {
+        "pairs": 219,
+        "boolean_operations": 1
+      },
+      "solids": 111,
+      "size_mm": [
+        868.5,
+        378.85,
+        256.104
+      ]
+    }
+  ]
+}

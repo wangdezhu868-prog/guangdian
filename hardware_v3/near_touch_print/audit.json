@@ -1,0 +1,226 @@
+{
+  "01_frame": {
+    "parts": {
+      "1": {
+        "name": "N01",
+        "triangles": 19256,
+        "volume_mm3": 114262.12587953865,
+        "source": "ee3575821ec5a885a21539a7b97abfb24b5f818bfa0b777c697babc775f8c1b5",
+        "mm": [
+          [
+            31.0,
+            95.0,
+            0.0
+          ],
+          [
+            189.0,
+            203.0,
+            136.0
+          ]
+        ]
+      },
+      "2": {
+        "name": "N03",
+        "triangles": 2832,
+        "volume_mm3": 51071.6419315167,
+        "source": "98d4605a4978bad0f6d405d3816a592eae7b14ada148a6b642695d7a5125d23a",
+        "mm": [
+          [
+            21.0,
+            10.0,
+            0.0
+          ],
+          [
+            199.0,
+            82.0,
+            4.0
+          ]
+        ]
+      }
+    },
+    "volume_mm3": 165333.76781105535,
+    "solid_1p27_g": 209.9738851200403,
+    "sha": "340dab8cf5c269de2532a1bfd30569de640dfbe60b36bef865188c9625139e9a",
+    "inputs": {
+      "N01": {
+        "source": "near_touch/stl/N01.stl",
+        "sha": "ee3575821ec5a885a21539a7b97abfb24b5f818bfa0b777c697babc775f8c1b5"
+      },
+      "N03": {
+        "source": "near_touch/stl/N03.stl",
+        "sha": "aa700d9838741926671d280095b139fc25e37f9c035acbfb5b615a3c148791f6"
+      }
+    },
+    "strict": true,
+    "bed": [
+      220,
+      220
+    ],
+    "gap": 13.0,
+    "warnings": 0
+  },
+  "02_base": {
+    "parts": {
+      "1": {
+        "name": "N02a",
+        "triangles": 3538,
+        "volume_mm3": 45423.11771259127,
+        "source": "0a972fb487394607bd753a47957e412c4edf601fef89c8def8876763c32fed46",
+        "mm": [
+          [
+            27.0,
+            44.0,
+            0.0
+          ],
+          [
+            126.0,
+            176.0,
+            13.0
+          ]
+        ]
+      },
+      "2": {
+        "name": "N05a",
+        "triangles": 5156,
+        "volume_mm3": 42175.865143694195,
+        "source": "f9dae28cd09b5100b1d8e33ef2df44d52fad9ee374567377f70737a70c99cdc8",
+        "mm": [
+          [
+            138.0,
+            38.0,
+            0.0
+          ],
+          [
+            194.0,
+            181.85000610351562,
+            49.0
+          ]
+        ]
+      }
+    },
+    "volume_mm3": 87598.98285628547,
+    "solid_1p27_g": 111.25070822748255,
+    "sha": "58a38c4a553f68c99402770d47055da57b4c402d901de11a8867c28adb969848",
+    "inputs": {
+      "N02a": {
+        "source": "near_touch/stl/N02a.stl",
+        "sha": "0a972fb487394607bd753a47957e412c4edf601fef89c8def8876763c32fed46"
+      },
+      "N05a": {
+        "source": "near_touch/stl/N05a.stl",
+        "sha": "f9dae28cd09b5100b1d8e33ef2df44d52fad9ee374567377f70737a70c99cdc8"
+      }
+    },
+    "strict": true,
+    "bed": [
+      220,
+      220
+    ],
+    "gap": 12.0,
+    "warnings": 0
+  },
+  "03_sensor": {
+    "parts": {
+      "1": {
+        "name": "D54",
+        "triangles": 7948,
+        "volume_mm3": 34482.831761728936,
+        "source": "228e877328e9968f4558c5a065a760f5c0d37dc08053b1ffa8c4b333080690c1",
+        "mm": [
+          [
+            11.0,
+            65.0,
+            0.0
+          ],
+          [
+            65.59486389160156,
+            156.0,
+            116.10443115234375
+          ]
+        ]
+      },
+      "2": {
+        "name": "T01",
+        "triangles": 7556,
+        "volume_mm3": 13566.132062973584,
+        "source": "008a6e17f903a289aa1ac51974356751239c617a79d2f595495edf19f78e87f5",
+        "mm": [
+          [
+            74.0,
+            37.0,
+            0.0
+          ],
+          [
+            118.5999984741211,
+            182.4499969482422,
+            20.799999237060547
+          ]
+        ]
+      },
+      "3": {
+        "name": "T03a",
+        "triangles": 1336,
+        "volume_mm3": 9210.240300575198,
+        "source": "9611984142c19a1f3fe2fffbab064cdd72bf5468ea34917b6e9f6d006ac8a24b",
+        "mm": [
+          [
+            127.0,
+            37.0,
+            0.0
+          ],
+          [
+            148.0,
+            182.60000610351562,
+            18.5
+          ]
+        ]
+      },
+      "4": {
+        "name": "T04",
+        "triangles": 122,
+        "volume_mm3": 29070.280206460942,
+        "source": "13626b7e415ad4b6be77586ef27dfd66ce2fd541b9554cbce879c503e1247de3",
+        "mm": [
+          [
+            156.0,
+            38.0,
+            0.0
+          ],
+          [
+            208.0,
+            182.0,
+            8.5
+          ]
+        ]
+      }
+    },
+    "volume_mm3": 86329.48433173867,
+    "solid_1p27_g": 109.63844510130812,
+    "sha": "aaf91ba00d3d5f94b6a3a78603e0a5b9fc8cc171c430fa1b4b4b9fc9d52708c4",
+    "inputs": {
+      "D54": {
+        "source": "near/stl/D54.stl",
+        "sha": "228e877328e9968f4558c5a065a760f5c0d37dc08053b1ffa8c4b333080690c1"
+      },
+      "T01": {
+        "source": "tactile/stl/T01.stl",
+        "sha": "008a6e17f903a289aa1ac51974356751239c617a79d2f595495edf19f78e87f5"
+      },
+      "T03a": {
+        "source": "tactile/stl/T03a.stl",
+        "sha": "9611984142c19a1f3fe2fffbab064cdd72bf5468ea34917b6e9f6d006ac8a24b"
+      },
+      "T04": {
+        "source": "tactile/stl/T04.stl",
+        "sha": "13626b7e415ad4b6be77586ef27dfd66ce2fd541b9554cbce879c503e1247de3"
+      }
+    },
+    "strict": true,
+    "bed": [
+      220,
+      220
+    ],
+    "gap": 8.0,
+    "warnings": 0
+  }
+}

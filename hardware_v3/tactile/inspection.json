@@ -1,0 +1,285 @@
+{
+  "items": {
+    "T01": {
+      "STL_mm": [
+        44.6,
+        145.45,
+        20.8
+      ],
+      "PETG_g": 17.229,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 104,
+      "minimum_mm2": 114.0
+    },
+    "T02": {
+      "STL_mm": [
+        44.6,
+        145.45,
+        20.8
+      ],
+      "PETG_g": 17.229,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 104,
+      "minimum_mm2": 114.0
+    },
+    "T03a": {
+      "STL_mm": [
+        21.0,
+        145.6,
+        18.5
+      ],
+      "PETG_g": 11.697,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 92,
+      "minimum_mm2": 72.5
+    },
+    "T03b": {
+      "STL_mm": [
+        21.0,
+        145.6,
+        18.5
+      ],
+      "PETG_g": 11.697,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 92,
+      "minimum_mm2": 72.5
+    },
+    "T04": {
+      "STL_mm": [
+        52.0,
+        144.0,
+        8.5
+      ],
+      "PETG_g": 36.919,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 42,
+      "minimum_mm2": 840.0
+    },
+    "T04b": {
+      "STL_mm": [
+        52.0,
+        144.0,
+        8.5
+      ],
+      "PETG_g": 36.919,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 42,
+      "minimum_mm2": 840.0
+    },
+    "T05": {
+      "STL_mm": [
+        56.0,
+        143.85,
+        49.0
+      ],
+      "PETG_g": 53.668,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 245,
+      "minimum_mm2": 187.141
+    }
+  },
+  "bonding": {
+    "checks": {
+      "pairs": 21,
+      "boolean_operations": 9
+    },
+    "solids": 7,
+    "size_mm": [
+      24.5,
+      147.85,
+      52.0
+    ]
+  },
+  "bench": {
+    "checks": {
+      "pairs": 276,
+      "boolean_operations": 56
+    },
+    "solids": 24,
+    "size_mm": [
+      59.0,
+      145.7,
+      49.0
+    ]
+  },
+  "motion": {
+    "samples": [
+      {
+        "travel_mm": 0,
+        "yaw_deg": 0,
+        "x_max_mm": 147.0,
+        "lower_face_lead_mm": 1.2,
+        "checks": {
+          "pairs": 19,
+          "boolean_operations": 9
+        },
+        "bent_film_translation_only": {
+          "pairs": 86,
+          "boolean_operations": 10
+        }
+      },
+      {
+        "travel_mm": 0.125,
+        "yaw_deg": 0,
+        "x_max_mm": 146.875,
+        "lower_face_lead_mm": 1.075,
+        "checks": {
+          "pairs": 19,
+          "boolean_operations": 9
+        },
+        "bent_film_translation_only": {
+          "pairs": 86,
+          "boolean_operations": 12
+        }
+      },
+      {
+        "travel_mm": 0.275,
+        "yaw_deg": 0,
+        "x_max_mm": 146.725,
+        "lower_face_lead_mm": 0.925,
+        "checks": {
+          "pairs": 19,
+          "boolean_operations": 9
+        },
+        "bent_film_translation_only": {
+          "pairs": 86,
+          "boolean_operations": 12
+        }
+      },
+      {
+        "travel_mm": 0.425,
+        "yaw_deg": 0,
+        "x_max_mm": 146.575,
+        "lower_face_lead_mm": 0.775,
+        "checks": {
+          "pairs": 19,
+          "boolean_operations": 9
+        },
+        "bent_film_translation_only": {
+          "pairs": 86,
+          "boolean_operations": 12
+        }
+      },
+      {
+        "travel_mm": 0.55,
+        "yaw_deg": 0,
+        "x_max_mm": 146.45,
+        "lower_face_lead_mm": 0.65,
+        "checks": {
+          "pairs": 19,
+          "boolean_operations": 9
+        },
+        "bent_film_translation_only": {
+          "pairs": 86,
+          "boolean_operations": 12
+        }
+      },
+      {
+        "travel_mm": 0.275,
+        "yaw_deg": -0.3282534786987866,
+        "x_max_mm": 147.14787,
+        "lower_face_lead_mm": 0.51372,
+        "checks": {
+          "pairs": 19,
+          "boolean_operations": 9
+        },
+        "bent_film_translation_only": null
+      },
+      {
+        "travel_mm": 0.275,
+        "yaw_deg": 0.3282534786987866,
+        "x_max_mm": 147.13584,
+        "lower_face_lead_mm": 0.50169,
+        "checks": {
+          "pairs": 19,
+          "boolean_operations": 9
+        },
+        "bent_film_translation_only": null
+      }
+    ],
+    "pcb_slot_tests": [
+      {
+        "travel_mm": 0,
+        "offset_mm": -1.19,
+        "pairs": 143,
+        "boolean_operations": 16
+      },
+      {
+        "travel_mm": 0.55,
+        "offset_mm": -1.19,
+        "pairs": 143,
+        "boolean_operations": 16
+      },
+      {
+        "travel_mm": 0,
+        "offset_mm": 1.19,
+        "pairs": 143,
+        "boolean_operations": 20
+      },
+      {
+        "travel_mm": 0.55,
+        "offset_mm": 1.19,
+        "pairs": 143,
+        "boolean_operations": 24
+      }
+    ],
+    "neighbor": {
+      "center": {
+        "rest_mm": 0.5,
+        "min_mm": 0.34767,
+        "samples": 16
+      },
+      "corner": {
+        "rest_mm": 1.62635,
+        "min_mm": 0.53112,
+        "samples": 16
+      }
+    }
+  },
+  "installed": {
+    "checks": {
+      "pairs": 26532,
+      "boolean_operations": 360
+    },
+    "solids": 233,
+    "size_mm": [
+      294.0,
+      294.0,
+      256.1044
+    ],
+    "loaded": {
+      "0.55_0.0000": {
+        "pairs": 990,
+        "boolean_operations": 58
+      },
+      "0.275_0.3283": {
+        "pairs": 990,
+        "boolean_operations": 58
+      },
+      "0.275_-0.3283": {
+        "pairs": 990,
+        "boolean_operations": 58
+      }
+    },
+    "front_A_wheel_gap_mm": 4.1203
+  },
+  "mass_g": {
+    "full_density_PETG": 231.407,
+    "PET": 3.736,
+    "electric_bare_laminates": 41.546,
+    "removed": 158.442,
+    "delta_including_bare_boards": 118.247,
+    "moving_com_mm": [
+      142.216,
+      72.392,
+      11.654
+    ]
+  }
+}

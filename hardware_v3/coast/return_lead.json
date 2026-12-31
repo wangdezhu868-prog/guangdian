@@ -1,0 +1,4010 @@
+{
+  "scope": "Retrospective necessary conditions for direct plate contact. No interventions.",
+  "source_sha256": "8bb40ddfab6956365c640ee6dc59f1c27d46ba627aca181090f8a4a2dbf262ff",
+  "assumptions": {
+    "step_ms": 5,
+    "dwell_ms": 100,
+    "first_exposure_ms": 50,
+    "phase": "150 ms global from zero. 40 ms low-level from return permission.",
+    "exposure": "Two consecutive main pairs since spawn. Perfect detection, no drops.",
+    "readiness": "Uninterrupted permission, own disk and vehicle settled for 100 ms by latest frame.",
+    "clocks": {
+      "base": {
+        "interval_ms": 150,
+        "processing_ms": 85,
+        "decision_ms": 150
+      },
+      "loop40": {
+        "interval_ms": 150,
+        "processing_ms": 85,
+        "decision_ms": 40
+      },
+      "camera50": {
+        "interval_ms": 50,
+        "processing_ms": 85,
+        "decision_ms": 150
+      },
+      "camera50_loop40": {
+        "interval_ms": 50,
+        "processing_ms": 85,
+        "decision_ms": 40
+      },
+      "camera50_lag25": {
+        "interval_ms": 50,
+        "processing_ms": 25,
+        "decision_ms": 150
+      },
+      "camera50_lag25_loop40": {
+        "interval_ms": 50,
+        "processing_ms": 25,
+        "decision_ms": 40
+      }
+    },
+    "lag": "85 ms main-pair reference. 25 ms optimistic front-only budget, not measured.",
+    "throughput": "50 ms at 85 ms latency assumes parallel pipeline capacity.",
+    "mechanics": "Zero additional command delay. Instant acceleration, direction unrestricted.",
+    "latest": "Last 5 ms cut not excluded by return_reach. Unknown third-body effects separate.",
+    "ideal_phase": "Max total lag after second exposure, ignoring frame and control phase.",
+    "interpretation": "Neither a feasible interception nor a verified detection."
+  },
+  "references": [
+    "hardware_v3/coast/return_reach.py:inspect_path",
+    "hardware_v3/coast/deflect.py:Return.follow",
+    "rival_vision/cross_probe_score.py:audit_tracker",
+    "rival_vision/front_probe.py:offsets",
+    "https://github.com/erincatto/box2d/blob/v3.1.1/src/geometry.c",
+    "https://github.com/google-deepmind/mujoco"
+  ],
+  "summaries": {
+    "extra_over_fixed": {
+      "n": 4,
+      "with_geometric_window": 4,
+      "uncertain_other": 0,
+      "lead_vs_dispatch_ms": {
+        "n": 4,
+        "min": 185,
+        "median": 200.0,
+        "max": 215
+      },
+      "lead_to_due_ms": {
+        "n": 4,
+        "min": 335,
+        "median": 350.0,
+        "max": 365
+      },
+      "ideal_phase": {
+        "50": {
+          "slack_ms": {
+            "n": 4,
+            "min": 15,
+            "median": 27.5,
+            "max": 40
+          },
+          "lag_0": 4,
+          "lag_25": 2,
+          "lag_85": 0
+        },
+        "150": {
+          "slack_ms": {
+            "n": 4,
+            "min": -85,
+            "median": -72.5,
+            "max": -60
+          },
+          "lag_0": 0,
+          "lag_25": 0,
+          "lag_85": 0
+        }
+      },
+      "clocks": {
+        "base": {
+          "with_pair": 4,
+          "first_not_excluded": 0,
+          "any_not_excluded": 0,
+          "other_contact_uncertain": 0
+        },
+        "loop40": {
+          "with_pair": 4,
+          "first_not_excluded": 0,
+          "any_not_excluded": 0,
+          "other_contact_uncertain": 0
+        },
+        "camera50": {
+          "with_pair": 4,
+          "first_not_excluded": 0,
+          "any_not_excluded": 0,
+          "other_contact_uncertain": 0
+        },
+        "camera50_loop40": {
+          "with_pair": 4,
+          "first_not_excluded": 0,
+          "any_not_excluded": 0,
+          "other_contact_uncertain": 0
+        },
+        "camera50_lag25": {
+          "with_pair": 4,
+          "first_not_excluded": 0,
+          "any_not_excluded": 0,
+          "other_contact_uncertain": 0
+        },
+        "camera50_lag25_loop40": {
+          "with_pair": 4,
+          "first_not_excluded": 0,
+          "any_not_excluded": 0,
+          "other_contact_uncertain": 0
+        }
+      }
+    },
+    "fixed": {
+      "all": {
+        "n": 14,
+        "with_geometric_window": 6,
+        "uncertain_other": 0,
+        "lead_vs_dispatch_ms": {
+          "n": 6,
+          "min": 40,
+          "median": 45.0,
+          "max": 60
+        },
+        "lead_to_due_ms": {
+          "n": 6,
+          "min": 190,
+          "median": 195.0,
+          "max": 210
+        },
+        "ideal_phase": {
+          "50": {
+            "slack_ms": {
+              "n": 6,
+              "min": 65,
+              "median": 75.0,
+              "max": 85
+            },
+            "lag_0": 6,
+            "lag_25": 6,
+            "lag_85": 2
+          },
+          "150": {
+            "slack_ms": {
+              "n": 6,
+              "min": 60,
+              "median": 75.0,
+              "max": 85
+            },
+            "lag_0": 6,
+            "lag_25": 6,
+            "lag_85": 2
+          }
+        },
+        "clocks": {
+          "base": {
+            "with_pair": 14,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "loop40": {
+            "with_pair": 14,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50": {
+            "with_pair": 14,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_loop40": {
+            "with_pair": 14,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25": {
+            "with_pair": 14,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25_loop40": {
+            "with_pair": 14,
+            "first_not_excluded": 2,
+            "any_not_excluded": 2,
+            "other_contact_uncertain": 0
+          }
+        }
+      },
+      "in_1950": {
+        "n": 6,
+        "with_geometric_window": 6,
+        "uncertain_other": 0,
+        "lead_vs_dispatch_ms": {
+          "n": 6,
+          "min": 40,
+          "median": 45.0,
+          "max": 60
+        },
+        "lead_to_due_ms": {
+          "n": 6,
+          "min": 190,
+          "median": 195.0,
+          "max": 210
+        },
+        "ideal_phase": {
+          "50": {
+            "slack_ms": {
+              "n": 6,
+              "min": 65,
+              "median": 75.0,
+              "max": 85
+            },
+            "lag_0": 6,
+            "lag_25": 6,
+            "lag_85": 2
+          },
+          "150": {
+            "slack_ms": {
+              "n": 6,
+              "min": 60,
+              "median": 75.0,
+              "max": 85
+            },
+            "lag_0": 6,
+            "lag_25": 6,
+            "lag_85": 2
+          }
+        },
+        "clocks": {
+          "base": {
+            "with_pair": 6,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "loop40": {
+            "with_pair": 6,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50": {
+            "with_pair": 6,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_loop40": {
+            "with_pair": 6,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25": {
+            "with_pair": 6,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25_loop40": {
+            "with_pair": 6,
+            "first_not_excluded": 2,
+            "any_not_excluded": 2,
+            "other_contact_uncertain": 0
+          }
+        }
+      },
+      "out_1950": {
+        "n": 8,
+        "with_geometric_window": 0,
+        "uncertain_other": 0,
+        "lead_vs_dispatch_ms": {
+          "n": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        },
+        "lead_to_due_ms": {
+          "n": 0,
+          "min": null,
+          "median": null,
+          "max": null
+        },
+        "ideal_phase": {
+          "50": {
+            "slack_ms": {
+              "n": 0,
+              "min": null,
+              "median": null,
+              "max": null
+            },
+            "lag_0": 0,
+            "lag_25": 0,
+            "lag_85": 0
+          },
+          "150": {
+            "slack_ms": {
+              "n": 0,
+              "min": null,
+              "median": null,
+              "max": null
+            },
+            "lag_0": 0,
+            "lag_25": 0,
+            "lag_85": 0
+          }
+        },
+        "clocks": {
+          "base": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "loop40": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_loop40": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25_loop40": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          }
+        }
+      }
+    },
+    "release": {
+      "all": {
+        "n": 18,
+        "with_geometric_window": 18,
+        "uncertain_other": 2,
+        "lead_vs_dispatch_ms": {
+          "n": 18,
+          "min": 30,
+          "median": 185.0,
+          "max": 215
+        },
+        "lead_to_due_ms": {
+          "n": 18,
+          "min": 180,
+          "median": 335.0,
+          "max": 365
+        },
+        "ideal_phase": {
+          "50": {
+            "slack_ms": {
+              "n": 18,
+              "min": 15,
+              "median": 90.0,
+              "max": 235
+            },
+            "lag_0": 18,
+            "lag_25": 14,
+            "lag_85": 10
+          },
+          "150": {
+            "slack_ms": {
+              "n": 18,
+              "min": -85,
+              "median": -10.0,
+              "max": 135
+            },
+            "lag_0": 8,
+            "lag_25": 6,
+            "lag_85": 4
+          }
+        },
+        "clocks": {
+          "base": {
+            "with_pair": 18,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "loop40": {
+            "with_pair": 18,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50": {
+            "with_pair": 18,
+            "first_not_excluded": 2,
+            "any_not_excluded": 2,
+            "other_contact_uncertain": 0
+          },
+          "camera50_loop40": {
+            "with_pair": 18,
+            "first_not_excluded": 6,
+            "any_not_excluded": 6,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25": {
+            "with_pair": 18,
+            "first_not_excluded": 6,
+            "any_not_excluded": 6,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25_loop40": {
+            "with_pair": 18,
+            "first_not_excluded": 10,
+            "any_not_excluded": 10,
+            "other_contact_uncertain": 0
+          }
+        }
+      },
+      "in_1950": {
+        "n": 6,
+        "with_geometric_window": 6,
+        "uncertain_other": 2,
+        "lead_vs_dispatch_ms": {
+          "n": 6,
+          "min": 30,
+          "median": 60.0,
+          "max": 80
+        },
+        "lead_to_due_ms": {
+          "n": 6,
+          "min": 180,
+          "median": 210.0,
+          "max": 230
+        },
+        "ideal_phase": {
+          "50": {
+            "slack_ms": {
+              "n": 6,
+              "min": 170,
+              "median": 185.0,
+              "max": 235
+            },
+            "lag_0": 6,
+            "lag_25": 6,
+            "lag_85": 6
+          },
+          "150": {
+            "slack_ms": {
+              "n": 6,
+              "min": 70,
+              "median": 85.0,
+              "max": 135
+            },
+            "lag_0": 6,
+            "lag_25": 6,
+            "lag_85": 4
+          }
+        },
+        "clocks": {
+          "base": {
+            "with_pair": 6,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "loop40": {
+            "with_pair": 6,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50": {
+            "with_pair": 6,
+            "first_not_excluded": 2,
+            "any_not_excluded": 2,
+            "other_contact_uncertain": 0
+          },
+          "camera50_loop40": {
+            "with_pair": 6,
+            "first_not_excluded": 6,
+            "any_not_excluded": 6,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25": {
+            "with_pair": 6,
+            "first_not_excluded": 6,
+            "any_not_excluded": 6,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25_loop40": {
+            "with_pair": 6,
+            "first_not_excluded": 6,
+            "any_not_excluded": 6,
+            "other_contact_uncertain": 0
+          }
+        }
+      },
+      "out_1050": {
+        "n": 4,
+        "with_geometric_window": 4,
+        "uncertain_other": 0,
+        "lead_vs_dispatch_ms": {
+          "n": 4,
+          "min": 185,
+          "median": 200.0,
+          "max": 215
+        },
+        "lead_to_due_ms": {
+          "n": 4,
+          "min": 335,
+          "median": 350.0,
+          "max": 365
+        },
+        "ideal_phase": {
+          "50": {
+            "slack_ms": {
+              "n": 4,
+              "min": 15,
+              "median": 27.5,
+              "max": 40
+            },
+            "lag_0": 4,
+            "lag_25": 2,
+            "lag_85": 0
+          },
+          "150": {
+            "slack_ms": {
+              "n": 4,
+              "min": -85,
+              "median": -72.5,
+              "max": -60
+            },
+            "lag_0": 0,
+            "lag_25": 0,
+            "lag_85": 0
+          }
+        },
+        "clocks": {
+          "base": {
+            "with_pair": 4,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "loop40": {
+            "with_pair": 4,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50": {
+            "with_pair": 4,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_loop40": {
+            "with_pair": 4,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25": {
+            "with_pair": 4,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25_loop40": {
+            "with_pair": 4,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          }
+        }
+      },
+      "out_1950": {
+        "n": 8,
+        "with_geometric_window": 8,
+        "uncertain_other": 0,
+        "lead_vs_dispatch_ms": {
+          "n": 8,
+          "min": 185,
+          "median": 200.0,
+          "max": 215
+        },
+        "lead_to_due_ms": {
+          "n": 8,
+          "min": 335,
+          "median": 350.0,
+          "max": 365
+        },
+        "ideal_phase": {
+          "50": {
+            "slack_ms": {
+              "n": 8,
+              "min": 15,
+              "median": 65.0,
+              "max": 100
+            },
+            "lag_0": 8,
+            "lag_25": 6,
+            "lag_85": 4
+          },
+          "150": {
+            "slack_ms": {
+              "n": 8,
+              "min": -85,
+              "median": -35.0,
+              "max": 0
+            },
+            "lag_0": 2,
+            "lag_25": 0,
+            "lag_85": 0
+          }
+        },
+        "clocks": {
+          "base": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "loop40": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_loop40": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25": {
+            "with_pair": 8,
+            "first_not_excluded": 0,
+            "any_not_excluded": 0,
+            "other_contact_uncertain": 0
+          },
+          "camera50_lag25_loop40": {
+            "with_pair": 8,
+            "first_not_excluded": 4,
+            "any_not_excluded": 4,
+            "other_contact_uncertain": 0
+          }
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": "short",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1550,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 1995,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1695,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1695,
+          1760
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1760,
+      "lead_vs_dispatch_ms": 40,
+      "lead_to_due_ms": 190,
+      "ideal_phase_slack_ms": {
+        "50": 65,
+        "150": 60
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1760
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "short",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1550,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 1995,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1695,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1695,
+          1760
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1760,
+      "lead_vs_dispatch_ms": 40,
+      "lead_to_due_ms": 190,
+      "ideal_phase_slack_ms": {
+        "50": 65,
+        "150": 60
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1760
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "short",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1550,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 1995,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1550,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1610,
+          1770
+        ]
+      ],
+      "other_contact_windows_ms": [
+        [
+          1550,
+          1605
+        ]
+      ],
+      "latest_not_excluded_ms": 1770,
+      "lead_vs_dispatch_ms": 30,
+      "lead_to_due_ms": 180,
+      "ideal_phase_slack_ms": {
+        "50": 170,
+        "150": 70
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1710,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1685,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1710,
+            1750
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1650
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1630,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1630,
+            1670,
+            1710,
+            1750
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "short",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1550,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 1995,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1550,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1610,
+          1770
+        ]
+      ],
+      "other_contact_windows_ms": [
+        [
+          1550,
+          1605
+        ]
+      ],
+      "latest_not_excluded_ms": 1770,
+      "lead_vs_dispatch_ms": 30,
+      "lead_to_due_ms": 180,
+      "ideal_phase_slack_ms": {
+        "50": 170,
+        "150": 70
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1710,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1685,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1710,
+            1750
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1650
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1630,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1630,
+            1670,
+            1710,
+            1750
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1525,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1680,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": null,
+      "lead_vs_dispatch_ms": null,
+      "lead_to_due_ms": null,
+      "ideal_phase_slack_ms": {
+        "50": null,
+        "150": null
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1520,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1680,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": null,
+      "lead_vs_dispatch_ms": null,
+      "lead_to_due_ms": null,
+      "ideal_phase_slack_ms": {
+        "50": null,
+        "150": null
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1525,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1680,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": null,
+      "lead_vs_dispatch_ms": null,
+      "lead_to_due_ms": null,
+      "ideal_phase_slack_ms": {
+        "50": null,
+        "150": null
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1520,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1680,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": null,
+      "lead_vs_dispatch_ms": null,
+      "lead_to_due_ms": null,
+      "ideal_phase_slack_ms": {
+        "50": null,
+        "150": null
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1505,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1680,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1680,
+          1755
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1755,
+      "lead_vs_dispatch_ms": 45,
+      "lead_to_due_ms": 195,
+      "ideal_phase_slack_ms": {
+        "50": 75,
+        "150": 75
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1505,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1680,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1680,
+          1755
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1755,
+      "lead_vs_dispatch_ms": 45,
+      "lead_to_due_ms": 195,
+      "ideal_phase_slack_ms": {
+        "50": 75,
+        "150": 75
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1050,
+      "spawn_ms": 625,
+      "cutoff_ms": 1050,
+      "sampled_whole_ms": 1100,
+      "dispatch_ms": 900,
+      "extra_over_fixed": true,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          660,
+          1045
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          660,
+          715
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 715,
+      "lead_vs_dispatch_ms": 185,
+      "lead_to_due_ms": 335,
+      "ideal_phase_slack_ms": {
+        "50": 40,
+        "150": -60
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 900,
+          "first_exposures_ms": [
+            650,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 910,
+          "first_exposures_ms": [
+            650,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 900,
+          "first_exposures_ms": [
+            750,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 790,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 750,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 750,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1525,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1525,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1525,
+          1615
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1615,
+      "lead_vs_dispatch_ms": 185,
+      "lead_to_due_ms": 335,
+      "ideal_phase_slack_ms": {
+        "50": 40,
+        "150": -60
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1710,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1685,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1630,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1050,
+      "spawn_ms": 620,
+      "cutoff_ms": 1050,
+      "sampled_whole_ms": 1100,
+      "dispatch_ms": 900,
+      "extra_over_fixed": true,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          660,
+          1045
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          660,
+          685
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 685,
+      "lead_vs_dispatch_ms": 215,
+      "lead_to_due_ms": 365,
+      "ideal_phase_slack_ms": {
+        "50": 15,
+        "150": -85
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 900,
+          "first_exposures_ms": [
+            650,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 910,
+          "first_exposures_ms": [
+            650,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 900,
+          "first_exposures_ms": [
+            750,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 790,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 750,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 750,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1520,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1520,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1520,
+          1585
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1585,
+      "lead_vs_dispatch_ms": 215,
+      "lead_to_due_ms": 365,
+      "ideal_phase_slack_ms": {
+        "50": 15,
+        "150": -85
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1710,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1685,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1630,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1050,
+      "spawn_ms": 625,
+      "cutoff_ms": 1050,
+      "sampled_whole_ms": 1100,
+      "dispatch_ms": 900,
+      "extra_over_fixed": true,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          660,
+          1045
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          660,
+          715
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 715,
+      "lead_vs_dispatch_ms": 185,
+      "lead_to_due_ms": 335,
+      "ideal_phase_slack_ms": {
+        "50": 40,
+        "150": -60
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 900,
+          "first_exposures_ms": [
+            650,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 910,
+          "first_exposures_ms": [
+            650,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 900,
+          "first_exposures_ms": [
+            750,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 790,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 750,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 750,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1525,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1525,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1525,
+          1615
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1615,
+      "lead_vs_dispatch_ms": 185,
+      "lead_to_due_ms": 335,
+      "ideal_phase_slack_ms": {
+        "50": 40,
+        "150": -60
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1710,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1685,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1630,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1050,
+      "spawn_ms": 620,
+      "cutoff_ms": 1050,
+      "sampled_whole_ms": 1100,
+      "dispatch_ms": 900,
+      "extra_over_fixed": true,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          660,
+          1045
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          660,
+          685
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 685,
+      "lead_vs_dispatch_ms": 215,
+      "lead_to_due_ms": 365,
+      "ideal_phase_slack_ms": {
+        "50": 15,
+        "150": -85
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 900,
+          "first_exposures_ms": [
+            650,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 910,
+          "first_exposures_ms": [
+            650,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 900,
+          "first_exposures_ms": [
+            750,
+            800
+          ],
+          "first_ready_ms": 885,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 790,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 750,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 750,
+          "first_exposures_ms": [
+            650,
+            700
+          ],
+          "first_ready_ms": 725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1520,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1520,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1520,
+          1585
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1585,
+      "lead_vs_dispatch_ms": 215,
+      "lead_to_due_ms": 365,
+      "ideal_phase_slack_ms": {
+        "50": 15,
+        "150": -85
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1710,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1685,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1630,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1505,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1505,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1505,
+          1740
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1740,
+      "lead_vs_dispatch_ms": 60,
+      "lead_to_due_ms": 210,
+      "ideal_phase_slack_ms": {
+        "50": 185,
+        "150": 85
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1710,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1685,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1710
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1650
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1630,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1630,
+            1670,
+            1710
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "center",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1505,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1505,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1505,
+          1740
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1740,
+      "lead_vs_dispatch_ms": 60,
+      "lead_to_due_ms": 210,
+      "ideal_phase_slack_ms": {
+        "50": 185,
+        "150": 85
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1710,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1685,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1710
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1650
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1630,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1630,
+            1670,
+            1710
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1655,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": null,
+      "lead_vs_dispatch_ms": null,
+      "lead_to_due_ms": null,
+      "ideal_phase_slack_ms": {
+        "50": null,
+        "150": null
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1655,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": null,
+      "lead_vs_dispatch_ms": null,
+      "lead_to_due_ms": null,
+      "ideal_phase_slack_ms": {
+        "50": null,
+        "150": null
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1655,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": null,
+      "lead_vs_dispatch_ms": null,
+      "lead_to_due_ms": null,
+      "ideal_phase_slack_ms": {
+        "50": null,
+        "150": null
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1655,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": null,
+      "lead_vs_dispatch_ms": null,
+      "lead_to_due_ms": null,
+      "ideal_phase_slack_ms": {
+        "50": null,
+        "150": null
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1435,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2010,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1655,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1655,
+          1740
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1740,
+      "lead_vs_dispatch_ms": 60,
+      "lead_to_due_ms": 210,
+      "ideal_phase_slack_ms": {
+        "50": 85,
+        "150": 85
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1435,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2010,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 600,
+      "ready_windows_ms": [
+        [
+          1655,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1655,
+          1740
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1740,
+      "lead_vs_dispatch_ms": 60,
+      "lead_to_due_ms": 210,
+      "ideal_phase_slack_ms": {
+        "50": 85,
+        "150": 85
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1700,
+            1750
+          ],
+          "first_ready_ms": 1775,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1760,
+          "first_exposures_ms": [
+            1650,
+            1700
+          ],
+          "first_ready_ms": 1725,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1455,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1455,
+          1605
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1605,
+      "lead_vs_dispatch_ms": 195,
+      "lead_to_due_ms": 345,
+      "ideal_phase_slack_ms": {
+        "50": 100,
+        "150": 0
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1670,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1590,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1575,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1590
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1455,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1455,
+          1595
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1595,
+      "lead_vs_dispatch_ms": 205,
+      "lead_to_due_ms": 355,
+      "ideal_phase_slack_ms": {
+        "50": 90,
+        "150": -10
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1670,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1590,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1575,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1590
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1455,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1455,
+          1605
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1605,
+      "lead_vs_dispatch_ms": 195,
+      "lead_to_due_ms": 345,
+      "ideal_phase_slack_ms": {
+        "50": 100,
+        "150": 0
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1670,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1590,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1575,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1590
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1455,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1455,
+          1595
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1595,
+      "lead_vs_dispatch_ms": 205,
+      "lead_to_due_ms": 355,
+      "ideal_phase_slack_ms": {
+        "50": 90,
+        "150": -10
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "speed_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1670,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1590,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1575,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1590
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1435,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2010,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1435,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1435,
+          1720
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1720,
+      "lead_vs_dispatch_ms": 80,
+      "lead_to_due_ms": 230,
+      "ideal_phase_slack_ms": {
+        "50": 235,
+        "150": 135
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1650
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1590,
+          "first_exposures_ms": [
+            1450,
+            1500
+          ],
+          "first_ready_ms": 1585,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1590,
+            1630,
+            1670,
+            1710
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1650
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1550,
+          "first_exposures_ms": [
+            1450,
+            1500
+          ],
+          "first_ready_ms": 1525,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1550,
+            1590,
+            1630,
+            1670,
+            1710
+          ],
+          "other_contact_ms": []
+        }
+      }
+    },
+    {
+      "case": "long",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1435,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2010,
+      "dispatch_ms": 1800,
+      "extra_over_fixed": false,
+      "resume_ms": 150,
+      "ready_windows_ms": [
+        [
+          1435,
+          1945
+        ]
+      ],
+      "not_excluded_windows_ms": [
+        [
+          1435,
+          1720
+        ]
+      ],
+      "other_contact_windows_ms": [],
+      "latest_not_excluded_ms": 1720,
+      "lead_vs_dispatch_ms": 80,
+      "lead_to_due_ms": 230,
+      "ideal_phase_slack_ms": {
+        "50": 235,
+        "150": 135
+      },
+      "clocks": {
+        "base": {
+          "first_dispatch_ms": 1800,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "loop40": {
+          "first_dispatch_ms": 1790,
+          "first_exposures_ms": [
+            1550,
+            1700
+          ],
+          "first_ready_ms": 1785,
+          "first_verdict": "acceleration_excludes",
+          "not_excluded_ms": [],
+          "other_contact_ms": []
+        },
+        "camera50": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1500,
+            1550
+          ],
+          "first_ready_ms": 1635,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1650
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_loop40": {
+          "first_dispatch_ms": 1590,
+          "first_exposures_ms": [
+            1450,
+            1500
+          ],
+          "first_ready_ms": 1585,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1590,
+            1630,
+            1670,
+            1710
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25": {
+          "first_dispatch_ms": 1650,
+          "first_exposures_ms": [
+            1550,
+            1600
+          ],
+          "first_ready_ms": 1625,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1650
+          ],
+          "other_contact_ms": []
+        },
+        "camera50_lag25_loop40": {
+          "first_dispatch_ms": 1550,
+          "first_exposures_ms": [
+            1450,
+            1500
+          ],
+          "first_ready_ms": 1525,
+          "first_verdict": "not_excluded",
+          "not_excluded_ms": [
+            1550,
+            1590,
+            1630,
+            1670,
+            1710
+          ],
+          "other_contact_ms": []
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+用途,候选型号或要求,数量,采购前复核,一手依据或工程备注
+单轴全桥,SparkFun SEN-14729 TAL220B 5kg,1,55×12.7×12.7 mm 双M5孔实测间距40 mm 线长约200 mm 不选TAL220,https://www.sparkfun.com/load-cell-5kg-straight-bar-tal220b.html
+桥式采集,SparkFun SEN-15242 Qwiic Scale NAU7802,1,3.3V 0x2A 端子和插头在40×30×16 mm包络试装,https://www.sparkfun.com/sparkfun-qwiic-scale-nau7802.html
+桥线固定,绝缘背垫和两根束带,1套,不压端子不让线碰自由端 线束两端预留15 mm,按C01实测
+数字线,Qwiic 4针转2.54 mm母头线,1,到同一台Pi 线有松弛且不拖拽手推台 每根核导通,https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
+主机,现有或借用Raspberry Pi和匹配原厂电源,1,启用I2C和Picamera2 不接动力系统,https://www.raspberrypi.com/documentation/computers/raspberry-pi.html
+电压核查,数字万用表和绝缘夹,1套,直流电压档 测E+对E- 桥接好再测,桥激励不低于3V
+基准力,50g 100g 200g 400g 已知质量砝码,各1,300g用100g与200g组合 宽度≤36 mm 矮重心 需防倾落,托盘内径39 mm 对中
+光学参考,Raspberry Pi Camera Module 3或现有CSI及刚性俯视支架,1套,hand_sled需要 同Pi同机时钟 固焦距固定裁剪 对焦可锁,https://www.raspberrypi.com/documentation/accessories/camera.html
+标志,哑光打印markers_A4.svg和C06立标垫,1页加5件,ID4贴在被推目标中心 其余标贴34×34 mm立标顶面 六面共面,仅台架使用
+机械件,C01至C05及标准件,1套,与contact清单合并去重 竖放校准后回水平重去皮,../contact/README.md

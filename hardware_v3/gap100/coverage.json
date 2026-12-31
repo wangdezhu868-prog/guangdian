@@ -1,0 +1,1187 @@
+{
+  "source": "synthetic geometry only",
+  "cases": 576,
+  "rays": 5760,
+  "source_size_px": [
+    1920,
+    1080
+  ],
+  "height_mm": 17.0,
+  "nominal_hfov_deg": 102.0,
+  "nominal_vfov_deg": 67.0,
+  "mask": "Modeled solids except active camera, plus 4 sonar keepouts and emergency stop. Original near.optics shadow clipping starts at forward coordinate 147 mm.",
+  "summary": {
+    "FR": {
+      "cameras": {
+        "F31": {
+          "body_xyz_mm": [
+            116.0,
+            0.0,
+            240.0
+          ],
+          "tilt_deg": 31.0,
+          "excluded_camera_solid": 17,
+          "axis_fov_from_mm": 222.36554379168976,
+          "axis_fov_until_mm": null,
+          "polygon_mm": [
+            [
+              280.0,
+              250.0
+            ],
+            [
+              280.0,
+              -250.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              265.0,
+              210.0
+            ],
+            [
+              265.0,
+              -210.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 0.0,
+          "minimum_probe_corner_margin_px": 116.771
+        },
+        "B31": {
+          "body_xyz_mm": [
+            -116.0,
+            -0.0,
+            240.0
+          ],
+          "tilt_deg": 31.0,
+          "excluded_camera_solid": 19,
+          "axis_fov_from_mm": 222.36554379168976,
+          "axis_fov_until_mm": null,
+          "polygon_mm": [
+            [
+              280.0,
+              250.0
+            ],
+            [
+              280.0,
+              -250.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              265.0,
+              210.0
+            ],
+            [
+              265.0,
+              -210.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 0.0,
+          "minimum_probe_corner_margin_px": 116.771
+        }
+      },
+      "step": "mechanical/light/mounted.step",
+      "source_sha256": "3fbb300f201044511fd12ad76ed72fe64b8fdbcb5ece5d15fda7548621656cf0",
+      "counts": {
+        "all": {
+          "n": 576,
+          "sensor": 230,
+          "clear": 230,
+          "within": 86,
+          "margin10": 40,
+          "full_roi": 18,
+          "candidate": 144,
+          "probe_margin10": 118,
+          "probe_full_roi": 18,
+          "contracted_candidate": 144,
+          "F": 43,
+          "L": 0,
+          "B": 43,
+          "R": 0
+        },
+        "0": {
+          "n": 48,
+          "sensor": 0,
+          "clear": 0,
+          "within": 0,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 0,
+          "probe_margin10": 0,
+          "probe_full_roi": 0,
+          "contracted_candidate": 0,
+          "F": 0,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "85": {
+          "n": 48,
+          "sensor": 26,
+          "clear": 26,
+          "within": 0,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 14,
+          "probe_margin10": 0,
+          "probe_full_roi": 0,
+          "contracted_candidate": 14,
+          "F": 0,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "95": {
+          "n": 48,
+          "sensor": 26,
+          "clear": 26,
+          "within": 0,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 18,
+          "probe_margin10": 14,
+          "probe_full_roi": 0,
+          "contracted_candidate": 18,
+          "F": 0,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "99": {
+          "n": 48,
+          "sensor": 26,
+          "clear": 26,
+          "within": 0,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 18,
+          "probe_margin10": 14,
+          "probe_full_roi": 0,
+          "contracted_candidate": 18,
+          "F": 0,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "100": {
+          "n": 48,
+          "sensor": 26,
+          "clear": 26,
+          "within": 14,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 18,
+          "probe_margin10": 18,
+          "probe_full_roi": 0,
+          "contracted_candidate": 18,
+          "F": 7,
+          "L": 0,
+          "B": 7,
+          "R": 0
+        },
+        "101": {
+          "n": 48,
+          "sensor": 26,
+          "clear": 26,
+          "within": 14,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 18,
+          "probe_margin10": 18,
+          "probe_full_roi": 0,
+          "contracted_candidate": 18,
+          "F": 7,
+          "L": 0,
+          "B": 7,
+          "R": 0
+        },
+        "105": {
+          "n": 48,
+          "sensor": 26,
+          "clear": 26,
+          "within": 18,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 18,
+          "probe_margin10": 18,
+          "probe_full_roi": 0,
+          "contracted_candidate": 18,
+          "F": 9,
+          "L": 0,
+          "B": 9,
+          "R": 0
+        },
+        "115": {
+          "n": 48,
+          "sensor": 26,
+          "clear": 26,
+          "within": 18,
+          "margin10": 18,
+          "full_roi": 0,
+          "candidate": 18,
+          "probe_margin10": 18,
+          "probe_full_roi": 0,
+          "contracted_candidate": 18,
+          "F": 9,
+          "L": 0,
+          "B": 9,
+          "R": 0
+        },
+        "140": {
+          "n": 48,
+          "sensor": 26,
+          "clear": 26,
+          "within": 22,
+          "margin10": 22,
+          "full_roi": 18,
+          "candidate": 22,
+          "probe_margin10": 18,
+          "probe_full_roi": 18,
+          "contracted_candidate": 22,
+          "F": 11,
+          "L": 0,
+          "B": 11,
+          "R": 0
+        }
+      }
+    },
+    "N45": {
+      "cameras": {
+        "N45": {
+          "body_xyz_mm": [
+            124.0,
+            0.0,
+            240.0
+          ],
+          "tilt_deg": 45.0,
+          "excluded_camera_solid": 38,
+          "axis_fov_from_mm": 169.36986277148497,
+          "axis_fov_until_mm": 1220.0800179288788,
+          "polygon_mm": [
+            [
+              175.0,
+              100.0
+            ],
+            [
+              175.0,
+              -100.0
+            ],
+            [
+              950.0,
+              -780.0
+            ],
+            [
+              950.0,
+              780.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              175.0,
+              100.0
+            ],
+            [
+              175.0,
+              -100.0
+            ],
+            [
+              950.0,
+              -780.0
+            ],
+            [
+              950.0,
+              780.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 1373.3998,
+          "minimum_probe_corner_margin_px": 27.86
+        },
+        "B31": {
+          "body_xyz_mm": [
+            -116.0,
+            -0.0,
+            240.0
+          ],
+          "tilt_deg": 31.0,
+          "excluded_camera_solid": 17,
+          "axis_fov_from_mm": 222.36554379168976,
+          "axis_fov_until_mm": null,
+          "polygon_mm": [
+            [
+              280.0,
+              250.0
+            ],
+            [
+              280.0,
+              -250.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              265.0,
+              210.0
+            ],
+            [
+              265.0,
+              -210.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 0.0,
+          "minimum_probe_corner_margin_px": 116.771
+        }
+      },
+      "step": "near/N45_mounted.step",
+      "source_sha256": "6140d94db61158851294fc679a4a67647e07ea744784fe4c0479fe97dc080371",
+      "counts": {
+        "all": {
+          "n": 576,
+          "sensor": 291,
+          "clear": 282,
+          "within": 133,
+          "margin10": 93,
+          "full_roi": 67,
+          "candidate": 162,
+          "probe_margin10": 132,
+          "probe_full_roi": 67,
+          "contracted_candidate": 159,
+          "F": 90,
+          "L": 0,
+          "B": 43,
+          "R": 0
+        },
+        "0": {
+          "n": 48,
+          "sensor": 13,
+          "clear": 9,
+          "within": 3,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 3,
+          "probe_margin10": 0,
+          "probe_full_roi": 0,
+          "contracted_candidate": 0,
+          "F": 3,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "85": {
+          "n": 48,
+          "sensor": 28,
+          "clear": 28,
+          "within": 7,
+          "margin10": 7,
+          "full_roi": 5,
+          "candidate": 14,
+          "probe_margin10": 7,
+          "probe_full_roi": 5,
+          "contracted_candidate": 14,
+          "F": 7,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "95": {
+          "n": 48,
+          "sensor": 28,
+          "clear": 28,
+          "within": 9,
+          "margin10": 7,
+          "full_roi": 5,
+          "candidate": 18,
+          "probe_margin10": 14,
+          "probe_full_roi": 5,
+          "contracted_candidate": 18,
+          "F": 9,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "99": {
+          "n": 48,
+          "sensor": 28,
+          "clear": 28,
+          "within": 9,
+          "margin10": 7,
+          "full_roi": 7,
+          "candidate": 18,
+          "probe_margin10": 14,
+          "probe_full_roi": 7,
+          "contracted_candidate": 18,
+          "F": 9,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "100": {
+          "n": 48,
+          "sensor": 28,
+          "clear": 28,
+          "within": 16,
+          "margin10": 7,
+          "full_roi": 7,
+          "candidate": 18,
+          "probe_margin10": 16,
+          "probe_full_roi": 7,
+          "contracted_candidate": 18,
+          "F": 9,
+          "L": 0,
+          "B": 7,
+          "R": 0
+        },
+        "101": {
+          "n": 48,
+          "sensor": 28,
+          "clear": 28,
+          "within": 16,
+          "margin10": 7,
+          "full_roi": 7,
+          "candidate": 18,
+          "probe_margin10": 16,
+          "probe_full_roi": 7,
+          "contracted_candidate": 18,
+          "F": 9,
+          "L": 0,
+          "B": 7,
+          "R": 0
+        },
+        "105": {
+          "n": 48,
+          "sensor": 28,
+          "clear": 28,
+          "within": 18,
+          "margin10": 7,
+          "full_roi": 7,
+          "candidate": 18,
+          "probe_margin10": 16,
+          "probe_full_roi": 7,
+          "contracted_candidate": 18,
+          "F": 9,
+          "L": 0,
+          "B": 9,
+          "R": 0
+        },
+        "115": {
+          "n": 48,
+          "sensor": 28,
+          "clear": 28,
+          "within": 18,
+          "margin10": 18,
+          "full_roi": 7,
+          "candidate": 18,
+          "probe_margin10": 18,
+          "probe_full_roi": 7,
+          "contracted_candidate": 18,
+          "F": 9,
+          "L": 0,
+          "B": 9,
+          "R": 0
+        },
+        "140": {
+          "n": 48,
+          "sensor": 26,
+          "clear": 26,
+          "within": 20,
+          "margin10": 20,
+          "full_roi": 16,
+          "candidate": 20,
+          "probe_margin10": 18,
+          "probe_full_roi": 16,
+          "contracted_candidate": 20,
+          "F": 9,
+          "L": 0,
+          "B": 11,
+          "R": 0
+        }
+      }
+    },
+    "D54": {
+      "cameras": {
+        "F31": {
+          "body_xyz_mm": [
+            116.0,
+            0.0,
+            240.0
+          ],
+          "tilt_deg": 31.0,
+          "excluded_camera_solid": 38,
+          "axis_fov_from_mm": 222.36554379168976,
+          "axis_fov_until_mm": null,
+          "polygon_mm": [
+            [
+              280.0,
+              250.0
+            ],
+            [
+              280.0,
+              -250.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              265.0,
+              210.0
+            ],
+            [
+              265.0,
+              -210.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 0.0,
+          "minimum_probe_corner_margin_px": 116.771
+        },
+        "D54": {
+          "body_xyz_mm": [
+            137.0,
+            -47.0,
+            240.0
+          ],
+          "tilt_deg": 54.0,
+          "excluded_camera_solid": 39,
+          "axis_fov_from_mm": 146.7363902685982,
+          "axis_fov_until_mm": 733.4405931456816,
+          "polygon_mm": [
+            [
+              165.0,
+              155.0
+            ],
+            [
+              165.0,
+              -155.0
+            ],
+            [
+              615.0,
+              -440.0
+            ],
+            [
+              615.0,
+              360.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              165.0,
+              155.0
+            ],
+            [
+              165.0,
+              -155.0
+            ],
+            [
+              615.0,
+              -440.0
+            ],
+            [
+              615.0,
+              360.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 0.0,
+          "minimum_probe_corner_margin_px": 87.959
+        }
+      },
+      "step": "near/D54_mounted.step",
+      "source_sha256": "378469b9b5862762a5eb75a7a8c8bb0e6300f902b4d7120b5e8c041858dc232d",
+      "counts": {
+        "all": {
+          "n": 576,
+          "sensor": 190,
+          "clear": 189,
+          "within": 118,
+          "margin10": 107,
+          "full_roi": 82,
+          "candidate": 118,
+          "probe_margin10": 105,
+          "probe_full_roi": 82,
+          "contracted_candidate": 118,
+          "F": 118,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "0": {
+          "n": 48,
+          "sensor": 19,
+          "clear": 18,
+          "within": 9,
+          "margin10": 7,
+          "full_roi": 0,
+          "candidate": 9,
+          "probe_margin10": 7,
+          "probe_full_roi": 0,
+          "contracted_candidate": 9,
+          "F": 9,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "85": {
+          "n": 48,
+          "sensor": 16,
+          "clear": 16,
+          "within": 10,
+          "margin10": 9,
+          "full_roi": 7,
+          "candidate": 10,
+          "probe_margin10": 9,
+          "probe_full_roi": 7,
+          "contracted_candidate": 10,
+          "F": 10,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "95": {
+          "n": 48,
+          "sensor": 16,
+          "clear": 16,
+          "within": 10,
+          "margin10": 9,
+          "full_roi": 8,
+          "candidate": 10,
+          "probe_margin10": 9,
+          "probe_full_roi": 8,
+          "contracted_candidate": 10,
+          "F": 10,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "99": {
+          "n": 48,
+          "sensor": 15,
+          "clear": 15,
+          "within": 10,
+          "margin10": 9,
+          "full_roi": 8,
+          "candidate": 10,
+          "probe_margin10": 9,
+          "probe_full_roi": 8,
+          "contracted_candidate": 10,
+          "F": 10,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "100": {
+          "n": 48,
+          "sensor": 15,
+          "clear": 15,
+          "within": 10,
+          "margin10": 9,
+          "full_roi": 8,
+          "candidate": 10,
+          "probe_margin10": 9,
+          "probe_full_roi": 8,
+          "contracted_candidate": 10,
+          "F": 10,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "101": {
+          "n": 48,
+          "sensor": 15,
+          "clear": 15,
+          "within": 10,
+          "margin10": 9,
+          "full_roi": 8,
+          "candidate": 10,
+          "probe_margin10": 9,
+          "probe_full_roi": 8,
+          "contracted_candidate": 10,
+          "F": 10,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "105": {
+          "n": 48,
+          "sensor": 15,
+          "clear": 15,
+          "within": 10,
+          "margin10": 9,
+          "full_roi": 8,
+          "candidate": 10,
+          "probe_margin10": 9,
+          "probe_full_roi": 8,
+          "contracted_candidate": 10,
+          "F": 10,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "115": {
+          "n": 48,
+          "sensor": 15,
+          "clear": 15,
+          "within": 10,
+          "margin10": 9,
+          "full_roi": 8,
+          "candidate": 10,
+          "probe_margin10": 9,
+          "probe_full_roi": 8,
+          "contracted_candidate": 10,
+          "F": 10,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "140": {
+          "n": 48,
+          "sensor": 14,
+          "clear": 14,
+          "within": 11,
+          "margin10": 11,
+          "full_roi": 9,
+          "candidate": 11,
+          "probe_margin10": 9,
+          "probe_full_roi": 9,
+          "contracted_candidate": 11,
+          "F": 11,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        }
+      }
+    },
+    "Q31": {
+      "cameras": {
+        "F31": {
+          "body_xyz_mm": [
+            116.0,
+            0.0,
+            240.0
+          ],
+          "tilt_deg": 31.0,
+          "excluded_camera_solid": 17,
+          "axis_fov_from_mm": 222.36554379168976,
+          "axis_fov_until_mm": null,
+          "polygon_mm": [
+            [
+              280.0,
+              250.0
+            ],
+            [
+              280.0,
+              -250.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              265.0,
+              210.0
+            ],
+            [
+              265.0,
+              -210.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 0.0,
+          "minimum_probe_corner_margin_px": 116.771
+        },
+        "L31": {
+          "body_xyz_mm": [
+            -0.0,
+            139.0,
+            240.0
+          ],
+          "tilt_deg": 31.0,
+          "excluded_camera_solid": 21,
+          "axis_fov_from_mm": 245.36554379168976,
+          "axis_fov_until_mm": null,
+          "polygon_mm": [
+            [
+              280.0,
+              250.0
+            ],
+            [
+              280.0,
+              -250.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              265.0,
+              210.0
+            ],
+            [
+              265.0,
+              -210.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 0.0,
+          "minimum_probe_corner_margin_px": 77.801
+        },
+        "B31": {
+          "body_xyz_mm": [
+            -116.0,
+            -0.0,
+            240.0
+          ],
+          "tilt_deg": 31.0,
+          "excluded_camera_solid": 19,
+          "axis_fov_from_mm": 222.36554379168976,
+          "axis_fov_until_mm": null,
+          "polygon_mm": [
+            [
+              280.0,
+              250.0
+            ],
+            [
+              280.0,
+              -250.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              265.0,
+              210.0
+            ],
+            [
+              265.0,
+              -210.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 0.0,
+          "minimum_probe_corner_margin_px": 116.771
+        },
+        "R31": {
+          "body_xyz_mm": [
+            0.0,
+            -139.0,
+            240.0
+          ],
+          "tilt_deg": 31.0,
+          "excluded_camera_solid": 23,
+          "axis_fov_from_mm": 245.36554379168976,
+          "axis_fov_until_mm": null,
+          "polygon_mm": [
+            [
+              280.0,
+              250.0
+            ],
+            [
+              280.0,
+              -250.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_polygon_mm": [
+            [
+              265.0,
+              210.0
+            ],
+            [
+              265.0,
+              -210.0
+            ],
+            [
+              950.0,
+              -900.0
+            ],
+            [
+              950.0,
+              900.0
+            ]
+          ],
+          "probe_occluded_mm2": 0.0,
+          "probe_contracted_loss_mm2": 0.0,
+          "minimum_probe_corner_margin_px": 77.801
+        }
+      },
+      "step": "mechanical/quad/mounted.step",
+      "source_sha256": "9d911b7c27f3e709d49decd4f7147bde0608aa5ef38e841c75ed04b1810aae29",
+      "counts": {
+        "all": {
+          "n": 576,
+          "sensor": 406,
+          "clear": 406,
+          "within": 172,
+          "margin10": 80,
+          "full_roi": 36,
+          "candidate": 288,
+          "probe_margin10": 236,
+          "probe_full_roi": 36,
+          "contracted_candidate": 288,
+          "F": 43,
+          "L": 43,
+          "B": 43,
+          "R": 43
+        },
+        "0": {
+          "n": 48,
+          "sensor": 0,
+          "clear": 0,
+          "within": 0,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 0,
+          "probe_margin10": 0,
+          "probe_full_roi": 0,
+          "contracted_candidate": 0,
+          "F": 0,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "85": {
+          "n": 48,
+          "sensor": 48,
+          "clear": 48,
+          "within": 0,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 28,
+          "probe_margin10": 0,
+          "probe_full_roi": 0,
+          "contracted_candidate": 28,
+          "F": 0,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "95": {
+          "n": 48,
+          "sensor": 48,
+          "clear": 48,
+          "within": 0,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 36,
+          "probe_margin10": 28,
+          "probe_full_roi": 0,
+          "contracted_candidate": 36,
+          "F": 0,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "99": {
+          "n": 48,
+          "sensor": 48,
+          "clear": 48,
+          "within": 0,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 36,
+          "probe_margin10": 28,
+          "probe_full_roi": 0,
+          "contracted_candidate": 36,
+          "F": 0,
+          "L": 0,
+          "B": 0,
+          "R": 0
+        },
+        "100": {
+          "n": 48,
+          "sensor": 48,
+          "clear": 48,
+          "within": 28,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 36,
+          "probe_margin10": 36,
+          "probe_full_roi": 0,
+          "contracted_candidate": 36,
+          "F": 7,
+          "L": 7,
+          "B": 7,
+          "R": 7
+        },
+        "101": {
+          "n": 48,
+          "sensor": 48,
+          "clear": 48,
+          "within": 28,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 36,
+          "probe_margin10": 36,
+          "probe_full_roi": 0,
+          "contracted_candidate": 36,
+          "F": 7,
+          "L": 7,
+          "B": 7,
+          "R": 7
+        },
+        "105": {
+          "n": 48,
+          "sensor": 48,
+          "clear": 48,
+          "within": 36,
+          "margin10": 0,
+          "full_roi": 0,
+          "candidate": 36,
+          "probe_margin10": 36,
+          "probe_full_roi": 0,
+          "contracted_candidate": 36,
+          "F": 9,
+          "L": 9,
+          "B": 9,
+          "R": 9
+        },
+        "115": {
+          "n": 48,
+          "sensor": 48,
+          "clear": 48,
+          "within": 36,
+          "margin10": 36,
+          "full_roi": 0,
+          "candidate": 36,
+          "probe_margin10": 36,
+          "probe_full_roi": 0,
+          "contracted_candidate": 36,
+          "F": 9,
+          "L": 9,
+          "B": 9,
+          "R": 9
+        },
+        "140": {
+          "n": 48,
+          "sensor": 48,
+          "clear": 48,
+          "within": 44,
+          "margin10": 44,
+          "full_roi": 36,
+          "candidate": 44,
+          "probe_margin10": 36,
+          "probe_full_roi": 36,
+          "contracted_candidate": 44,
+          "F": 11,
+          "L": 11,
+          "B": 11,
+          "R": 11
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "config": {
+    "outer_mm": 294.0,
+    "skirt_gap_mm": 3.0,
+    "deck_z_mm": 140.0,
+    "deck_thickness_mm": 2.0,
+    "stock_top_z_mm": 125.0,
+    "stock_holes_xy_mm": [
+      [
+        99,
+        64
+      ],
+      [
+        99,
+        -64
+      ],
+      [
+        -99,
+        64
+      ],
+      [
+        -99,
+        -64
+      ]
+    ],
+    "stock_holes_measured": false,
+    "insert_bore_mm": 4.0,
+    "pi_holes_x_mm": [
+      -39,
+      19
+    ],
+    "pi_holes_y_mm": [
+      55.5,
+      104.5
+    ],
+    "camera_theta_deg": 31.0,
+    "camera_aim_xz_mm": [
+      116.0,
+      240.0
+    ],
+    "emergency_mount_pitch_mm": 35.0,
+    "plate_g_cm3": 1.85,
+    "print_g_cm3": 1.27
+  },
+  "parts": {
+    "01_flank_A": {
+      "count": 4,
+      "bounds_mm": [
+        46.0,
+        146.65,
+        8.5
+      ],
+      "solid_g": 29.49
+    },
+    "02_flank_B": {
+      "count": 4,
+      "bounds_mm": [
+        46.0,
+        146.65,
+        8.5
+      ],
+      "solid_g": 29.49
+    },
+    "03_corner": {
+      "count": 4,
+      "bounds_mm": [
+        135.0,
+        16.0,
+        16.0
+      ],
+      "solid_g": 31.16
+    },
+    "04_middle": {
+      "count": 4,
+      "bounds_mm": [
+        135.0,
+        32.0,
+        16.0
+      ],
+      "solid_g": 48.14
+    },
+    "05_cam_bridge": {
+      "count": 2,
+      "bounds_mm": [
+        40.0,
+        44.0,
+        112.18
+      ],
+      "solid_g": 27.65
+    },
+    "00_fit_coupon": {
+      "count": 1,
+      "bounds_mm": [
+        99.0,
+        18.0,
+        8.0
+      ],
+      "solid_g": 15.79
+    }
+  },
+  "deck_solid_g": 204.67,
+  "FDM_if_solid_g": 608.42,
+  "allowance_other_g": 1686.9,
+  "collision_pairs_checked": 683,
+  "max_occupied_mm": [
+    294.0,
+    294.0,
+    253.036
+  ],
+  "complete_stock_interface": false,
+  "sensor_cad_solids": 7,
+  "external_checks": 245,
+  "m3_probes": 14,
+  "drill_count": 39,
+  "window_count": 8
+}

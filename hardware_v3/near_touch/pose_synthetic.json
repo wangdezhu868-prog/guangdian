@@ -1,0 +1,107 @@
+{
+  "shared_host": {
+    "offline_only": true,
+    "run_id": "SIMSLIDE",
+    "setup": "SYN-1",
+    "source": "synthetic",
+    "id6": {
+      "offset_forward_right_mm": [
+        4,
+        -161
+      ],
+      "height_mm": 6,
+      "black_mm": 50,
+      "yaw_offset_deg": 0
+    },
+    "clock": {
+      "mode": "shared_host"
+    },
+    "reference": {
+      "camera_center_xy_height_mm": [
+        750.0000059790366,
+        500.0000381521344,
+        2400.0000519622013
+      ],
+      "frames": 781,
+      "anchors_seen": 781,
+      "max_anchor_mm": [
+        3.3859205508552066e-05,
+        2.663711899416021e-05
+      ],
+      "usable": {
+        "own": 0,
+        "dummy": 771
+      }
+    },
+    "poses": 410,
+    "unavailable_frames": 10,
+    "max_gap_including_endpoints_ms": 183.333333,
+    "max_uncertainty_ms": 0.5,
+    "x_range_mm": [
+      349.99992700620106,
+      769.9999506344028
+    ],
+    "y_range_mm": [
+      500.0000208679837,
+      500.00002180118565
+    ],
+    "readiness": "Upper bound on raw corner availability, not offline processing time. Never controller input."
+  },
+  "optical": {
+    "offline_only": true,
+    "run_id": "SIMSLIDE",
+    "setup": "SYN-1",
+    "source": "synthetic",
+    "id6": {
+      "offset_forward_right_mm": [
+        4,
+        -161
+      ],
+      "height_mm": 6,
+      "black_mm": 50,
+      "yaw_offset_deg": 0
+    },
+    "clock": {
+      "mode": "optical",
+      "transitions": 6,
+      "rate_ppm_range": [
+        -99.99999999998899,
+        99.99999999998899
+      ],
+      "reference_interval_ns": [
+        3201062998,
+        13916354594
+      ]
+    },
+    "reference": {
+      "camera_center_xy_height_mm": [
+        750.0000059790366,
+        500.0000381521344,
+        2400.0000519622013
+      ],
+      "frames": 781,
+      "anchors_seen": 781,
+      "max_anchor_mm": [
+        3.3859205508552066e-05,
+        2.663711899416021e-05
+      ],
+      "usable": {
+        "own": 0,
+        "dummy": 771
+      }
+    },
+    "poses": 410,
+    "unavailable_frames": 10,
+    "max_gap_including_endpoints_ms": 183.329667,
+    "max_uncertainty_ms": 32.207574,
+    "x_range_mm": [
+      349.99992700620106,
+      769.9999506344028
+    ],
+    "y_range_mm": [
+      500.0000208679837,
+      500.00002180118565
+    ],
+    "readiness": "Upper bound on raw corner availability, not offline processing time. Never controller input."
+  }
+}

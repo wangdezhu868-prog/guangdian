@@ -1,0 +1,269 @@
+[
+  {
+    "mode": "center",
+    "seed": 773,
+    "frames": 2400,
+    "fps": 20,
+    "sigma_accel": 1300.0,
+    "events": {
+      "in_frame_keypoints": 2504,
+      "input_groups": 2003,
+      "two_view_input": 73,
+      "fused_groups": 57,
+      "stale_groups": 31,
+      "spurious": 113,
+      "forced_outage_frames": 84
+    },
+    "confirmed_fraction": 0.7796,
+    "gap_max_s": 0.8,
+    "expired_or_extrapolated_published": 0,
+    "rejected": {
+      "skew": 0,
+      "stale_or_future": 30,
+      "motion_gate": 79,
+      "field_bounds": 13,
+      "pixel_bounds": 5,
+      "uncalibrated_area": 11
+    },
+    "single_all_projectable_mm": {
+      "n": 1983,
+      "p50": 24.1,
+      "p95": 65.7,
+      "rmse": 66.88
+    },
+    "paired_mm": {
+      "raw_anchor": {
+        "n": 1871,
+        "p50": 23.29,
+        "p95": 52.15,
+        "rmse": 30.09
+      },
+      "corrected_single": {
+        "n": 1871,
+        "p50": 23.29,
+        "p95": 52.15,
+        "rmse": 30.09
+      },
+      "filtered": {
+        "n": 1871,
+        "p50": 14.42,
+        "p95": 32.08,
+        "rmse": 17.98
+      }
+    },
+    "paired_mm_s": {
+      "two_frame_difference": {
+        "n": 1864,
+        "p50": 576.12,
+        "p95": 1427.43,
+        "rmse": 779.55
+      },
+      "filtered": {
+        "n": 1864,
+        "p50": 76.34,
+        "p95": 164.84,
+        "rmse": 99.1
+      }
+    }
+  },
+  {
+    "mode": "near_face",
+    "seed": 773,
+    "frames": 2400,
+    "fps": 20,
+    "sigma_accel": 1300.0,
+    "events": {
+      "in_frame_keypoints": 2605,
+      "input_groups": 2015,
+      "two_view_input": 146,
+      "spurious": 133,
+      "fused_groups": 76,
+      "stale_groups": 31,
+      "forced_outage_frames": 84
+    },
+    "confirmed_fraction": 0.7771,
+    "gap_max_s": 0.8,
+    "expired_or_extrapolated_published": 0,
+    "rejected": {
+      "skew": 0,
+      "ambiguous_face": 60,
+      "motion_gate": 90,
+      "stale_or_future": 29,
+      "pixel_bounds": 8,
+      "field_bounds": 11,
+      "uncalibrated_area": 10
+    },
+    "single_all_projectable_mm": {
+      "n": 1982,
+      "p50": 20.36,
+      "p95": 56.56,
+      "rmse": 57.15
+    },
+    "paired_mm": {
+      "raw_anchor": {
+        "n": 1865,
+        "p50": 146.66,
+        "p95": 176.99,
+        "rmse": 148.62
+      },
+      "corrected_single": {
+        "n": 1865,
+        "p50": 19.84,
+        "p95": 42.37,
+        "rmse": 26.36
+      },
+      "filtered": {
+        "n": 1865,
+        "p50": 12.64,
+        "p95": 27.3,
+        "rmse": 16.33
+      }
+    },
+    "paired_mm_s": {
+      "two_frame_difference": {
+        "n": 1858,
+        "p50": 504.93,
+        "p95": 1179.21,
+        "rmse": 686.44
+      },
+      "filtered": {
+        "n": 1858,
+        "p50": 71.94,
+        "p95": 155.06,
+        "rmse": 97.74
+      }
+    }
+  },
+  {
+    "mode": "center",
+    "seed": 773,
+    "frames": 2400,
+    "fps": 20,
+    "sigma_accel": 4500.0,
+    "events": {
+      "in_frame_keypoints": 2504,
+      "input_groups": 2003,
+      "two_view_input": 73,
+      "fused_groups": 56,
+      "stale_groups": 31,
+      "spurious": 113,
+      "forced_outage_frames": 84
+    },
+    "confirmed_fraction": 0.7792,
+    "gap_max_s": 0.8,
+    "expired_or_extrapolated_published": 0,
+    "rejected": {
+      "skew": 0,
+      "stale_or_future": 30,
+      "motion_gate": 77,
+      "field_bounds": 13,
+      "pixel_bounds": 5,
+      "uncalibrated_area": 11,
+      "conflicting_views": 2
+    },
+    "single_all_projectable_mm": {
+      "n": 1983,
+      "p50": 24.1,
+      "p95": 65.7,
+      "rmse": 66.88
+    },
+    "paired_mm": {
+      "raw_anchor": {
+        "n": 1870,
+        "p50": 23.32,
+        "p95": 52.77,
+        "rmse": 30.56
+      },
+      "corrected_single": {
+        "n": 1870,
+        "p50": 23.32,
+        "p95": 52.77,
+        "rmse": 30.56
+      },
+      "filtered": {
+        "n": 1870,
+        "p50": 17.06,
+        "p95": 38.69,
+        "rmse": 22.35
+      }
+    },
+    "paired_mm_s": {
+      "two_frame_difference": {
+        "n": 1863,
+        "p50": 577.4,
+        "p95": 1450.48,
+        "rmse": 781.72
+      },
+      "filtered": {
+        "n": 1863,
+        "p50": 154.51,
+        "p95": 352.83,
+        "rmse": 209.31
+      }
+    }
+  },
+  {
+    "mode": "instant_reversals_800_mm_s",
+    "seed": 774,
+    "frames": 720,
+    "fps": 20,
+    "sigma_accel": 1300.0,
+    "confirmed_fraction": 0.5611,
+    "reversals": 35,
+    "recovered_in_1s": 35,
+    "lag_ms": {
+      "n": 35,
+      "p50": 675.0,
+      "p95": 725.0,
+      "rmse": 664.76
+    },
+    "position_mm": {
+      "n": 404,
+      "p50": 20.41,
+      "p95": 57.46,
+      "rmse": 30.02
+    },
+    "velocity_mm_s": {
+      "n": 404,
+      "p50": 204.05,
+      "p95": 1602.8,
+      "rmse": 716.1
+    },
+    "rejected": {
+      "skew": 0,
+      "motion_gate": 280
+    }
+  },
+  {
+    "mode": "instant_reversals_800_mm_s",
+    "seed": 774,
+    "frames": 720,
+    "fps": 20,
+    "sigma_accel": 4500.0,
+    "confirmed_fraction": 0.9958,
+    "reversals": 35,
+    "recovered_in_1s": 35,
+    "lag_ms": {
+      "n": 35,
+      "p50": 225.0,
+      "p95": 275.0,
+      "rmse": 229.09
+    },
+    "position_mm": {
+      "n": 717,
+      "p50": 21.24,
+      "p95": 50.72,
+      "rmse": 27.42
+    },
+    "velocity_mm_s": {
+      "n": 717,
+      "p50": 176.72,
+      "p95": 1379.19,
+      "rmse": 523.25
+    },
+    "rejected": {
+      "skew": 0,
+      "motion_gate": 2
+    }
+  }
+]

@@ -1,0 +1,1435 @@
+{
+  "source": "synthetic",
+  "scale_sim": 1.019,
+  "delay_sim_ms": {
+    "external": 13.5,
+    "stock": 29.0
+  },
+  "validation_s": 30.0,
+  "cases": {
+    "external": {
+      "fit": {
+        "schema": 1,
+        "run_id": "external-cal",
+        "profile": {
+          "imu": "Adafruit4438-LSM6DSOX-Zup-104Hz-250dps",
+          "device_id": "mock-imu-01",
+          "setup_id": "mock-board-upright",
+          "source": "synthetic"
+        },
+        "quiet": {
+          "bias_cw_dps": 0.23625000000000002,
+          "mad_dps": 0.038918249999999995,
+          "n": 209,
+          "end_index": 208
+        },
+        "period": {
+          "median_ms": 9.59769,
+          "max_ms": 11.709417,
+          "p95_ms": 10.6947258,
+          "above_1p5_period": 0,
+          "max_allowed_gap_ms": 25.0,
+          "nominal_period_ms": 9.615384615384615
+        },
+        "effective_lag_ms": 13.412470124303187,
+        "scale": 1.019147287767938,
+        "halves": [
+          {
+            "scale": 1.0191998947222878,
+            "lag_ms": 13.374121248259002,
+            "p95_delta_deg": 0.05156687728531668,
+            "windows": 343
+          },
+          {
+            "scale": 1.0190986184904984,
+            "lag_ms": 13.447913855757719,
+            "p95_delta_deg": 0.0550746016233009,
+            "windows": 343
+          }
+        ],
+        "orientation": "yaw_cw_deg",
+        "reference_sync_bound_ms": 0.55,
+        "half_difference_max_ms": 0.03834887604418569,
+        "residual_p95_deg": 0.052947143362056526,
+        "windows": 686,
+        "observed": {
+          "feedback_n": 600,
+          "disabled_z_invalid_n": 600,
+          "static_g_xyz": [
+            0.0,
+            0.0,
+            0.999424
+          ]
+        }
+      },
+      "validation": {
+        "mixed": {
+          "schema": 1,
+          "source": "synthetic",
+          "run_id": "external-mixed",
+          "setup": {
+            "imu": "Adafruit4438-LSM6DSOX-Zup-104Hz-250dps",
+            "device_id": "mock-imu-01",
+            "setup_id": "mock-board-upright",
+            "source": "synthetic"
+          },
+          "face": "L",
+          "independent_run": "external-cal",
+          "sample_count": 2912,
+          "span_s": 27.991217357,
+          "diagnostics": {
+            "zero": {
+              "bias_cw_dps": 0.24500000000000002,
+              "mad_dps": 0.051891,
+              "n": 209,
+              "end_index": 208
+            },
+            "timing": {
+              "median_ms": 9.610054,
+              "max_ms": 11.700941,
+              "p95_ms": 10.6546694,
+              "above_1p5_period": 0,
+              "max_allowed_gap_ms": 25.0,
+              "nominal_period_ms": 9.615384615384615
+            },
+            "latency_model_ms": 13.41247,
+            "fix_events": {
+              "accepted": 42,
+              "stale": 7,
+              "innovation": 5
+            },
+            "pending_fixes": 0,
+            "invalid_from_ready_ns": null,
+            "unused_after_gap": 0
+          },
+          "source_diagnostics": {
+            "feedback_n": 600,
+            "disabled_z_invalid_n": 600,
+            "static_g_xyz": [
+              0.0,
+              0.0,
+              0.999424
+            ]
+          },
+          "reference_coverage": 1.0,
+          "truth_clock_bound_ms": 0.55,
+          "configured_reference_error_deg": 0.08,
+          "observed_rate_timing_plus_reference_hint_deg": 0.08514249229297895,
+          "longest_since_anchor_ms": 1586.8483839999997,
+          "absolute_updates_accepted": 42,
+          "physical_departure_from_seed_deg": {
+            "n": 2912,
+            "median": 0.32652501337508966,
+            "abs_p95": 1.6185132922744074,
+            "abs_max": 2.108639938264531,
+            "rms": 0.8905360807126703,
+            "last": 0.21281063017482893
+          },
+          "frozen_seed_error_deg": {
+            "n": 2912,
+            "median": -0.32652501337508966,
+            "abs_p95": 1.6185132922744074,
+            "abs_max": 2.108639938264531,
+            "rms": 0.8905360807126703,
+            "last": -0.21281063017482893
+          },
+          "zero_corrected_gyro_error_deg": {
+            "n": 2912,
+            "median": 0.7891423940871789,
+            "abs_p95": 2.7431666598289337,
+            "abs_max": 2.9931725479405316,
+            "rms": 1.4107202644679107,
+            "last": 2.9833790549899675
+          },
+          "fused_error_at_estimated_sample_deg": {
+            "n": 2912,
+            "median": 0.02151229488693218,
+            "abs_p95": 0.09180229945290676,
+            "abs_max": 0.15933415247576477,
+            "rms": 0.04725174345710979,
+            "last": -0.0013730068679080887
+          },
+          "fused_error_when_read_deg": {
+            "n": 2912,
+            "median": 0.02121120195241133,
+            "abs_p95": 0.09215696796827046,
+            "abs_max": 0.15427785508899206,
+            "rms": 0.04751880471803373,
+            "last": -0.04191898162125085
+          },
+          "change_during_lag_deg": {
+            "n": 2912,
+            "median": 0.00045538518614307577,
+            "abs_p95": 0.051553713053706915,
+            "abs_max": 0.12297400101354583,
+            "rms": 0.02624902380998978,
+            "last": 0.04054597475334276
+          },
+          "displacement_at_1m_mm": {
+            "n": 2912,
+            "median": 0.5491707360983396,
+            "abs_p95": 1.6022522149665672,
+            "abs_max": 2.7809046754954103,
+            "rms": 0.8246984372793327,
+            "last": 0.02396349049691764
+          },
+          "projected_endpoint_error_mm": {
+            "n": 2912,
+            "median": 0.11416677134815711,
+            "abs_p95": 0.33309124147396346,
+            "abs_max": 0.578120586839597,
+            "rms": 0.17144605808564445,
+            "last": 0.004981755509593336
+          },
+          "path_cross_if_constant_heading_420mm": {
+            "n": 2912,
+            "median": 2.393540403778898,
+            "abs_p95": 11.862744258444417,
+            "abs_max": 15.453649001337373,
+            "rms": 6.527346653537031,
+            "last": 1.559979808692034
+          },
+          "data_quality_reject": [],
+          "auto_drive": false,
+          "net_error_drift_deg": -0.006663894718485608,
+          "wheel_diagnostic": {
+            "angular_rate_difference_at_receive_dps": {
+              "n": 2909,
+              "median": -0.038270382267822534,
+              "abs_p95": 1.9134638429422752,
+              "abs_max": 2.332269892079298,
+              "rms": 0.9041906010251788,
+              "last": 0.06630227278961032
+            },
+            "note": "wheel clock is receive time; disagreement can include latency, slip and wheel lift",
+            "wheel_only_error_deg": {
+              "n": 2909,
+              "median": 12.385005201442937,
+              "abs_p95": 12.617867902281494,
+              "abs_max": 12.699089855850474,
+              "rms": 10.639092969285267,
+              "last": 12.411186935010448
+            }
+          }
+        },
+        "no_fix": {
+          "schema": 1,
+          "source": "synthetic",
+          "run_id": "external-no_fix",
+          "setup": {
+            "imu": "Adafruit4438-LSM6DSOX-Zup-104Hz-250dps",
+            "device_id": "mock-imu-01",
+            "setup_id": "mock-board-upright",
+            "source": "synthetic"
+          },
+          "face": "L",
+          "independent_run": "external-cal",
+          "sample_count": 2912,
+          "span_s": 27.991217357,
+          "diagnostics": {
+            "zero": {
+              "bias_cw_dps": 0.24500000000000002,
+              "mad_dps": 0.051891,
+              "n": 209,
+              "end_index": 208
+            },
+            "timing": {
+              "median_ms": 9.610054,
+              "max_ms": 11.700941,
+              "p95_ms": 10.6546694,
+              "above_1p5_period": 0,
+              "max_allowed_gap_ms": 25.0,
+              "nominal_period_ms": 9.615384615384615
+            },
+            "latency_model_ms": 13.41247,
+            "fix_events": {},
+            "pending_fixes": 0,
+            "invalid_from_ready_ns": null,
+            "unused_after_gap": 0
+          },
+          "source_diagnostics": {
+            "feedback_n": 600,
+            "disabled_z_invalid_n": 600,
+            "static_g_xyz": [
+              0.0,
+              0.0,
+              0.999424
+            ]
+          },
+          "reference_coverage": 1.0,
+          "truth_clock_bound_ms": 0.55,
+          "configured_reference_error_deg": 0.08,
+          "observed_rate_timing_plus_reference_hint_deg": 0.08514249229297895,
+          "longest_since_anchor_ms": 28004.629827,
+          "absolute_updates_accepted": 0,
+          "physical_departure_from_seed_deg": {
+            "n": 2912,
+            "median": 0.32652501337508966,
+            "abs_p95": 1.6185132922744074,
+            "abs_max": 2.108639938264531,
+            "rms": 0.8905360807126703,
+            "last": 0.21281063017482893
+          },
+          "frozen_seed_error_deg": {
+            "n": 2912,
+            "median": -0.32652501337508966,
+            "abs_p95": 1.6185132922744074,
+            "abs_max": 2.108639938264531,
+            "rms": 0.8905360807126703,
+            "last": -0.21281063017482893
+          },
+          "zero_corrected_gyro_error_deg": {
+            "n": 2912,
+            "median": 0.7891423940871789,
+            "abs_p95": 2.7431666598289337,
+            "abs_max": 2.9931725479405316,
+            "rms": 1.4107202644679107,
+            "last": 2.9833790549899675
+          },
+          "fused_error_at_estimated_sample_deg": {
+            "n": 2912,
+            "median": 0.7891423940871789,
+            "abs_p95": 2.7431666598289337,
+            "abs_max": 2.9931725479405316,
+            "rms": 1.4107202644679107,
+            "last": 2.9833790549899675
+          },
+          "fused_error_when_read_deg": {
+            "n": 2912,
+            "median": 0.7833494044735545,
+            "abs_p95": 2.7363047421207227,
+            "abs_max": 2.968908022986426,
+            "rms": 1.4110568876879699,
+            "last": 2.9428330802366247
+          },
+          "change_during_lag_deg": {
+            "n": 2912,
+            "median": 0.00045538518614307577,
+            "abs_p95": 0.051553713053706915,
+            "abs_max": 0.12297400101354583,
+            "rms": 0.02624902380998978,
+            "last": 0.04054597475334276
+          },
+          "displacement_at_1m_mm": {
+            "n": 2912,
+            "median": 13.773024179419547,
+            "abs_p95": 47.87271752559795,
+            "abs_max": 52.234775838608385,
+            "rms": 24.620084250892344,
+            "last": 52.06390525750389
+          },
+          "projected_endpoint_error_mm": {
+            "n": 2912,
+            "median": 2.8632656456458707,
+            "abs_p95": 9.952230219676446,
+            "abs_max": 10.859055877516331,
+            "rms": 5.118254386993889,
+            "last": 10.823533696014675
+          },
+          "path_cross_if_constant_heading_420mm": {
+            "n": 2912,
+            "median": 2.393540403778898,
+            "abs_p95": 11.862744258444417,
+            "abs_max": 15.453649001337373,
+            "rms": 6.527346653537031,
+            "last": 1.559979808692034
+          },
+          "data_quality_reject": [],
+          "auto_drive": false,
+          "net_error_drift_deg": 2.97808816713939,
+          "wheel_diagnostic": {
+            "angular_rate_difference_at_receive_dps": {
+              "n": 2909,
+              "median": -0.038270382267822534,
+              "abs_p95": 1.9134638429422752,
+              "abs_max": 2.332269892079298,
+              "rms": 0.9041906010251788,
+              "last": 0.06630227278961032
+            },
+            "note": "wheel clock is receive time; disagreement can include latency, slip and wheel lift",
+            "wheel_only_error_deg": {
+              "n": 2909,
+              "median": 12.385005201442937,
+              "abs_p95": 12.617867902281494,
+              "abs_max": 12.699089855850474,
+              "rms": 10.639092969285267,
+              "last": 12.411186935010448
+            }
+          }
+        },
+        "blackout": {
+          "schema": 1,
+          "source": "synthetic",
+          "run_id": "external-blackout",
+          "setup": {
+            "imu": "Adafruit4438-LSM6DSOX-Zup-104Hz-250dps",
+            "device_id": "mock-imu-01",
+            "setup_id": "mock-board-upright",
+            "source": "synthetic"
+          },
+          "face": "L",
+          "independent_run": "external-cal",
+          "sample_count": 2912,
+          "span_s": 27.991217357,
+          "diagnostics": {
+            "zero": {
+              "bias_cw_dps": 0.24500000000000002,
+              "mad_dps": 0.051891,
+              "n": 209,
+              "end_index": 208
+            },
+            "timing": {
+              "median_ms": 9.610054,
+              "max_ms": 11.700941,
+              "p95_ms": 10.6546694,
+              "above_1p5_period": 0,
+              "max_allowed_gap_ms": 25.0,
+              "nominal_period_ms": 9.615384615384615
+            },
+            "latency_model_ms": 13.41247,
+            "fix_events": {
+              "accepted": 18
+            },
+            "pending_fixes": 0,
+            "invalid_from_ready_ns": null,
+            "unused_after_gap": 0
+          },
+          "source_diagnostics": {
+            "feedback_n": 600,
+            "disabled_z_invalid_n": 600,
+            "static_g_xyz": [
+              0.0,
+              0.0,
+              0.999424
+            ]
+          },
+          "reference_coverage": 1.0,
+          "truth_clock_bound_ms": 0.55,
+          "configured_reference_error_deg": 0.08,
+          "observed_rate_timing_plus_reference_hint_deg": 0.08514249229297895,
+          "longest_since_anchor_ms": 18586.848384000004,
+          "absolute_updates_accepted": 18,
+          "physical_departure_from_seed_deg": {
+            "n": 2912,
+            "median": 0.32652501337508966,
+            "abs_p95": 1.6185132922744074,
+            "abs_max": 2.108639938264531,
+            "rms": 0.8905360807126703,
+            "last": 0.21281063017482893
+          },
+          "frozen_seed_error_deg": {
+            "n": 2912,
+            "median": -0.32652501337508966,
+            "abs_p95": 1.6185132922744074,
+            "abs_max": 2.108639938264531,
+            "rms": 0.8905360807126703,
+            "last": -0.21281063017482893
+          },
+          "zero_corrected_gyro_error_deg": {
+            "n": 2912,
+            "median": 0.7891423940871789,
+            "abs_p95": 2.7431666598289337,
+            "abs_max": 2.9931725479405316,
+            "rms": 1.4107202644679107,
+            "last": 2.9833790549899675
+          },
+          "fused_error_at_estimated_sample_deg": {
+            "n": 2912,
+            "median": 0.05653480369245756,
+            "abs_p95": 1.2367245104640365,
+            "abs_max": 1.449787429732993,
+            "rms": 0.5228715891967037,
+            "last": 0.03173385963106057
+          },
+          "fused_error_when_read_deg": {
+            "n": 2912,
+            "median": 0.055570884607192284,
+            "abs_p95": 1.2432534728635198,
+            "abs_max": 1.4291666486891472,
+            "rms": 0.5234128433910488,
+            "last": -0.008812115122282194
+          },
+          "change_during_lag_deg": {
+            "n": 2912,
+            "median": 0.00045538518614307577,
+            "abs_p95": 0.051553713053706915,
+            "abs_max": 0.12297400101354583,
+            "rms": 0.02624902380998978,
+            "last": 0.04054597475334276
+          },
+          "displacement_at_1m_mm": {
+            "n": 2912,
+            "median": 1.1598457401366373,
+            "abs_p95": 21.584495618806816,
+            "abs_max": 25.302889061519128,
+            "rms": 9.12569371729675,
+            "last": 0.5538603278484324
+          },
+          "projected_endpoint_error_mm": {
+            "n": 2912,
+            "median": 0.24111962766639827,
+            "abs_p95": 4.48718770684159,
+            "abs_max": 5.260202265069261,
+            "rms": 1.8971349336964094,
+            "last": 0.11514168773363831
+          },
+          "path_cross_if_constant_heading_420mm": {
+            "n": 2912,
+            "median": 2.393540403778898,
+            "abs_p95": 11.862744258444417,
+            "abs_max": 15.453649001337373,
+            "rms": 6.527346653537031,
+            "last": 1.559979808692034
+          },
+          "data_quality_reject": [],
+          "auto_drive": false,
+          "net_error_drift_deg": 0.02644297178048305,
+          "wheel_diagnostic": {
+            "angular_rate_difference_at_receive_dps": {
+              "n": 2909,
+              "median": -0.038270382267822534,
+              "abs_p95": 1.9134638429422752,
+              "abs_max": 2.332269892079298,
+              "rms": 0.9041906010251788,
+              "last": 0.06630227278961032
+            },
+            "note": "wheel clock is receive time; disagreement can include latency, slip and wheel lift",
+            "wheel_only_error_deg": {
+              "n": 2909,
+              "median": 12.385005201442937,
+              "abs_p95": 12.617867902281494,
+              "abs_max": 12.699089855850474,
+              "rms": 10.639092969285267,
+              "last": 12.411186935010448
+            }
+          }
+        },
+        "blind": {
+          "schema": 1,
+          "source": "synthetic",
+          "run_id": "external-blind",
+          "setup": {
+            "imu": "Adafruit4438-LSM6DSOX-Zup-104Hz-250dps",
+            "device_id": "mock-imu-01",
+            "setup_id": "mock-board-upright",
+            "source": "synthetic"
+          },
+          "face": "L",
+          "independent_run": "external-cal",
+          "sample_count": 2912,
+          "span_s": 27.991217357,
+          "diagnostics": {
+            "zero": {
+              "bias_cw_dps": 0.24500000000000002,
+              "mad_dps": 0.051891,
+              "n": 209,
+              "end_index": 208
+            },
+            "timing": {
+              "median_ms": 9.610054,
+              "max_ms": 11.700941,
+              "p95_ms": 10.6546694,
+              "above_1p5_period": 0,
+              "max_allowed_gap_ms": 25.0,
+              "nominal_period_ms": 9.615384615384615
+            },
+            "latency_model_ms": 13.41247,
+            "fix_events": {
+              "accepted": 54
+            },
+            "pending_fixes": 0,
+            "invalid_from_ready_ns": null,
+            "unused_after_gap": 0
+          },
+          "source_diagnostics": {
+            "feedback_n": 600,
+            "disabled_z_invalid_n": 600,
+            "static_g_xyz": [
+              0.0,
+              0.0,
+              0.999424
+            ]
+          },
+          "reference_coverage": 0.8921703296703297,
+          "truth_clock_bound_ms": 0.55,
+          "configured_reference_error_deg": 0.08,
+          "observed_rate_timing_plus_reference_hint_deg": 0.08514249229297895,
+          "longest_since_anchor_ms": 904.7314029999995,
+          "absolute_updates_accepted": 54,
+          "physical_departure_from_seed_deg": {
+            "n": 2598,
+            "median": 0.48991933802471976,
+            "abs_p95": 1.6496746163852654,
+            "abs_max": 2.096772455333877,
+            "rms": 0.8965957316048309,
+            "last": 0.20687829436306515
+          },
+          "frozen_seed_error_deg": {
+            "n": 2598,
+            "median": -0.48991933802471976,
+            "abs_p95": 1.6496746163852654,
+            "abs_max": 2.096772455333877,
+            "rms": 0.8965957316048309,
+            "last": -0.20687829436306515
+          },
+          "zero_corrected_gyro_error_deg": {
+            "n": 2598,
+            "median": 0.996791313965204,
+            "abs_p95": 2.7763720619883134,
+            "abs_max": 2.9893113908017312,
+            "rms": 1.4773696135619203,
+            "last": 2.9893113908017312
+          },
+          "fused_error_at_estimated_sample_deg": {
+            "n": 2598,
+            "median": 0.01891958463018284,
+            "abs_p95": 0.08644635125872925,
+            "abs_max": 0.13834119811085088,
+            "rms": 0.04401245835943148,
+            "last": 0.029040673980802012
+          },
+          "fused_error_when_read_deg": {
+            "n": 2598,
+            "median": 0.01562431317103119,
+            "abs_p95": 0.09108777385284698,
+            "abs_max": 0.1481550401456957,
+            "rms": 0.044679734061078516,
+            "last": 0.005585427993537451
+          },
+          "change_during_lag_deg": {
+            "n": 2597,
+            "median": 0.0019121074608108302,
+            "abs_p95": 0.051638933099695805,
+            "abs_max": 0.12297400101354583,
+            "rms": 0.026472357895274114,
+            "last": 0.023455245987292983
+          },
+          "displacement_at_1m_mm": {
+            "n": 2598,
+            "median": 0.5133864223394748,
+            "abs_p95": 1.5087733126933107,
+            "abs_max": 2.414508811678099,
+            "rms": 0.768162256715388,
+            "last": 0.5068553725377292
+          },
+          "projected_endpoint_error_mm": {
+            "n": 2598,
+            "median": 0.106727592057971,
+            "abs_p95": 0.313657969159547,
+            "abs_max": 0.5019507728678434,
+            "rms": 0.15969278578785365,
+            "last": 0.10536985607466505
+          },
+          "path_cross_if_constant_heading_420mm": {
+            "n": 2598,
+            "median": 3.591252554886122,
+            "abs_p95": 12.091075792112605,
+            "abs_max": 15.36671438387684,
+            "rms": 6.57172875133281,
+            "last": 1.516493807623277
+          },
+          "data_quality_reject": [
+            "reference_coverage"
+          ],
+          "auto_drive": false,
+          "net_error_drift_deg": 0.023749786130224493,
+          "wheel_diagnostic": {
+            "angular_rate_difference_at_receive_dps": {
+              "n": 2909,
+              "median": -0.038270382267822534,
+              "abs_p95": 1.9134638429422752,
+              "abs_max": 2.332269892079298,
+              "rms": 0.9041906010251788,
+              "last": 0.06630227278961032
+            },
+            "note": "wheel clock is receive time; disagreement can include latency, slip and wheel lift",
+            "wheel_only_error_deg": {
+              "n": 2595,
+              "median": 12.364728898509696,
+              "abs_p95": 12.547872390271035,
+              "abs_max": 12.668273517249474,
+              "rms": 10.376492154043598,
+              "last": 12.393114865993596
+            }
+          }
+        },
+        "gap": {
+          "schema": 1,
+          "source": "synthetic",
+          "run_id": "external-gap",
+          "setup": {
+            "imu": "Adafruit4438-LSM6DSOX-Zup-104Hz-250dps",
+            "device_id": "mock-imu-01",
+            "setup_id": "mock-board-upright",
+            "source": "synthetic"
+          },
+          "face": "L",
+          "independent_run": "external-cal",
+          "sample_count": 1249,
+          "span_s": 12.000198448,
+          "diagnostics": {
+            "zero": {
+              "bias_cw_dps": 0.24500000000000002,
+              "mad_dps": 0.051891,
+              "n": 209,
+              "end_index": 208
+            },
+            "timing": {
+              "median_ms": 9.609393,
+              "max_ms": 239.956124,
+              "p95_ms": 10.652538,
+              "above_1p5_period": 1,
+              "max_allowed_gap_ms": 25.0,
+              "nominal_period_ms": 9.615384615384615
+            },
+            "latency_model_ms": 13.41247,
+            "fix_events": {
+              "accepted": 23
+            },
+            "pending_fixes": 31,
+            "invalid_from_ready_ns": 214253668618,
+            "unused_after_gap": 1639
+          },
+          "source_diagnostics": {
+            "feedback_n": 600,
+            "disabled_z_invalid_n": 600,
+            "static_g_xyz": [
+              0.0,
+              0.0,
+              0.999424
+            ]
+          },
+          "reference_coverage": 1.0,
+          "truth_clock_bound_ms": 0.55,
+          "configured_reference_error_deg": 0.08,
+          "observed_rate_timing_plus_reference_hint_deg": 0.08378592319263156,
+          "longest_since_anchor_ms": 686.4121680000001,
+          "absolute_updates_accepted": 23,
+          "physical_departure_from_seed_deg": {
+            "n": 1249,
+            "median": 0.5096959333972677,
+            "abs_p95": 1.3885725911941902,
+            "abs_max": 1.5943267185123204,
+            "rms": 0.7549836028462996,
+            "last": -0.6848398958099722
+          },
+          "frozen_seed_error_deg": {
+            "n": 1249,
+            "median": -0.5096959333972677,
+            "abs_p95": 1.3885725911941902,
+            "abs_max": 1.5943267185123204,
+            "rms": 0.7549836028462996,
+            "last": 0.6848398958099722
+          },
+          "zero_corrected_gyro_error_deg": {
+            "n": 1249,
+            "median": 0.10980891926186587,
+            "abs_p95": 0.5082854049145397,
+            "abs_max": 0.6048072019969197,
+            "rms": 0.2392615380027305,
+            "last": 0.5733805829174798
+          },
+          "fused_error_at_estimated_sample_deg": {
+            "n": 1249,
+            "median": 0.02432660463199454,
+            "abs_p95": 0.08757877330812106,
+            "abs_max": 0.1324883377351398,
+            "rms": 0.0437356339430151,
+            "last": 0.09692711378409058
+          },
+          "fused_error_when_read_deg": {
+            "n": 1249,
+            "median": 0.025905939643024567,
+            "abs_p95": 0.10780058335101328,
+            "abs_max": 0.15830006000024355,
+            "rms": 0.04937408306676392,
+            "last": 0.12286344838497598
+          },
+          "change_during_lag_deg": {
+            "n": 1249,
+            "median": -0.00021448452463346257,
+            "abs_p95": 0.05111343719148066,
+            "abs_max": 0.09232469316995662,
+            "rms": 0.026218004056211327,
+            "last": -0.02593633460085698
+          },
+          "displacement_at_1m_mm": {
+            "n": 1249,
+            "median": 0.48073518624205214,
+            "abs_p95": 1.528537800279083,
+            "abs_max": 2.312357198798616,
+            "rms": 0.763330758290544,
+            "last": 1.691697068263971
+          },
+          "projected_endpoint_error_mm": {
+            "n": 1249,
+            "median": 0.09993974638313949,
+            "abs_p95": 0.3177667964999286,
+            "abs_max": 0.480714536004033,
+            "rms": 0.15868836850980086,
+            "last": 0.35168587779275956
+          },
+          "path_cross_if_constant_heading_420mm": {
+            "n": 1249,
+            "median": 3.736217054154404,
+            "abs_p95": 10.177772340823706,
+            "abs_max": 11.685517095382655,
+            "rms": 5.533965115413042,
+            "last": -5.020019098221923
+          },
+          "data_quality_reject": [
+            "broken_gyro_continuity"
+          ],
+          "auto_drive": false,
+          "net_error_drift_deg": 0.1185241808780404,
+          "wheel_diagnostic": {
+            "angular_rate_difference_at_receive_dps": {
+              "n": 1249,
+              "median": 1.5543474663350012,
+              "abs_p95": 2.0676267163677045,
+              "abs_max": 2.332269892079298,
+              "rms": 1.349678672835794,
+              "last": -0.22276158066648555
+            },
+            "note": "wheel clock is receive time; disagreement can include latency, slip and wheel lift",
+            "wheel_only_error_deg": {
+              "n": 1249,
+              "median": 5.572153863966577,
+              "abs_p95": 12.65120307463651,
+              "abs_max": 12.739390061154666,
+              "rms": 7.628554068837946,
+              "last": 12.70712561751094
+            }
+          }
+        }
+      }
+    },
+    "stock": {
+      "fit": {
+        "schema": 1,
+        "run_id": "stock-cal",
+        "profile": {
+          "imu": "GMR_D_20230421",
+          "device_id": "mock-imu-01",
+          "setup_id": "mock-board-upright",
+          "source": "synthetic"
+        },
+        "quiet": {
+          "bias_cw_dps": 0.2289883124019848,
+          "mad_dps": 0.04526640959562434,
+          "n": 41,
+          "end_index": 40
+        },
+        "period": {
+          "median_ms": 50.087064,
+          "max_ms": 58.480059,
+          "p95_ms": 53.9859197,
+          "above_1p5_period": 0,
+          "max_allowed_gap_ms": 130.0,
+          "nominal_period_ms": 50.0
+        },
+        "effective_lag_ms": 28.830123416888636,
+        "scale": 1.0248635206140395,
+        "halves": [
+          {
+            "scale": 1.0255069178003555,
+            "lag_ms": 28.86494330073665,
+            "p95_delta_deg": 0.07348278892909099,
+            "windows": 342
+          },
+          {
+            "scale": 1.0242240382621444,
+            "lag_ms": 28.797594757021876,
+            "p95_delta_deg": 0.08018921822942565,
+            "windows": 343
+          }
+        ],
+        "orientation": "yaw_cw_deg",
+        "reference_sync_bound_ms": 0.55,
+        "half_difference_max_ms": 0.03481988384801227,
+        "residual_p95_deg": 0.07538359763567372,
+        "windows": 685,
+        "observed": {
+          "feedback_n": 600,
+          "disabled_z_invalid_n": 0
+        }
+      },
+      "validation": {
+        "mixed": {
+          "schema": 1,
+          "source": "synthetic",
+          "run_id": "stock-mixed",
+          "setup": {
+            "imu": "GMR_D_20230421",
+            "device_id": "mock-imu-01",
+            "setup_id": "mock-board-upright",
+            "source": "synthetic"
+          },
+          "face": "L",
+          "independent_run": "stock-cal",
+          "sample_count": 561,
+          "span_s": 28.001101115,
+          "diagnostics": {
+            "zero": {
+              "bias_cw_dps": 0.24425419989545047,
+              "mad_dps": 0.04526640959562434,
+              "n": 40,
+              "end_index": 39
+            },
+            "timing": {
+              "median_ms": 50.037023,
+              "max_ms": 56.975802,
+              "p95_ms": 53.7326392,
+              "above_1p5_period": 0,
+              "max_allowed_gap_ms": 130.0,
+              "nominal_period_ms": 50.0
+            },
+            "latency_model_ms": 28.830123,
+            "fix_events": {
+              "accepted": 42,
+              "stale": 7,
+              "innovation": 5
+            },
+            "pending_fixes": 0,
+            "invalid_from_ready_ns": null,
+            "unused_after_gap": 0
+          },
+          "source_diagnostics": {
+            "feedback_n": 600,
+            "disabled_z_invalid_n": 0
+          },
+          "reference_coverage": 1.0,
+          "truth_clock_bound_ms": 0.55,
+          "configured_reference_error_deg": 0.08,
+          "observed_rate_timing_plus_reference_hint_deg": 0.08515269674697945,
+          "longest_since_anchor_ms": 1577.9691259999993,
+          "absolute_updates_accepted": 42,
+          "physical_departure_from_seed_deg": {
+            "n": 561,
+            "median": 0.3172969245575814,
+            "abs_p95": 1.6133950554619787,
+            "abs_max": 2.0955548275414912,
+            "rms": 0.8900432675549029,
+            "last": 0.17548727100003703
+          },
+          "frozen_seed_error_deg": {
+            "n": 561,
+            "median": -0.3172969245575814,
+            "abs_p95": 1.6133950554619787,
+            "abs_max": 2.0955548275414912,
+            "rms": 0.8900432675549029,
+            "last": -0.17548727100003703
+          },
+          "zero_corrected_gyro_error_deg": {
+            "n": 561,
+            "median": 0.7863407071286304,
+            "abs_p95": 2.7742246320740094,
+            "abs_max": 3.0288441876373895,
+            "rms": 1.4276645991112702,
+            "last": 2.997648375871705
+          },
+          "fused_error_at_estimated_sample_deg": {
+            "n": 561,
+            "median": 0.03063718259181769,
+            "abs_p95": 0.1283470095289374,
+            "abs_max": 0.22112112346380286,
+            "rms": 0.06896291503194504,
+            "last": -0.03392618086428456
+          },
+          "fused_error_when_read_deg": {
+            "n": 561,
+            "median": 0.03431788087470977,
+            "abs_p95": 0.16728642235375446,
+            "abs_max": 0.2318677047245501,
+            "rms": 0.08082316583745139,
+            "last": -0.07262757853499124
+          },
+          "change_during_lag_deg": {
+            "n": 561,
+            "median": -0.0029871613902230365,
+            "abs_p95": 0.08935309657107382,
+            "abs_max": 0.12982778063570777,
+            "rms": 0.04716918424672554,
+            "last": 0.038701397670735105
+          },
+          "displacement_at_1m_mm": {
+            "n": 561,
+            "median": 0.7646314990783982,
+            "abs_p95": 2.2400774330103292,
+            "abs_max": 3.859289255119385,
+            "rms": 1.2036297156750873,
+            "last": 0.5921235500586685
+          },
+          "projected_endpoint_error_mm": {
+            "n": 561,
+            "median": 0.1589587787235082,
+            "abs_p95": 0.46568833931978,
+            "abs_max": 0.8023053032394573,
+            "rms": 0.25022185179349815,
+            "last": 0.12309620579874057
+          },
+          "path_cross_if_constant_heading_420mm": {
+            "n": 561,
+            "median": 2.325896048292302,
+            "abs_p95": 11.825240544318849,
+            "abs_max": 15.357794678640971,
+            "rms": 6.523735619212299,
+            "last": 1.2863868719484468
+          },
+          "data_quality_reject": [],
+          "auto_drive": false,
+          "net_error_drift_deg": -0.036301186128923746,
+          "wheel_diagnostic": {
+            "angular_rate_difference_at_receive_dps": {
+              "n": 561,
+              "median": -0.04228820235457481,
+              "abs_p95": 1.9793474058485012,
+              "abs_max": 2.4081237369983732,
+              "rms": 0.909766214591136,
+              "last": 0.12282473812254846
+            },
+            "note": "wheel clock is receive time; disagreement can include latency, slip and wheel lift",
+            "wheel_only_error_deg": {
+              "n": 561,
+              "median": 12.384082920840854,
+              "abs_p95": 12.615859849981433,
+              "abs_max": 12.708977405451918,
+              "rms": 10.626232174455593,
+              "last": 12.378061234542031
+            }
+          }
+        },
+        "no_fix": {
+          "schema": 1,
+          "source": "synthetic",
+          "run_id": "stock-no_fix",
+          "setup": {
+            "imu": "GMR_D_20230421",
+            "device_id": "mock-imu-01",
+            "setup_id": "mock-board-upright",
+            "source": "synthetic"
+          },
+          "face": "L",
+          "independent_run": "stock-cal",
+          "sample_count": 561,
+          "span_s": 28.001101115,
+          "diagnostics": {
+            "zero": {
+              "bias_cw_dps": 0.24425419989545047,
+              "mad_dps": 0.04526640959562434,
+              "n": 40,
+              "end_index": 39
+            },
+            "timing": {
+              "median_ms": 50.037023,
+              "max_ms": 56.975802,
+              "p95_ms": 53.7326392,
+              "above_1p5_period": 0,
+              "max_allowed_gap_ms": 130.0,
+              "nominal_period_ms": 50.0
+            },
+            "latency_model_ms": 28.830123,
+            "fix_events": {},
+            "pending_fixes": 0,
+            "invalid_from_ready_ns": null,
+            "unused_after_gap": 0
+          },
+          "source_diagnostics": {
+            "feedback_n": 600,
+            "disabled_z_invalid_n": 0
+          },
+          "reference_coverage": 1.0,
+          "truth_clock_bound_ms": 0.55,
+          "configured_reference_error_deg": 0.08,
+          "observed_rate_timing_plus_reference_hint_deg": 0.08515269674697945,
+          "longest_since_anchor_ms": 28029.931238000005,
+          "absolute_updates_accepted": 0,
+          "physical_departure_from_seed_deg": {
+            "n": 561,
+            "median": 0.3172969245575814,
+            "abs_p95": 1.6133950554619787,
+            "abs_max": 2.0955548275414912,
+            "rms": 0.8900432675549029,
+            "last": 0.17548727100003703
+          },
+          "frozen_seed_error_deg": {
+            "n": 561,
+            "median": -0.3172969245575814,
+            "abs_p95": 1.6133950554619787,
+            "abs_max": 2.0955548275414912,
+            "rms": 0.8900432675549029,
+            "last": -0.17548727100003703
+          },
+          "zero_corrected_gyro_error_deg": {
+            "n": 561,
+            "median": 0.7863407071286304,
+            "abs_p95": 2.7742246320740094,
+            "abs_max": 3.0288441876373895,
+            "rms": 1.4276645991112702,
+            "last": 2.997648375871705
+          },
+          "fused_error_at_estimated_sample_deg": {
+            "n": 561,
+            "median": 0.7863407071286304,
+            "abs_p95": 2.7742246320740094,
+            "abs_max": 3.0288441876373895,
+            "rms": 1.4276645991112702,
+            "last": 2.997648375871705
+          },
+          "fused_error_when_read_deg": {
+            "n": 561,
+            "median": 0.7584685815706962,
+            "abs_p95": 2.7563673177246244,
+            "abs_max": 3.002131783610537,
+            "rms": 1.4300635494931386,
+            "last": 2.9589469782009985
+          },
+          "change_during_lag_deg": {
+            "n": 561,
+            "median": -0.0029871613902230365,
+            "abs_p95": 0.08935309657107382,
+            "abs_max": 0.12982778063570777,
+            "rms": 0.04716918424672554,
+            "last": 0.038701397670735105
+          },
+          "displacement_at_1m_mm": {
+            "n": 561,
+            "median": 13.724126672825063,
+            "abs_p95": 48.41462432605036,
+            "abs_max": 52.85714848467851,
+            "rms": 24.915735528088486,
+            "last": 52.31286708552792
+          },
+          "projected_endpoint_error_mm": {
+            "n": 561,
+            "median": 2.853100372648025,
+            "abs_p95": 10.06488689584752,
+            "abs_max": 10.988440549543924,
+            "rms": 5.179717151747615,
+            "last": 10.875290219489276
+          },
+          "path_cross_if_constant_heading_420mm": {
+            "n": 561,
+            "median": 2.325896048292302,
+            "abs_p95": 11.825240544318849,
+            "abs_max": 15.357794678640971,
+            "rms": 6.523735619212299,
+            "last": 1.2863868719484468
+          },
+          "data_quality_reject": [],
+          "auto_drive": false,
+          "net_error_drift_deg": 2.995273370607066,
+          "wheel_diagnostic": {
+            "angular_rate_difference_at_receive_dps": {
+              "n": 561,
+              "median": -0.04228820235457481,
+              "abs_p95": 1.9793474058485012,
+              "abs_max": 2.4081237369983732,
+              "rms": 0.909766214591136,
+              "last": 0.12282473812254846
+            },
+            "note": "wheel clock is receive time; disagreement can include latency, slip and wheel lift",
+            "wheel_only_error_deg": {
+              "n": 561,
+              "median": 12.384082920840854,
+              "abs_p95": 12.615859849981433,
+              "abs_max": 12.708977405451918,
+              "rms": 10.626232174455593,
+              "last": 12.378061234542031
+            }
+          }
+        },
+        "blackout": {
+          "schema": 1,
+          "source": "synthetic",
+          "run_id": "stock-blackout",
+          "setup": {
+            "imu": "GMR_D_20230421",
+            "device_id": "mock-imu-01",
+            "setup_id": "mock-board-upright",
+            "source": "synthetic"
+          },
+          "face": "L",
+          "independent_run": "stock-cal",
+          "sample_count": 561,
+          "span_s": 28.001101115,
+          "diagnostics": {
+            "zero": {
+              "bias_cw_dps": 0.24425419989545047,
+              "mad_dps": 0.04526640959562434,
+              "n": 40,
+              "end_index": 39
+            },
+            "timing": {
+              "median_ms": 50.037023,
+              "max_ms": 56.975802,
+              "p95_ms": 53.7326392,
+              "above_1p5_period": 0,
+              "max_allowed_gap_ms": 130.0,
+              "nominal_period_ms": 50.0
+            },
+            "latency_model_ms": 28.830123,
+            "fix_events": {
+              "accepted": 18
+            },
+            "pending_fixes": 0,
+            "invalid_from_ready_ns": null,
+            "unused_after_gap": 0
+          },
+          "source_diagnostics": {
+            "feedback_n": 600,
+            "disabled_z_invalid_n": 0
+          },
+          "reference_coverage": 1.0,
+          "truth_clock_bound_ms": 0.55,
+          "configured_reference_error_deg": 0.08,
+          "observed_rate_timing_plus_reference_hint_deg": 0.08515269674697945,
+          "longest_since_anchor_ms": 18577.969126,
+          "absolute_updates_accepted": 18,
+          "physical_departure_from_seed_deg": {
+            "n": 561,
+            "median": 0.3172969245575814,
+            "abs_p95": 1.6133950554619787,
+            "abs_max": 2.0955548275414912,
+            "rms": 0.8900432675549029,
+            "last": 0.17548727100003703
+          },
+          "frozen_seed_error_deg": {
+            "n": 561,
+            "median": -0.3172969245575814,
+            "abs_p95": 1.6133950554619787,
+            "abs_max": 2.0955548275414912,
+            "rms": 0.8900432675549029,
+            "last": -0.17548727100003703
+          },
+          "zero_corrected_gyro_error_deg": {
+            "n": 561,
+            "median": 0.7863407071286304,
+            "abs_p95": 2.7742246320740094,
+            "abs_max": 3.0288441876373895,
+            "rms": 1.4276645991112702,
+            "last": 2.997648375871705
+          },
+          "fused_error_at_estimated_sample_deg": {
+            "n": 561,
+            "median": 0.08651503388733772,
+            "abs_p95": 1.4371343491535526,
+            "abs_max": 1.621530417666321,
+            "rms": 0.6102633301506448,
+            "last": 0.07390135763159833
+          },
+          "fused_error_when_read_deg": {
+            "n": 561,
+            "median": 0.10444032213857213,
+            "abs_p95": 1.4296397269372676,
+            "abs_max": 1.613062737201517,
+            "rms": 0.6150761220488346,
+            "last": 0.03519995996089165
+          },
+          "change_during_lag_deg": {
+            "n": 561,
+            "median": -0.0029871613902230365,
+            "abs_p95": 0.08935309657107382,
+            "abs_max": 0.12982778063570777,
+            "rms": 0.04716918424672554,
+            "last": 0.038701397670735105
+          },
+          "displacement_at_1m_mm": {
+            "n": 561,
+            "median": 1.5318018233253368,
+            "abs_p95": 25.082068665346355,
+            "abs_max": 28.300100231589457,
+            "rms": 10.650898901399858,
+            "last": 1.2898219229568748
+          },
+          "projected_endpoint_error_mm": {
+            "n": 561,
+            "median": 0.31844535227193543,
+            "abs_p95": 5.2142960467991895,
+            "abs_max": 5.8832906779126715,
+            "rms": 2.2142089146401833,
+            "last": 0.26814029750428836
+          },
+          "path_cross_if_constant_heading_420mm": {
+            "n": 561,
+            "median": 2.325896048292302,
+            "abs_p95": 11.825240544318849,
+            "abs_max": 15.357794678640971,
+            "rms": 6.523735619212299,
+            "last": 1.2863868719484468
+          },
+          "data_quality_reject": [],
+          "auto_drive": false,
+          "net_error_drift_deg": 0.07152635236695915,
+          "wheel_diagnostic": {
+            "angular_rate_difference_at_receive_dps": {
+              "n": 561,
+              "median": -0.04228820235457481,
+              "abs_p95": 1.9793474058485012,
+              "abs_max": 2.4081237369983732,
+              "rms": 0.909766214591136,
+              "last": 0.12282473812254846
+            },
+            "note": "wheel clock is receive time; disagreement can include latency, slip and wheel lift",
+            "wheel_only_error_deg": {
+              "n": 561,
+              "median": 12.384082920840854,
+              "abs_p95": 12.615859849981433,
+              "abs_max": 12.708977405451918,
+              "rms": 10.626232174455593,
+              "last": 12.378061234542031
+            }
+          }
+        },
+        "blind": {
+          "schema": 1,
+          "source": "synthetic",
+          "run_id": "stock-blind",
+          "setup": {
+            "imu": "GMR_D_20230421",
+            "device_id": "mock-imu-01",
+            "setup_id": "mock-board-upright",
+            "source": "synthetic"
+          },
+          "face": "L",
+          "independent_run": "stock-cal",
+          "sample_count": 561,
+          "span_s": 28.001101115,
+          "diagnostics": {
+            "zero": {
+              "bias_cw_dps": 0.24425419989545047,
+              "mad_dps": 0.04526640959562434,
+              "n": 40,
+              "end_index": 39
+            },
+            "timing": {
+              "median_ms": 50.037023,
+              "max_ms": 56.975802,
+              "p95_ms": 53.7326392,
+              "above_1p5_period": 0,
+              "max_allowed_gap_ms": 130.0,
+              "nominal_period_ms": 50.0
+            },
+            "latency_model_ms": 28.830123,
+            "fix_events": {
+              "accepted": 54
+            },
+            "pending_fixes": 0,
+            "invalid_from_ready_ns": null,
+            "unused_after_gap": 0
+          },
+          "source_diagnostics": {
+            "feedback_n": 600,
+            "disabled_z_invalid_n": 0
+          },
+          "reference_coverage": 0.893048128342246,
+          "truth_clock_bound_ms": 0.55,
+          "configured_reference_error_deg": 0.08,
+          "observed_rate_timing_plus_reference_hint_deg": 0.08603263482033238,
+          "longest_since_anchor_ms": 878.3170010000027,
+          "absolute_updates_accepted": 54,
+          "physical_departure_from_seed_deg": {
+            "n": 501,
+            "median": 0.5191903257598653,
+            "abs_p95": 1.6455194202335974,
+            "abs_max": 2.088032882777071,
+            "rms": 0.895967453912424,
+            "last": 0.1427831797563499
+          },
+          "frozen_seed_error_deg": {
+            "n": 501,
+            "median": -0.5191903257598653,
+            "abs_p95": 1.6455194202335974,
+            "abs_max": 2.088032882777071,
+            "rms": 0.895967453912424,
+            "last": -0.1427831797563499
+          },
+          "zero_corrected_gyro_error_deg": {
+            "n": 501,
+            "median": 1.0128013859899454,
+            "abs_p95": 2.810699017127405,
+            "abs_max": 3.0636906393144727,
+            "rms": 1.4948389361476975,
+            "last": 3.0303524671153923
+          },
+          "fused_error_at_estimated_sample_deg": {
+            "n": 501,
+            "median": 0.04097335436949834,
+            "abs_p95": 0.10604279513819392,
+            "abs_max": 0.14457735427964735,
+            "rms": 0.057835327250542946,
+            "last": 0.030952194280473577
+          },
+          "fused_error_when_read_deg": {
+            "n": 501,
+            "median": 0.03834097517338364,
+            "abs_p95": 0.11852073268107688,
+            "abs_max": 0.15540247829559917,
+            "rms": 0.06296888127568229,
+            "last": 0.0017861276401447412
+          },
+          "change_during_lag_deg": {
+            "n": 500,
+            "median": 0.0002368025976267063,
+            "abs_p95": 0.08714809807119507,
+            "abs_max": 0.12906071597492996,
+            "rms": 0.045754783392774,
+            "last": 0.029166066640328836
+          },
+          "displacement_at_1m_mm": {
+            "n": 501,
+            "median": 0.7520315624819861,
+            "abs_p95": 1.8507956590209698,
+            "abs_max": 2.5233501865467662,
+            "rms": 1.009416784017188,
+            "last": 0.5402176943422827
+          },
+          "projected_endpoint_error_mm": {
+            "n": 501,
+            "median": 0.1563393855442142,
+            "abs_p95": 0.38476078735879976,
+            "abs_max": 0.5245777402953741,
+            "rms": 0.20984704318848862,
+            "last": 0.11230552892599859
+          },
+          "path_cross_if_constant_heading_420mm": {
+            "n": 501,
+            "median": 3.8058117797286477,
+            "abs_p95": 12.0606292109293,
+            "abs_max": 15.302692686417545,
+            "rms": 6.567121984204707,
+            "last": 1.0466542900194296
+          },
+          "data_quality_reject": [
+            "reference_coverage"
+          ],
+          "auto_drive": false,
+          "net_error_drift_deg": 0.028577189015834392,
+          "wheel_diagnostic": {
+            "angular_rate_difference_at_receive_dps": {
+              "n": 561,
+              "median": -0.04228820235457481,
+              "abs_p95": 1.9793474058485012,
+              "abs_max": 2.4081237369983732,
+              "rms": 0.909766214591136,
+              "last": 0.12282473812254846
+            },
+            "note": "wheel clock is receive time; disagreement can include latency, slip and wheel lift",
+            "wheel_only_error_deg": {
+              "n": 501,
+              "median": 12.3571741271507,
+              "abs_p95": 12.544394333131777,
+              "abs_max": 12.652235042718246,
+              "rms": 10.365379499987172,
+              "last": 12.420300656816096
+            }
+          }
+        },
+        "disabled": {
+          "reject": "Flag_Stop clamps gyro Z to 0; do not use disabled gyro data"
+        }
+      }
+    }
+  },
+  "n_per_repeat": 12
+}

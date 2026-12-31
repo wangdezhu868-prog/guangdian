@@ -1,0 +1,13407 @@
+{
+ "engine": "MuJoCo CPU 4.0.1",
+ "source": "simulation_only",
+ "cad_mm": {
+  "source": "hardware_v3/mechanical/light/mounted.step",
+  "sha256": "3fbb300f201044511fd12ad76ed72fe64b8fdbcb5ece5d15fda7548621656cf0",
+  "half_xy": [
+   [
+    144.0,
+    0.15
+   ],
+   [
+    147.0,
+    0.15
+   ],
+   [
+    147.0,
+    146.8
+   ],
+   [
+    144.0,
+    143.8
+   ]
+  ],
+  "full_width": 294.0,
+  "face_span": 293.6,
+  "face_material": 293.3,
+  "mid_gap": 0.3,
+  "corner_setback": 0.19999999999998863,
+  "corner_gap": 0.28284271247460296,
+  "nominal_thickness": 3.0,
+  "thinnest_skin": 1.75,
+  "rib_depth": 8.5,
+  "panel_z": [
+   3.0,
+   49
+  ],
+  "nominal_piece_center": 180.5,
+  "seam_center": 180.49966417742124
+ },
+ "xml_sha256": {
+  "stock300": "b4bb746c760801baa2f406ce8b14ff8ff6d724eb5c1d03e1769d13a174598f07",
+  "box294": "4de4cfe95a9eb4f129e563bff8eaa3cc52c5a0c1c7722cbfb69533ea211ba2bd",
+  "panels294": "84abf4ac04ec316393adbc93021b8c44e883f371bece1f752354d52d1965ab2f"
+ },
+ "setup": {
+  "dt_s": 0.005,
+  "floor_mu": 0.32,
+  "drive_m_s": 0.32,
+  "drive_s": 1.5,
+  "stop_s": 0.6,
+  "disk_mass_kg": 0.03,
+  "car_mass_kg": 1.8,
+  "car_initial_mm": [
+   600,
+   1000
+  ]
+ },
+ "summary": {
+  "edge": {
+   "stock300": {
+    "pieces": 31,
+    "direct": 30,
+    "miss": 1,
+    "advance200": 16,
+    "total_dx_mm": 5942.643
+   },
+   "box294": {
+    "pieces": 31,
+    "direct": 25,
+    "miss": 6,
+    "advance200": 13,
+    "total_dx_mm": 4837.141
+   },
+   "panels294": {
+    "pieces": 31,
+    "direct": 25,
+    "miss": 6,
+    "advance200": 11,
+    "total_dx_mm": 4769.96
+   }
+  },
+  "row1": {
+   "stock300": {
+    "pieces": 110,
+    "direct": 109,
+    "miss": 1,
+    "advance200": 102,
+    "total_dx_mm": 35797.952
+   },
+   "box294": {
+    "pieces": 110,
+    "direct": 106,
+    "miss": 4,
+    "advance200": 99,
+    "total_dx_mm": 34729.892
+   },
+   "panels294": {
+    "pieces": 110,
+    "direct": 106,
+    "miss": 4,
+    "advance200": 99,
+    "total_dx_mm": 34693.756
+   }
+  },
+  "row3": {
+   "stock300": {
+    "pieces": 330,
+    "direct": 125,
+    "miss": 3,
+    "advance200": 294,
+    "total_dx_mm": 97853.27
+   },
+   "box294": {
+    "pieces": 330,
+    "direct": 121,
+    "miss": 12,
+    "advance200": 287,
+    "total_dx_mm": 95124.179
+   },
+   "panels294": {
+    "pieces": 330,
+    "direct": 121,
+    "miss": 12,
+    "advance200": 286,
+    "total_dx_mm": 95029.59
+   }
+  }
+ },
+ "cases": [
+  {
+   "case": "edge",
+   "offset_mm": 0,
+   "initial_xy_mm": [
+    [
+     900,
+     1000
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.213,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       360.713,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.232,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.732,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "panels294": {
+     "car_end_mm": [
+      1077.232,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.731,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 144,
+   "initial_xy_mm": [
+    [
+     900,
+     1144
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.213,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       360.713,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.232,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.732,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "panels294": {
+     "car_end_mm": [
+      1077.232,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.732,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 146.8,
+   "initial_xy_mm": [
+    [
+     900,
+     1146.8
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.213,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       360.713,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.232,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.732,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "panels294": {
+     "car_end_mm": [
+      1077.232,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.732,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 147,
+   "initial_xy_mm": [
+    [
+     900,
+     1147
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.213,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       360.713,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.232,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.732,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "panels294": {
+     "car_end_mm": [
+      1077.232,
+      999.997
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.727,
+       0.379
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 148.5,
+   "initial_xy_mm": [
+    [
+     900,
+     1148.5
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.213,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       360.713,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.232,
+      999.974
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.448,
+       2.824
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "panels294": {
+     "car_end_mm": [
+      1077.232,
+      999.971
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.368,
+       3.195
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 150,
+   "initial_xy_mm": [
+    [
+     900,
+     1150
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.213,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       360.713,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.233,
+      999.95
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       356.61,
+       5.549
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "panels294": {
+     "car_end_mm": [
+      1077.233,
+      999.947
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       356.458,
+       5.901
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 152,
+   "initial_xy_mm": [
+    [
+     900,
+     1152
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.214,
+      999.966
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       360.208,
+       3.767
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.237,
+      999.914
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       354.526,
+       9.225
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "panels294": {
+     "car_end_mm": [
+      1077.238,
+      999.909
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       354.22,
+       9.652
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 153,
+   "initial_xy_mm": [
+    [
+     900,
+     1153
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.215,
+      999.949
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       359.584,
+       5.578
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.251,
+      999.864
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       351.823,
+       12.892
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "panels294": {
+     "car_end_mm": [
+      1077.258,
+      999.846
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       350.756,
+       14.143
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 154,
+   "initial_xy_mm": [
+    [
+     900,
+     1154
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.216,
+      999.932
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       358.698,
+       7.383
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.821,
+      999.697
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       314.687,
+       26.921
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1078.061,
+      999.772
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       300.263,
+       26.74
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 155,
+   "initial_xy_mm": [
+    [
+     900,
+     1155
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.218,
+      999.914
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.494,
+       9.253
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1078.331,
+      999.767
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       260.572,
+       26.947
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1078.414,
+      999.788
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       247.783,
+       26.142
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 156,
+   "initial_xy_mm": [
+    [
+     900,
+     1156
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.259,
+      999.805
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       351.338,
+       17.096
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1078.638,
+      999.767
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       207.226,
+       25.982
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1078.708,
+      999.793
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       196.777,
+       25.149
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 157,
+   "initial_xy_mm": [
+    [
+     900,
+     1157
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.751,
+      999.688
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       319.768,
+       26.719
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1078.925,
+      999.776
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       157.652,
+       25.001
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1078.972,
+      999.806
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       151.55,
+       23.665
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 158,
+   "initial_xy_mm": [
+    [
+     900,
+     1158
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1078.299,
+      999.764
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       265.619,
+       26.991
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.097,
+      999.786
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       128.054,
+       23.97
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.137,
+      999.805
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       122.399,
+       23.091
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 159,
+   "initial_xy_mm": [
+    [
+     900,
+     1159
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1078.601,
+      999.766
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       213.374,
+       25.983
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.25,
+      999.817
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       103.535,
+       21.601
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.258,
+      999.809
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       101.535,
+       22.121
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 160,
+   "initial_xy_mm": [
+    [
+     900,
+     1160
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1078.902,
+      999.778
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       161.606,
+       24.967
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.408,
+      999.788
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       75.683,
+       21.988
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.414,
+      999.79
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       74.687,
+       21.976
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 161,
+   "initial_xy_mm": [
+    [
+     900,
+     1161
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.074,
+      999.781
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       131.626,
+       24.034
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.456,
+      999.802
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       67.904,
+       20.96
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.477,
+      999.828
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       66.036,
+       19.626
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 162,
+   "initial_xy_mm": [
+    [
+     900,
+     1162
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.338,
+      999.791
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       88.039,
+       22.98
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.494,
+      999.807
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       61.307,
+       19.991
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.495,
+      999.802
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       60.683,
+       20.019
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 168,
+   "initial_xy_mm": [
+    [
+     900,
+     1168
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.624,
+      999.837
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       41.317,
+       16.349
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.743,
+      999.864
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       25.463,
+       12.885
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.741,
+      999.864
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       25.599,
+       12.804
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 174,
+   "initial_xy_mm": [
+    [
+     900,
+     1174
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.799,
+      999.871
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       17.489,
+       10.691
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.863,
+      999.909
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       10.321,
+       6.83
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.863,
+      999.91
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       10.3,
+       6.717
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 178,
+   "initial_xy_mm": [
+    [
+     900,
+     1178
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.878,
+      999.913
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       8.609,
+       6.099
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.925,
+      999.925
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       3.894,
+       3.893
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.925,
+      999.926
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       3.882,
+       3.837
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 179,
+   "initial_xy_mm": [
+    [
+     900,
+     1179
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.893,
+      999.915
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       6.954,
+       5.522
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.94,
+      999.927
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       2.823,
+       3.457
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.94,
+      999.927
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       2.836,
+       3.433
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 180,
+   "initial_xy_mm": [
+    [
+     900,
+     1180
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.908,
+      999.919
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       5.419,
+       4.811
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.964,
+      999.947
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       1.235,
+       1.841
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.967,
+      999.946
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       1.12,
+       1.829
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 180.4,
+   "initial_xy_mm": [
+    [
+     900,
+     1180.4
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.918,
+      999.927
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       4.409,
+       3.933
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1079.974,
+      999.952
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       0.776,
+       1.44
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1079.978,
+      999.954
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       0.641,
+       1.318
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 180.6,
+   "initial_xy_mm": [
+    [
+     900,
+     1180.6
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.917,
+      999.918
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       4.726,
+       4.652
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 181,
+   "initial_xy_mm": [
+    [
+     900,
+     1181
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.925,
+      999.926
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       3.882,
+       3.837
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 182.5,
+   "initial_xy_mm": [
+    [
+     900,
+     1182.5
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.957,
+      999.943
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       1.632,
+       2.162
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 183.4,
+   "initial_xy_mm": [
+    [
+     900,
+     1183.4
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.978,
+      999.954
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       0.641,
+       1.318
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": 183.6,
+   "initial_xy_mm": [
+    [
+     900,
+     1183.6
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": -148.5,
+   "initial_xy_mm": [
+    [
+     900,
+     851.5
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.213,
+      1000.0
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       360.713,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1077.232,
+      1000.026
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.448,
+       -2.824
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "panels294": {
+     "car_end_mm": [
+      1077.232,
+      1000.029
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       357.368,
+       -3.195
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": -156,
+   "initial_xy_mm": [
+    [
+     900,
+     844
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1077.259,
+      1000.195
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       351.338,
+       -17.096
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 1e-05
+    },
+    "box294": {
+     "car_end_mm": [
+      1078.638,
+      1000.233
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       207.226,
+       -25.982
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1078.708,
+      1000.207
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       196.777,
+       -25.149
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "edge",
+   "offset_mm": -181,
+   "initial_xy_mm": [
+    [
+     900,
+     819
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1079.925,
+      1000.074
+     ],
+     "direct_ids": [
+      0
+     ],
+     "delta_xy_mm": [
+      [
+       3.882,
+       -3.837
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1080.0,
+      1000.0
+     ],
+     "direct_ids": [],
+     "delta_xy_mm": [
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      0
+     ],
+     "advance200_ids": [],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 0,
+   "initial_xy_mm": [
+    [
+     900,
+     858
+    ],
+    [
+     900,
+     929
+    ],
+    [
+     900,
+     1000
+    ],
+    [
+     900,
+     1071
+    ],
+    [
+     900,
+     1142
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.486,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1066.578,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1066.578,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       -0.0
+      ],
+      [
+       347.078,
+       -0.0
+      ],
+      [
+       347.077,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 4,
+   "initial_xy_mm": [
+    [
+     900,
+     862
+    ],
+    [
+     900,
+     933
+    ],
+    [
+     900,
+     1004
+    ],
+    [
+     900,
+     1075
+    ],
+    [
+     900,
+     1146
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.486,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1066.578,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1066.578,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       -0.0
+      ],
+      [
+       347.078,
+       -0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 5,
+   "initial_xy_mm": [
+    [
+     900,
+     863
+    ],
+    [
+     900,
+     934
+    ],
+    [
+     900,
+     1005
+    ],
+    [
+     900,
+     1076
+    ],
+    [
+     900,
+     1147
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.486,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       -0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1066.578,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       -0.0
+      ],
+      [
+       347.078,
+       0.0
+      ],
+      [
+       347.078,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1066.578,
+      999.997
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       -0.002
+      ],
+      [
+       347.078,
+       -0.002
+      ],
+      [
+       347.078,
+       -0.002
+      ],
+      [
+       347.078,
+       -0.002
+      ],
+      [
+       347.073,
+       0.37
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 6,
+   "initial_xy_mm": [
+    [
+     900,
+     864
+    ],
+    [
+     900,
+     935
+    ],
+    [
+     900,
+     1006
+    ],
+    [
+     900,
+     1077
+    ],
+    [
+     900,
+     1148
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.486,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1066.578,
+      999.985
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       -0.011
+      ],
+      [
+       347.078,
+       -0.011
+      ],
+      [
+       347.078,
+       -0.011
+      ],
+      [
+       347.078,
+       -0.011
+      ],
+      [
+       346.955,
+       1.847
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1066.578,
+      999.982
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       -0.014
+      ],
+      [
+       347.078,
+       -0.014
+      ],
+      [
+       347.078,
+       -0.014
+      ],
+      [
+       347.078,
+       -0.014
+      ],
+      [
+       346.901,
+       2.214
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 7,
+   "initial_xy_mm": [
+    [
+     900,
+     865
+    ],
+    [
+     900,
+     936
+    ],
+    [
+     900,
+     1007
+    ],
+    [
+     900,
+     1078
+    ],
+    [
+     900,
+     1149
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.486,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       -0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1066.578,
+      999.97
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       -0.023
+      ],
+      [
+       347.078,
+       -0.023
+      ],
+      [
+       347.078,
+       -0.023
+      ],
+      [
+       347.078,
+       -0.023
+      ],
+      [
+       346.59,
+       3.665
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1066.578,
+      999.968
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       -0.025
+      ],
+      [
+       347.078,
+       -0.025
+      ],
+      [
+       347.078,
+       -0.025
+      ],
+      [
+       347.078,
+       -0.025
+      ],
+      [
+       346.489,
+       4.023
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 8,
+   "initial_xy_mm": [
+    [
+     900,
+     866
+    ],
+    [
+     900,
+     937
+    ],
+    [
+     900,
+     1008
+    ],
+    [
+     900,
+     1079
+    ],
+    [
+     900,
+     1150
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.486,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ],
+      [
+       349.986,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1066.578,
+      999.956
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       -0.034
+      ],
+      [
+       347.078,
+       -0.034
+      ],
+      [
+       347.078,
+       -0.034
+      ],
+      [
+       347.078,
+       -0.034
+      ],
+      [
+       345.989,
+       5.428
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1066.578,
+      999.953
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.078,
+       -0.036
+      ],
+      [
+       347.078,
+       -0.036
+      ],
+      [
+       347.078,
+       -0.036
+      ],
+      [
+       347.078,
+       -0.036
+      ],
+      [
+       345.841,
+       5.772
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 10,
+   "initial_xy_mm": [
+    [
+     900,
+     868
+    ],
+    [
+     900,
+     939
+    ],
+    [
+     900,
+     1010
+    ],
+    [
+     900,
+     1081
+    ],
+    [
+     900,
+     1152
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.486,
+      999.97
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.986,
+       -0.023
+      ],
+      [
+       349.986,
+       -0.023
+      ],
+      [
+       349.986,
+       -0.023
+      ],
+      [
+       349.986,
+       -0.023
+      ],
+      [
+       349.495,
+       3.685
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1066.58,
+      999.925
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.08,
+       -0.058
+      ],
+      [
+       347.08,
+       -0.058
+      ],
+      [
+       347.08,
+       -0.058
+      ],
+      [
+       347.08,
+       -0.058
+      ],
+      [
+       343.994,
+       8.968
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1066.58,
+      999.921
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.08,
+       -0.061
+      ],
+      [
+       347.08,
+       -0.061
+      ],
+      [
+       347.08,
+       -0.061
+      ],
+      [
+       347.08,
+       -0.061
+      ],
+      [
+       343.709,
+       9.368
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 11,
+   "initial_xy_mm": [
+    [
+     900,
+     869
+    ],
+    [
+     900,
+     940
+    ],
+    [
+     900,
+     1011
+    ],
+    [
+     900,
+     1082
+    ],
+    [
+     900,
+     1153
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.486,
+      999.956
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.986,
+       -0.034
+      ],
+      [
+       349.986,
+       -0.034
+      ],
+      [
+       349.986,
+       -0.034
+      ],
+      [
+       349.986,
+       -0.034
+      ],
+      [
+       348.89,
+       5.456
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1066.585,
+      999.886
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.085,
+       -0.088
+      ],
+      [
+       347.085,
+       -0.088
+      ],
+      [
+       347.085,
+       -0.088
+      ],
+      [
+       347.085,
+       -0.088
+      ],
+      [
+       341.661,
+       12.162
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1066.588,
+      999.872
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.088,
+       -0.098
+      ],
+      [
+       347.088,
+       -0.098
+      ],
+      [
+       347.088,
+       -0.098
+      ],
+      [
+       347.088,
+       -0.098
+      ],
+      [
+       340.79,
+       13.225
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 12,
+   "initial_xy_mm": [
+    [
+     900,
+     870
+    ],
+    [
+     900,
+     941
+    ],
+    [
+     900,
+     1012
+    ],
+    [
+     900,
+     1083
+    ],
+    [
+     900,
+     1154
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.487,
+      999.941
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.987,
+       -0.046
+      ],
+      [
+       349.987,
+       -0.046
+      ],
+      [
+       349.987,
+       -0.046
+      ],
+      [
+       349.987,
+       -0.046
+      ],
+      [
+       348.031,
+       7.219
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1066.847,
+      999.68
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.347,
+       -0.257
+      ],
+      [
+       347.347,
+       -0.257
+      ],
+      [
+       347.347,
+       -0.257
+      ],
+      [
+       347.347,
+       -0.257
+      ],
+      [
+       317.127,
+       26.019
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1067.023,
+      999.726
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.523,
+       -0.237
+      ],
+      [
+       347.523,
+       -0.237
+      ],
+      [
+       347.523,
+       -0.237
+      ],
+      [
+       347.523,
+       -0.237
+      ],
+      [
+       308.422,
+       26.573
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 13,
+   "initial_xy_mm": [
+    [
+     900,
+     871
+    ],
+    [
+     900,
+     942
+    ],
+    [
+     900,
+     1013
+    ],
+    [
+     900,
+     1084
+    ],
+    [
+     900,
+     1155
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.488,
+      999.925
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.988,
+       -0.058
+      ],
+      [
+       349.988,
+       -0.058
+      ],
+      [
+       349.988,
+       -0.058
+      ],
+      [
+       349.988,
+       -0.058
+      ],
+      [
+       346.882,
+       9.012
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1067.457,
+      999.767
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       347.957,
+       -0.211
+      ],
+      [
+       347.957,
+       -0.211
+      ],
+      [
+       347.957,
+       -0.211
+      ],
+      [
+       347.957,
+       -0.211
+      ],
+      [
+       264.79,
+       26.873
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1067.517,
+      999.779
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       348.017,
+       -0.201
+      ],
+      [
+       348.017,
+       -0.201
+      ],
+      [
+       348.017,
+       -0.201
+      ],
+      [
+       348.017,
+       -0.201
+      ],
+      [
+       256.135,
+       26.518
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 14,
+   "initial_xy_mm": [
+    [
+     900,
+     872
+    ],
+    [
+     900,
+     943
+    ],
+    [
+     900,
+     1014
+    ],
+    [
+     900,
+     1085
+    ],
+    [
+     900,
+     1156
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.513,
+      999.854
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       350.013,
+       -0.113
+      ],
+      [
+       350.013,
+       -0.113
+      ],
+      [
+       350.013,
+       -0.113
+      ],
+      [
+       350.013,
+       -0.113
+      ],
+      [
+       342.538,
+       14.948
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1067.759,
+      999.795
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       348.259,
+       -0.186
+      ],
+      [
+       348.259,
+       -0.186
+      ],
+      [
+       348.259,
+       -0.186
+      ],
+      [
+       348.259,
+       -0.186
+      ],
+      [
+       216.374,
+       24.975
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1067.792,
+      999.78
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       348.292,
+       -0.2
+      ],
+      [
+       348.292,
+       -0.2
+      ],
+      [
+       348.292,
+       -0.2
+      ],
+      [
+       348.292,
+       -0.2
+      ],
+      [
+       209.44,
+       25.759
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 15,
+   "initial_xy_mm": [
+    [
+     900,
+     873
+    ],
+    [
+     900,
+     944
+    ],
+    [
+     900,
+     1015
+    ],
+    [
+     900,
+     1086
+    ],
+    [
+     900,
+     1157
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1066.727,
+      999.686
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       350.227,
+       -0.25
+      ],
+      [
+       350.227,
+       -0.25
+      ],
+      [
+       350.227,
+       -0.25
+      ],
+      [
+       350.227,
+       -0.25
+      ],
+      [
+       322.047,
+       25.761
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1068.081,
+      999.805
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       348.581,
+       -0.177
+      ],
+      [
+       348.581,
+       -0.177
+      ],
+      [
+       348.581,
+       -0.177
+      ],
+      [
+       348.581,
+       -0.177
+      ],
+      [
+       162.114,
+       23.695
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1068.104,
+      999.785
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       348.604,
+       -0.195
+      ],
+      [
+       348.604,
+       -0.195
+      ],
+      [
+       348.604,
+       -0.195
+      ],
+      [
+       348.604,
+       -0.195
+      ],
+      [
+       156.626,
+       24.761
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 16,
+   "initial_xy_mm": [
+    [
+     900,
+     874
+    ],
+    [
+     900,
+     945
+    ],
+    [
+     900,
+     1016
+    ],
+    [
+     900,
+     1087
+    ],
+    [
+     900,
+     1158
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1067.344,
+      999.784
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       350.844,
+       -0.196
+      ],
+      [
+       350.844,
+       -0.196
+      ],
+      [
+       350.844,
+       -0.196
+      ],
+      [
+       350.844,
+       -0.196
+      ],
+      [
+       272.537,
+       26.182
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1068.239,
+      999.788
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       348.739,
+       -0.192
+      ],
+      [
+       348.739,
+       -0.192
+      ],
+      [
+       348.739,
+       -0.192
+      ],
+      [
+       348.739,
+       -0.192
+      ],
+      [
+       133.617,
+       23.821
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1068.274,
+      999.812
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       348.774,
+       -0.171
+      ],
+      [
+       348.774,
+       -0.171
+      ],
+      [
+       348.774,
+       -0.171
+      ],
+      [
+       348.774,
+       -0.171
+      ],
+      [
+       129.413,
+       22.523
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 17,
+   "initial_xy_mm": [
+    [
+     900,
+     875
+    ],
+    [
+     900,
+     946
+    ],
+    [
+     900,
+     1017
+    ],
+    [
+     900,
+     1088
+    ],
+    [
+     900,
+     1159
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1067.628,
+      999.775
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       351.128,
+       -0.204
+      ],
+      [
+       351.128,
+       -0.204
+      ],
+      [
+       351.128,
+       -0.204
+      ],
+      [
+       351.128,
+       -0.204
+      ],
+      [
+       224.392,
+       25.861
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1068.528,
+      999.82
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.028,
+       -0.164
+      ],
+      [
+       349.028,
+       -0.164
+      ],
+      [
+       349.028,
+       -0.164
+      ],
+      [
+       349.028,
+       -0.164
+      ],
+      [
+       88.472,
+       21.458
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1068.516,
+      999.783
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.016,
+       -0.197
+      ],
+      [
+       349.016,
+       -0.197
+      ],
+      [
+       349.016,
+       -0.197
+      ],
+      [
+       349.016,
+       -0.197
+      ],
+      [
+       87.653,
+       22.879
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 18,
+   "initial_xy_mm": [
+    [
+     900,
+     876
+    ],
+    [
+     900,
+     947
+    ],
+    [
+     900,
+     1018
+    ],
+    [
+     900,
+     1089
+    ],
+    [
+     900,
+     1160
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1067.933,
+      999.8
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       351.433,
+       -0.181
+      ],
+      [
+       351.433,
+       -0.181
+      ],
+      [
+       351.433,
+       -0.181
+      ],
+      [
+       351.433,
+       -0.181
+      ],
+      [
+       174.146,
+       23.993
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1068.593,
+      999.824
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.093,
+       -0.16
+      ],
+      [
+       349.093,
+       -0.16
+      ],
+      [
+       349.093,
+       -0.16
+      ],
+      [
+       349.093,
+       -0.16
+      ],
+      [
+       77.391,
+       20.483
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1068.579,
+      999.791
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.079,
+       -0.19
+      ],
+      [
+       349.079,
+       -0.19
+      ],
+      [
+       349.079,
+       -0.19
+      ],
+      [
+       349.079,
+       -0.19
+      ],
+      [
+       77.324,
+       21.932
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 24,
+   "initial_xy_mm": [
+    [
+     900,
+     882
+    ],
+    [
+     900,
+     953
+    ],
+    [
+     900,
+     1024
+    ],
+    [
+     900,
+     1095
+    ],
+    [
+     900,
+     1166
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1068.687,
+      999.832
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       352.187,
+       -0.152
+      ],
+      [
+       352.187,
+       -0.152
+      ],
+      [
+       352.187,
+       -0.152
+      ],
+      [
+       352.187,
+       -0.152
+      ],
+      [
+       50.149,
+       17.966
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1068.858,
+      999.835
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.358,
+       -0.15
+      ],
+      [
+       349.358,
+       -0.15
+      ],
+      [
+       349.358,
+       -0.15
+      ],
+      [
+       349.358,
+       -0.15
+      ],
+      [
+       34.691,
+       15.727
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1068.857,
+      999.835
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.357,
+       -0.15
+      ],
+      [
+       349.357,
+       -0.15
+      ],
+      [
+       349.357,
+       -0.15
+      ],
+      [
+       349.357,
+       -0.15
+      ],
+      [
+       34.692,
+       15.703
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 30,
+   "initial_xy_mm": [
+    [
+     900,
+     888
+    ],
+    [
+     900,
+     959
+    ],
+    [
+     900,
+     1030
+    ],
+    [
+     900,
+     1101
+    ],
+    [
+     900,
+     1172
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1068.874,
+      999.855
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       352.374,
+       -0.132
+      ],
+      [
+       352.374,
+       -0.132
+      ],
+      [
+       352.374,
+       -0.132
+      ],
+      [
+       352.374,
+       -0.132
+      ],
+      [
+       22.763,
+       12.704
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1068.988,
+      999.861
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.488,
+       -0.126
+      ],
+      [
+       349.488,
+       -0.126
+      ],
+      [
+       349.488,
+       -0.126
+      ],
+      [
+       349.488,
+       -0.126
+      ],
+      [
+       16.051,
+       9.991
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1069.009,
+      999.876
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.509,
+       -0.112
+      ],
+      [
+       349.509,
+       -0.112
+      ],
+      [
+       349.509,
+       -0.112
+      ],
+      [
+       349.509,
+       -0.112
+      ],
+      [
+       14.945,
+       9.685
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 38,
+   "initial_xy_mm": [
+    [
+     900,
+     896
+    ],
+    [
+     900,
+     967
+    ],
+    [
+     900,
+     1038
+    ],
+    [
+     900,
+     1109
+    ],
+    [
+     900,
+     1180
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1069.038,
+      999.931
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       352.538,
+       -0.063
+      ],
+      [
+       352.538,
+       -0.063
+      ],
+      [
+       352.538,
+       -0.063
+      ],
+      [
+       352.538,
+       -0.063
+      ],
+      [
+       4.533,
+       3.821
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1069.161,
+      999.949
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.661,
+       -0.047
+      ],
+      [
+       349.661,
+       -0.047
+      ],
+      [
+       349.661,
+       -0.047
+      ],
+      [
+       349.661,
+       -0.047
+      ],
+      [
+       1.146,
+       1.763
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1069.16,
+      999.949
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       349.66,
+       -0.046
+      ],
+      [
+       349.66,
+       -0.046
+      ],
+      [
+       349.66,
+       -0.046
+      ],
+      [
+       349.66,
+       -0.046
+      ],
+      [
+       1.16,
+       1.763
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 39,
+   "initial_xy_mm": [
+    [
+     900,
+     897
+    ],
+    [
+     900,
+     968
+    ],
+    [
+     900,
+     1039
+    ],
+    [
+     900,
+     1110
+    ],
+    [
+     900,
+     1181
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1069.045,
+      999.923
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       352.545,
+       -0.07
+      ],
+      [
+       352.545,
+       -0.07
+      ],
+      [
+       352.545,
+       -0.07
+      ],
+      [
+       352.545,
+       -0.07
+      ],
+      [
+       4.089,
+       4.219
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1069.195,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1069.195,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       349.695,
+       -0.0
+      ],
+      [
+       349.695,
+       -0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 40,
+   "initial_xy_mm": [
+    [
+     900,
+     898
+    ],
+    [
+     900,
+     969
+    ],
+    [
+     900,
+     1040
+    ],
+    [
+     900,
+     1111
+    ],
+    [
+     900,
+     1182
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1069.064,
+      999.929
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       352.564,
+       -0.064
+      ],
+      [
+       352.564,
+       -0.064
+      ],
+      [
+       352.564,
+       -0.064
+      ],
+      [
+       352.564,
+       -0.064
+      ],
+      [
+       2.684,
+       3.361
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1069.195,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1069.195,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       349.695,
+       -0.0
+      ],
+      [
+       349.695,
+       -0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 41,
+   "initial_xy_mm": [
+    [
+     900,
+     899
+    ],
+    [
+     900,
+     970
+    ],
+    [
+     900,
+     1041
+    ],
+    [
+     900,
+     1112
+    ],
+    [
+     900,
+     1183
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1069.087,
+      999.949
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       352.587,
+       -0.046
+      ],
+      [
+       352.587,
+       -0.046
+      ],
+      [
+       352.587,
+       -0.046
+      ],
+      [
+       352.587,
+       -0.046
+      ],
+      [
+       1.16,
+       1.762
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1069.195,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1069.195,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       349.695,
+       -0.0
+      ],
+      [
+       349.695,
+       -0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row1",
+   "offset_mm": 42,
+   "initial_xy_mm": [
+    [
+     900,
+     900
+    ],
+    [
+     900,
+     971
+    ],
+    [
+     900,
+     1042
+    ],
+    [
+     900,
+     1113
+    ],
+    [
+     900,
+     1184
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1069.122,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       352.622,
+       0.0
+      ],
+      [
+       352.622,
+       0.0
+      ],
+      [
+       352.622,
+       0.0
+      ],
+      [
+       352.622,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1069.195,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1069.195,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       349.695,
+       -0.0
+      ],
+      [
+       349.695,
+       -0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       349.695,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 0,
+   "initial_xy_mm": [
+    [
+     900,
+     858
+    ],
+    [
+     900,
+     929
+    ],
+    [
+     900,
+     1000
+    ],
+    [
+     900,
+     1071
+    ],
+    [
+     900,
+     1142
+    ],
+    [
+     969,
+     858
+    ],
+    [
+     969,
+     929
+    ],
+    [
+     969,
+     1000
+    ],
+    [
+     969,
+     1071
+    ],
+    [
+     969,
+     1142
+    ],
+    [
+     1038,
+     858
+    ],
+    [
+     1038,
+     929
+    ],
+    [
+     1038,
+     1000
+    ],
+    [
+     1038,
+     1071
+    ],
+    [
+     1038,
+     1142
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1041.703,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1041.978,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1041.978,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.478,
+       -0.0
+      ],
+      [
+       322.478,
+       -0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       320.478,
+       -0.0
+      ],
+      [
+       320.478,
+       -0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       318.478,
+       -0.0
+      ],
+      [
+       318.478,
+       -0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 4,
+   "initial_xy_mm": [
+    [
+     900,
+     862
+    ],
+    [
+     900,
+     933
+    ],
+    [
+     900,
+     1004
+    ],
+    [
+     900,
+     1075
+    ],
+    [
+     900,
+     1146
+    ],
+    [
+     969,
+     862
+    ],
+    [
+     969,
+     933
+    ],
+    [
+     969,
+     1004
+    ],
+    [
+     969,
+     1075
+    ],
+    [
+     969,
+     1146
+    ],
+    [
+     1038,
+     862
+    ],
+    [
+     1038,
+     933
+    ],
+    [
+     1038,
+     1004
+    ],
+    [
+     1038,
+     1075
+    ],
+    [
+     1038,
+     1146
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1041.703,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1041.978,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1041.978,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.478,
+       -0.0
+      ],
+      [
+       322.478,
+       -0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       320.478,
+       -0.0
+      ],
+      [
+       320.478,
+       -0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       318.478,
+       -0.0
+      ],
+      [
+       318.478,
+       -0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 5,
+   "initial_xy_mm": [
+    [
+     900,
+     863
+    ],
+    [
+     900,
+     934
+    ],
+    [
+     900,
+     1005
+    ],
+    [
+     900,
+     1076
+    ],
+    [
+     900,
+     1147
+    ],
+    [
+     969,
+     863
+    ],
+    [
+     969,
+     934
+    ],
+    [
+     969,
+     1005
+    ],
+    [
+     969,
+     1076
+    ],
+    [
+     969,
+     1147
+    ],
+    [
+     1038,
+     863
+    ],
+    [
+     1038,
+     934
+    ],
+    [
+     1038,
+     1005
+    ],
+    [
+     1038,
+     1076
+    ],
+    [
+     1038,
+     1147
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1041.703,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       -0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       -0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       -0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1041.978,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       -0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       322.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       -0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       320.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       -0.0
+      ],
+      [
+       318.478,
+       0.0
+      ],
+      [
+       318.478,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1041.978,
+      999.961
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.478,
+       -0.026
+      ],
+      [
+       322.478,
+       -0.026
+      ],
+      [
+       322.478,
+       -0.026
+      ],
+      [
+       322.478,
+       -0.026
+      ],
+      [
+       322.441,
+       1.34
+      ],
+      [
+       320.478,
+       -0.007
+      ],
+      [
+       320.478,
+       -0.007
+      ],
+      [
+       320.478,
+       -0.007
+      ],
+      [
+       320.478,
+       -0.007
+      ],
+      [
+       320.436,
+       2.146
+      ],
+      [
+       318.478,
+       0.001
+      ],
+      [
+       318.478,
+       0.001
+      ],
+      [
+       318.478,
+       0.001
+      ],
+      [
+       318.478,
+       0.001
+      ],
+      [
+       318.431,
+       1.329
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 6,
+   "initial_xy_mm": [
+    [
+     900,
+     864
+    ],
+    [
+     900,
+     935
+    ],
+    [
+     900,
+     1006
+    ],
+    [
+     900,
+     1077
+    ],
+    [
+     900,
+     1148
+    ],
+    [
+     969,
+     864
+    ],
+    [
+     969,
+     935
+    ],
+    [
+     969,
+     1006
+    ],
+    [
+     969,
+     1077
+    ],
+    [
+     969,
+     1148
+    ],
+    [
+     1038,
+     864
+    ],
+    [
+     1038,
+     935
+    ],
+    [
+     1038,
+     1006
+    ],
+    [
+     1038,
+     1077
+    ],
+    [
+     1038,
+     1148
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1041.703,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1041.982,
+      999.806
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.482,
+       -0.131
+      ],
+      [
+       322.482,
+       -0.131
+      ],
+      [
+       322.482,
+       -0.131
+      ],
+      [
+       322.482,
+       -0.131
+      ],
+      [
+       321.556,
+       6.63
+      ],
+      [
+       320.482,
+       -0.033
+      ],
+      [
+       320.482,
+       -0.033
+      ],
+      [
+       320.482,
+       -0.033
+      ],
+      [
+       320.482,
+       -0.033
+      ],
+      [
+       319.434,
+       10.668
+      ],
+      [
+       318.482,
+       0.006
+      ],
+      [
+       318.482,
+       0.006
+      ],
+      [
+       318.482,
+       0.006
+      ],
+      [
+       318.482,
+       0.006
+      ],
+      [
+       317.31,
+       6.603
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1041.983,
+      999.768
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.483,
+       -0.157
+      ],
+      [
+       322.483,
+       -0.157
+      ],
+      [
+       322.483,
+       -0.157
+      ],
+      [
+       322.483,
+       -0.157
+      ],
+      [
+       321.152,
+       7.918
+      ],
+      [
+       320.483,
+       -0.04
+      ],
+      [
+       320.483,
+       -0.04
+      ],
+      [
+       320.483,
+       -0.04
+      ],
+      [
+       320.483,
+       -0.04
+      ],
+      [
+       318.977,
+       12.768
+      ],
+      [
+       318.483,
+       0.008
+      ],
+      [
+       318.483,
+       0.008
+      ],
+      [
+       318.483,
+       0.008
+      ],
+      [
+       318.483,
+       0.008
+      ],
+      [
+       316.8,
+       7.901
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 7,
+   "initial_xy_mm": [
+    [
+     900,
+     865
+    ],
+    [
+     900,
+     936
+    ],
+    [
+     900,
+     1007
+    ],
+    [
+     900,
+     1078
+    ],
+    [
+     900,
+     1149
+    ],
+    [
+     969,
+     865
+    ],
+    [
+     969,
+     936
+    ],
+    [
+     969,
+     1007
+    ],
+    [
+     969,
+     1078
+    ],
+    [
+     969,
+     1149
+    ],
+    [
+     1038,
+     865
+    ],
+    [
+     1038,
+     936
+    ],
+    [
+     1038,
+     1007
+    ],
+    [
+     1038,
+     1078
+    ],
+    [
+     1038,
+     1149
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1041.703,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       -0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       -0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       -0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1041.999,
+      999.604
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.499,
+       -0.268
+      ],
+      [
+       322.499,
+       -0.268
+      ],
+      [
+       322.499,
+       -0.268
+      ],
+      [
+       322.499,
+       -0.268
+      ],
+      [
+       318.661,
+       13.174
+      ],
+      [
+       320.499,
+       -0.069
+      ],
+      [
+       320.499,
+       -0.069
+      ],
+      [
+       320.499,
+       -0.069
+      ],
+      [
+       320.499,
+       -0.069
+      ],
+      [
+       316.153,
+       21.415
+      ],
+      [
+       318.499,
+       0.012
+      ],
+      [
+       318.499,
+       0.012
+      ],
+      [
+       318.499,
+       0.012
+      ],
+      [
+       318.499,
+       0.012
+      ],
+      [
+       313.627,
+       13.042
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1042.013,
+      999.545
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.513,
+       -0.307
+      ],
+      [
+       322.513,
+       -0.307
+      ],
+      [
+       322.513,
+       -0.307
+      ],
+      [
+       322.513,
+       -0.307
+      ],
+      [
+       317.558,
+       14.881
+      ],
+      [
+       320.512,
+       -0.081
+      ],
+      [
+       320.512,
+       -0.081
+      ],
+      [
+       320.512,
+       -0.081
+      ],
+      [
+       320.512,
+       -0.081
+      ],
+      [
+       314.92,
+       24.107
+      ],
+      [
+       318.512,
+       0.011
+      ],
+      [
+       318.512,
+       0.011
+      ],
+      [
+       318.512,
+       0.011
+      ],
+      [
+       318.512,
+       0.011
+      ],
+      [
+       312.216,
+       14.424
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 8,
+   "initial_xy_mm": [
+    [
+     900,
+     866
+    ],
+    [
+     900,
+     937
+    ],
+    [
+     900,
+     1008
+    ],
+    [
+     900,
+     1079
+    ],
+    [
+     900,
+     1150
+    ],
+    [
+     969,
+     866
+    ],
+    [
+     969,
+     937
+    ],
+    [
+     969,
+     1008
+    ],
+    [
+     969,
+     1079
+    ],
+    [
+     969,
+     1150
+    ],
+    [
+     1038,
+     866
+    ],
+    [
+     1038,
+     937
+    ],
+    [
+     1038,
+     1008
+    ],
+    [
+     1038,
+     1079
+    ],
+    [
+     1038,
+     1150
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1041.703,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       325.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       323.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ],
+      [
+       321.203,
+       0.0
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1042.215,
+      999.225
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.715,
+       -0.518
+      ],
+      [
+       322.715,
+       -0.518
+      ],
+      [
+       322.715,
+       -0.518
+      ],
+      [
+       322.715,
+       -0.518
+      ],
+      [
+       307.752,
+       24.133
+      ],
+      [
+       320.714,
+       -0.139
+      ],
+      [
+       320.714,
+       -0.139
+      ],
+      [
+       320.714,
+       -0.139
+      ],
+      [
+       320.714,
+       -0.139
+      ],
+      [
+       304.186,
+       38.534
+      ],
+      [
+       318.714,
+       0.003
+      ],
+      [
+       318.714,
+       0.003
+      ],
+      [
+       318.714,
+       0.003
+      ],
+      [
+       318.714,
+       0.003
+      ],
+      [
+       298.543,
+       16.742
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1042.336,
+      999.151
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       322.836,
+       -0.568
+      ],
+      [
+       322.836,
+       -0.568
+      ],
+      [
+       322.836,
+       -0.568
+      ],
+      [
+       322.836,
+       -0.568
+      ],
+      [
+       303.831,
+       26.264
+      ],
+      [
+       320.835,
+       -0.154
+      ],
+      [
+       320.835,
+       -0.154
+      ],
+      [
+       320.835,
+       -0.154
+      ],
+      [
+       320.835,
+       -0.154
+      ],
+      [
+       299.877,
+       42.329
+      ],
+      [
+       318.835,
+       0.001
+      ],
+      [
+       318.835,
+       0.001
+      ],
+      [
+       318.835,
+       0.001
+      ],
+      [
+       318.835,
+       0.001
+      ],
+      [
+       292.79,
+       16.722
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 10,
+   "initial_xy_mm": [
+    [
+     900,
+     868
+    ],
+    [
+     900,
+     939
+    ],
+    [
+     900,
+     1010
+    ],
+    [
+     900,
+     1081
+    ],
+    [
+     900,
+     1152
+    ],
+    [
+     969,
+     868
+    ],
+    [
+     969,
+     939
+    ],
+    [
+     969,
+     1010
+    ],
+    [
+     969,
+     1081
+    ],
+    [
+     969,
+     1152
+    ],
+    [
+     1038,
+     868
+    ],
+    [
+     1038,
+     939
+    ],
+    [
+     1038,
+     1010
+    ],
+    [
+     1038,
+     1081
+    ],
+    [
+     1038,
+     1152
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1041.727,
+      999.592
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.227,
+       -0.275
+      ],
+      [
+       325.227,
+       -0.275
+      ],
+      [
+       325.227,
+       -0.275
+      ],
+      [
+       325.227,
+       -0.275
+      ],
+      [
+       321.218,
+       13.485
+      ],
+      [
+       323.227,
+       -0.071
+      ],
+      [
+       323.227,
+       -0.071
+      ],
+      [
+       323.227,
+       -0.071
+      ],
+      [
+       323.227,
+       -0.071
+      ],
+      [
+       318.686,
+       21.912
+      ],
+      [
+       321.227,
+       0.012
+      ],
+      [
+       321.227,
+       0.012
+      ],
+      [
+       321.227,
+       0.012
+      ],
+      [
+       321.227,
+       0.012
+      ],
+      [
+       316.13,
+       13.294
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1044.281,
+      999.251
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       324.781,
+       -0.537
+      ],
+      [
+       324.781,
+       -0.537
+      ],
+      [
+       324.781,
+       -0.537
+      ],
+      [
+       324.781,
+       -0.537
+      ],
+      [
+       237.487,
+       29.4
+      ],
+      [
+       322.78,
+       -0.145
+      ],
+      [
+       322.78,
+       -0.145
+      ],
+      [
+       322.78,
+       -0.145
+      ],
+      [
+       322.78,
+       -0.145
+      ],
+      [
+       234.329,
+       41.803
+      ],
+      [
+       320.779,
+       0.053
+      ],
+      [
+       320.779,
+       0.053
+      ],
+      [
+       320.779,
+       0.053
+      ],
+      [
+       320.779,
+       0.053
+      ],
+      [
+       226.896,
+       15.374
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1044.44,
+      999.314
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       324.94,
+       -0.489
+      ],
+      [
+       324.94,
+       -0.489
+      ],
+      [
+       324.94,
+       -0.489
+      ],
+      [
+       324.94,
+       -0.489
+      ],
+      [
+       230.933,
+       27.951
+      ],
+      [
+       322.939,
+       -0.117
+      ],
+      [
+       322.939,
+       -0.117
+      ],
+      [
+       322.939,
+       -0.117
+      ],
+      [
+       322.939,
+       -0.117
+      ],
+      [
+       227.613,
+       41.182
+      ],
+      [
+       320.938,
+       0.073
+      ],
+      [
+       320.938,
+       0.073
+      ],
+      [
+       320.938,
+       0.073
+      ],
+      [
+       320.938,
+       0.073
+      ],
+      [
+       220.27,
+       14.964
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 11,
+   "initial_xy_mm": [
+    [
+     900,
+     869
+    ],
+    [
+     900,
+     940
+    ],
+    [
+     900,
+     1011
+    ],
+    [
+     900,
+     1082
+    ],
+    [
+     900,
+     1153
+    ],
+    [
+     969,
+     869
+    ],
+    [
+     969,
+     940
+    ],
+    [
+     969,
+     1011
+    ],
+    [
+     969,
+     1082
+    ],
+    [
+     969,
+     1153
+    ],
+    [
+     1038,
+     869
+    ],
+    [
+     1038,
+     940
+    ],
+    [
+     1038,
+     1011
+    ],
+    [
+     1038,
+     1082
+    ],
+    [
+     1038,
+     1153
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1041.975,
+      999.204
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.475,
+       -0.532
+      ],
+      [
+       325.475,
+       -0.532
+      ],
+      [
+       325.475,
+       -0.532
+      ],
+      [
+       325.475,
+       -0.532
+      ],
+      [
+       309.518,
+       24.75
+      ],
+      [
+       323.474,
+       -0.143
+      ],
+      [
+       323.474,
+       -0.143
+      ],
+      [
+       323.474,
+       -0.143
+      ],
+      [
+       323.474,
+       -0.143
+      ],
+      [
+       305.872,
+       39.511
+      ],
+      [
+       321.474,
+       0.004
+      ],
+      [
+       321.474,
+       0.004
+      ],
+      [
+       321.474,
+       0.004
+      ],
+      [
+       321.474,
+       0.004
+      ],
+      [
+       299.909,
+       16.811
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1044.894,
+      999.291
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.394,
+       -0.502
+      ],
+      [
+       325.394,
+       -0.502
+      ],
+      [
+       325.394,
+       -0.502
+      ],
+      [
+       325.394,
+       -0.502
+      ],
+      [
+       205.372,
+       28.587
+      ],
+      [
+       323.393,
+       -0.102
+      ],
+      [
+       323.393,
+       -0.102
+      ],
+      [
+       323.393,
+       -0.102
+      ],
+      [
+       323.393,
+       -0.102
+      ],
+      [
+       202.488,
+       39.431
+      ],
+      [
+       321.393,
+       0.107
+      ],
+      [
+       321.393,
+       0.107
+      ],
+      [
+       321.393,
+       0.107
+      ],
+      [
+       321.393,
+       0.107
+      ],
+      [
+       195.527,
+       14.128
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1044.998,
+      999.308
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       325.498,
+       -0.487
+      ],
+      [
+       325.498,
+       -0.487
+      ],
+      [
+       325.498,
+       -0.487
+      ],
+      [
+       325.498,
+       -0.487
+      ],
+      [
+       200.322,
+       27.977
+      ],
+      [
+       323.496,
+       -0.09
+      ],
+      [
+       323.496,
+       -0.09
+      ],
+      [
+       323.496,
+       -0.09
+      ],
+      [
+       323.496,
+       -0.09
+      ],
+      [
+       197.322,
+       39.512
+      ],
+      [
+       321.496,
+       0.118
+      ],
+      [
+       321.496,
+       0.118
+      ],
+      [
+       321.496,
+       0.118
+      ],
+      [
+       321.496,
+       0.118
+      ],
+      [
+       190.248,
+       13.938
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 12,
+   "initial_xy_mm": [
+    [
+     900,
+     870
+    ],
+    [
+     900,
+     941
+    ],
+    [
+     900,
+     1012
+    ],
+    [
+     900,
+     1083
+    ],
+    [
+     900,
+     1154
+    ],
+    [
+     969,
+     870
+    ],
+    [
+     969,
+     941
+    ],
+    [
+     969,
+     1012
+    ],
+    [
+     969,
+     1083
+    ],
+    [
+     969,
+     1154
+    ],
+    [
+     1038,
+     870
+    ],
+    [
+     1038,
+     941
+    ],
+    [
+     1038,
+     1012
+    ],
+    [
+     1038,
+     1083
+    ],
+    [
+     1038,
+     1154
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1043.158,
+      999.124
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       326.658,
+       -0.622
+      ],
+      [
+       326.658,
+       -0.622
+      ],
+      [
+       326.658,
+       -0.622
+      ],
+      [
+       326.658,
+       -0.622
+      ],
+      [
+       274.433,
+       30.537
+      ],
+      [
+       324.657,
+       -0.192
+      ],
+      [
+       324.657,
+       -0.192
+      ],
+      [
+       324.657,
+       -0.192
+      ],
+      [
+       324.657,
+       -0.192
+      ],
+      [
+       270.929,
+       44.657
+      ],
+      [
+       322.657,
+       0.006
+      ],
+      [
+       322.657,
+       0.006
+      ],
+      [
+       322.657,
+       0.006
+      ],
+      [
+       322.657,
+       0.006
+      ],
+      [
+       262.616,
+       16.238
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1044.99,
+      999.221
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       325.49,
+       -0.526
+      ],
+      [
+       325.49,
+       -0.526
+      ],
+      [
+       325.49,
+       -0.526
+      ],
+      [
+       325.49,
+       -0.526
+      ],
+      [
+       167.336,
+       25.968
+      ],
+      [
+       323.489,
+       -0.072
+      ],
+      [
+       323.489,
+       -0.072
+      ],
+      [
+       323.489,
+       -0.072
+      ],
+      [
+       323.489,
+       -0.072
+      ],
+      [
+       164.795,
+       34.469
+      ],
+      [
+       321.488,
+       0.149
+      ],
+      [
+       321.488,
+       0.149
+      ],
+      [
+       321.488,
+       0.149
+      ],
+      [
+       321.488,
+       0.149
+      ],
+      [
+       175.333,
+       18.043
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1045.099,
+      999.225
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       325.599,
+       -0.523
+      ],
+      [
+       325.599,
+       -0.523
+      ],
+      [
+       325.599,
+       -0.523
+      ],
+      [
+       325.599,
+       -0.523
+      ],
+      [
+       162.838,
+       25.953
+      ],
+      [
+       323.598,
+       -0.069
+      ],
+      [
+       323.598,
+       -0.069
+      ],
+      [
+       323.598,
+       -0.069
+      ],
+      [
+       323.598,
+       -0.069
+      ],
+      [
+       160.301,
+       34.419
+      ],
+      [
+       321.597,
+       0.155
+      ],
+      [
+       321.597,
+       0.155
+      ],
+      [
+       321.597,
+       0.155
+      ],
+      [
+       321.597,
+       0.155
+      ],
+      [
+       173.87,
+       19.123
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 13,
+   "initial_xy_mm": [
+    [
+     900,
+     871
+    ],
+    [
+     900,
+     942
+    ],
+    [
+     900,
+     1013
+    ],
+    [
+     900,
+     1084
+    ],
+    [
+     900,
+     1155
+    ],
+    [
+     969,
+     871
+    ],
+    [
+     969,
+     942
+    ],
+    [
+     969,
+     1013
+    ],
+    [
+     969,
+     1084
+    ],
+    [
+     969,
+     1155
+    ],
+    [
+     1038,
+     871
+    ],
+    [
+     1038,
+     942
+    ],
+    [
+     1038,
+     1013
+    ],
+    [
+     1038,
+     1084
+    ],
+    [
+     1038,
+     1155
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1044.058,
+      999.266
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       327.558,
+       -0.525
+      ],
+      [
+       327.558,
+       -0.525
+      ],
+      [
+       327.558,
+       -0.525
+      ],
+      [
+       327.558,
+       -0.525
+      ],
+      [
+       238.017,
+       29.282
+      ],
+      [
+       325.557,
+       -0.136
+      ],
+      [
+       325.557,
+       -0.136
+      ],
+      [
+       325.557,
+       -0.136
+      ],
+      [
+       325.557,
+       -0.136
+      ],
+      [
+       234.776,
+       42.119
+      ],
+      [
+       323.557,
+       0.061
+      ],
+      [
+       323.557,
+       0.061
+      ],
+      [
+       323.557,
+       0.061
+      ],
+      [
+       323.557,
+       0.061
+      ],
+      [
+       227.114,
+       15.163
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1045.528,
+      999.129
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       326.028,
+       -0.588
+      ],
+      [
+       326.028,
+       -0.588
+      ],
+      [
+       326.028,
+       -0.588
+      ],
+      [
+       326.028,
+       -0.588
+      ],
+      [
+       141.251,
+       26.534
+      ],
+      [
+       324.026,
+       -0.075
+      ],
+      [
+       324.026,
+       -0.075
+      ],
+      [
+       324.026,
+       -0.075
+      ],
+      [
+       324.026,
+       -0.075
+      ],
+      [
+       139.151,
+       32.264
+      ],
+      [
+       322.025,
+       0.177
+      ],
+      [
+       322.025,
+       0.177
+      ],
+      [
+       322.025,
+       0.177
+      ],
+      [
+       322.025,
+       0.177
+      ],
+      [
+       163.5,
+       23.409
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1045.624,
+      999.12
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       326.124,
+       -0.596
+      ],
+      [
+       326.124,
+       -0.596
+      ],
+      [
+       326.124,
+       -0.596
+      ],
+      [
+       326.124,
+       -0.596
+      ],
+      [
+       136.72,
+       26.545
+      ],
+      [
+       324.122,
+       -0.075
+      ],
+      [
+       324.122,
+       -0.075
+      ],
+      [
+       324.122,
+       -0.075
+      ],
+      [
+       324.122,
+       -0.075
+      ],
+      [
+       134.616,
+       32.226
+      ],
+      [
+       322.122,
+       0.184
+      ],
+      [
+       322.122,
+       0.184
+      ],
+      [
+       322.122,
+       0.184
+      ],
+      [
+       322.122,
+       0.184
+      ],
+      [
+       160.061,
+       24.147
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 14,
+   "initial_xy_mm": [
+    [
+     900,
+     872
+    ],
+    [
+     900,
+     943
+    ],
+    [
+     900,
+     1014
+    ],
+    [
+     900,
+     1085
+    ],
+    [
+     900,
+     1156
+    ],
+    [
+     969,
+     872
+    ],
+    [
+     969,
+     943
+    ],
+    [
+     969,
+     1014
+    ],
+    [
+     969,
+     1085
+    ],
+    [
+     969,
+     1156
+    ],
+    [
+     1038,
+     872
+    ],
+    [
+     1038,
+     943
+    ],
+    [
+     1038,
+     1014
+    ],
+    [
+     1038,
+     1085
+    ],
+    [
+     1038,
+     1156
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1044.829,
+      999.319
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "delta_xy_mm": [
+      [
+       328.329,
+       -0.479
+      ],
+      [
+       328.329,
+       -0.479
+      ],
+      [
+       328.329,
+       -0.479
+      ],
+      [
+       328.329,
+       -0.479
+      ],
+      [
+       198.927,
+       28.179
+      ],
+      [
+       326.328,
+       -0.085
+      ],
+      [
+       326.328,
+       -0.085
+      ],
+      [
+       326.328,
+       -0.085
+      ],
+      [
+       326.328,
+       -0.085
+      ],
+      [
+       196.095,
+       38.706
+      ],
+      [
+       324.328,
+       0.123
+      ],
+      [
+       324.328,
+       0.123
+      ],
+      [
+       324.328,
+       0.123
+      ],
+      [
+       324.328,
+       0.123
+      ],
+      [
+       189.126,
+       13.383
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1046.137,
+      999.188
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       326.637,
+       -0.559
+      ],
+      [
+       326.637,
+       -0.559
+      ],
+      [
+       326.637,
+       -0.559
+      ],
+      [
+       326.637,
+       -0.559
+      ],
+      [
+       117.966,
+       25.565
+      ],
+      [
+       324.635,
+       -0.062
+      ],
+      [
+       324.635,
+       -0.062
+      ],
+      [
+       324.635,
+       -0.062
+      ],
+      [
+       324.635,
+       -0.062
+      ],
+      [
+       115.971,
+       30.23
+      ],
+      [
+       322.634,
+       0.205
+      ],
+      [
+       322.634,
+       0.205
+      ],
+      [
+       322.634,
+       0.205
+      ],
+      [
+       322.634,
+       0.205
+      ],
+      [
+       141.887,
+       24.702
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1046.191,
+      999.195
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       326.691,
+       -0.551
+      ],
+      [
+       326.691,
+       -0.551
+      ],
+      [
+       326.691,
+       -0.551
+      ],
+      [
+       326.691,
+       -0.551
+      ],
+      [
+       114.557,
+       25.028
+      ],
+      [
+       324.689,
+       -0.056
+      ],
+      [
+       324.689,
+       -0.056
+      ],
+      [
+       324.689,
+       -0.056
+      ],
+      [
+       324.689,
+       -0.056
+      ],
+      [
+       112.397,
+       29.644
+      ],
+      [
+       322.689,
+       0.207
+      ],
+      [
+       322.689,
+       0.207
+      ],
+      [
+       322.689,
+       0.207
+      ],
+      [
+       322.689,
+       0.207
+      ],
+      [
+       140.314,
+       24.53
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 15,
+   "initial_xy_mm": [
+    [
+     900,
+     873
+    ],
+    [
+     900,
+     944
+    ],
+    [
+     900,
+     1015
+    ],
+    [
+     900,
+     1086
+    ],
+    [
+     900,
+     1157
+    ],
+    [
+     969,
+     873
+    ],
+    [
+     969,
+     944
+    ],
+    [
+     969,
+     1015
+    ],
+    [
+     969,
+     1086
+    ],
+    [
+     969,
+     1157
+    ],
+    [
+     1038,
+     873
+    ],
+    [
+     1038,
+     944
+    ],
+    [
+     1038,
+     1015
+    ],
+    [
+     1038,
+     1086
+    ],
+    [
+     1038,
+     1157
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1044.711,
+      999.159
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       328.211,
+       -0.57
+      ],
+      [
+       328.211,
+       -0.57
+      ],
+      [
+       328.211,
+       -0.57
+      ],
+      [
+       328.211,
+       -0.57
+      ],
+      [
+       169.475,
+       27.199
+      ],
+      [
+       326.209,
+       -0.084
+      ],
+      [
+       326.209,
+       -0.084
+      ],
+      [
+       326.209,
+       -0.084
+      ],
+      [
+       326.209,
+       -0.084
+      ],
+      [
+       166.934,
+       35.699
+      ],
+      [
+       324.208,
+       0.153
+      ],
+      [
+       324.208,
+       0.153
+      ],
+      [
+       324.208,
+       0.153
+      ],
+      [
+       324.208,
+       0.153
+      ],
+      [
+       176.964,
+       18.845
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1046.527,
+      999.211
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       327.027,
+       -0.543
+      ],
+      [
+       327.027,
+       -0.543
+      ],
+      [
+       327.027,
+       -0.543
+      ],
+      [
+       327.027,
+       -0.543
+      ],
+      [
+       98.897,
+       24.83
+      ],
+      [
+       325.025,
+       -0.044
+      ],
+      [
+       325.025,
+       -0.044
+      ],
+      [
+       325.025,
+       -0.044
+      ],
+      [
+       325.025,
+       -0.044
+      ],
+      [
+       97.021,
+       27.223
+      ],
+      [
+       323.025,
+       0.229
+      ],
+      [
+       323.025,
+       0.229
+      ],
+      [
+       323.025,
+       0.229
+      ],
+      [
+       323.025,
+       0.229
+      ],
+      [
+       125.093,
+       24.156
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1046.599,
+      999.218
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       327.099,
+       -0.537
+      ],
+      [
+       327.099,
+       -0.537
+      ],
+      [
+       327.099,
+       -0.537
+      ],
+      [
+       327.099,
+       -0.537
+      ],
+      [
+       95.675,
+       24.715
+      ],
+      [
+       325.098,
+       -0.043
+      ],
+      [
+       325.098,
+       -0.043
+      ],
+      [
+       325.098,
+       -0.043
+      ],
+      [
+       325.098,
+       -0.043
+      ],
+      [
+       93.646,
+       26.699
+      ],
+      [
+       323.097,
+       0.228
+      ],
+      [
+       323.097,
+       0.228
+      ],
+      [
+       323.097,
+       0.228
+      ],
+      [
+       323.097,
+       0.228
+      ],
+      [
+       121.69,
+       23.991
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 16,
+   "initial_xy_mm": [
+    [
+     900,
+     874
+    ],
+    [
+     900,
+     945
+    ],
+    [
+     900,
+     1016
+    ],
+    [
+     900,
+     1087
+    ],
+    [
+     900,
+     1158
+    ],
+    [
+     969,
+     874
+    ],
+    [
+     969,
+     945
+    ],
+    [
+     969,
+     1016
+    ],
+    [
+     969,
+     1087
+    ],
+    [
+     969,
+     1158
+    ],
+    [
+     1038,
+     874
+    ],
+    [
+     1038,
+     945
+    ],
+    [
+     1038,
+     1016
+    ],
+    [
+     1038,
+     1087
+    ],
+    [
+     1038,
+     1158
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1045.283,
+      999.124
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       328.783,
+       -0.592
+      ],
+      [
+       328.783,
+       -0.592
+      ],
+      [
+       328.783,
+       -0.592
+      ],
+      [
+       328.783,
+       -0.592
+      ],
+      [
+       142.575,
+       26.539
+      ],
+      [
+       326.781,
+       -0.074
+      ],
+      [
+       326.781,
+       -0.074
+      ],
+      [
+       326.781,
+       -0.074
+      ],
+      [
+       326.781,
+       -0.074
+      ],
+      [
+       140.459,
+       32.379
+      ],
+      [
+       324.78,
+       0.182
+      ],
+      [
+       324.78,
+       0.182
+      ],
+      [
+       324.78,
+       0.182
+      ],
+      [
+       324.78,
+       0.182
+      ],
+      [
+       164.979,
+       23.732
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1046.894,
+      999.346
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       327.394,
+       -0.446
+      ],
+      [
+       327.394,
+       -0.446
+      ],
+      [
+       327.394,
+       -0.446
+      ],
+      [
+       327.394,
+       -0.446
+      ],
+      [
+       79.727,
+       22.802
+      ],
+      [
+       325.393,
+       -0.012
+      ],
+      [
+       325.393,
+       -0.012
+      ],
+      [
+       325.393,
+       -0.012
+      ],
+      [
+       325.393,
+       -0.012
+      ],
+      [
+       77.723,
+       23.541
+      ],
+      [
+       323.392,
+       0.231
+      ],
+      [
+       323.392,
+       0.231
+      ],
+      [
+       323.392,
+       0.231
+      ],
+      [
+       323.392,
+       0.231
+      ],
+      [
+       115.199,
+       22.014
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1046.909,
+      999.329
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       327.409,
+       -0.459
+      ],
+      [
+       327.409,
+       -0.459
+      ],
+      [
+       327.409,
+       -0.459
+      ],
+      [
+       327.409,
+       -0.459
+      ],
+      [
+       77.01,
+       22.274
+      ],
+      [
+       325.407,
+       -0.021
+      ],
+      [
+       325.407,
+       -0.021
+      ],
+      [
+       325.407,
+       -0.021
+      ],
+      [
+       325.407,
+       -0.021
+      ],
+      [
+       75.003,
+       23.186
+      ],
+      [
+       323.407,
+       0.223
+      ],
+      [
+       323.407,
+       0.223
+      ],
+      [
+       323.407,
+       0.223
+      ],
+      [
+       323.407,
+       0.223
+      ],
+      [
+       115.799,
+       23.218
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 17,
+   "initial_xy_mm": [
+    [
+     900,
+     875
+    ],
+    [
+     900,
+     946
+    ],
+    [
+     900,
+     1017
+    ],
+    [
+     900,
+     1088
+    ],
+    [
+     900,
+     1159
+    ],
+    [
+     969,
+     875
+    ],
+    [
+     969,
+     946
+    ],
+    [
+     969,
+     1017
+    ],
+    [
+     969,
+     1088
+    ],
+    [
+     969,
+     1159
+    ],
+    [
+     1038,
+     875
+    ],
+    [
+     1038,
+     946
+    ],
+    [
+     1038,
+     1017
+    ],
+    [
+     1038,
+     1088
+    ],
+    [
+     1038,
+     1159
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1045.908,
+      999.203
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       329.408,
+       -0.547
+      ],
+      [
+       329.408,
+       -0.547
+      ],
+      [
+       329.408,
+       -0.547
+      ],
+      [
+       329.408,
+       -0.547
+      ],
+      [
+       119.028,
+       25.013
+      ],
+      [
+       327.406,
+       -0.056
+      ],
+      [
+       327.406,
+       -0.056
+      ],
+      [
+       327.406,
+       -0.056
+      ],
+      [
+       327.406,
+       -0.056
+      ],
+      [
+       116.845,
+       29.969
+      ],
+      [
+       325.405,
+       0.206
+      ],
+      [
+       325.405,
+       0.206
+      ],
+      [
+       325.405,
+       0.206
+      ],
+      [
+       325.405,
+       0.206
+      ],
+      [
+       141.97,
+       25.129
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1047.122,
+      999.328
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       327.622,
+       -0.459
+      ],
+      [
+       327.622,
+       -0.459
+      ],
+      [
+       327.622,
+       -0.459
+      ],
+      [
+       327.622,
+       -0.459
+      ],
+      [
+       60.809,
+       21.224
+      ],
+      [
+       325.62,
+       -0.015
+      ],
+      [
+       325.62,
+       -0.015
+      ],
+      [
+       325.62,
+       -0.015
+      ],
+      [
+       325.62,
+       -0.015
+      ],
+      [
+       59.833,
+       22.457
+      ],
+      [
+       323.62,
+       0.232
+      ],
+      [
+       323.62,
+       0.232
+      ],
+      [
+       323.62,
+       0.232
+      ],
+      [
+       323.62,
+       0.232
+      ],
+      [
+       112.611,
+       21.179
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1047.067,
+      999.234
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       327.567,
+       -0.525
+      ],
+      [
+       327.567,
+       -0.525
+      ],
+      [
+       327.567,
+       -0.525
+      ],
+      [
+       327.567,
+       -0.525
+      ],
+      [
+       59.637,
+       23.342
+      ],
+      [
+       325.565,
+       -0.027
+      ],
+      [
+       325.565,
+       -0.027
+      ],
+      [
+       325.565,
+       -0.027
+      ],
+      [
+       325.565,
+       -0.027
+      ],
+      [
+       59.135,
+       23.475
+      ],
+      [
+       323.564,
+       0.248
+      ],
+      [
+       323.564,
+       0.248
+      ],
+      [
+       323.564,
+       0.248
+      ],
+      [
+       323.564,
+       0.248
+      ],
+      [
+       114.139,
+       22.132
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 18,
+   "initial_xy_mm": [
+    [
+     900,
+     876
+    ],
+    [
+     900,
+     947
+    ],
+    [
+     900,
+     1018
+    ],
+    [
+     900,
+     1089
+    ],
+    [
+     900,
+     1160
+    ],
+    [
+     969,
+     876
+    ],
+    [
+     969,
+     947
+    ],
+    [
+     969,
+     1018
+    ],
+    [
+     969,
+     1089
+    ],
+    [
+     969,
+     1160
+    ],
+    [
+     1038,
+     876
+    ],
+    [
+     1038,
+     947
+    ],
+    [
+     1038,
+     1018
+    ],
+    [
+     1038,
+     1089
+    ],
+    [
+     1038,
+     1160
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1046.346,
+      999.273
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       329.846,
+       -0.498
+      ],
+      [
+       329.846,
+       -0.498
+      ],
+      [
+       329.846,
+       -0.498
+      ],
+      [
+       329.846,
+       -0.498
+      ],
+      [
+       99.773,
+       24.267
+      ],
+      [
+       327.844,
+       -0.028
+      ],
+      [
+       327.844,
+       -0.028
+      ],
+      [
+       327.844,
+       -0.028
+      ],
+      [
+       327.844,
+       -0.028
+      ],
+      [
+       97.701,
+       27.376
+      ],
+      [
+       325.844,
+       0.233
+      ],
+      [
+       325.844,
+       0.233
+      ],
+      [
+       325.844,
+       0.233
+      ],
+      [
+       325.844,
+       0.233
+      ],
+      [
+       124.424,
+       23.713
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1047.264,
+      999.256
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       327.764,
+       -0.509
+      ],
+      [
+       327.764,
+       -0.509
+      ],
+      [
+       327.764,
+       -0.509
+      ],
+      [
+       327.764,
+       -0.509
+      ],
+      [
+       51.868,
+       21.457
+      ],
+      [
+       325.763,
+       -0.02
+      ],
+      [
+       325.763,
+       -0.02
+      ],
+      [
+       325.763,
+       -0.02
+      ],
+      [
+       325.763,
+       -0.02
+      ],
+      [
+       52.014,
+       22.327
+      ],
+      [
+       323.762,
+       0.251
+      ],
+      [
+       323.762,
+       0.251
+      ],
+      [
+       323.762,
+       0.251
+      ],
+      [
+       323.762,
+       0.251
+      ],
+      [
+       100.688,
+       21.168
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1047.317,
+      999.34
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       327.817,
+       -0.449
+      ],
+      [
+       327.817,
+       -0.449
+      ],
+      [
+       327.817,
+       -0.449
+      ],
+      [
+       327.817,
+       -0.449
+      ],
+      [
+       50.639,
+       20.466
+      ],
+      [
+       325.816,
+       -0.007
+      ],
+      [
+       325.816,
+       -0.007
+      ],
+      [
+       325.816,
+       -0.007
+      ],
+      [
+       325.816,
+       -0.007
+      ],
+      [
+       50.091,
+       20.762
+      ],
+      [
+       323.815,
+       0.241
+      ],
+      [
+       323.815,
+       0.241
+      ],
+      [
+       323.815,
+       0.241
+      ],
+      [
+       323.815,
+       0.241
+      ],
+      [
+       99.6,
+       20.09
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 24,
+   "initial_xy_mm": [
+    [
+     900,
+     882
+    ],
+    [
+     900,
+     953
+    ],
+    [
+     900,
+     1024
+    ],
+    [
+     900,
+     1095
+    ],
+    [
+     900,
+     1166
+    ],
+    [
+     969,
+     882
+    ],
+    [
+     969,
+     953
+    ],
+    [
+     969,
+     1024
+    ],
+    [
+     969,
+     1095
+    ],
+    [
+     969,
+     1166
+    ],
+    [
+     1038,
+     882
+    ],
+    [
+     1038,
+     953
+    ],
+    [
+     1038,
+     1024
+    ],
+    [
+     1038,
+     1095
+    ],
+    [
+     1038,
+     1166
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1047.471,
+      999.373
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       330.971,
+       -0.425
+      ],
+      [
+       330.971,
+       -0.425
+      ],
+      [
+       330.971,
+       -0.425
+      ],
+      [
+       330.971,
+       -0.425
+      ],
+      [
+       33.107,
+       17.417
+      ],
+      [
+       328.969,
+       -0.001
+      ],
+      [
+       328.969,
+       -0.001
+      ],
+      [
+       328.969,
+       -0.001
+      ],
+      [
+       328.969,
+       -0.001
+      ],
+      [
+       34.02,
+       18.549
+      ],
+      [
+       326.969,
+       0.239
+      ],
+      [
+       326.969,
+       0.239
+      ],
+      [
+       326.969,
+       0.239
+      ],
+      [
+       326.969,
+       0.239
+      ],
+      [
+       77.065,
+       18.285
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1047.991,
+      999.383
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       328.491,
+       -0.416
+      ],
+      [
+       328.491,
+       -0.416
+      ],
+      [
+       328.491,
+       -0.416
+      ],
+      [
+       328.491,
+       -0.416
+      ],
+      [
+       22.024,
+       16.576
+      ],
+      [
+       326.49,
+       0.012
+      ],
+      [
+       326.49,
+       0.012
+      ],
+      [
+       326.49,
+       0.012
+      ],
+      [
+       326.49,
+       0.012
+      ],
+      [
+       22.807,
+       15.426
+      ],
+      [
+       324.489,
+       0.255
+      ],
+      [
+       324.489,
+       0.255
+      ],
+      [
+       324.489,
+       0.255
+      ],
+      [
+       324.489,
+       0.255
+      ],
+      [
+       53.814,
+       14.782
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1048.027,
+      999.424
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       328.527,
+       -0.39
+      ],
+      [
+       328.527,
+       -0.39
+      ],
+      [
+       328.527,
+       -0.39
+      ],
+      [
+       328.527,
+       -0.39
+      ],
+      [
+       21.886,
+       15.115
+      ],
+      [
+       326.526,
+       0.002
+      ],
+      [
+       326.526,
+       0.002
+      ],
+      [
+       326.526,
+       0.002
+      ],
+      [
+       326.526,
+       0.002
+      ],
+      [
+       23.051,
+       14.752
+      ],
+      [
+       324.525,
+       0.223
+      ],
+      [
+       324.525,
+       0.223
+      ],
+      [
+       324.525,
+       0.223
+      ],
+      [
+       324.525,
+       0.223
+      ],
+      [
+       53.011,
+       15.349
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 30,
+   "initial_xy_mm": [
+    [
+     900,
+     888
+    ],
+    [
+     900,
+     959
+    ],
+    [
+     900,
+     1030
+    ],
+    [
+     900,
+     1101
+    ],
+    [
+     900,
+     1172
+    ],
+    [
+     969,
+     888
+    ],
+    [
+     969,
+     959
+    ],
+    [
+     969,
+     1030
+    ],
+    [
+     969,
+     1101
+    ],
+    [
+     969,
+     1172
+    ],
+    [
+     1038,
+     888
+    ],
+    [
+     1038,
+     959
+    ],
+    [
+     1038,
+     1030
+    ],
+    [
+     1038,
+     1101
+    ],
+    [
+     1038,
+     1172
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1048.073,
+      999.485
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       331.573,
+       -0.347
+      ],
+      [
+       331.573,
+       -0.347
+      ],
+      [
+       331.573,
+       -0.347
+      ],
+      [
+       331.573,
+       -0.347
+      ],
+      [
+       14.272,
+       12.29
+      ],
+      [
+       329.572,
+       0.013
+      ],
+      [
+       329.572,
+       0.013
+      ],
+      [
+       329.572,
+       0.013
+      ],
+      [
+       329.572,
+       0.013
+      ],
+      [
+       15.749,
+       12.228
+      ],
+      [
+       327.572,
+       0.219
+      ],
+      [
+       327.572,
+       0.219
+      ],
+      [
+       327.572,
+       0.219
+      ],
+      [
+       327.572,
+       0.219
+      ],
+      [
+       35.092,
+       12.167
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1048.506,
+      999.518
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       329.006,
+       -0.325
+      ],
+      [
+       329.006,
+       -0.325
+      ],
+      [
+       329.006,
+       -0.325
+      ],
+      [
+       329.006,
+       -0.325
+      ],
+      [
+       7.884,
+       9.168
+      ],
+      [
+       327.005,
+       0.009
+      ],
+      [
+       327.005,
+       0.009
+      ],
+      [
+       327.005,
+       0.009
+      ],
+      [
+       327.005,
+       0.009
+      ],
+      [
+       10.856,
+       9.25
+      ],
+      [
+       325.005,
+       0.199
+      ],
+      [
+       325.005,
+       0.199
+      ],
+      [
+       325.005,
+       0.199
+      ],
+      [
+       325.005,
+       0.199
+      ],
+      [
+       20.221,
+       8.906
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1048.51,
+      999.546
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       329.01,
+       -0.305
+      ],
+      [
+       329.01,
+       -0.305
+      ],
+      [
+       329.01,
+       -0.305
+      ],
+      [
+       329.01,
+       -0.305
+      ],
+      [
+       8.676,
+       10.75
+      ],
+      [
+       327.01,
+       0.014
+      ],
+      [
+       327.01,
+       0.014
+      ],
+      [
+       327.01,
+       0.014
+      ],
+      [
+       327.01,
+       0.014
+      ],
+      [
+       10.961,
+       8.853
+      ],
+      [
+       325.009,
+       0.197
+      ],
+      [
+       325.009,
+       0.197
+      ],
+      [
+       325.009,
+       0.197
+      ],
+      [
+       325.009,
+       0.197
+      ],
+      [
+       21.653,
+       8.757
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 38,
+   "initial_xy_mm": [
+    [
+     900,
+     896
+    ],
+    [
+     900,
+     967
+    ],
+    [
+     900,
+     1038
+    ],
+    [
+     900,
+     1109
+    ],
+    [
+     900,
+     1180
+    ],
+    [
+     969,
+     896
+    ],
+    [
+     969,
+     967
+    ],
+    [
+     969,
+     1038
+    ],
+    [
+     969,
+     1109
+    ],
+    [
+     969,
+     1180
+    ],
+    [
+     1038,
+     896
+    ],
+    [
+     1038,
+     967
+    ],
+    [
+     1038,
+     1038
+    ],
+    [
+     1038,
+     1109
+    ],
+    [
+     1038,
+     1180
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1048.644,
+      999.666
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       332.144,
+       -0.225
+      ],
+      [
+       332.144,
+       -0.225
+      ],
+      [
+       332.144,
+       -0.225
+      ],
+      [
+       332.144,
+       -0.225
+      ],
+      [
+       3.402,
+       5.356
+      ],
+      [
+       330.143,
+       0.006
+      ],
+      [
+       330.143,
+       0.006
+      ],
+      [
+       330.143,
+       0.006
+      ],
+      [
+       330.143,
+       0.006
+      ],
+      [
+       4.316,
+       5.699
+      ],
+      [
+       328.143,
+       0.138
+      ],
+      [
+       328.143,
+       0.138
+      ],
+      [
+       328.143,
+       0.138
+      ],
+      [
+       328.143,
+       0.138
+      ],
+      [
+       6.651,
+       4.765
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1049.093,
+      999.852
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       329.593,
+       -0.101
+      ],
+      [
+       329.593,
+       -0.101
+      ],
+      [
+       329.593,
+       -0.101
+      ],
+      [
+       329.593,
+       -0.101
+      ],
+      [
+       1.069,
+       1.603
+      ],
+      [
+       327.593,
+       -0.004
+      ],
+      [
+       327.593,
+       -0.004
+      ],
+      [
+       327.593,
+       -0.004
+      ],
+      [
+       327.593,
+       -0.004
+      ],
+      [
+       0.998,
+       1.591
+      ],
+      [
+       325.593,
+       0.05
+      ],
+      [
+       325.593,
+       0.05
+      ],
+      [
+       325.593,
+       0.05
+      ],
+      [
+       325.593,
+       0.05
+      ],
+      [
+       1.01,
+       1.559
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1049.094,
+      999.852
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       329.594,
+       -0.101
+      ],
+      [
+       329.594,
+       -0.101
+      ],
+      [
+       329.594,
+       -0.101
+      ],
+      [
+       329.594,
+       -0.101
+      ],
+      [
+       1.081,
+       1.6
+      ],
+      [
+       327.594,
+       -0.004
+      ],
+      [
+       327.594,
+       -0.004
+      ],
+      [
+       327.594,
+       -0.004
+      ],
+      [
+       327.594,
+       -0.004
+      ],
+      [
+       1.013,
+       1.593
+      ],
+      [
+       325.594,
+       0.05
+      ],
+      [
+       325.594,
+       0.05
+      ],
+      [
+       325.594,
+       0.05
+      ],
+      [
+       325.594,
+       0.05
+      ],
+      [
+       0.915,
+       1.539
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 39,
+   "initial_xy_mm": [
+    [
+     900,
+     897
+    ],
+    [
+     900,
+     968
+    ],
+    [
+     900,
+     1039
+    ],
+    [
+     900,
+     1110
+    ],
+    [
+     900,
+     1181
+    ],
+    [
+     969,
+     897
+    ],
+    [
+     969,
+     968
+    ],
+    [
+     969,
+     1039
+    ],
+    [
+     969,
+     1110
+    ],
+    [
+     969,
+     1181
+    ],
+    [
+     1038,
+     897
+    ],
+    [
+     1038,
+     968
+    ],
+    [
+     1038,
+     1039
+    ],
+    [
+     1038,
+     1110
+    ],
+    [
+     1038,
+     1181
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1048.754,
+      999.758
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       332.254,
+       -0.165
+      ],
+      [
+       332.254,
+       -0.165
+      ],
+      [
+       332.254,
+       -0.165
+      ],
+      [
+       332.254,
+       -0.165
+      ],
+      [
+       2.652,
+       3.289
+      ],
+      [
+       330.254,
+       -0.006
+      ],
+      [
+       330.254,
+       -0.006
+      ],
+      [
+       330.254,
+       -0.006
+      ],
+      [
+       330.254,
+       -0.006
+      ],
+      [
+       2.557,
+       2.786
+      ],
+      [
+       328.254,
+       0.083
+      ],
+      [
+       328.254,
+       0.083
+      ],
+      [
+       328.254,
+       0.083
+      ],
+      [
+       328.254,
+       0.083
+      ],
+      [
+       3.21,
+       3.381
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1049.189,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4,
+      9,
+      14
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1049.189,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       329.689,
+       -0.0
+      ],
+      [
+       329.689,
+       -0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       327.689,
+       -0.0
+      ],
+      [
+       327.689,
+       -0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       325.689,
+       -0.0
+      ],
+      [
+       325.689,
+       -0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4,
+      9,
+      14
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 40,
+   "initial_xy_mm": [
+    [
+     900,
+     898
+    ],
+    [
+     900,
+     969
+    ],
+    [
+     900,
+     1040
+    ],
+    [
+     900,
+     1111
+    ],
+    [
+     900,
+     1182
+    ],
+    [
+     969,
+     898
+    ],
+    [
+     969,
+     969
+    ],
+    [
+     969,
+     1040
+    ],
+    [
+     969,
+     1111
+    ],
+    [
+     969,
+     1182
+    ],
+    [
+     1038,
+     898
+    ],
+    [
+     1038,
+     969
+    ],
+    [
+     1038,
+     1040
+    ],
+    [
+     1038,
+     1111
+    ],
+    [
+     1038,
+     1182
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1048.813,
+      999.809
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       332.313,
+       -0.13
+      ],
+      [
+       332.313,
+       -0.13
+      ],
+      [
+       332.313,
+       -0.13
+      ],
+      [
+       332.313,
+       -0.13
+      ],
+      [
+       2.188,
+       2.911
+      ],
+      [
+       330.313,
+       -0.002
+      ],
+      [
+       330.313,
+       -0.002
+      ],
+      [
+       330.313,
+       -0.002
+      ],
+      [
+       330.313,
+       -0.002
+      ],
+      [
+       1.833,
+       2.027
+      ],
+      [
+       328.313,
+       0.07
+      ],
+      [
+       328.313,
+       0.07
+      ],
+      [
+       328.313,
+       0.07
+      ],
+      [
+       328.313,
+       0.07
+      ],
+      [
+       2.398,
+       3.034
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1049.189,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4,
+      9,
+      14
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1049.189,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       329.689,
+       -0.0
+      ],
+      [
+       329.689,
+       -0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       327.689,
+       -0.0
+      ],
+      [
+       327.689,
+       -0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       325.689,
+       -0.0
+      ],
+      [
+       325.689,
+       -0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4,
+      9,
+      14
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 41,
+   "initial_xy_mm": [
+    [
+     900,
+     899
+    ],
+    [
+     900,
+     970
+    ],
+    [
+     900,
+     1041
+    ],
+    [
+     900,
+     1112
+    ],
+    [
+     900,
+     1183
+    ],
+    [
+     969,
+     899
+    ],
+    [
+     969,
+     970
+    ],
+    [
+     969,
+     1041
+    ],
+    [
+     969,
+     1112
+    ],
+    [
+     969,
+     1183
+    ],
+    [
+     1038,
+     899
+    ],
+    [
+     1038,
+     970
+    ],
+    [
+     1038,
+     1041
+    ],
+    [
+     1038,
+     1112
+    ],
+    [
+     1038,
+     1183
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1048.875,
+      999.852
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      9,
+      14
+     ],
+     "delta_xy_mm": [
+      [
+       332.375,
+       -0.101
+      ],
+      [
+       332.375,
+       -0.101
+      ],
+      [
+       332.375,
+       -0.101
+      ],
+      [
+       332.375,
+       -0.101
+      ],
+      [
+       1.079,
+       1.599
+      ],
+      [
+       330.375,
+       -0.003
+      ],
+      [
+       330.375,
+       -0.003
+      ],
+      [
+       330.375,
+       -0.003
+      ],
+      [
+       330.375,
+       -0.003
+      ],
+      [
+       1.013,
+       1.593
+      ],
+      [
+       328.375,
+       0.051
+      ],
+      [
+       328.375,
+       0.051
+      ],
+      [
+       328.375,
+       0.051
+      ],
+      [
+       328.375,
+       0.051
+      ],
+      [
+       0.915,
+       1.539
+      ]
+     ],
+     "miss_ids": [],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1049.189,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4,
+      9,
+      14
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1049.189,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       329.689,
+       -0.0
+      ],
+      [
+       329.689,
+       -0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       327.689,
+       -0.0
+      ],
+      [
+       327.689,
+       -0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       325.689,
+       -0.0
+      ],
+      [
+       325.689,
+       -0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4,
+      9,
+      14
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  },
+  {
+   "case": "row3",
+   "offset_mm": 42,
+   "initial_xy_mm": [
+    [
+     900,
+     900
+    ],
+    [
+     900,
+     971
+    ],
+    [
+     900,
+     1042
+    ],
+    [
+     900,
+     1113
+    ],
+    [
+     900,
+     1184
+    ],
+    [
+     969,
+     900
+    ],
+    [
+     969,
+     971
+    ],
+    [
+     969,
+     1042
+    ],
+    [
+     969,
+     1113
+    ],
+    [
+     969,
+     1184
+    ],
+    [
+     1038,
+     900
+    ],
+    [
+     1038,
+     971
+    ],
+    [
+     1038,
+     1042
+    ],
+    [
+     1038,
+     1113
+    ],
+    [
+     1038,
+     1184
+    ]
+   ],
+   "results": {
+    "stock300": {
+     "car_end_mm": [
+      1048.969,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       332.469,
+       0.0
+      ],
+      [
+       332.469,
+       0.0
+      ],
+      [
+       332.469,
+       0.0
+      ],
+      [
+       332.469,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       330.469,
+       0.0
+      ],
+      [
+       330.469,
+       0.0
+      ],
+      [
+       330.469,
+       0.0
+      ],
+      [
+       330.469,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       328.469,
+       0.0
+      ],
+      [
+       328.469,
+       0.0
+      ],
+      [
+       328.469,
+       0.0
+      ],
+      [
+       328.469,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4,
+      9,
+      14
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "box294": {
+     "car_end_mm": [
+      1049.189,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4,
+      9,
+      14
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    },
+    "panels294": {
+     "car_end_mm": [
+      1049.189,
+      1000.0
+     ],
+     "direct_ids": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "delta_xy_mm": [
+      [
+       329.689,
+       -0.0
+      ],
+      [
+       329.689,
+       -0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       329.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       327.689,
+       -0.0
+      ],
+      [
+       327.689,
+       -0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       327.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ],
+      [
+       325.689,
+       -0.0
+      ],
+      [
+       325.689,
+       -0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       325.689,
+       0.0
+      ],
+      [
+       0.0,
+       0.0
+      ]
+     ],
+     "miss_ids": [
+      4,
+      9,
+      14
+     ],
+     "advance200_ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13
+     ],
+     "residual_max_mm_s": 0.0
+    }
+   }
+  }
+ ]
+}

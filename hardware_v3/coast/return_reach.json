@@ -1,0 +1,1242 @@
+{
+  "scope": "Zero wait. First full two-frame decision. Direct first plate touch only.",
+  "assumptions": {
+    "instant_response": true,
+    "heading_locked": true,
+    "no_latency": true,
+    "magnitude_cap_mm_s": 650.0,
+    "acceleration_mm_s2": 1800.0,
+    "dt_ms": 5,
+    "end": "First strict inside sample of unopposed disk, inclusive",
+    "interval_ms": "Offset since dispatch to start of first possible step",
+    "unresolved": "Neither feasibility nor successful deflection is established"
+  },
+  "references": [
+    "hardware_v3/coast/station_wait.py:run",
+    "hardware_v3/coast/intercept.py:segment_hit",
+    "https://github.com/erincatto/box2d/blob/v3.1.1/src/geometry.c",
+    "https://github.com/google-deepmind/mujoco"
+  ],
+  "source_sha256": {
+    "station_wait": "b27b92abc390321219fd1106fe712757d22d05e6ed672e0bdd4b207f68dc2875",
+    "station_probe": "27cce29dc851e16110ed29d65b4c7602ffdcebaa7379fe2c24ecb7b4b52316f6",
+    "return_clock": "ddc1da761184abd26860449a190deb07b97d9d192db02e6c437701ebbab8b4e7"
+  },
+  "summaries": {
+    "fixed": {
+      "all": {
+        "total": 14,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 14,
+        "unresolved": 0,
+        "speed_excludes": 8,
+        "acceleration_excludes": 6,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      },
+      "in_1050": {
+        "total": 0,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 0,
+        "unresolved": 0,
+        "speed_excludes": 0,
+        "acceleration_excludes": 0,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      },
+      "in_1950": {
+        "total": 6,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 6,
+        "unresolved": 0,
+        "speed_excludes": 0,
+        "acceleration_excludes": 6,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      },
+      "out_1050": {
+        "total": 0,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 0,
+        "unresolved": 0,
+        "speed_excludes": 0,
+        "acceleration_excludes": 0,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      },
+      "out_1950": {
+        "total": 8,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 8,
+        "unresolved": 0,
+        "speed_excludes": 8,
+        "acceleration_excludes": 0,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      }
+    },
+    "release": {
+      "all": {
+        "total": 18,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 18,
+        "unresolved": 0,
+        "speed_excludes": 12,
+        "acceleration_excludes": 6,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      },
+      "in_1050": {
+        "total": 0,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 0,
+        "unresolved": 0,
+        "speed_excludes": 0,
+        "acceleration_excludes": 0,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      },
+      "in_1950": {
+        "total": 6,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 6,
+        "unresolved": 0,
+        "speed_excludes": 0,
+        "acceleration_excludes": 6,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      },
+      "out_1050": {
+        "total": 4,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 4,
+        "unresolved": 0,
+        "speed_excludes": 4,
+        "acceleration_excludes": 0,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      },
+      "out_1950": {
+        "total": 8,
+        "archived_clean": 0,
+        "frozen_plate_touch": 0,
+        "excluded": 8,
+        "unresolved": 0,
+        "speed_excludes": 8,
+        "acceleration_excludes": 0,
+        "other_contact_possible": 0,
+        "not_excluded": 0
+      }
+    },
+    "extra_over_fixed": {
+      "total": 4,
+      "archived_clean": 0,
+      "frozen_plate_touch": 0,
+      "excluded": 4,
+      "unresolved": 0,
+      "speed_excludes": 4,
+      "acceleration_excludes": 0,
+      "other_contact_possible": 0,
+      "not_excluded": 0
+    }
+  },
+  "rows": [
+    {
+      "case": "short",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1550,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 1995,
+      "available_ms": 195,
+      "archived_clean": false,
+      "car_mm": [
+        661.67642,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.04899,
+        0.0
+      ],
+      "incoming_mm": [
+        555.43906,
+        790.51219
+      ],
+      "gap_at_cut_mm": 28.98781,
+      "terminal_max_shift_mm": 35.10955,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 20,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "short",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1550,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 1995,
+      "available_ms": 195,
+      "archived_clean": false,
+      "car_mm": [
+        661.67642,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.04899,
+        0.0
+      ],
+      "incoming_mm": [
+        555.43906,
+        1209.48781
+      ],
+      "gap_at_cut_mm": 28.98781,
+      "terminal_max_shift_mm": 35.10955,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 20,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "short",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1550,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 1995,
+      "available_ms": 195,
+      "archived_clean": false,
+      "car_mm": [
+        659.51307,
+        999.95908
+      ],
+      "v_mm_s": [
+        -0.0,
+        -0.0
+      ],
+      "incoming_mm": [
+        555.43906,
+        790.51219
+      ],
+      "gap_at_cut_mm": 28.94689,
+      "terminal_max_shift_mm": 35.1,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 20,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "short",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1550,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 1995,
+      "available_ms": 195,
+      "archived_clean": false,
+      "car_mm": [
+        659.51307,
+        999.95908
+      ],
+      "v_mm_s": [
+        -0.0,
+        -0.0
+      ],
+      "incoming_mm": [
+        555.43906,
+        1209.48781
+      ],
+      "gap_at_cut_mm": 29.02872,
+      "terminal_max_shift_mm": 35.1,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 20,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1525,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        660.69726,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.03222,
+        0.0
+      ],
+      "incoming_mm": [
+        547.25951,
+        778.51935
+      ],
+      "gap_at_cut_mm": 40.98065,
+      "terminal_max_shift_mm": 36.90644,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1520,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        660.69726,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.03222,
+        0.0
+      ],
+      "incoming_mm": [
+        541.68814,
+        766.80322
+      ],
+      "gap_at_cut_mm": 52.69678,
+      "terminal_max_shift_mm": 36.90644,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1525,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        660.69726,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.03222,
+        0.0
+      ],
+      "incoming_mm": [
+        547.25951,
+        1221.48065
+      ],
+      "gap_at_cut_mm": 40.98065,
+      "terminal_max_shift_mm": 36.90644,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1520,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        660.69726,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.03222,
+        0.0
+      ],
+      "incoming_mm": [
+        541.68814,
+        1233.19678
+      ],
+      "gap_at_cut_mm": 52.69678,
+      "terminal_max_shift_mm": 36.90644,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1505,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        660.69726,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.03222,
+        0.0
+      ],
+      "incoming_mm": [
+        537.37055,
+        798.39753
+      ],
+      "gap_at_cut_mm": 21.10247,
+      "terminal_max_shift_mm": 36.90644,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 15,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1505,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        660.69726,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.03222,
+        0.0
+      ],
+      "incoming_mm": [
+        537.37055,
+        1201.60247
+      ],
+      "gap_at_cut_mm": 21.10247,
+      "terminal_max_shift_mm": 36.90644,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 15,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1050,
+      "spawn_ms": 625,
+      "dispatch_ms": 900,
+      "cutoff_ms": 1050,
+      "sampled_whole_ms": 1100,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        547.25951,
+        778.51935
+      ],
+      "gap_at_cut_mm": 40.98065,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": true
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1525,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        547.25951,
+        778.51935
+      ],
+      "gap_at_cut_mm": 40.98065,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1050,
+      "spawn_ms": 620,
+      "dispatch_ms": 900,
+      "cutoff_ms": 1050,
+      "sampled_whole_ms": 1100,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        541.68814,
+        766.80322
+      ],
+      "gap_at_cut_mm": 52.69678,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": true
+    },
+    {
+      "case": "center",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1520,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        541.68814,
+        766.80322
+      ],
+      "gap_at_cut_mm": 52.69678,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1050,
+      "spawn_ms": 625,
+      "dispatch_ms": 900,
+      "cutoff_ms": 1050,
+      "sampled_whole_ms": 1100,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        547.25951,
+        1221.48065
+      ],
+      "gap_at_cut_mm": 40.98065,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": true
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1525,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        547.25951,
+        1221.48065
+      ],
+      "gap_at_cut_mm": 40.98065,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1050,
+      "spawn_ms": 620,
+      "dispatch_ms": 900,
+      "cutoff_ms": 1050,
+      "sampled_whole_ms": 1100,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        541.68814,
+        1233.19678
+      ],
+      "gap_at_cut_mm": 52.69678,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": true
+    },
+    {
+      "case": "center",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1520,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        541.68814,
+        1233.19678
+      ],
+      "gap_at_cut_mm": 52.69678,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1505,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        537.37055,
+        798.39753
+      ],
+      "gap_at_cut_mm": 21.10247,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 15,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "center",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1505,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2000,
+      "available_ms": 200,
+      "archived_clean": false,
+      "car_mm": [
+        666.02216,
+        1000.0
+      ],
+      "v_mm_s": [
+        -0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        537.37055,
+        1201.60247
+      ],
+      "gap_at_cut_mm": 21.10247,
+      "terminal_max_shift_mm": 36.9,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 15,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "available_ms": 205,
+      "archived_clean": false,
+      "car_mm": [
+        659.92596,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.01381,
+        0.0
+      ],
+      "incoming_mm": [
+        519.19842,
+        775.54549
+      ],
+      "gap_at_cut_mm": 43.95451,
+      "terminal_max_shift_mm": 38.74783,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "available_ms": 205,
+      "archived_clean": false,
+      "car_mm": [
+        659.92596,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.01381,
+        0.0
+      ],
+      "incoming_mm": [
+        519.68306,
+        763.93698
+      ],
+      "gap_at_cut_mm": 55.56302,
+      "terminal_max_shift_mm": 38.74783,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "available_ms": 205,
+      "archived_clean": false,
+      "car_mm": [
+        659.92596,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.01381,
+        0.0
+      ],
+      "incoming_mm": [
+        519.19842,
+        1224.45451
+      ],
+      "gap_at_cut_mm": 43.95451,
+      "terminal_max_shift_mm": 38.74783,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "available_ms": 205,
+      "archived_clean": false,
+      "car_mm": [
+        659.92596,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.01381,
+        0.0
+      ],
+      "incoming_mm": [
+        519.68306,
+        1236.06302
+      ],
+      "gap_at_cut_mm": 55.56302,
+      "terminal_max_shift_mm": 38.74783,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1435,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2010,
+      "available_ms": 210,
+      "archived_clean": false,
+      "car_mm": [
+        659.92596,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.01381,
+        0.0
+      ],
+      "incoming_mm": [
+        513.88029,
+        808.64898
+      ],
+      "gap_at_cut_mm": 10.85102,
+      "terminal_max_shift_mm": 40.6379,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 10,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "fixed",
+      "due_ms": 1950,
+      "spawn_ms": 1435,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2010,
+      "available_ms": 210,
+      "archived_clean": false,
+      "car_mm": [
+        659.92596,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.01381,
+        0.0
+      ],
+      "incoming_mm": [
+        513.88029,
+        1191.35102
+      ],
+      "gap_at_cut_mm": 10.85102,
+      "terminal_max_shift_mm": 40.6379,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 10,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "available_ms": 205,
+      "archived_clean": false,
+      "car_mm": [
+        666.18818,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        519.19842,
+        775.54549
+      ],
+      "gap_at_cut_mm": 43.95451,
+      "terminal_max_shift_mm": 38.745,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "out_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "available_ms": 205,
+      "archived_clean": false,
+      "car_mm": [
+        666.18818,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        519.68306,
+        763.93698
+      ],
+      "gap_at_cut_mm": 55.56302,
+      "terminal_max_shift_mm": 38.745,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": -1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "available_ms": 205,
+      "archived_clean": false,
+      "car_mm": [
+        666.18818,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        519.19842,
+        1224.45451
+      ],
+      "gap_at_cut_mm": 43.95451,
+      "terminal_max_shift_mm": 38.745,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "out_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1455,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2005,
+      "available_ms": 205,
+      "archived_clean": false,
+      "car_mm": [
+        666.18818,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        519.68306,
+        1236.06302
+      ],
+      "gap_at_cut_mm": 55.56302,
+      "terminal_max_shift_mm": 38.745,
+      "frozen_plate_touch": false,
+      "verdict": "speed_excludes",
+      "speed_first_interval_ms": null,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "in_top",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1435,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2010,
+      "available_ms": 210,
+      "archived_clean": false,
+      "car_mm": [
+        666.18818,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        513.88029,
+        808.64898
+      ],
+      "gap_at_cut_mm": 11.16751,
+      "terminal_max_shift_mm": 40.635,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 10,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    },
+    {
+      "case": "long",
+      "lane": "in_bottom",
+      "start_sign": 1,
+      "stop_sign": 1,
+      "arm": "release",
+      "due_ms": 1950,
+      "spawn_ms": 1435,
+      "dispatch_ms": 1800,
+      "cutoff_ms": 1950,
+      "sampled_whole_ms": 2010,
+      "available_ms": 210,
+      "archived_clean": false,
+      "car_mm": [
+        666.18818,
+        1000.0
+      ],
+      "v_mm_s": [
+        0.0,
+        0.0
+      ],
+      "incoming_mm": [
+        513.88029,
+        1191.35102
+      ],
+      "gap_at_cut_mm": 11.16751,
+      "terminal_max_shift_mm": 40.635,
+      "frozen_plate_touch": false,
+      "verdict": "acceleration_excludes",
+      "speed_first_interval_ms": 10,
+      "both_first_interval_ms": null,
+      "other_first_interval_ms": null,
+      "extra_over_fixed": false
+    }
+  ]
+}

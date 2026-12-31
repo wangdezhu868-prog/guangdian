@@ -1,0 +1,227 @@
+{
+  "mujoco": "4.0.1",
+  "source": "CPU native + scalar source trace; no GPU or physical trials",
+  "hashes": {
+    "win_lab/warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f",
+    "strategy_v2/arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae",
+    "win_lab/gpu_physics.py": "45b6ec64b7124368e211962853f612f1dd8b3ab583e4d89250a4024b98104af1",
+    "win_lab/device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+    "game/match.py": "a6ac5d116a28291989f05e0a36e3c4f143b136e1b1e166ec79808318b4f51a41"
+  },
+  "cylinder": [
+    {
+      "requested_mu": 0.32,
+      "floor_priority": 0,
+      "disk_priority": 0,
+      "floor_disk_mu": 0.32,
+      "plate_disk_mu": 0.45,
+      "condim": 3,
+      "mean_drag_n": 0.09379016144825178,
+      "zero_drag_steps": 72,
+      "samples": 250,
+      "nominal_mu_mg_n": 0.094176
+    },
+    {
+      "requested_mu": 0.12,
+      "floor_priority": 0,
+      "disk_priority": 0,
+      "floor_disk_mu": 0.3,
+      "plate_disk_mu": 0.45,
+      "condim": 3,
+      "mean_drag_n": 0.08840212011750465,
+      "zero_drag_steps": 69,
+      "samples": 250,
+      "nominal_mu_mg_n": 0.08829
+    },
+    {
+      "requested_mu": 0.3,
+      "floor_priority": 0,
+      "disk_priority": 0,
+      "floor_disk_mu": 0.3,
+      "plate_disk_mu": 0.45,
+      "condim": 3,
+      "mean_drag_n": 0.08840212011750465,
+      "zero_drag_steps": 69,
+      "samples": 250,
+      "nominal_mu_mg_n": 0.08829
+    },
+    {
+      "requested_mu": 0.12,
+      "floor_priority": 1,
+      "disk_priority": 0,
+      "floor_disk_mu": 0.12,
+      "plate_disk_mu": 0.45,
+      "condim": 3,
+      "mean_drag_n": 0.03535343248822339,
+      "zero_drag_steps": 45,
+      "samples": 250,
+      "nominal_mu_mg_n": 0.035316
+    },
+    {
+      "requested_mu": 0.5,
+      "floor_priority": 0,
+      "disk_priority": 0,
+      "floor_disk_mu": 0.5,
+      "plate_disk_mu": 0.45,
+      "condim": 3,
+      "mean_drag_n": 0.14655352268983843,
+      "zero_drag_steps": 72,
+      "samples": 250,
+      "nominal_mu_mg_n": 0.14715
+    }
+  ],
+  "planar": [
+    {
+      "mu_input": 0.12,
+      "win_lab": {
+        "speed_m_s": 0.32,
+        "force_x_n": -0.09417600000000001,
+        "torque_nm": -0.002103264
+      },
+      "v2": {
+        "speed_m_s": 0.32,
+        "force_x_n": -0.035316,
+        "torque_nm": -0.0007887240000000001
+      },
+      "at_5mm_s": {
+        "speed_m_s": 0.005,
+        "force_x_n": -0.03,
+        "torque_nm": -0.0007887240000000001
+      },
+      "cpu_30g": {
+        "initial_drag_n": 0.035316,
+        "mass_kg": 0.03,
+        "distance_mm": 42.69645,
+        "time_s": 0.27500000000000013,
+        "dt_s": 0.005,
+        "interrupted": false,
+        "final_speed_m_s": 0.0
+      },
+      "cpu_45g": {
+        "initial_drag_n": 0.052974,
+        "mass_kg": 0.045,
+        "distance_mm": 42.69645,
+        "time_s": 0.27500000000000013,
+        "dt_s": 0.005,
+        "interrupted": false,
+        "final_speed_m_s": 0.0
+      }
+    },
+    {
+      "mu_input": 0.24,
+      "win_lab": {
+        "speed_m_s": 0.32,
+        "force_x_n": -0.09417600000000001,
+        "torque_nm": -0.002103264
+      },
+      "v2": {
+        "speed_m_s": 0.32,
+        "force_x_n": -0.070632,
+        "torque_nm": -0.0015774480000000002
+      },
+      "at_5mm_s": {
+        "speed_m_s": 0.005,
+        "force_x_n": -0.03,
+        "torque_nm": -0.0015774480000000002
+      },
+      "cpu_30g": {
+        "initial_drag_n": 0.070632,
+        "mass_kg": 0.03,
+        "distance_mm": 20.95092000000004,
+        "time_s": 0.14000000000000004,
+        "dt_s": 0.005,
+        "interrupted": false,
+        "final_speed_m_s": -4.336808689942018e-19
+      },
+      "cpu_45g": {
+        "initial_drag_n": 0.105948,
+        "mass_kg": 0.045,
+        "distance_mm": 20.95092000000004,
+        "time_s": 0.14000000000000004,
+        "dt_s": 0.005,
+        "interrupted": false,
+        "final_speed_m_s": 0.0
+      }
+    },
+    {
+      "mu_input": 0.32,
+      "win_lab": {
+        "speed_m_s": 0.32,
+        "force_x_n": -0.09417600000000001,
+        "torque_nm": -0.002103264
+      },
+      "v2": {
+        "speed_m_s": 0.32,
+        "force_x_n": -0.09417600000000001,
+        "torque_nm": -0.002103264
+      },
+      "at_5mm_s": {
+        "speed_m_s": 0.005,
+        "force_x_n": -0.03,
+        "torque_nm": -0.002103264
+      },
+      "cpu_30g": {
+        "initial_drag_n": 0.09417600000000001,
+        "mass_kg": 0.03,
+        "distance_mm": 15.51920000000001,
+        "time_s": 0.10500000000000002,
+        "dt_s": 0.005,
+        "interrupted": false,
+        "final_speed_m_s": 0.0
+      },
+      "cpu_45g": {
+        "initial_drag_n": 0.141264,
+        "mass_kg": 0.045,
+        "distance_mm": 15.51920000000001,
+        "time_s": 0.10500000000000002,
+        "dt_s": 0.005,
+        "interrupted": false,
+        "final_speed_m_s": 0.0
+      }
+    },
+    {
+      "mu_input": 0.4,
+      "win_lab": {
+        "speed_m_s": 0.32,
+        "force_x_n": -0.09417600000000001,
+        "torque_nm": -0.002103264
+      },
+      "v2": {
+        "speed_m_s": 0.32,
+        "force_x_n": -0.11772,
+        "torque_nm": -0.0026290800000000002
+      },
+      "at_5mm_s": {
+        "speed_m_s": 0.005,
+        "force_x_n": -0.03,
+        "torque_nm": -0.0026290800000000002
+      },
+      "cpu_30g": {
+        "initial_drag_n": 0.11772,
+        "mass_kg": 0.03,
+        "distance_mm": 12.258400000000002,
+        "time_s": 0.085,
+        "dt_s": 0.005,
+        "interrupted": false,
+        "final_speed_m_s": -8.673617379884035e-19
+      },
+      "cpu_45g": {
+        "initial_drag_n": 0.17658000000000001,
+        "mass_kg": 0.045,
+        "distance_mm": 12.258400000000002,
+        "time_s": 0.085,
+        "dt_s": 0.005,
+        "interrupted": false,
+        "final_speed_m_s": 0.0
+      }
+    }
+  ],
+  "plate_full_width_mm": 300.0,
+  "gravity": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "planar_mass_g": 30.0,
+  "substep_s": 0.005
+}

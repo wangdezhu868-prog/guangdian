@@ -1,0 +1,51 @@
+{
+  "sklearn": "1.6.1",
+  "shapely": "2.2.0",
+  "numpy": "2.1.3",
+  "train_n": 9109,
+  "train_boards": 384,
+  "sources": {
+    "reply294/fixed": "e266ccfef42e8186d178df431b6bfd5db08d1f00cf1c8751221abdd2daef75d4",
+    "reply294/noise": "b6296194fe76d80b7bad90025d571e21e0ff6a81e46136529490d2c6459f3959",
+    "stable294/fixed": "01bffac5abedd4e94425eb55fac0a49af1905be9ecf0dc8ae32437739712ad4b",
+    "stable294/noise": "15d867996ad29dad5f64cf394c0ffad20ed52a5b7cc3e36cf952d741d6a8dbee"
+  },
+  "model_seeds": [
+    47613,
+    83021
+  ],
+  "new": [
+    "flow_control",
+    "home_truth",
+    "home_center",
+    "home_full",
+    "home_inner",
+    "home_max_center",
+    "home_max_full",
+    "hq_home_truth",
+    "hq_home_center",
+    "hq_home_full",
+    "hq_home_inner",
+    "hq_home_max_center",
+    "hq_home_max_full"
+  ],
+  "posthoc": [
+    "home_max_center",
+    "home_max_full",
+    "hq_home_max_center",
+    "hq_home_max_full"
+  ],
+  "inputs": {
+    "strategy_v2/results/fuse294/optics/lock.json": "10d76dd67cff9f06fc6086fd20ee992cc51baf5c6980c4de431b2f9d3b385466",
+    "strategy_v2/results/fuse294/optics/report.json": "9967cef85f484f40a8c47009fbc4c87f8ac9f28cffddfd2113716007d432d25c",
+    "hardware_v3/dual_gate/study.py": "4b5d4a73720d6b7cc5703763968899acda23734fed049aaa098c8dd6fbd6e63c",
+    "hardware_v3/dual_gate/shadow.json": "811bb5c97dd6cf3f0d0d039d7227c7aa66dc70501ad435c82d8aeec32c058c5d",
+    "hardware_v3/dual_gate/traces.npz": "4f5236f86bb35a7f2b7347e14ffdcbe16cd6e933299a809a1ccb5153465dcb23",
+    "strategy_v2/results/fuse294/fixed/manifest.json": "7b2ed629951ffbc6e083bc8de8c86c9a7b14f78248610079230b3e745d33e5c0",
+    "strategy_v2/results/fuse294/fixed/outcomes.npz": "c53c9edc734b9f07d00f47d388ebe9ca893daac981f8f5b671ecdcd74b8692b3",
+    "strategy_v2/results/fuse294/fixed/choices.npz": "6c5dbe9a70fbefc1cbc4590d984784f7b46d48c70a799f5cd9e28ed669e076a7",
+    "strategy_v2/results/fuse294/noise/manifest.json": "028cb4d41b921afeadfdf7b79caf07c0b6886a3b8411c25458b94378c152b4a5",
+    "strategy_v2/results/fuse294/noise/outcomes.npz": "ee979dab8ccbbfff92a66d06039eb5b85d9fdce0d4701fe4f5fb0c1c391caf9b",
+    "strategy_v2/results/fuse294/noise/choices.npz": "bb494eebc62652136d5d5be5806e9a2ffad890e86761a5fdcd52b0baf597df4d"
+  }
+}

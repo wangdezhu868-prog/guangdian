@@ -1,0 +1,1570 @@
+{
+  "front": {
+    "camera": "front",
+    "source": "synthetic",
+    "bench_only": true,
+    "autodeploy": false,
+    "summary": {
+      "stock": {
+        "mask_clipped_px": 0,
+        "near_covered": 5,
+        "near_total": 11,
+        "usable": 11,
+        "max_abs_near_gap_mm": 0.215667724609375,
+        "max_xy_mm": 1.4663631916046143,
+        "passes_10mm_all": false,
+        "checks": [
+          {
+            "marker": "6",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 55.0,
+            "pixel_support": 128.44651007612532,
+            "xy_error_mm": 0.49327677488327026,
+            "gap_error_mm": -0.49322509765625,
+            "x_forward_mm": 334.50677490234375,
+            "y_left_mm": -0.00714111328125
+          },
+          {
+            "marker": "7",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 46.385166362541014,
+            "pixel_support": 121.65476832443564,
+            "xy_error_mm": 1.1488773822784424,
+            "gap_error_mm": 1.1476174285891148,
+            "x_forward_mm": 460.91845703125,
+            "y_left_mm": -360.690185546875
+          },
+          {
+            "marker": "8",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 46.385166362541014,
+            "pixel_support": 121.68383838194175,
+            "xy_error_mm": 0.16008971631526947,
+            "gap_error_mm": 0.07830380971842033,
+            "x_forward_mm": 460.1432800292969,
+            "y_left_mm": 359.9285888671875
+          },
+          {
+            "marker": "9",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 210.0,
+            "pixel_support": 70.79572809606013,
+            "xy_error_mm": 0.20626655220985413,
+            "gap_error_mm": 0.203857421875,
+            "x_forward_mm": 740.203857421875,
+            "y_left_mm": 0.03143310546875
+          },
+          {
+            "marker": "10",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 41.832349802707306,
+            "pixel_support": 33.03576287357953,
+            "xy_error_mm": 1.4663631916046143,
+            "gap_error_mm": -1.3464821243952656,
+            "x_forward_mm": 839.3485717773438,
+            "y_left_mm": -733.686279296875
+          },
+          {
+            "marker": "11",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 41.832349802707306,
+            "pixel_support": 32.87612767967404,
+            "xy_error_mm": 0.5465120673179626,
+            "gap_error_mm": -0.5087589292473922,
+            "x_forward_mm": 839.7411499023438,
+            "y_left_mm": 734.5186767578125
+          },
+          {
+            "marker": "F-C-095",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.5,
+            "pixel_support": -13.381443710860124,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "F-C-099",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -0.5,
+            "pixel_support": -1.494582816788393,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "F-C-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 0.5,
+            "pixel_support": 1.2523717028074475,
+            "xy_error_mm": 0.05680079013109207,
+            "gap_error_mm": -0.050018310546875,
+            "x_forward_mm": 280.4499816894531,
+            "y_left_mm": -0.02691650390625
+          },
+          {
+            "marker": "F-C-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 1.5,
+            "pixel_support": 3.925317451997635,
+            "xy_error_mm": 0.08850399404764175,
+            "gap_error_mm": -0.085052490234375,
+            "x_forward_mm": 281.4149475097656,
+            "y_left_mm": 0.02447509765625
+          },
+          {
+            "marker": "F-C-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 5.5,
+            "pixel_support": 14.98530569435457,
+            "xy_error_mm": 0.1840943694114685,
+            "gap_error_mm": -0.025115966796875,
+            "x_forward_mm": 285.4748840332031,
+            "y_left_mm": -0.182373046875
+          },
+          {
+            "marker": "F-P72-095",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.5,
+            "pixel_support": -12.89635836974617,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "F-M72-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 5.5,
+            "pixel_support": 15.633786997847595,
+            "xy_error_mm": 0.21852418780326843,
+            "gap_error_mm": 0.215667724609375,
+            "x_forward_mm": 285.7156677246094,
+            "y_left_mm": -72.03521728515625
+          },
+          {
+            "marker": "F-P147-099",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -0.5,
+            "pixel_support": -1.324597668861993,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "F-M147-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 1.5,
+            "pixel_support": 3.833226251732876,
+            "xy_error_mm": 0.2867297828197479,
+            "gap_error_mm": -0.11849046158872056,
+            "x_forward_mm": 281.3812561035156,
+            "y_left_mm": -147.260986328125
+          },
+          {
+            "marker": "F-AP15-100",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.04888916015625,
+            "pixel_support": -12.129555439615608,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "F-AM15-100",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.04888916015625,
+            "pixel_support": -11.36760998928455,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          }
+        ]
+      },
+      "T31": {
+        "mask_clipped_px": 0,
+        "near_covered": 11,
+        "near_total": 11,
+        "usable": 17,
+        "max_abs_near_gap_mm": 0.394127322410867,
+        "max_xy_mm": 1.8428959846496582,
+        "passes_10mm_all": true,
+        "checks": [
+          {
+            "marker": "6",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 70.0,
+            "pixel_support": 172.81876926256155,
+            "xy_error_mm": 0.7921264171600342,
+            "gap_error_mm": -0.346710205078125,
+            "x_forward_mm": 334.6532897949219,
+            "y_left_mm": 0.71221923828125
+          },
+          {
+            "marker": "7",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 32.7066865097699,
+            "pixel_support": 85.35309600973447,
+            "xy_error_mm": 0.6908889412879944,
+            "gap_error_mm": 0.6638504244867249,
+            "x_forward_mm": 460.65655517578125,
+            "y_left_mm": -360.215087890625
+          },
+          {
+            "marker": "8",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 32.7066865097699,
+            "pixel_support": 85.06742401824219,
+            "xy_error_mm": 1.0941294431686401,
+            "gap_error_mm": 1.0736329115296144,
+            "x_forward_mm": 460.768798828125,
+            "y_left_mm": 360.77850341796875
+          },
+          {
+            "marker": "9",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 210.0,
+            "pixel_support": 70.79572809606013,
+            "xy_error_mm": 1.6563013792037964,
+            "gap_error_mm": 0.3446044921875,
+            "x_forward_mm": 740.3446044921875,
+            "y_left_mm": 1.62005615234375
+          },
+          {
+            "marker": "10",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 38.18351373192476,
+            "pixel_support": 33.03576287357953,
+            "xy_error_mm": 1.8428959846496582,
+            "gap_error_mm": -1.6700578466007983,
+            "x_forward_mm": 839.22998046875,
+            "y_left_mm": -733.32568359375
+          },
+          {
+            "marker": "11",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 38.18351373192476,
+            "pixel_support": 32.87612767967404,
+            "xy_error_mm": 0.056907813996076584,
+            "gap_error_mm": 0.054172569104935064,
+            "x_forward_mm": 840.030029296875,
+            "y_left_mm": 735.04833984375
+          },
+          {
+            "marker": "F-C-095",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.5,
+            "pixel_support": 30.98975183352155,
+            "xy_error_mm": 0.3547539710998535,
+            "gap_error_mm": -0.10711669921875,
+            "x_forward_mm": 275.39288330078125,
+            "y_left_mm": 0.33819580078125
+          },
+          {
+            "marker": "F-C-099",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 14.5,
+            "pixel_support": 42.87828992270635,
+            "xy_error_mm": 0.6879673600196838,
+            "gap_error_mm": 0.08514404296875,
+            "x_forward_mm": 279.58514404296875,
+            "y_left_mm": 0.68267822265625
+          },
+          {
+            "marker": "F-C-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 15.5,
+            "pixel_support": 45.62470060802464,
+            "xy_error_mm": 0.5808579325675964,
+            "gap_error_mm": 0.070709228515625,
+            "x_forward_mm": 280.5707092285156,
+            "y_left_mm": 0.5765380859375
+          },
+          {
+            "marker": "F-C-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 16.5,
+            "pixel_support": 48.29789817257481,
+            "xy_error_mm": 0.6310489773750305,
+            "gap_error_mm": 0.036285400390625,
+            "x_forward_mm": 281.5362854003906,
+            "y_left_mm": 0.6300048828125
+          },
+          {
+            "marker": "F-C-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 20.5,
+            "pixel_support": 59.35685647978184,
+            "xy_error_mm": 0.44269031286239624,
+            "gap_error_mm": 0.0980224609375,
+            "x_forward_mm": 285.5980224609375,
+            "y_left_mm": 0.43170166015625
+          },
+          {
+            "marker": "F-P72-095",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.5,
+            "pixel_support": 31.84064421401712,
+            "xy_error_mm": 0.6229805946350098,
+            "gap_error_mm": 0.1837158203125,
+            "x_forward_mm": 275.6837158203125,
+            "y_left_mm": 72.59527587890625
+          },
+          {
+            "marker": "F-M72-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 20.5,
+            "pixel_support": 59.65360182251741,
+            "xy_error_mm": 0.5600634813308716,
+            "gap_error_mm": 0.218780517578125,
+            "x_forward_mm": 285.7187805175781,
+            "y_left_mm": -71.48443603515625
+          },
+          {
+            "marker": "F-P147-099",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 14.5,
+            "pixel_support": 43.781153198260505,
+            "xy_error_mm": 0.5963283777236938,
+            "gap_error_mm": 0.394127322410867,
+            "x_forward_mm": 279.89337158203125,
+            "y_left_mm": 147.44818115234375
+          },
+          {
+            "marker": "F-M147-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 16.5,
+            "pixel_support": 47.47428729628673,
+            "xy_error_mm": 0.30734971165657043,
+            "gap_error_mm": -0.245391845703125,
+            "x_forward_mm": 281.2546081542969,
+            "y_left_mm": -146.81494140625
+          },
+          {
+            "marker": "F-AP15-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.95111083984375,
+            "pixel_support": 33.16159469905987,
+            "xy_error_mm": 0.6757660508155823,
+            "gap_error_mm": 0.3480339699302135,
+            "x_forward_mm": 276.1359558105469,
+            "y_left_mm": 182.20233154296875
+          },
+          {
+            "marker": "F-AM15-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.95111083984375,
+            "pixel_support": 32.086840641597306,
+            "xy_error_mm": 0.4701136648654938,
+            "gap_error_mm": -0.27088181630699637,
+            "x_forward_mm": 275.78826904296875,
+            "y_left_mm": -181.111328125
+          }
+        ]
+      }
+    }
+  },
+  "left": {
+    "camera": "left",
+    "source": "synthetic",
+    "bench_only": true,
+    "autodeploy": false,
+    "summary": {
+      "stock": {
+        "mask_clipped_px": 0,
+        "near_covered": 5,
+        "near_total": 11,
+        "usable": 11,
+        "max_abs_near_gap_mm": 0.1844482421875,
+        "max_xy_mm": 1.431260585784912,
+        "passes_10mm_all": false,
+        "checks": [
+          {
+            "marker": "6",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 55.0,
+            "pixel_support": 149.05427744765154,
+            "xy_error_mm": 0.4287579357624054,
+            "gap_error_mm": -0.4287109375,
+            "x_forward_mm": -0.00634765625,
+            "y_left_mm": 334.5712890625
+          },
+          {
+            "marker": "7",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 46.385166362541014,
+            "pixel_support": 128.79112958645672,
+            "xy_error_mm": 1.0525656938552856,
+            "gap_error_mm": 1.0505911819396943,
+            "x_forward_mm": 360.6444091796875,
+            "y_left_mm": 460.8322448730469
+          },
+          {
+            "marker": "8",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 46.385166362541014,
+            "pixel_support": 128.8722342570946,
+            "xy_error_mm": 0.14948146045207977,
+            "gap_error_mm": 0.08491462203704714,
+            "x_forward_mm": -359.946044921875,
+            "y_left_mm": 460.139404296875
+          },
+          {
+            "marker": "9",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 210.0,
+            "pixel_support": 74.79236824653242,
+            "xy_error_mm": 0.21152956783771515,
+            "gap_error_mm": 0.1954345703125,
+            "x_forward_mm": -0.0809326171875,
+            "y_left_mm": 740.1954345703125
+          },
+          {
+            "marker": "10",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 41.832349802707306,
+            "pixel_support": 34.75871494814063,
+            "xy_error_mm": 1.431260585784912,
+            "gap_error_mm": -1.3065613043341955,
+            "x_forward_mm": 733.7093505859375,
+            "y_left_mm": 839.38134765625
+          },
+          {
+            "marker": "11",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 41.832349802707306,
+            "pixel_support": 34.600375939725424,
+            "xy_error_mm": 0.5141404271125793,
+            "gap_error_mm": -0.47684121663496626,
+            "x_forward_mm": -734.544921875,
+            "y_left_mm": 839.7607421875
+          },
+          {
+            "marker": "L-C-095",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.5,
+            "pixel_support": -15.62105795790075,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "L-C-099",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -0.5,
+            "pixel_support": -1.7381188989473424,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "L-C-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 0.5,
+            "pixel_support": 1.4947828719150336,
+            "xy_error_mm": 0.04617118835449219,
+            "gap_error_mm": -0.04254150390625,
+            "x_forward_mm": 0.0179443359375,
+            "y_left_mm": 280.45745849609375
+          },
+          {
+            "marker": "L-C-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 1.5,
+            "pixel_support": 4.648570413714059,
+            "xy_error_mm": 0.07826301455497742,
+            "gap_error_mm": -0.07244873046875,
+            "x_forward_mm": -0.02960205078125,
+            "y_left_mm": 281.42755126953125
+          },
+          {
+            "marker": "L-C-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 5.5,
+            "pixel_support": 17.58292060705295,
+            "xy_error_mm": 0.16245822608470917,
+            "gap_error_mm": -0.02117919921875,
+            "x_forward_mm": 0.16107177734375,
+            "y_left_mm": 285.47882080078125
+          },
+          {
+            "marker": "L-P72-095",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.5,
+            "pixel_support": -15.136096939056289,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "L-M72-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 5.5,
+            "pixel_support": 18.231231705511156,
+            "xy_error_mm": 0.18622109293937683,
+            "gap_error_mm": 0.1844482421875,
+            "x_forward_mm": 72.025634765625,
+            "y_left_mm": 285.6844482421875
+          },
+          {
+            "marker": "L-P147-099",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -0.5,
+            "pixel_support": -1.568257867688237,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "L-M147-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 1.5,
+            "pixel_support": 4.556303680509881,
+            "xy_error_mm": 0.257082998752594,
+            "gap_error_mm": -0.1009885084203006,
+            "x_forward_mm": 147.236328125,
+            "y_left_mm": 281.3988037109375
+          },
+          {
+            "marker": "L-AP15-100",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.04888916015625,
+            "pixel_support": -14.140098633843909,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "L-AM15-100",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.04888916015625,
+            "pixel_support": -13.377468274837964,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          }
+        ]
+      },
+      "T31": {
+        "mask_clipped_px": 0,
+        "near_covered": 11,
+        "near_total": 11,
+        "usable": 17,
+        "max_abs_near_gap_mm": 0.33479450127035193,
+        "max_xy_mm": 1.7470533847808838,
+        "passes_10mm_all": true,
+        "checks": [
+          {
+            "marker": "6",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 70.0,
+            "pixel_support": 201.33262335673422,
+            "xy_error_mm": 0.7115617394447327,
+            "gap_error_mm": -0.30084228515625,
+            "x_forward_mm": -0.64483642578125,
+            "y_left_mm": 334.69915771484375
+          },
+          {
+            "marker": "7",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 32.7066865097699,
+            "pixel_support": 91.30076057703722,
+            "xy_error_mm": 0.6610713005065918,
+            "gap_error_mm": 0.6424889872299104,
+            "x_forward_mm": 360.232666015625,
+            "y_left_mm": 460.6187744140625
+          },
+          {
+            "marker": "8",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 32.7066865097699,
+            "pixel_support": 90.99509828117884,
+            "xy_error_mm": 0.9750363230705261,
+            "gap_error_mm": 0.9543104218831786,
+            "x_forward_mm": -360.702392578125,
+            "y_left_mm": 460.67626953125
+          },
+          {
+            "marker": "9",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 210.0,
+            "pixel_support": 74.79236824653242,
+            "xy_error_mm": 1.4701240062713623,
+            "gap_error_mm": 0.32244873046875,
+            "x_forward_mm": -1.434326171875,
+            "y_left_mm": 740.3224487304688
+          },
+          {
+            "marker": "10",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 38.18351373192476,
+            "pixel_support": 34.75871494814063,
+            "xy_error_mm": 1.7470533847808838,
+            "gap_error_mm": -1.5755969019680833,
+            "x_forward_mm": 733.4053955078125,
+            "y_left_mm": 839.2862548828125
+          },
+          {
+            "marker": "11",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 38.18351373192476,
+            "pixel_support": 34.600375939725424,
+            "xy_error_mm": 0.011037242598831654,
+            "gap_error_mm": 0.01060122214016701,
+            "x_forward_mm": -735.0045166015625,
+            "y_left_mm": 840.0100708007812
+          },
+          {
+            "marker": "L-C-095",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.5,
+            "pixel_support": 36.6563124860148,
+            "xy_error_mm": 0.31905972957611084,
+            "gap_error_mm": -0.0904541015625,
+            "x_forward_mm": -0.30596923828125,
+            "y_left_mm": 275.4095458984375
+          },
+          {
+            "marker": "L-C-099",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 14.5,
+            "pixel_support": 50.54079448466609,
+            "xy_error_mm": 0.6273905634880066,
+            "gap_error_mm": 0.07318115234375,
+            "x_forward_mm": -0.62310791015625,
+            "y_left_mm": 279.57318115234375
+          },
+          {
+            "marker": "L-C-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 15.5,
+            "pixel_support": 53.77319578015445,
+            "xy_error_mm": 0.528613805770874,
+            "gap_error_mm": 0.06097412109375,
+            "x_forward_mm": -0.52508544921875,
+            "y_left_mm": 280.56097412109375
+          },
+          {
+            "marker": "L-C-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 16.5,
+            "pixel_support": 56.92721500684236,
+            "xy_error_mm": 0.5752137303352356,
+            "gap_error_mm": 0.03167724609375,
+            "x_forward_mm": -0.5743408203125,
+            "y_left_mm": 281.53167724609375
+          },
+          {
+            "marker": "L-C-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 20.5,
+            "pixel_support": 69.86061718333576,
+            "xy_error_mm": 0.3997526466846466,
+            "gap_error_mm": 0.08465576171875,
+            "x_forward_mm": -0.39068603515625,
+            "y_left_mm": 285.58465576171875
+          },
+          {
+            "marker": "L-P72-095",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.5,
+            "pixel_support": 37.50639043995919,
+            "xy_error_mm": 0.5650535225868225,
+            "gap_error_mm": 0.156005859375,
+            "x_forward_mm": -72.5430908203125,
+            "y_left_mm": 275.656005859375
+          },
+          {
+            "marker": "L-M72-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 20.5,
+            "pixel_support": 70.15868205991072,
+            "xy_error_mm": 0.5053932666778564,
+            "gap_error_mm": 0.18878173828125,
+            "x_forward_mm": 71.53118896484375,
+            "y_left_mm": 285.68878173828125
+          },
+          {
+            "marker": "L-P147-099",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 14.5,
+            "pixel_support": 51.441620671644834,
+            "xy_error_mm": 0.5274920463562012,
+            "gap_error_mm": 0.33479450127035193,
+            "x_forward_mm": -147.40814208984375,
+            "y_left_mm": 279.83416748046875
+          },
+          {
+            "marker": "L-M147-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 16.5,
+            "pixel_support": 56.1060178968445,
+            "xy_error_mm": 0.26505911350250244,
+            "gap_error_mm": -0.20672607421875,
+            "x_forward_mm": 146.8341064453125,
+            "y_left_mm": 281.29327392578125
+          },
+          {
+            "marker": "L-AP15-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.95111083984375,
+            "pixel_support": 39.05545191790795,
+            "xy_error_mm": 0.6158090829849243,
+            "gap_error_mm": 0.3061076971703187,
+            "x_forward_mm": -182.14801025390625,
+            "y_left_mm": 276.1072998046875
+          },
+          {
+            "marker": "L-AM15-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.95111083984375,
+            "pixel_support": 37.98467530227596,
+            "xy_error_mm": 0.42608314752578735,
+            "gap_error_mm": -0.23576747265985887,
+            "x_forward_mm": 181.148681640625,
+            "y_left_mm": 275.814697265625
+          }
+        ]
+      }
+    }
+  },
+  "rear": {
+    "camera": "rear",
+    "source": "synthetic",
+    "bench_only": true,
+    "autodeploy": false,
+    "summary": {
+      "stock": {
+        "mask_clipped_px": 0,
+        "near_covered": 5,
+        "near_total": 11,
+        "usable": 11,
+        "max_abs_near_gap_mm": 0.21563720703125,
+        "max_xy_mm": 1.4662537574768066,
+        "passes_10mm_all": false,
+        "checks": [
+          {
+            "marker": "6",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 55.0,
+            "pixel_support": 128.44651007612532,
+            "xy_error_mm": 0.49327677488327026,
+            "gap_error_mm": -0.49322509765625,
+            "x_forward_mm": -334.50677490234375,
+            "y_left_mm": 0.00714111328125
+          },
+          {
+            "marker": "7",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 46.385166362541014,
+            "pixel_support": 121.65476832443564,
+            "xy_error_mm": 1.1488286256790161,
+            "gap_error_mm": 1.1475669738714487,
+            "x_forward_mm": -460.91839599609375,
+            "y_left_mm": 360.690185546875
+          },
+          {
+            "marker": "8",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 46.385166362541014,
+            "pixel_support": 121.68383838194175,
+            "xy_error_mm": 0.16008971631526947,
+            "gap_error_mm": 0.07830380971842033,
+            "x_forward_mm": -460.1432800292969,
+            "y_left_mm": -359.9285888671875
+          },
+          {
+            "marker": "9",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 210.0,
+            "pixel_support": 70.79572809606013,
+            "xy_error_mm": 0.20626655220985413,
+            "gap_error_mm": 0.203857421875,
+            "x_forward_mm": -740.203857421875,
+            "y_left_mm": -0.03143310546875
+          },
+          {
+            "marker": "10",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 41.832349802707306,
+            "pixel_support": 33.03576287357953,
+            "xy_error_mm": 1.4662537574768066,
+            "gap_error_mm": -1.346403207183812,
+            "x_forward_mm": -839.3485717773438,
+            "y_left_mm": 733.6864013671875
+          },
+          {
+            "marker": "11",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 41.832349802707306,
+            "pixel_support": 32.87612767967404,
+            "xy_error_mm": 0.5465120673179626,
+            "gap_error_mm": -0.5087589292473922,
+            "x_forward_mm": -839.7411499023438,
+            "y_left_mm": -734.5186767578125
+          },
+          {
+            "marker": "B-C-095",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.5,
+            "pixel_support": -13.381443710860124,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "B-C-099",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -0.5,
+            "pixel_support": -1.494582816788393,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "B-C-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 0.5,
+            "pixel_support": 1.2523717028074475,
+            "xy_error_mm": 0.056827664375305176,
+            "gap_error_mm": -0.050048828125,
+            "x_forward_mm": -280.449951171875,
+            "y_left_mm": 0.02691650390625
+          },
+          {
+            "marker": "B-C-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 1.5,
+            "pixel_support": 3.925317451997635,
+            "xy_error_mm": 0.08853331953287125,
+            "gap_error_mm": -0.0850830078125,
+            "x_forward_mm": -281.4149169921875,
+            "y_left_mm": -0.02447509765625
+          },
+          {
+            "marker": "B-C-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 5.5,
+            "pixel_support": 14.98530569435457,
+            "xy_error_mm": 0.18415901064872742,
+            "gap_error_mm": -0.025146484375,
+            "x_forward_mm": -285.474853515625,
+            "y_left_mm": 0.18243408203125
+          },
+          {
+            "marker": "B-P72-095",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.5,
+            "pixel_support": -12.89635836974617,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "B-M72-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 5.5,
+            "pixel_support": 15.633786997847595,
+            "xy_error_mm": 0.21849407255649567,
+            "gap_error_mm": 0.21563720703125,
+            "x_forward_mm": -285.71563720703125,
+            "y_left_mm": 72.03521728515625
+          },
+          {
+            "marker": "B-P147-099",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -0.5,
+            "pixel_support": -1.324597668861993,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "B-M147-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 1.5,
+            "pixel_support": 3.833226251732876,
+            "xy_error_mm": 0.2867424488067627,
+            "gap_error_mm": -0.1185209791092916,
+            "x_forward_mm": -281.3812255859375,
+            "y_left_mm": 147.260986328125
+          },
+          {
+            "marker": "B-AP15-100",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.04888916015625,
+            "pixel_support": -12.129555439615608,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "B-AM15-100",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.04888916015625,
+            "pixel_support": -11.36760998928455,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          }
+        ]
+      },
+      "T31": {
+        "mask_clipped_px": 0,
+        "near_covered": 11,
+        "near_total": 11,
+        "usable": 17,
+        "max_abs_near_gap_mm": 0.39412752826396513,
+        "max_xy_mm": 1.842785120010376,
+        "passes_10mm_all": true,
+        "checks": [
+          {
+            "marker": "6",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 70.0,
+            "pixel_support": 172.81876926256155,
+            "xy_error_mm": 0.7921397686004639,
+            "gap_error_mm": -0.34674072265625,
+            "x_forward_mm": -334.65325927734375,
+            "y_left_mm": -0.71221923828125
+          },
+          {
+            "marker": "7",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 32.7066865097699,
+            "pixel_support": 85.35309600973447,
+            "xy_error_mm": 0.6908889412879944,
+            "gap_error_mm": 0.6638504244867249,
+            "x_forward_mm": -460.65655517578125,
+            "y_left_mm": 360.215087890625
+          },
+          {
+            "marker": "8",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 32.7066865097699,
+            "pixel_support": 85.06742401824219,
+            "xy_error_mm": 1.094151496887207,
+            "gap_error_mm": 1.0736420576541832,
+            "x_forward_mm": -460.7687683105469,
+            "y_left_mm": -360.778564453125
+          },
+          {
+            "marker": "9",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 210.0,
+            "pixel_support": 70.79572809606013,
+            "xy_error_mm": 1.6562416553497314,
+            "gap_error_mm": 0.3446044921875,
+            "x_forward_mm": -740.3446044921875,
+            "y_left_mm": -1.6199951171875
+          },
+          {
+            "marker": "10",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 38.18351373192476,
+            "pixel_support": 33.03576287357953,
+            "xy_error_mm": 1.842785120010376,
+            "gap_error_mm": -1.6699789497628217,
+            "x_forward_mm": -839.22998046875,
+            "y_left_mm": 733.3258056640625
+          },
+          {
+            "marker": "11",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 38.18351373192476,
+            "pixel_support": 32.87612767967404,
+            "xy_error_mm": 0.056907813996076584,
+            "gap_error_mm": 0.054172569104935064,
+            "x_forward_mm": -840.030029296875,
+            "y_left_mm": -735.04833984375
+          },
+          {
+            "marker": "B-C-095",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.5,
+            "pixel_support": 30.98975183352155,
+            "xy_error_mm": 0.3548121750354767,
+            "gap_error_mm": -0.10711669921875,
+            "x_forward_mm": -275.39288330078125,
+            "y_left_mm": -0.3382568359375
+          },
+          {
+            "marker": "B-C-099",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 14.5,
+            "pixel_support": 42.87828992270635,
+            "xy_error_mm": 0.6879673600196838,
+            "gap_error_mm": 0.08514404296875,
+            "x_forward_mm": -279.58514404296875,
+            "y_left_mm": -0.68267822265625
+          },
+          {
+            "marker": "B-C-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 15.5,
+            "pixel_support": 45.62470060802464,
+            "xy_error_mm": 0.5809147953987122,
+            "gap_error_mm": 0.0706787109375,
+            "x_forward_mm": -280.5706787109375,
+            "y_left_mm": -0.57659912109375
+          },
+          {
+            "marker": "B-C-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 16.5,
+            "pixel_support": 48.29789817257481,
+            "xy_error_mm": 0.6311081647872925,
+            "gap_error_mm": 0.0362548828125,
+            "x_forward_mm": -281.5362548828125,
+            "y_left_mm": -0.63006591796875
+          },
+          {
+            "marker": "B-C-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 20.5,
+            "pixel_support": 59.35685647978184,
+            "xy_error_mm": 0.44274985790252686,
+            "gap_error_mm": 0.0980224609375,
+            "x_forward_mm": -285.5980224609375,
+            "y_left_mm": -0.4317626953125
+          },
+          {
+            "marker": "B-P72-095",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.5,
+            "pixel_support": 31.84064421401712,
+            "xy_error_mm": 0.6229805946350098,
+            "gap_error_mm": 0.1837158203125,
+            "x_forward_mm": -275.6837158203125,
+            "y_left_mm": -72.59527587890625
+          },
+          {
+            "marker": "B-M72-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 20.5,
+            "pixel_support": 59.65360182251741,
+            "xy_error_mm": 0.5600515604019165,
+            "gap_error_mm": 0.21875,
+            "x_forward_mm": -285.71875,
+            "y_left_mm": 71.48443603515625
+          },
+          {
+            "marker": "B-P147-099",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 14.5,
+            "pixel_support": 43.781153198260505,
+            "xy_error_mm": 0.5963742733001709,
+            "gap_error_mm": 0.39412752826396513,
+            "x_forward_mm": -279.89337158203125,
+            "y_left_mm": -147.4482421875
+          },
+          {
+            "marker": "B-M147-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 16.5,
+            "pixel_support": 47.47428729628673,
+            "xy_error_mm": 0.3073740601539612,
+            "gap_error_mm": -0.24542236328125,
+            "x_forward_mm": -281.25457763671875,
+            "y_left_mm": 146.81494140625
+          },
+          {
+            "marker": "B-AP15-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.95111083984375,
+            "pixel_support": 33.16159469905987,
+            "xy_error_mm": 0.6758164167404175,
+            "gap_error_mm": 0.3480205791139781,
+            "x_forward_mm": -276.13592529296875,
+            "y_left_mm": -182.202392578125
+          },
+          {
+            "marker": "B-AM15-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.95111083984375,
+            "pixel_support": 32.086840641597306,
+            "xy_error_mm": 0.4701136648654938,
+            "gap_error_mm": -0.27088181630699637,
+            "x_forward_mm": -275.78826904296875,
+            "y_left_mm": 181.111328125
+          }
+        ]
+      }
+    }
+  },
+  "right": {
+    "camera": "right",
+    "source": "synthetic",
+    "bench_only": true,
+    "autodeploy": false,
+    "summary": {
+      "stock": {
+        "mask_clipped_px": 0,
+        "near_covered": 5,
+        "near_total": 11,
+        "usable": 11,
+        "max_abs_near_gap_mm": 0.1844482421875,
+        "max_xy_mm": 1.4313441514968872,
+        "passes_10mm_all": false,
+        "checks": [
+          {
+            "marker": "6",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 55.0,
+            "pixel_support": 149.05427744765154,
+            "xy_error_mm": 0.4287579357624054,
+            "gap_error_mm": -0.4287109375,
+            "x_forward_mm": 0.00634765625,
+            "y_left_mm": -334.5712890625
+          },
+          {
+            "marker": "7",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 46.385166362541014,
+            "pixel_support": 128.79112958645672,
+            "xy_error_mm": 1.0525898933410645,
+            "gap_error_mm": 1.0506164088169498,
+            "x_forward_mm": -360.6444091796875,
+            "y_left_mm": -460.832275390625
+          },
+          {
+            "marker": "8",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 46.385166362541014,
+            "pixel_support": 128.8722342570946,
+            "xy_error_mm": 0.14948146045207977,
+            "gap_error_mm": 0.08491462203704714,
+            "x_forward_mm": 359.946044921875,
+            "y_left_mm": -460.139404296875
+          },
+          {
+            "marker": "9",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 210.0,
+            "pixel_support": 74.79236824653242,
+            "xy_error_mm": 0.21152956783771515,
+            "gap_error_mm": 0.1954345703125,
+            "x_forward_mm": 0.0809326171875,
+            "y_left_mm": -740.1954345703125
+          },
+          {
+            "marker": "10",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 41.832349802707306,
+            "pixel_support": 34.75871494814063,
+            "xy_error_mm": 1.4313441514968872,
+            "gap_error_mm": -1.3065936559029296,
+            "x_forward_mm": -733.709228515625,
+            "y_left_mm": -839.3814086914062
+          },
+          {
+            "marker": "11",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 41.832349802707306,
+            "pixel_support": 34.600375939725424,
+            "xy_error_mm": 0.5141404271125793,
+            "gap_error_mm": -0.47684121663496626,
+            "x_forward_mm": 734.544921875,
+            "y_left_mm": -839.7607421875
+          },
+          {
+            "marker": "R-C-095",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.5,
+            "pixel_support": -15.62105795790075,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "R-C-099",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -0.5,
+            "pixel_support": -1.7381188989473424,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "R-C-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 0.5,
+            "pixel_support": 1.4947828719150336,
+            "xy_error_mm": 0.046223051846027374,
+            "gap_error_mm": -0.042572021484375,
+            "x_forward_mm": -0.01800537109375,
+            "y_left_mm": -280.4574279785156
+          },
+          {
+            "marker": "R-C-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 1.5,
+            "pixel_support": 4.648570413714059,
+            "xy_error_mm": 0.0782116949558258,
+            "gap_error_mm": -0.072418212890625,
+            "x_forward_mm": 0.029541015625,
+            "y_left_mm": -281.4275817871094
+          },
+          {
+            "marker": "R-C-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 5.5,
+            "pixel_support": 17.58292060705295,
+            "xy_error_mm": 0.16251873970031738,
+            "gap_error_mm": -0.02117919921875,
+            "x_forward_mm": -0.1611328125,
+            "y_left_mm": -285.47882080078125
+          },
+          {
+            "marker": "R-P72-095",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.5,
+            "pixel_support": -15.136096939056289,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "R-M72-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 5.5,
+            "pixel_support": 18.231231705511156,
+            "xy_error_mm": 0.18622109293937683,
+            "gap_error_mm": 0.1844482421875,
+            "x_forward_mm": -72.025634765625,
+            "y_left_mm": -285.6844482421875
+          },
+          {
+            "marker": "R-P147-099",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -0.5,
+            "pixel_support": -1.568257867688237,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "R-M147-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 1.5,
+            "pixel_support": 4.556303680509881,
+            "xy_error_mm": 0.257082998752594,
+            "gap_error_mm": -0.1009885084203006,
+            "x_forward_mm": -147.236328125,
+            "y_left_mm": -281.3988037109375
+          },
+          {
+            "marker": "R-AP15-100",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.04888916015625,
+            "pixel_support": -14.140098633843909,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          },
+          {
+            "marker": "R-AM15-100",
+            "group": "check_gate",
+            "inside": false,
+            "plane_support_mm": -4.04888916015625,
+            "pixel_support": -13.377468274837964,
+            "xy_error_mm": null,
+            "gap_error_mm": null
+          }
+        ]
+      },
+      "T31": {
+        "mask_clipped_px": 0,
+        "near_covered": 11,
+        "near_total": 11,
+        "usable": 17,
+        "max_abs_near_gap_mm": 0.3347637963164516,
+        "max_xy_mm": 1.7471091747283936,
+        "passes_10mm_all": true,
+        "checks": [
+          {
+            "marker": "6",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 70.0,
+            "pixel_support": 201.33262335673422,
+            "xy_error_mm": 0.7115746736526489,
+            "gap_error_mm": -0.300872802734375,
+            "x_forward_mm": 0.64483642578125,
+            "y_left_mm": -334.6991271972656
+          },
+          {
+            "marker": "7",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 32.7066865097699,
+            "pixel_support": 91.30076057703722,
+            "xy_error_mm": 0.6610713005065918,
+            "gap_error_mm": 0.6424889872299104,
+            "x_forward_mm": -360.232666015625,
+            "y_left_mm": -460.6187744140625
+          },
+          {
+            "marker": "8",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 32.7066865097699,
+            "pixel_support": 90.99509828117884,
+            "xy_error_mm": 0.9750363230705261,
+            "gap_error_mm": 0.9543104218831786,
+            "x_forward_mm": 360.702392578125,
+            "y_left_mm": -460.67626953125
+          },
+          {
+            "marker": "9",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 210.0,
+            "pixel_support": 74.79236824653242,
+            "xy_error_mm": 1.4701106548309326,
+            "gap_error_mm": 0.3223876953125,
+            "x_forward_mm": 1.434326171875,
+            "y_left_mm": -740.3223876953125
+          },
+          {
+            "marker": "10",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 38.18351373192476,
+            "pixel_support": 34.75871494814063,
+            "xy_error_mm": 1.7471091747283936,
+            "gap_error_mm": -1.5756363516387637,
+            "x_forward_mm": -733.4053344726562,
+            "y_left_mm": -839.2862548828125
+          },
+          {
+            "marker": "11",
+            "group": "check_far",
+            "inside": true,
+            "plane_support_mm": 38.18351373192476,
+            "pixel_support": 34.600375939725424,
+            "xy_error_mm": 0.011037242598831654,
+            "gap_error_mm": 0.01060122214016701,
+            "x_forward_mm": 735.0045166015625,
+            "y_left_mm": -840.0100708007812
+          },
+          {
+            "marker": "R-C-095",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.5,
+            "pixel_support": 36.6563124860148,
+            "xy_error_mm": 0.31905972957611084,
+            "gap_error_mm": -0.0904541015625,
+            "x_forward_mm": 0.30596923828125,
+            "y_left_mm": -275.4095458984375
+          },
+          {
+            "marker": "R-C-099",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 14.5,
+            "pixel_support": 50.54079448466609,
+            "xy_error_mm": 0.6273335218429565,
+            "gap_error_mm": 0.073211669921875,
+            "x_forward_mm": 0.623046875,
+            "y_left_mm": -279.5732116699219
+          },
+          {
+            "marker": "R-C-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 15.5,
+            "pixel_support": 53.77319578015445,
+            "xy_error_mm": 0.5286173224449158,
+            "gap_error_mm": 0.061004638671875,
+            "x_forward_mm": 0.52508544921875,
+            "y_left_mm": -280.5610046386719
+          },
+          {
+            "marker": "R-C-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 16.5,
+            "pixel_support": 56.92721500684236,
+            "xy_error_mm": 0.5752137303352356,
+            "gap_error_mm": 0.03167724609375,
+            "x_forward_mm": 0.5743408203125,
+            "y_left_mm": -281.53167724609375
+          },
+          {
+            "marker": "R-C-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 20.5,
+            "pixel_support": 69.86061718333576,
+            "xy_error_mm": 0.39975911378860474,
+            "gap_error_mm": 0.084686279296875,
+            "x_forward_mm": 0.39068603515625,
+            "y_left_mm": -285.5846862792969
+          },
+          {
+            "marker": "R-P72-095",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.5,
+            "pixel_support": 37.50639043995919,
+            "xy_error_mm": 0.5650619268417358,
+            "gap_error_mm": 0.156036376953125,
+            "x_forward_mm": 72.5430908203125,
+            "y_left_mm": -275.6560363769531
+          },
+          {
+            "marker": "R-M72-105",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 20.5,
+            "pixel_support": 70.15868205991072,
+            "xy_error_mm": 0.5053932666778564,
+            "gap_error_mm": 0.18878173828125,
+            "x_forward_mm": -71.53118896484375,
+            "y_left_mm": -285.68878173828125
+          },
+          {
+            "marker": "R-P147-099",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 14.5,
+            "pixel_support": 51.441620671644834,
+            "xy_error_mm": 0.5274254679679871,
+            "gap_error_mm": 0.3347637963164516,
+            "x_forward_mm": 147.4080810546875,
+            "y_left_mm": -279.8341369628906
+          },
+          {
+            "marker": "R-M147-101",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 16.5,
+            "pixel_support": 56.1060178968445,
+            "xy_error_mm": 0.26503533124923706,
+            "gap_error_mm": -0.206695556640625,
+            "x_forward_mm": -146.8341064453125,
+            "y_left_mm": -281.2933044433594
+          },
+          {
+            "marker": "R-AP15-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.95111083984375,
+            "pixel_support": 39.05545191790795,
+            "xy_error_mm": 0.6157578229904175,
+            "gap_error_mm": 0.306121110458605,
+            "x_forward_mm": 182.14794921875,
+            "y_left_mm": -276.1073303222656
+          },
+          {
+            "marker": "R-AM15-100",
+            "group": "check_gate",
+            "inside": true,
+            "plane_support_mm": 10.95111083984375,
+            "pixel_support": 37.98467530227596,
+            "xy_error_mm": 0.4261409640312195,
+            "gap_error_mm": -0.23578311277694297,
+            "x_forward_mm": -181.14862060546875,
+            "y_left_mm": -275.814697265625
+          }
+        ]
+      }
+    }
+  }
+}

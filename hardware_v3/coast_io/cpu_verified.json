@@ -1,0 +1,35 @@
+{
+  "source": "synthetic",
+  "archive": "coast_cpu.zip",
+  "bytes": 57362,
+  "sha256": "af5da96bba6e038af3b85dbe27e5259b1cb4b18f1f7514e21f322f96649cd4d3",
+  "python": "3.12.13",
+  "platform": "win32",
+  "isolated_venv_no_system_site_packages": true,
+  "dependency_source": "copied selected installed distributions into an isolated venv, no wheel downloads",
+  "deps": {
+    "numpy": "2.4.4",
+    "scipy": "1.18.1",
+    "opencv-python": "5.0.0.93",
+    "mujoco-core": "4.0.1",
+    "pytest": "9.2.0"
+  },
+  "unavailable_imports": [
+    "win_lab",
+    "strategy_v2",
+    "hardware_v3",
+    "torch",
+    "warp",
+    "mujoco_warp"
+  ],
+  "unpacked_outside_project": true,
+  "commands": [
+    "python -I -B verify.py --out compare.json --keep runs",
+    "python -B -m pytest -q -p no:cacheprovider coast_io"
+  ],
+  "tests_passed": 26,
+  "trajectories": 23,
+  "byte_equal_summary": true,
+  "byte_equal_json_files": 95,
+  "sorted_file_map_sha256": "9aed12ef8f6bb1a25a2edc947b52ad77343b516ccd9e33b7599e77490eba2c58"
+}

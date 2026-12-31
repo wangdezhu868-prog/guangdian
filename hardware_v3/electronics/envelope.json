@@ -1,0 +1,118 @@
+{
+  "model": "ideal full-FOV pinhole at 1920x1080, not a detection benchmark",
+  "near_center_mm": 222.4,
+  "near_whole_mm": 255.9,
+  "side_near_center_mm": 245.4,
+  "side_near_whole_mm": 278.9,
+  "bumper_tangent_center_mm": 180.5,
+  "blind_travel_from_tangent_mm": 41.9,
+  "shown": [
+    {
+      "center_from_chassis_mm": 180.5,
+      "center_uv": [
+        960.0,
+        1297.3
+      ],
+      "width_px": 306.1,
+      "height_px": 433.4,
+      "whole_visible": false
+    },
+    {
+      "center_from_chassis_mm": 260,
+      "center_uv": [
+        960.0,
+        940.5
+      ],
+      "width_px": 218.6,
+      "height_px": 217.8,
+      "whole_visible": true
+    },
+    {
+      "center_from_chassis_mm": 350,
+      "center_uv": [
+        960.0,
+        722.7
+      ],
+      "width_px": 165.1,
+      "height_px": 123.5,
+      "whole_visible": true
+    },
+    {
+      "center_from_chassis_mm": 600,
+      "center_uv": [
+        960.0,
+        450.5
+      ],
+      "width_px": 98.3,
+      "height_px": 43.6,
+      "whole_visible": true
+    },
+    {
+      "center_from_chassis_mm": 1000,
+      "center_uv": [
+        960.0,
+        293.0
+      ],
+      "width_px": 59.7,
+      "height_px": 16.0,
+      "whole_visible": true
+    },
+    {
+      "center_from_chassis_mm": 1500,
+      "center_uv": [
+        960.0,
+        212.9
+      ],
+      "width_px": 40.0,
+      "height_px": 7.2,
+      "whole_visible": true
+    },
+    {
+      "center_from_chassis_mm": 2000,
+      "center_uv": [
+        960.0,
+        172.5
+      ],
+      "width_px": 30.1,
+      "height_px": 4.1,
+      "whole_visible": true
+    },
+    {
+      "center_from_chassis_mm": 2800,
+      "center_uv": [
+        960.0,
+        137.7
+      ],
+      "width_px": 21.6,
+      "height_px": 2.1,
+      "whole_visible": true
+    }
+  ],
+  "coverage": [
+    {
+      "radius_mm": 500,
+      "dual_center_visible_pct": 47.5,
+      "four_hypothetical_pct": 87.1
+    },
+    {
+      "radius_mm": 1000,
+      "dual_center_visible_pct": 51.8,
+      "four_hypothetical_pct": 97.2
+    },
+    {
+      "radius_mm": 1800,
+      "dual_center_visible_pct": 52.2,
+      "four_hypothetical_pct": 99.2
+    }
+  ],
+  "plan": {
+    "usb_source_a": 5,
+    "usb_source_v": 5,
+    "dc_converter_floor_v": 7,
+    "example_input_v": 10.5,
+    "assumed_efficiency": 0.85,
+    "example_compute_branch_input_a": 2.8,
+    "chassis_supply_and_actuator_current_verified": false
+  },
+  "note": "Hold commissioning until label, load, actual field, watchdog, optics and weighed assembly are checked."
+}

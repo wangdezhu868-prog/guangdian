@@ -1,0 +1,248 @@
+{
+  "source": "hardware_v3\\near\\D54_mounted.step",
+  "sha256": "378469b9b5862762a5eb75a7a8c8bb0e6300f902b4d7120b5e8c041858dc232d",
+  "stl": {
+    "C01_frame": {
+      "print_mm": [
+        109.0,
+        92.0,
+        60.0
+      ],
+      "solid_g_PETG": 119.763,
+      "watertight": true,
+      "triangles": 4704,
+      "sections": 300,
+      "min_area_mm2": 336.0,
+      "empty_layers": 0
+    },
+    "C02_plate": {
+      "print_mm": [
+        16.0,
+        94.0,
+        14.0
+      ],
+      "solid_g_PETG": 13.791,
+      "watertight": true,
+      "triangles": 1296,
+      "sections": 70,
+      "min_area_mm2": 119.376,
+      "empty_layers": 0
+    },
+    "C03_skin": {
+      "print_mm": [
+        16.0,
+        94.0,
+        0.8
+      ],
+      "solid_g_PETG": 1.528,
+      "watertight": true,
+      "triangles": 12,
+      "sections": 4,
+      "min_area_mm2": 1504.0,
+      "empty_layers": 0
+    },
+    "C04_cradle": {
+      "print_mm": [
+        110.0,
+        104.0,
+        46.0
+      ],
+      "solid_g_PETG": 121.361,
+      "watertight": true,
+      "triangles": 3908,
+      "sections": 230,
+      "min_area_mm2": 736.0,
+      "empty_layers": 0
+    },
+    "C05_tray": {
+      "print_mm": [
+        44.0,
+        43.991,
+        24.0
+      ],
+      "solid_g_PETG": 20.241,
+      "watertight": true,
+      "triangles": 2540,
+      "sections": 120,
+      "min_area_mm2": 98.494,
+      "empty_layers": 0
+    },
+    "C06_marker": {
+      "print_mm": [
+        34.0,
+        34.0,
+        17.0
+      ],
+      "solid_g_PETG": 11.019,
+      "watertight": true,
+      "triangles": 28,
+      "sections": 85,
+      "min_area_mm2": 372.0,
+      "empty_layers": 0
+    }
+  },
+  "assemblies": {
+    "fixed_stop": {
+      "parts": 18,
+      "x_mm": [
+        0.0,
+        129.0
+      ],
+      "y_mm": [
+        -47.0,
+        47.0
+      ],
+      "z_mm": [
+        0.0,
+        60.0
+      ]
+    },
+    "hand_sled": {
+      "parts": 19,
+      "x_mm": [
+        18.0,
+        214.0
+      ],
+      "y_mm": [
+        -47.0,
+        47.0
+      ],
+      "z_mm": [
+        0.0,
+        60.5
+      ]
+    },
+    "calibration": {
+      "parts": 20,
+      "x_mm": [
+        -56.0,
+        54.0
+      ],
+      "y_mm": [
+        -52.0,
+        52.0
+      ],
+      "z_mm": [
+        0.0,
+        159.0
+      ]
+    },
+    "marker_trial": {
+      "parts": 24,
+      "x_mm": [
+        -102.5,
+        317.0
+      ],
+      "y_mm": [
+        -17.0,
+        217.0
+      ],
+      "z_mm": [
+        0.0,
+        60.5
+      ]
+    },
+    "D54_contact": {
+      "parts": 60,
+      "x_mm": [
+        -147.0,
+        343.0
+      ],
+      "y_mm": [
+        -147.0,
+        147.0
+      ],
+      "z_mm": [
+        0.0,
+        256.104
+      ]
+    }
+  },
+  "assembly_collision_pairs": {
+    "fixed_stop": 153,
+    "hand_sled": 171,
+    "calibration": 190,
+    "marker_trial_60": 276,
+    "marker_trial_140": 276,
+    "marker_trial_220": 276
+  },
+  "contact_candidates": 5453,
+  "offsets_mm": [
+    0,
+    -70,
+    70,
+    -113,
+    113,
+    -145,
+    145
+  ],
+  "male_and_clearance_axis_checks": 12,
+  "stops_mm": 0.5,
+  "force_plate_mm": [
+    94,
+    16
+  ],
+  "frame_holes_xy_mm": [
+    [
+      54,
+      -36
+    ],
+    [
+      54,
+      36
+    ],
+    [
+      118,
+      -36
+    ],
+    [
+      118,
+      36
+    ]
+  ],
+  "beam": {
+    "length_mm": 55.0,
+    "width_mm": 12.7,
+    "pitch_mm": 40.0,
+    "load_z": 10.5,
+    "fixed_z": 50.5
+  },
+  "fixed_markers_xy_mm": {
+    "0": [
+      0,
+      0
+    ],
+    "1": [
+      300,
+      0
+    ],
+    "2": [
+      300,
+      200
+    ],
+    "3": [
+      0,
+      200
+    ],
+    "5": [
+      150,
+      0
+    ]
+  },
+  "marker_run_clearance_y_mm": 36,
+  "travel_probe_mm": [
+    0.48,
+    0.52
+  ],
+  "adc_keepout_mm": [
+    40,
+    30,
+    16
+  ],
+  "wire_room_x_each_mm": 15,
+  "full_scale_N": 49.033249999999995,
+  "calibrated_until_N": 3.92266,
+  "manual_stop_N": 5.0,
+  "vertical_400g_plus_solid_tray_N": 4.1212,
+  "on_car_added_g": 0
+}

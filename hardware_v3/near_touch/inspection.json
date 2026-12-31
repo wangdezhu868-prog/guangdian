@@ -1,0 +1,416 @@
+{
+  "printed": {
+    "N01": {
+      "STL_mm": [
+        158.0,
+        108.0,
+        136.0
+      ],
+      "PETG_g": 145.111,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 680,
+      "minimum_mm2": 182.737
+    },
+    "N02a": {
+      "STL_mm": [
+        99.0,
+        132.0,
+        13.0
+      ],
+      "PETG_g": 57.687,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 65,
+      "minimum_mm2": 756.0
+    },
+    "N02b": {
+      "STL_mm": [
+        99.0,
+        132.0,
+        13.0
+      ],
+      "PETG_g": 57.687,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 65,
+      "minimum_mm2": 756.0
+    },
+    "N03": {
+      "STL_mm": [
+        72.0,
+        178.0,
+        4.0
+      ],
+      "PETG_g": 64.861,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 20,
+      "minimum_mm2": 12767.91
+    },
+    "N04": {
+      "STL_mm": [
+        74.0,
+        178.0,
+        12.0
+      ],
+      "PETG_g": 77.593,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 60,
+      "minimum_mm2": 798.773
+    },
+    "N05a": {
+      "STL_mm": [
+        56.0,
+        143.85,
+        49.0
+      ],
+      "PETG_g": 53.563,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 245,
+      "minimum_mm2": 187.141
+    },
+    "N05b": {
+      "STL_mm": [
+        56.0,
+        143.85,
+        49.0
+      ],
+      "PETG_g": 53.563,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 245,
+      "minimum_mm2": 225.571
+    },
+    "N06": {
+      "STL_mm": [
+        82.2,
+        106.0,
+        32.0
+      ],
+      "PETG_g": 21.016,
+      "wt": true,
+      "connected": true,
+      "slices_at_0_2_mm": 160,
+      "minimum_mm2": 160.0
+    }
+  },
+  "single": {
+    "collision": {
+      "pairs": 1485,
+      "boolean_operations": 131
+    },
+    "printed_solid_g": 393.941,
+    "support_polygon_mm": [
+      [
+        -36.0,
+        -54.0
+      ],
+      [
+        -36.0,
+        54.0
+      ],
+      [
+        48.2,
+        135.0
+      ],
+      [
+        88.0,
+        144.0
+      ],
+      [
+        122.0,
+        144.0
+      ],
+      [
+        122.0,
+        0.15
+      ],
+      [
+        48.0,
+        -54.0
+      ],
+      [
+        -36.0,
+        -54.0
+      ]
+    ],
+    "estimates": [
+      {
+        "plastic_factor": 0.45,
+        "estimated_g": 222.15,
+        "center_mm": [
+          79.93,
+          17.84,
+          69.02
+        ],
+        "static_support_margin_mm": 39.12
+      },
+      {
+        "plastic_factor": 1.0,
+        "estimated_g": 438.82,
+        "center_mm": [
+          77.95,
+          17.94,
+          66.06
+        ],
+        "static_support_margin_mm": 40.37
+      }
+    ],
+    "solids": 55,
+    "size_mm": [
+      183.0,
+      254.85,
+      256.104
+    ]
+  },
+  "seam": {
+    "collision": {
+      "pairs": 5151,
+      "boolean_operations": 248
+    },
+    "printed_solid_g": 611.709,
+    "support_polygon_mm": [
+      [
+        88.0,
+        -144.0
+      ],
+      [
+        48.2,
+        -135.0
+      ],
+      [
+        -36.0,
+        -54.0
+      ],
+      [
+        -36.0,
+        54.0
+      ],
+      [
+        -32.0,
+        215.0
+      ],
+      [
+        42.0,
+        215.0
+      ],
+      [
+        122.0,
+        144.0
+      ],
+      [
+        122.0,
+        -144.0
+      ],
+      [
+        88.0,
+        -144.0
+      ]
+    ],
+    "estimates": [
+      {
+        "plastic_factor": 0.45,
+        "estimated_g": 360.77,
+        "center_mm": [
+          75.15,
+          10.13,
+          52.75
+        ],
+        "static_support_margin_mm": 46.85
+      },
+      {
+        "plastic_factor": 1.0,
+        "estimated_g": 697.21,
+        "center_mm": [
+          73.61,
+          12.17,
+          48.31
+        ],
+        "static_support_margin_mm": 48.39
+      }
+    ],
+    "solids": 102,
+    "size_mm": [
+      183.0,
+      360.85,
+      256.104
+    ]
+  },
+  "single_guided": {
+    "printed_solid_g": 471.534,
+    "support_polygon_mm": [
+      [
+        -36.0,
+        -54.0
+      ],
+      [
+        -36.0,
+        54.0
+      ],
+      [
+        -32.0,
+        215.0
+      ],
+      [
+        42.0,
+        215.0
+      ],
+      [
+        122.0,
+        144.0
+      ],
+      [
+        122.0,
+        0.15
+      ],
+      [
+        48.0,
+        -54.0
+      ],
+      [
+        -36.0,
+        -54.0
+      ]
+    ],
+    "estimates": [
+      {
+        "plastic_factor": 0.45,
+        "estimated_g": 262.64,
+        "center_mm": [
+          67.7,
+          35.07,
+          59.07
+        ],
+        "static_support_margin_mm": 54.3
+      },
+      {
+        "plastic_factor": 1.0,
+        "estimated_g": 521.99,
+        "center_mm": [
+          65.85,
+          36.85,
+          56.18
+        ],
+        "static_support_margin_mm": 56.15
+      }
+    ]
+  },
+  "reference": {
+    "solids": 57,
+    "size_mm": [
+      264.0,
+      254.85,
+      256.104
+    ],
+    "check": {
+      "pairs": 111,
+      "boolean_operations": 2
+    },
+    "unpressed_gap_mm": 1.0,
+    "full_gap_mm": 1.55
+  },
+  "T04_check": {
+    "pairs": 55,
+    "boolean_operations": 7
+  },
+  "corridors": {
+    "pairs": 205,
+    "boolean_operations": 8
+  },
+  "dynamic": {
+    "strokes": [
+      {
+        "travel": 0,
+        "yaw": 0,
+        "pairs": 185,
+        "boolean_operations": 20
+      },
+      {
+        "travel": 0.275,
+        "yaw": 0.3282534786987866,
+        "pairs": 185,
+        "boolean_operations": 20
+      },
+      {
+        "travel": 0.275,
+        "yaw": -0.3282534786987866,
+        "pairs": 185,
+        "boolean_operations": 20
+      },
+      {
+        "travel": 0.55,
+        "yaw": 0,
+        "pairs": 185,
+        "boolean_operations": 20
+      }
+    ],
+    "guide": {
+      "pairs": 102,
+      "boolean_operations": 0
+    },
+    "guide_mm": 420,
+    "nominal_contact_stroke_mm": 300,
+    "nominal_push_mm": 120,
+    "chess_corridor_to_rail_mm": 36.5
+  },
+  "reused": {
+    "T01": {
+      "PETG_g": 17.229
+    },
+    "T02": {
+      "PETG_g": 17.229
+    },
+    "T03a": {
+      "PETG_g": 11.697
+    },
+    "T03b": {
+      "PETG_g": 11.697
+    }
+  },
+  "camera_mount": {
+    "D54": [
+      137,
+      -47,
+      240,
+      54
+    ],
+    "M31": [
+      116,
+      0,
+      240,
+      31
+    ],
+    "deck_z": 140,
+    "deck_front": 144,
+    "alignment_holes_mm": [
+      [
+        84,
+        -16
+      ],
+      [
+        84,
+        16
+      ],
+      [
+        112,
+        -16
+      ],
+      [
+        112,
+        16
+      ],
+      [
+        110,
+        -45
+      ]
+    ],
+    "tag_mm": [
+      4,
+      161,
+      6
+    ]
+  }
+}

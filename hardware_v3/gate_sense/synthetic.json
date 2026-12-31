@@ -1,0 +1,366 @@
+{
+  "source": "synthetic",
+  "repeats": 24,
+  "start_seed": 42800,
+  "settings": {
+    "frame_rate_hz": 20,
+    "skew_ms": 6,
+    "latency_ms": 46,
+    "normal_sigma_mm": 4.0,
+    "normal_xy_bias_sigma_mm": 5.0,
+    "normal_yaw_bias_sigma_deg": 0.4,
+    "drop_group_probability": 0.24,
+    "drop_detection_probability": 0.23,
+    "drop_late_probability": 0.1
+  },
+  "scenes": {
+    "clear": {
+      "raw": {
+        "frames": 1992,
+        "observable": 1992,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 893,
+        "false_present": 6,
+        "truth": 48,
+        "events": 48,
+        "correct": 47,
+        "extra": 1,
+        "missed": 1,
+        "precision_pct": 97.917,
+        "recall_pct": 97.917,
+        "availability_pct": 100.0,
+        "present_recall_pct": 97.917,
+        "false_present_pct": 0.556,
+        "delay_p50_p95_ms": [
+          0.0,
+          50.0
+        ]
+      },
+      "observer": {
+        "frames": 1992,
+        "observable": 1546,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 700,
+        "truth": 48,
+        "events": 48,
+        "correct": 48,
+        "extra": 0,
+        "missed": 0,
+        "false_present": 0,
+        "precision_pct": 100.0,
+        "recall_pct": 100.0,
+        "availability_pct": 77.61,
+        "present_recall_pct": 76.754,
+        "false_present_pct": 0.0,
+        "delay_p50_p95_ms": [
+          250.0,
+          300.0
+        ]
+      }
+    },
+    "drops": {
+      "raw": {
+        "frames": 1992,
+        "observable": 1199,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 528,
+        "truth": 48,
+        "events": 48,
+        "correct": 48,
+        "false_present": 6,
+        "extra": 0,
+        "missed": 0,
+        "precision_pct": 100.0,
+        "recall_pct": 100.0,
+        "availability_pct": 60.191,
+        "present_recall_pct": 57.895,
+        "false_present_pct": 0.556,
+        "delay_p50_p95_ms": [
+          25.0,
+          100.0
+        ]
+      },
+      "observer": {
+        "frames": 1992,
+        "observable": 506,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 244,
+        "truth": 48,
+        "events": 30,
+        "correct": 26,
+        "extra": 4,
+        "missed": 22,
+        "false_present": 0,
+        "precision_pct": 86.667,
+        "recall_pct": 54.167,
+        "availability_pct": 25.402,
+        "present_recall_pct": 26.754,
+        "false_present_pct": 0.0,
+        "delay_p50_p95_ms": [
+          297.0,
+          500.0
+        ]
+      }
+    },
+    "occlusion": {
+      "raw": {
+        "frames": 1992,
+        "observable": 1536,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 544,
+        "truth": 48,
+        "events": 48,
+        "correct": 40,
+        "extra": 8,
+        "missed": 8,
+        "false_present": 3,
+        "precision_pct": 83.333,
+        "recall_pct": 83.333,
+        "availability_pct": 77.108,
+        "present_recall_pct": 59.649,
+        "false_present_pct": 0.278,
+        "delay_p50_p95_ms": [
+          200.0,
+          200.0
+        ]
+      },
+      "observer": {
+        "frames": 1992,
+        "observable": 1261,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 459,
+        "truth": 48,
+        "missed": 48,
+        "events": 0,
+        "correct": 0,
+        "extra": 0,
+        "false_present": 0,
+        "precision_pct": null,
+        "recall_pct": 0.0,
+        "availability_pct": 63.303,
+        "present_recall_pct": 50.329,
+        "false_present_pct": 0.0,
+        "delay_p50_p95_ms": null
+      }
+    },
+    "near_miss": {
+      "raw": {
+        "frames": 1992,
+        "observable": 1992,
+        "truth_absent": 1992,
+        "false_present": 648,
+        "events": 429,
+        "extra": 429,
+        "truth": 0,
+        "correct": 0,
+        "missed": 0,
+        "truth_present": 0,
+        "confirmed_present": 0,
+        "precision_pct": 0.0,
+        "recall_pct": null,
+        "availability_pct": 100.0,
+        "present_recall_pct": null,
+        "false_present_pct": 32.53,
+        "delay_p50_p95_ms": null
+      },
+      "observer": {
+        "frames": 1992,
+        "truth_absent": 1992,
+        "truth": 0,
+        "events": 0,
+        "correct": 0,
+        "extra": 0,
+        "missed": 0,
+        "observable": 0,
+        "truth_present": 0,
+        "confirmed_present": 0,
+        "false_present": 0,
+        "precision_pct": null,
+        "recall_pct": null,
+        "availability_pct": 0.0,
+        "present_recall_pct": null,
+        "false_present_pct": 0.0,
+        "delay_p50_p95_ms": null
+      }
+    },
+    "side": {
+      "raw": {
+        "frames": 1992,
+        "observable": 1992,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 901,
+        "false_present": 22,
+        "truth": 48,
+        "events": 48,
+        "correct": 46,
+        "extra": 2,
+        "missed": 2,
+        "precision_pct": 95.833,
+        "recall_pct": 95.833,
+        "availability_pct": 100.0,
+        "present_recall_pct": 98.794,
+        "false_present_pct": 2.037,
+        "delay_p50_p95_ms": [
+          0.0,
+          50.0
+        ]
+      },
+      "observer": {
+        "frames": 1992,
+        "observable": 1501,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 709,
+        "truth": 48,
+        "events": 48,
+        "correct": 48,
+        "extra": 0,
+        "missed": 0,
+        "false_present": 0,
+        "precision_pct": 100.0,
+        "recall_pct": 100.0,
+        "availability_pct": 75.351,
+        "present_recall_pct": 77.741,
+        "false_present_pct": 0.0,
+        "delay_p50_p95_ms": [
+          250.0,
+          328.6
+        ]
+      }
+    },
+    "bias": {
+      "raw": {
+        "frames": 1992,
+        "observable": 1992,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 912,
+        "false_present": 246,
+        "truth": 48,
+        "events": 48,
+        "correct": 24,
+        "extra": 24,
+        "missed": 24,
+        "precision_pct": 50.0,
+        "recall_pct": 50.0,
+        "availability_pct": 100.0,
+        "present_recall_pct": 100.0,
+        "false_present_pct": 22.778,
+        "delay_p50_p95_ms": [
+          250.0,
+          292.5
+        ]
+      },
+      "observer": {
+        "frames": 1992,
+        "observable": 1061,
+        "truth_present": 912,
+        "truth_absent": 1080,
+        "confirmed_present": 912,
+        "false_present": 51,
+        "truth": 48,
+        "events": 37,
+        "correct": 24,
+        "extra": 13,
+        "missed": 24,
+        "precision_pct": 64.865,
+        "recall_pct": 50.0,
+        "availability_pct": 53.263,
+        "present_recall_pct": 100.0,
+        "false_present_pct": 4.722,
+        "delay_p50_p95_ms": [
+          -50.0,
+          542.5
+        ]
+      }
+    },
+    "contact": {
+      "raw": {
+        "frames": 1992,
+        "observable": 1992,
+        "truth_present": 1992,
+        "confirmed_present": 1992,
+        "truth": 0,
+        "events": 0,
+        "correct": 0,
+        "extra": 0,
+        "missed": 0,
+        "truth_absent": 0,
+        "false_present": 0,
+        "precision_pct": null,
+        "recall_pct": null,
+        "availability_pct": 100.0,
+        "present_recall_pct": 100.0,
+        "false_present_pct": null,
+        "delay_p50_p95_ms": null
+      },
+      "observer": {
+        "frames": 1992,
+        "observable": 778,
+        "truth_present": 1992,
+        "confirmed_present": 778,
+        "truth": 0,
+        "events": 0,
+        "correct": 0,
+        "extra": 0,
+        "missed": 0,
+        "truth_absent": 0,
+        "false_present": 0,
+        "precision_pct": null,
+        "recall_pct": null,
+        "availability_pct": 39.056,
+        "present_recall_pct": 39.056,
+        "false_present_pct": null,
+        "delay_p50_p95_ms": null
+      }
+    },
+    "stack": {
+      "raw": {
+        "frames": 1992,
+        "observable": 1992,
+        "truth_absent": 1992,
+        "false_present": 1992,
+        "truth": 0,
+        "events": 0,
+        "correct": 0,
+        "extra": 0,
+        "missed": 0,
+        "truth_present": 0,
+        "confirmed_present": 0,
+        "precision_pct": null,
+        "recall_pct": null,
+        "availability_pct": 100.0,
+        "present_recall_pct": null,
+        "false_present_pct": 100.0,
+        "delay_p50_p95_ms": null
+      },
+      "observer": {
+        "frames": 1992,
+        "observable": 1944,
+        "truth_absent": 1992,
+        "false_present": 1944,
+        "truth": 0,
+        "events": 0,
+        "correct": 0,
+        "extra": 0,
+        "missed": 0,
+        "truth_present": 0,
+        "confirmed_present": 0,
+        "precision_pct": null,
+        "recall_pct": null,
+        "availability_pct": 97.59,
+        "present_recall_pct": null,
+        "false_present_pct": 97.59,
+        "delay_p50_p95_ms": null
+      }
+    }
+  },
+  "warning": "Synthetic detector outputs. No real sensors, game physics, gold calls or field score."
+}

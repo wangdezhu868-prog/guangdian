@@ -1,0 +1,169 @@
+{
+  "parts": {
+    "01_flank_A": {
+      "count": 4,
+      "bounds_mm": [
+        46.0,
+        146.65,
+        8.5
+      ],
+      "solid_cm3": 15.6,
+      "watertight": true,
+      "triangles": 6208
+    },
+    "02_flank_B": {
+      "count": 4,
+      "bounds_mm": [
+        46.0,
+        146.65,
+        8.5
+      ],
+      "solid_cm3": 15.6,
+      "watertight": true,
+      "triangles": 6208
+    },
+    "03_corner": {
+      "count": 4,
+      "bounds_mm": [
+        119.5,
+        16.0,
+        16.0
+      ],
+      "solid_cm3": 17.78,
+      "watertight": true,
+      "triangles": 2564
+    },
+    "04_middle": {
+      "count": 4,
+      "bounds_mm": [
+        119.5,
+        28.0,
+        7.0
+      ],
+      "solid_cm3": 13.79,
+      "watertight": true,
+      "triangles": 3068
+    },
+    "05_cam_bridge": {
+      "count": 2,
+      "bounds_mm": [
+        40.0,
+        44.0,
+        112.18
+      ],
+      "solid_cm3": 15.7,
+      "watertight": true,
+      "triangles": 4260
+    },
+    "B01_foot": {
+      "count": 4,
+      "bounds_mm": [
+        44.0,
+        115.0,
+        138.5
+      ],
+      "solid_cm3": 64.25,
+      "watertight": true,
+      "triangles": 2400
+    },
+    "B02_height_base": {
+      "count": 1,
+      "bounds_mm": [
+        70.0,
+        64.0,
+        135.0
+      ],
+      "solid_cm3": 75.52,
+      "watertight": true,
+      "triangles": 44
+    },
+    "B03_height_tip": {
+      "count": 1,
+      "bounds_mm": [
+        22.0,
+        20.0,
+        136.0
+      ],
+      "solid_cm3": 56.97,
+      "watertight": true,
+      "triangles": 140
+    },
+    "B04_31deg": {
+      "count": 1,
+      "bounds_mm": [
+        100.0,
+        60.09,
+        4.0
+      ],
+      "solid_cm3": 12.02,
+      "watertight": true,
+      "triangles": 8
+    },
+    "B05_17mm_target": {
+      "count": 1,
+      "bounds_mm": [
+        67.0,
+        67.0,
+        17.0
+      ],
+      "solid_cm3": 59.86,
+      "watertight": true,
+      "triangles": 604
+    },
+    "B06_rival_edge": {
+      "count": 1,
+      "bounds_mm": [
+        88.0,
+        62.0,
+        112.0
+      ],
+      "solid_cm3": 48.45,
+      "watertight": true,
+      "triangles": 1228
+    }
+  },
+  "part_instances": 32,
+  "collision_pairs": 496,
+  "ground_z_mm": 0.0,
+  "deck_bottom_mm": 138.5,
+  "deck_top_mm": 140.0,
+  "foot_hole_axes": 8,
+  "pcb_hole_axes": 8,
+  "camera_nominal_xz_mm": [
+    116,
+    240
+  ],
+  "pitch_deg": 31,
+  "checksums": {
+    "01_flank_A.step": "297e061a5cecc7b8c2e66adef7a91b5ca68c9553d436cd5586c317cf2bee906e",
+    "02_flank_B.step": "4e5963730a6cee5c04763ce5abdf991ae6a2040f2b4c5e11f42436b53d47fb0b",
+    "03_corner.step": "79694d47ce0fc216b3da3358382cb03218b1d6d2c69660c351b203aff495545a",
+    "04_middle.step": "0f3a18e2982079cfca6c5d41013e33e42e208964f8db5a6a8c4c489981954864",
+    "05_cam_bridge.step": "3d397e8de7b7f9c59381a95406d2ba79ef9cc5bb2a6fe20da96c03d89c7e70a4",
+    "06_deck.step": "db4559a1176cf8a772558ddbdf7aebc01200fca220d803dd1d0871b7ff8e403b"
+  },
+  "stability_estimates": [
+    {
+      "fdm_solid_fraction": 0.5,
+      "estimate_kg": 0.529,
+      "nominal_cog_mm": [
+        -2.5,
+        -5.24,
+        90.02
+      ],
+      "inside_base_margin_mm": 115.76,
+      "rigid_static_tilt_deg": 52.13
+    },
+    {
+      "fdm_solid_fraction": 1.0,
+      "estimate_kg": 0.912,
+      "nominal_cog_mm": [
+        -2.72,
+        -6.17,
+        82.21
+      ],
+      "inside_base_margin_mm": 114.83,
+      "rigid_static_tilt_deg": 54.4
+    }
+  ]
+}

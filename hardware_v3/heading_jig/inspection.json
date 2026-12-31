@@ -1,0 +1,146 @@
+{
+  "H01": {
+    "mm": [
+      65.0,
+      26.2,
+      28.0
+    ],
+    "volume_mm3": 18126.00494579821,
+    "solid_petg_g": 23.020026281163727,
+    "watertight": true
+  },
+  "H02": {
+    "mm": [
+      40.0,
+      12.0,
+      12.0
+    ],
+    "volume_mm3": 3599.999999999999,
+    "solid_petg_g": 4.571999999999999,
+    "watertight": true
+  },
+  "pack": {
+    "parts": {
+      "1": {
+        "name": "H01",
+        "triangles": 528,
+        "volume_mm3": 18126.04996703811,
+        "source": "7c9f61b8785230550aeb7f59aab585ff08bf750b06e0b6101ed84fe17118f8f5",
+        "bounds_mm": [
+          [
+            10.0,
+            10.0,
+            0.0
+          ],
+          [
+            75.0,
+            36.20000076293945,
+            28.0
+          ]
+        ]
+      },
+      "2": {
+        "name": "H01",
+        "triangles": 528,
+        "volume_mm3": 18126.04996703811,
+        "source": "7c9f61b8785230550aeb7f59aab585ff08bf750b06e0b6101ed84fe17118f8f5",
+        "bounds_mm": [
+          [
+            10.0,
+            45.0,
+            0.0
+          ],
+          [
+            75.0,
+            71.19999694824219,
+            28.0
+          ]
+        ]
+      },
+      "3": {
+        "name": "H02",
+        "triangles": 32,
+        "volume_mm3": 3600.0,
+        "source": "668e79bc15f8f05fb88e43f121c1fc206dcc98873515fc3148dfb7df987a1d6e",
+        "bounds_mm": [
+          [
+            10.0,
+            80.0,
+            0.0
+          ],
+          [
+            50.0,
+            92.0,
+            12.0
+          ]
+        ]
+      },
+      "4": {
+        "name": "H02",
+        "triangles": 32,
+        "volume_mm3": 3600.0,
+        "source": "668e79bc15f8f05fb88e43f121c1fc206dcc98873515fc3148dfb7df987a1d6e",
+        "bounds_mm": [
+          [
+            58.0,
+            80.0,
+            0.0
+          ],
+          [
+            98.0,
+            92.0,
+            12.0
+          ]
+        ]
+      }
+    },
+    "volume_mm3": 43452.09993407622,
+    "solid_1p27_g": 55.1841669162768,
+    "sha": "5f1fdc6c990edce16f48cfce15f36fcaa4caf6122ca6b5c5285f8717b92f3f02",
+    "lib3mf_strict": true,
+    "warnings": 0,
+    "bed_mm": [
+      110,
+      105
+    ],
+    "min_xy_gap_mm": 8.0
+  },
+  "zero": {
+    "solids": 14,
+    "pairs": 91,
+    "max_intersection_mm3": 0.0,
+    "both_tips_touch": true
+  },
+  "measure": {
+    "solids": 13,
+    "pairs": 78,
+    "max_intersection_mm3": 0.0,
+    "both_tips_touch": true,
+    "upper_solid_range_abs_t_mm": [
+      93.30661443228726,
+      126.86725272835966
+    ],
+    "tested_z_mm": [
+      20.5,
+      23.5
+    ],
+    "min_rail_to_corner_mm": 20.5080728233649,
+    "min_screw_to_corner_mm": 4.508072823364898
+  },
+  "measure_T": {
+    "solids": 13,
+    "pairs": 78,
+    "max_intersection_mm3": 0.0,
+    "both_tips_touch": true,
+    "upper_solid_range_abs_t_mm": [
+      93.36941757977878,
+      126.80436339322002
+    ],
+    "tested_z_mm": [
+      20.5,
+      23.5
+    ],
+    "min_rail_to_corner_mm": 21.769231412561908,
+    "min_screw_to_corner_mm": 4.508072823364898
+  }
+}

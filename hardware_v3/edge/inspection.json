@@ -1,0 +1,521 @@
+{
+  "stock_holes_measured": false,
+  "stock_skins_g": 158.442,
+  "parts": {
+    "L297": {
+      "bounds_mm": [
+        148.35,
+        148.35,
+        46.0
+      ],
+      "stl_volume_mm3": 33678.028,
+      "step_volume_mm3": 33677.786,
+      "solid_g": 42.771,
+      "layers_checked": 230,
+      "min_area_mm2": 376.208,
+      "watertight": true,
+      "triangles": 16496
+    },
+    "L297_sample": {
+      "bounds_mm": [
+        21.5,
+        21.5,
+        46.0
+      ],
+      "stl_volume_mm3": 6724.114,
+      "step_volume_mm3": 6723.994,
+      "solid_g": 8.539,
+      "layers_checked": 230,
+      "min_area_mm2": 88.473,
+      "watertight": true,
+      "triangles": 8168
+    },
+    "L296": {
+      "bounds_mm": [
+        147.85,
+        147.85,
+        46.0
+      ],
+      "stl_volume_mm3": 31424.054,
+      "step_volume_mm3": 31423.821,
+      "solid_g": 39.908,
+      "layers_checked": 230,
+      "min_area_mm2": 339.855,
+      "watertight": true,
+      "triangles": 16496
+    },
+    "L296_sample": {
+      "bounds_mm": [
+        21.0,
+        21.0,
+        46.0
+      ],
+      "stl_volume_mm3": 5927.552,
+      "step_volume_mm3": 5927.437,
+      "solid_g": 7.528,
+      "layers_checked": 230,
+      "min_area_mm2": 82.623,
+      "watertight": true,
+      "triangles": 8168
+    },
+    "L298": {
+      "bounds_mm": [
+        148.85,
+        148.85,
+        46.0
+      ],
+      "stl_volume_mm3": 36025.151,
+      "step_volume_mm3": 36024.902,
+      "solid_g": 45.752,
+      "layers_checked": 230,
+      "min_area_mm2": 413.061,
+      "watertight": true,
+      "triangles": 16496
+    },
+    "L298_sample": {
+      "bounds_mm": [
+        22.0,
+        22.0,
+        46.0
+      ],
+      "stl_volume_mm3": 7551.376,
+      "step_volume_mm3": 7551.252,
+      "solid_g": 9.59,
+      "layers_checked": 230,
+      "min_area_mm2": 94.823,
+      "watertight": true,
+      "triangles": 8168
+    }
+  },
+  "assembly": {
+    "L297": {
+      "part_count": 37,
+      "conflict_checks": 158,
+      "axis_checks_in_one_quarter": 8,
+      "envelope_mm": [
+        297.0,
+        297.0,
+        257.679
+      ],
+      "skirt_gap_mm": 3,
+      "corners": "integrated, rounded",
+      "radius": 0.6,
+      "midseam": 0.3,
+      "views": {
+        "D54": {
+          "roi_shadow_mm2": 0.0,
+          "min_roi_gap_mm": 12.39,
+          "contact": [
+            {
+              "x": 182.0,
+              "y": 0,
+              "seen_pct": 97.469,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.0,
+              "y": 80,
+              "seen_pct": 97.469,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.0,
+              "y": 120,
+              "seen_pct": 97.469,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.0,
+              "y": 147.9,
+              "seen_pct": 97.469,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.995,
+              "y": 148.5,
+              "seen_pct": 97.464,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.45,
+              "y": 154,
+              "seen_pct": 96.952,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.995,
+              "y": -148.5,
+              "seen_pct": 97.464,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.45,
+              "y": -154,
+              "seen_pct": 96.952,
+              "center_in_roi": true,
+              "center_visible": true
+            }
+          ]
+        },
+        "N45": {
+          "roi_shadow_mm2": 0.0,
+          "min_roi_gap_mm": 6.4,
+          "contact": [
+            {
+              "x": 182.0,
+              "y": 0,
+              "seen_pct": 73.421,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.0,
+              "y": 80,
+              "seen_pct": 73.421,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.0,
+              "y": 120,
+              "seen_pct": 63.939,
+              "center_in_roi": false,
+              "center_visible": true
+            },
+            {
+              "x": 182.0,
+              "y": 147.9,
+              "seen_pct": 46.605,
+              "center_in_roi": false,
+              "center_visible": false
+            },
+            {
+              "x": 181.995,
+              "y": 148.5,
+              "seen_pct": 46.175,
+              "center_in_roi": false,
+              "center_visible": false
+            },
+            {
+              "x": 181.45,
+              "y": 154,
+              "seen_pct": 41.542,
+              "center_in_roi": false,
+              "center_visible": false
+            },
+            {
+              "x": 181.995,
+              "y": -148.5,
+              "seen_pct": 73.411,
+              "center_in_roi": false,
+              "center_visible": true
+            },
+            {
+              "x": 181.45,
+              "y": -154,
+              "seen_pct": 72.449,
+              "center_in_roi": false,
+              "center_visible": true
+            }
+          ]
+        }
+      },
+      "change_g": 12.641,
+      "D54_including_supports_g": 624.051,
+      "D54_other_max_g_exclusive": 1875.949
+    },
+    "L296": {
+      "part_count": 37,
+      "conflict_checks": 158,
+      "axis_checks_in_one_quarter": 8,
+      "envelope_mm": [
+        296.0,
+        296.0,
+        257.679
+      ],
+      "skirt_gap_mm": 3,
+      "corners": "integrated, rounded",
+      "radius": 0.6,
+      "midseam": 0.3,
+      "views": {
+        "D54": {
+          "roi_shadow_mm2": 0.0,
+          "min_roi_gap_mm": 12.39,
+          "contact": [
+            {
+              "x": 181.5,
+              "y": 0,
+              "seen_pct": 97.0,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.5,
+              "y": 80,
+              "seen_pct": 97.0,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.5,
+              "y": 120,
+              "seen_pct": 97.0,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.5,
+              "y": 147.4,
+              "seen_pct": 97.0,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.495,
+              "y": 148.0,
+              "seen_pct": 96.995,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 180.855,
+              "y": 154,
+              "seen_pct": 96.361,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.495,
+              "y": -148.0,
+              "seen_pct": 96.995,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 180.855,
+              "y": -154,
+              "seen_pct": 96.361,
+              "center_in_roi": true,
+              "center_visible": true
+            }
+          ]
+        },
+        "N45": {
+          "roi_shadow_mm2": 0.0,
+          "min_roi_gap_mm": 6.4,
+          "contact": [
+            {
+              "x": 181.5,
+              "y": 0,
+              "seen_pct": 72.538,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.5,
+              "y": 80,
+              "seen_pct": 72.538,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 181.5,
+              "y": 120,
+              "seen_pct": 63.027,
+              "center_in_roi": false,
+              "center_visible": true
+            },
+            {
+              "x": 181.5,
+              "y": 147.4,
+              "seen_pct": 46.073,
+              "center_in_roi": false,
+              "center_visible": false
+            },
+            {
+              "x": 181.495,
+              "y": 148.0,
+              "seen_pct": 45.643,
+              "center_in_roi": false,
+              "center_visible": false
+            },
+            {
+              "x": 180.855,
+              "y": 154,
+              "seen_pct": 40.471,
+              "center_in_roi": false,
+              "center_visible": false
+            },
+            {
+              "x": 181.495,
+              "y": -148.0,
+              "seen_pct": 72.528,
+              "center_in_roi": false,
+              "center_visible": true
+            },
+            {
+              "x": 180.855,
+              "y": -154,
+              "seen_pct": 71.391,
+              "center_in_roi": false,
+              "center_visible": true
+            }
+          ]
+        }
+      },
+      "change_g": 1.191,
+      "D54_including_supports_g": 612.601,
+      "D54_other_max_g_exclusive": 1887.399
+    },
+    "L298": {
+      "part_count": 37,
+      "conflict_checks": 158,
+      "axis_checks_in_one_quarter": 8,
+      "envelope_mm": [
+        298.0,
+        298.0,
+        257.679
+      ],
+      "skirt_gap_mm": 3,
+      "corners": "integrated, rounded",
+      "radius": 0.6,
+      "midseam": 0.3,
+      "views": {
+        "D54": {
+          "roi_shadow_mm2": 0.0,
+          "min_roi_gap_mm": 12.39,
+          "contact": [
+            {
+              "x": 182.5,
+              "y": 0,
+              "seen_pct": 97.912,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.5,
+              "y": 80,
+              "seen_pct": 97.912,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.5,
+              "y": 120,
+              "seen_pct": 97.912,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.5,
+              "y": 148.4,
+              "seen_pct": 97.912,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.495,
+              "y": 149.0,
+              "seen_pct": 97.907,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.037,
+              "y": 154,
+              "seen_pct": 97.503,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.495,
+              "y": -149.0,
+              "seen_pct": 97.907,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.037,
+              "y": -154,
+              "seen_pct": 97.503,
+              "center_in_roi": true,
+              "center_visible": true
+            }
+          ]
+        },
+        "N45": {
+          "roi_shadow_mm2": 0.0,
+          "min_roi_gap_mm": 6.4,
+          "contact": [
+            {
+              "x": 182.5,
+              "y": 0,
+              "seen_pct": 74.298,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.5,
+              "y": 80,
+              "seen_pct": 74.298,
+              "center_in_roi": true,
+              "center_visible": true
+            },
+            {
+              "x": 182.5,
+              "y": 120,
+              "seen_pct": 64.849,
+              "center_in_roi": false,
+              "center_visible": true
+            },
+            {
+              "x": 182.5,
+              "y": 148.4,
+              "seen_pct": 47.138,
+              "center_in_roi": false,
+              "center_visible": false
+            },
+            {
+              "x": 182.495,
+              "y": 149.0,
+              "seen_pct": 46.708,
+              "center_in_roi": false,
+              "center_visible": false
+            },
+            {
+              "x": 182.037,
+              "y": 154,
+              "seen_pct": 42.602,
+              "center_in_roi": false,
+              "center_visible": false
+            },
+            {
+              "x": 182.495,
+              "y": -149.0,
+              "seen_pct": 74.289,
+              "center_in_roi": false,
+              "center_visible": true
+            },
+            {
+              "x": 182.037,
+              "y": -154,
+              "seen_pct": 73.486,
+              "center_in_roi": false,
+              "center_visible": true
+            }
+          ]
+        }
+      },
+      "change_g": 24.564,
+      "D54_including_supports_g": 635.974,
+      "D54_other_max_g_exclusive": 1864.026
+    }
+  }
+}

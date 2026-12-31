@@ -1,0 +1,394 @@
+{
+  "scope": "offline only, no hardware, no new match outcomes predicted",
+  "archived_whole294": {
+    "read": {
+      "win": 1762,
+      "draw": 1151,
+      "alert": 162,
+      "match_alert": 725,
+      "pairs": 3064,
+      "zero_zero": 1090
+    },
+    "whole": {
+      "win": 1812,
+      "draw": 1195,
+      "alert": 130,
+      "match_alert": 710,
+      "pairs": 3064,
+      "zero_zero": 1143
+    }
+  },
+  "commands": {
+    "fixed": {
+      "sha256": "5ac490dfb278882a82e058c41bf8449ba0be25c431a03ec484b7321744021ca9",
+      "starts": 768,
+      "layouts": 96,
+      "active_ticks": 40125,
+      "moving_ticks": 40058,
+      "limits_m_s": {
+        "0.3": {
+          "ratio_median": 0.41526,
+          "slower_by_over_10pct": 39309,
+          "slower_share": 0.9813,
+          "starts_with_slow_tick": 768,
+          "opening_3s_moving_ticks": 15360,
+          "opening_3s_slower": 15240,
+          "opening_3s_median_ratio": 0.38756
+        },
+        "0.65": {
+          "ratio_median": 0.90298,
+          "slower_by_over_10pct": 19721,
+          "slower_share": 0.49231,
+          "starts_with_slow_tick": 768,
+          "opening_3s_moving_ticks": 15360,
+          "opening_3s_slower": 13006,
+          "opening_3s_median_ratio": 0.84274
+        }
+      }
+    },
+    "noise": {
+      "sha256": "59a460c87776a24d5a762ab3830140cbb498172debea4efa284e2446f805e15f",
+      "starts": 768,
+      "layouts": 96,
+      "active_ticks": 59692,
+      "moving_ticks": 59648,
+      "limits_m_s": {
+        "0.3": {
+          "ratio_median": 0.42416,
+          "slower_by_over_10pct": 58792,
+          "slower_share": 0.98565,
+          "starts_with_slow_tick": 768,
+          "opening_3s_moving_ticks": 15360,
+          "opening_3s_slower": 15271,
+          "opening_3s_median_ratio": 0.40479
+        },
+        "0.65": {
+          "ratio_median": 0.92233,
+          "slower_by_over_10pct": 26427,
+          "slower_share": 0.44305,
+          "starts_with_slow_tick": 755,
+          "opening_3s_moving_ticks": 15360,
+          "opening_3s_slower": 9144,
+          "opening_3s_median_ratio": 0.88021
+        }
+      }
+    }
+  },
+  "normal_braking": {
+    "mujoco": "4.0.1",
+    "mu": 0.32,
+    "disk_g": 30,
+    "chassis_kg": 1.8,
+    "drive_s": 1.5,
+    "brake_s": 1.0,
+    "probes": [
+      {
+        "pieces": 1,
+        "offset_mm": 0,
+        "request_m_s": 0.298,
+        "car_at_brake_mm_s": 296.17,
+        "car_post_brake_mm": 24.19,
+        "advanced_200mm": 1,
+        "piece_post_brake_mm": 24.2,
+        "largest_positive_gap_mm": 0.0
+      },
+      {
+        "pieces": 1,
+        "offset_mm": 0,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 646.17,
+        "car_post_brake_mm": 113.83,
+        "advanced_200mm": 1,
+        "piece_post_brake_mm": 113.83,
+        "largest_positive_gap_mm": 0.0
+      },
+      {
+        "pieces": 5,
+        "offset_mm": 0,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 638.84,
+        "car_post_brake_mm": 106.26,
+        "advanced_200mm": 5
+      },
+      {
+        "pieces": 5,
+        "offset_mm": 15,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 640.68,
+        "car_post_brake_mm": 108.02,
+        "advanced_200mm": 5
+      },
+      {
+        "pieces": 5,
+        "offset_mm": 30,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 640.68,
+        "car_post_brake_mm": 108.02,
+        "advanced_200mm": 4
+      },
+      {
+        "pieces": 15,
+        "offset_mm": 0,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 620.53,
+        "car_post_brake_mm": 91.92,
+        "advanced_200mm": 15
+      },
+      {
+        "pieces": 15,
+        "offset_mm": 15,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 626.03,
+        "car_post_brake_mm": 95.71,
+        "advanced_200mm": 12
+      },
+      {
+        "pieces": 15,
+        "offset_mm": 30,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 626.03,
+        "car_post_brake_mm": 95.71,
+        "advanced_200mm": 12
+      },
+      {
+        "pieces": 20,
+        "offset_mm": 0,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 611.38,
+        "car_post_brake_mm": 86.31,
+        "advanced_200mm": 20
+      },
+      {
+        "pieces": 20,
+        "offset_mm": 15,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 618.73,
+        "car_post_brake_mm": 90.73,
+        "advanced_200mm": 16
+      },
+      {
+        "pieces": 20,
+        "offset_mm": 30,
+        "request_m_s": 0.648,
+        "car_at_brake_mm_s": 618.71,
+        "car_post_brake_mm": 90.73,
+        "advanced_200mm": 16
+      }
+    ],
+    "paired_20_piece": {
+      "seed": 294,
+      "jitter_mm": [
+        0.4,
+        2.0
+      ],
+      "offsets_mm": [
+        0,
+        -15,
+        15,
+        -30,
+        30
+      ],
+      "advanced_200mm": [
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ],
+        [
+          20,
+          16,
+          16,
+          16,
+          16
+        ]
+      ],
+      "mean_per_offset": [
+        20.0,
+        16.0,
+        16.0,
+        16.0,
+        16.0
+      ]
+    }
+  },
+  "free_slide": [
+    {
+      "mu": [
+        0.23,
+        0.38
+      ],
+      "strict_d_max_mm": 477.1,
+      "windows": [
+        {
+          "d_mm": 200,
+          "lower_m_s": 1.31943,
+          "upper_m_s": 1.59887,
+          "overlap": true
+        },
+        {
+          "d_mm": 300,
+          "lower_m_s": 1.57685,
+          "upper_m_s": 1.73426,
+          "overlap": true
+        },
+        {
+          "d_mm": 400,
+          "lower_m_s": 1.79778,
+          "upper_m_s": 1.85981,
+          "overlap": true
+        },
+        {
+          "d_mm": 500,
+          "lower_m_s": 1.99438,
+          "upper_m_s": 1.97741,
+          "overlap": false
+        },
+        {
+          "d_mm": 1100,
+          "lower_m_s": 2.90705,
+          "upper_m_s": 2.57249,
+          "overlap": false
+        }
+      ]
+    },
+    {
+      "mu": [
+        0.24,
+        0.4
+      ],
+      "strict_d_max_mm": 466.0,
+      "windows": [
+        {
+          "d_mm": 200,
+          "lower_m_s": 1.3537,
+          "upper_m_s": 1.63326,
+          "overlap": true
+        },
+        {
+          "d_mm": 300,
+          "lower_m_s": 1.61781,
+          "upper_m_s": 1.77156,
+          "overlap": true
+        },
+        {
+          "d_mm": 400,
+          "lower_m_s": 1.84448,
+          "upper_m_s": 1.89981,
+          "overlap": true
+        },
+        {
+          "d_mm": 500,
+          "lower_m_s": 2.04619,
+          "upper_m_s": 2.01994,
+          "overlap": false
+        },
+        {
+          "d_mm": 1100,
+          "lower_m_s": 2.98257,
+          "upper_m_s": 2.62782,
+          "overlap": false
+        }
+      ]
+    }
+  ]
+}

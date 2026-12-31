@@ -1,0 +1,122 @@
+{
+  "reference": "hardware_v3\\mechanical\\light\\mounted.step",
+  "sha256": "3fbb300f201044511fd12ad76ed72fe64b8fdbcb5ece5d15fda7548621656cf0",
+  "stock_holes_measured": false,
+  "existing_bridge_g": 19.933,
+  "parts": {
+    "N45": {
+      "print_mm": [
+        40.0,
+        44.0,
+        114.849
+      ],
+      "g_PETG": 20.499,
+      "watertight": true,
+      "triangles": 4756,
+      "layers": 574,
+      "min_section_mm2": 13.133,
+      "empty_layers": 0
+    },
+    "D54": {
+      "print_mm": [
+        54.595,
+        91.0,
+        116.104
+      ],
+      "g_PETG": 43.793,
+      "watertight": true,
+      "triangles": 7948,
+      "layers": 581,
+      "min_section_mm2": 0.41,
+      "empty_layers": 0
+    },
+    "D54_keeper": {
+      "print_mm": [
+        24.0,
+        12.0,
+        5.15
+      ],
+      "g_PETG": 1.532,
+      "watertight": true,
+      "triangles": 592,
+      "layers": 26,
+      "min_section_mm2": 80.382,
+      "empty_layers": 0
+    },
+    "N45_gauge": {
+      "print_mm": [
+        70.0,
+        70.0,
+        4.0
+      ],
+      "g_PETG": 12.446,
+      "watertight": true,
+      "triangles": 8,
+      "layers": 20,
+      "min_section_mm2": 2450.0,
+      "empty_layers": 0
+    },
+    "D54_gauge": {
+      "print_mm": [
+        70.0,
+        96.347,
+        4.0
+      ],
+      "g_PETG": 17.13,
+      "watertight": true,
+      "triangles": 8,
+      "layers": 20,
+      "min_section_mm2": 3372.136,
+      "empty_layers": 0
+    },
+    "N32_mark": {
+      "print_mm": [
+        32.0,
+        32.0,
+        17.0
+      ],
+      "g_PETG": 17.341,
+      "watertight": true,
+      "triangles": 604,
+      "layers": 85,
+      "min_section_mm2": 758.868,
+      "empty_layers": 0
+    }
+  },
+  "assembly": {
+    "N45": {
+      "bbox_ground_mm": [
+        294.0,
+        294.0,
+        255.947
+      ],
+      "solids": 39,
+      "pairs_with_changes": 75,
+      "extra_envelope_pairs": 10,
+      "max_overlap_limit_mm3": 0.0001,
+      "pcb_pin_axes": 4,
+      "deck_pin_axes": 4,
+      "keeper_screw_axes": 0,
+      "delta_print_g": 0.566,
+      "structure_plus_holders_g": 586.586,
+      "other_items_strictly_below_g": 1913.414
+    },
+    "D54": {
+      "bbox_ground_mm": [
+        294.0,
+        294.0,
+        257.681
+      ],
+      "solids": 41,
+      "pairs_with_changes": 154,
+      "extra_envelope_pairs": 20,
+      "max_overlap_limit_mm3": 0.0001,
+      "pcb_pin_axes": 8,
+      "deck_pin_axes": 4,
+      "keeper_screw_axes": 1,
+      "delta_print_g": 25.392,
+      "structure_plus_holders_g": 611.412,
+      "other_items_strictly_below_g": 1888.588
+    }
+  }
+}

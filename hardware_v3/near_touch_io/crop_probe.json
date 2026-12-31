@@ -1,0 +1,1757 @@
+{
+  "source": "synthetic",
+  "deployable": false,
+  "scope": "Synthetic probe only, no calibration exported",
+  "input_sha256": "36dc6f21f256336b5954e6bd4fccd22fe0237c0066f81b734406fcfa1c534d23",
+  "image_count": 42,
+  "applied_D54_shadows": false,
+  "centerline_occlusion_end_mm": null,
+  "network_sha256": "09eeb56b5416068dada392eb3fecc4d19ca9daacf0c388b03ff20a2117ad751a",
+  "sensor_x_limit_mm": 146.73639026859823,
+  "comparisons": {
+    "165": {
+      "original_calibration_domain": true,
+      "min_margin_to_cad_mm": null,
+      "closest_edge_margin_px": 43.9793,
+      "outside_sensor_x_depth_mm": 0.0,
+      "unique_boxes": 41,
+      "high_score": 38,
+      "high_score_exact": 14,
+      "high_score_right_color": 38,
+      "high_score_wrong_color": 0,
+      "median_x_bias_mm": 9.1,
+      "p95_abs_x_bias_mm": 9.2,
+      "cases": [
+        {
+          "label": "red_advisor",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 8.9,
+          "pred": "red_advisor",
+          "score": 0.7976,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_advisor",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_pawn",
+          "score": 0.608,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_advisor",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_rook",
+          "score": 0.6031,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "red_rook",
+          "score": 0.9859,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_unknown",
+          "score": 0.4809,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_rook",
+          "score": 0.9815,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "red_rook",
+          "score": 0.9659,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "red_rook",
+          "score": 0.9732,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "red_rook",
+          "score": 0.9838,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_horse",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_horse",
+          "score": 0.7915,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_horse",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 8.9,
+          "pred": "red_pawn",
+          "score": 0.9396,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_horse",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_rook",
+          "score": 0.7674,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_king",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "red_horse",
+          "score": 0.9779,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_king",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_rook",
+          "score": 0.6501,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_king",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "red_rook",
+          "score": 0.9289,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_pawn",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_rook",
+          "score": 0.7025,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_pawn",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_pawn",
+          "score": 0.956,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_pawn",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "red_pawn",
+          "score": 0.9373,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_rook",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "red_rook",
+          "score": 0.9859,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_rook",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 2
+        },
+        {
+          "label": "red_rook",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "red_rook",
+          "score": 0.9822,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "white_advisor",
+          "score": 0.9286,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "white_unknown",
+          "score": 0.5014,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_advisor",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "white_rook",
+          "score": 0.9351,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "white_rook",
+          "score": 0.6545,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "white_elephant",
+          "score": 0.9656,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 8.8,
+          "pred": "white_elephant",
+          "score": 0.9635,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_elephant",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "white_elephant",
+          "score": 0.9675,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_elephant",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "white_rook",
+          "score": 0.9519,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_elephant",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "white_rook",
+          "score": 0.9423,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_horse",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "white_horse",
+          "score": 0.7511,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_horse",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "white_horse",
+          "score": 0.846,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_horse",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "white_horse",
+          "score": 0.8374,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_king",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "white_elephant",
+          "score": 0.9731,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_king",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "white_elephant",
+          "score": 0.9818,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_king",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 8.9,
+          "pred": "white_elephant",
+          "score": 0.8983,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_pawn",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "white_rook",
+          "score": 0.8603,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_pawn",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "white_pawn",
+          "score": 0.8847,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_pawn",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "white_rook",
+          "score": 0.9075,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_rook",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.2,
+          "pred": "white_rook",
+          "score": 0.8622,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_rook",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.1,
+          "pred": "white_unknown",
+          "score": 0.5026,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_rook",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 9.0,
+          "pred": "white_rook",
+          "score": 0.8499,
+          "high_score_exact": true
+        }
+      ],
+      "exact_rescued_vs_165": 0,
+      "exact_lost_vs_165": 0
+    },
+    "160": {
+      "original_calibration_domain": false,
+      "min_margin_to_cad_mm": null,
+      "closest_edge_margin_px": 33.4255,
+      "outside_sensor_x_depth_mm": 0.0,
+      "unique_boxes": 42,
+      "high_score": 39,
+      "high_score_exact": 19,
+      "high_score_right_color": 39,
+      "high_score_wrong_color": 0,
+      "median_x_bias_mm": 6.5,
+      "p95_abs_x_bias_mm": 6.7,
+      "cases": [
+        {
+          "label": "red_advisor",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "red_advisor",
+          "score": 0.9228,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_advisor",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "red_advisor",
+          "score": 0.9234,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_advisor",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.6,
+          "pred": "red_rook",
+          "score": 0.9887,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.7,
+          "pred": "red_rook",
+          "score": 0.9921,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.7,
+          "pred": "red_rook",
+          "score": 0.9716,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "red_elephant",
+          "score": 0.5734,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.6,
+          "pred": "red_rook",
+          "score": 0.9965,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "red_rook",
+          "score": 0.9254,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.6,
+          "pred": "red_rook",
+          "score": 0.993,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_horse",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.6,
+          "pred": "red_horse",
+          "score": 0.7376,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_horse",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "red_rook",
+          "score": 0.762,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_horse",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "red_horse",
+          "score": 0.8984,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_king",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "red_horse",
+          "score": 0.8141,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_king",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "red_unknown",
+          "score": 0.3832,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_king",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "red_horse",
+          "score": 0.857,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_pawn",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "red_pawn",
+          "score": 0.6681,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_pawn",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.6,
+          "pred": "red_pawn",
+          "score": 0.9402,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_pawn",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "red_rook",
+          "score": 0.8926,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_rook",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.7,
+          "pred": "red_rook",
+          "score": 0.9961,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_rook",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "red_rook",
+          "score": 0.991,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_rook",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.6,
+          "pred": "red_rook",
+          "score": 0.9841,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.7,
+          "pred": "white_advisor",
+          "score": 0.9576,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.6,
+          "pred": "white_advisor",
+          "score": 0.9242,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "white_unknown",
+          "score": 0.533,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "white_elephant",
+          "score": 0.8547,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "white_elephant",
+          "score": 0.9818,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "white_elephant",
+          "score": 0.9156,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_elephant",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "white_elephant",
+          "score": 0.9744,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_elephant",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.3,
+          "pred": "white_elephant",
+          "score": 0.6397,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_elephant",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "white_rook",
+          "score": 0.9504,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_horse",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "white_rook",
+          "score": 0.7134,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_horse",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "white_horse",
+          "score": 0.9454,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_horse",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "white_horse",
+          "score": 0.7343,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_king",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "white_elephant",
+          "score": 0.9023,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_king",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "white_elephant",
+          "score": 0.9812,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_king",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "white_elephant",
+          "score": 0.8735,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_pawn",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.6,
+          "pred": "white_rook",
+          "score": 0.9456,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_pawn",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "white_pawn",
+          "score": 0.739,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_pawn",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "white_rook",
+          "score": 0.9457,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_rook",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "white_rook",
+          "score": 0.8171,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_rook",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.4,
+          "pred": "white_rook",
+          "score": 0.8396,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_rook",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 6.5,
+          "pred": "white_rook",
+          "score": 0.9201,
+          "high_score_exact": true
+        }
+      ],
+      "exact_rescued_vs_165": 7,
+      "exact_lost_vs_165": 2
+    },
+    "155": {
+      "original_calibration_domain": false,
+      "min_margin_to_cad_mm": null,
+      "closest_edge_margin_px": 21.1455,
+      "outside_sensor_x_depth_mm": 0.0,
+      "unique_boxes": 42,
+      "high_score": 41,
+      "high_score_exact": 21,
+      "high_score_right_color": 41,
+      "high_score_wrong_color": 0,
+      "median_x_bias_mm": 4.1,
+      "p95_abs_x_bias_mm": 4.2,
+      "cases": [
+        {
+          "label": "red_advisor",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "red_advisor",
+          "score": 0.6396,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_advisor",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "red_advisor",
+          "score": 0.9648,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_advisor",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.9952,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.9903,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.9729,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_unknown",
+          "score": 0.4112,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.9969,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.992,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.9538,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_horse",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "red_horse",
+          "score": 0.9701,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_horse",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.9771,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_horse",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "red_horse",
+          "score": 0.9814,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_king",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.9889,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_king",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_king",
+          "score": 0.9628,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_king",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_horse",
+          "score": 0.9837,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_pawn",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.9927,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_pawn",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "red_pawn",
+          "score": 0.9609,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_pawn",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "red_pawn",
+          "score": 0.964,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_rook",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "red_rook",
+          "score": 0.996,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_rook",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "red_rook",
+          "score": 0.9921,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_rook",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "red_rook",
+          "score": 0.9828,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "white_advisor",
+          "score": 0.9238,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.3,
+          "pred": "white_advisor",
+          "score": 0.9328,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "white_rook",
+          "score": 0.6409,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "white_elephant",
+          "score": 0.8406,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "white_elephant",
+          "score": 0.9769,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "white_elephant",
+          "score": 0.6726,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_elephant",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "white_elephant",
+          "score": 0.7189,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_elephant",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "white_elephant",
+          "score": 0.9718,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_elephant",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "white_rook",
+          "score": 0.9607,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_horse",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "white_rook",
+          "score": 0.9034,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_horse",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.4,
+          "pred": "white_horse",
+          "score": 0.9552,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_horse",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "white_horse",
+          "score": 0.9963,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_king",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "white_elephant",
+          "score": 0.975,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_king",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "white_elephant",
+          "score": 0.9763,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_king",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "white_elephant",
+          "score": 0.9696,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_pawn",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.2,
+          "pred": "white_pawn",
+          "score": 0.7798,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_pawn",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "white_pawn",
+          "score": 0.9473,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_pawn",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "white_rook",
+          "score": 0.9437,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_rook",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.1,
+          "pred": "white_rook",
+          "score": 0.9742,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_rook",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 3.9,
+          "pred": "white_rook",
+          "score": 0.9486,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_rook",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 4.0,
+          "pred": "white_rook",
+          "score": 0.8186,
+          "high_score_exact": true
+        }
+      ],
+      "exact_rescued_vs_165": 8,
+      "exact_lost_vs_165": 1
+    },
+    "147": {
+      "original_calibration_domain": false,
+      "min_margin_to_cad_mm": null,
+      "closest_edge_margin_px": 0.6916,
+      "outside_sensor_x_depth_mm": 0.0,
+      "unique_boxes": 42,
+      "high_score": 42,
+      "high_score_exact": 20,
+      "high_score_right_color": 42,
+      "high_score_wrong_color": 0,
+      "median_x_bias_mm": 0.1,
+      "p95_abs_x_bias_mm": 0.2,
+      "cases": [
+        {
+          "label": "red_advisor",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_advisor",
+          "score": 0.9204,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_advisor",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "red_advisor",
+          "score": 0.9388,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_advisor",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "red_rook",
+          "score": 0.9635,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_rook",
+          "score": 0.9724,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_rook",
+          "score": 0.9571,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_cannon",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "red_rook",
+          "score": 0.9464,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_rook",
+          "score": 0.9829,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_rook",
+          "score": 0.9892,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_elephant",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "red_rook",
+          "score": 0.9902,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_horse",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_horse",
+          "score": 0.9946,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_horse",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.2,
+          "pred": "red_rook",
+          "score": 0.9845,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_horse",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "red_horse",
+          "score": 0.9343,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_king",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_rook",
+          "score": 0.881,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_king",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "red_king",
+          "score": 0.8269,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_king",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "red_horse",
+          "score": 0.8322,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_pawn",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_rook",
+          "score": 0.9498,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_pawn",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_pawn",
+          "score": 0.9606,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_pawn",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "red_rook",
+          "score": 0.9543,
+          "high_score_exact": false
+        },
+        {
+          "label": "red_rook",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_rook",
+          "score": 0.9619,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_rook",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.0,
+          "pred": "red_rook",
+          "score": 0.9788,
+          "high_score_exact": true
+        },
+        {
+          "label": "red_rook",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "red_rook",
+          "score": 0.9934,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_advisor",
+          "score": 0.9516,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_advisor",
+          "score": 0.988,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_advisor",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_rook",
+          "score": 0.9623,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_elephant",
+          "score": 0.8994,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.2,
+          "pred": "white_elephant",
+          "score": 0.9712,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_cannon",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.2,
+          "pred": "white_elephant",
+          "score": 0.6978,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_elephant",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_elephant",
+          "score": 0.9561,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_elephant",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_elephant",
+          "score": 0.9904,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_elephant",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_rook",
+          "score": 0.9545,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_horse",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.2,
+          "pred": "white_horse",
+          "score": 0.9657,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_horse",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.2,
+          "pred": "white_horse",
+          "score": 0.9719,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_horse",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_horse",
+          "score": 0.9963,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_king",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_elephant",
+          "score": 0.9634,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_king",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_elephant",
+          "score": 0.9933,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_king",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_elephant",
+          "score": 0.9706,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_pawn",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.2,
+          "pred": "white_elephant",
+          "score": 0.963,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_pawn",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_pawn",
+          "score": 0.9782,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_pawn",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.2,
+          "pred": "white_rook",
+          "score": 0.9083,
+          "high_score_exact": false
+        },
+        {
+          "label": "white_rook",
+          "angle": 0.0,
+          "y_left_mm": 72.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.1,
+          "pred": "white_rook",
+          "score": 0.6138,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_rook",
+          "angle": 93.0,
+          "y_left_mm": 25.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.2,
+          "pred": "white_rook",
+          "score": 0.984,
+          "high_score_exact": true
+        },
+        {
+          "label": "white_rook",
+          "angle": 208.0,
+          "y_left_mm": 120.0,
+          "boxes_in_30mm": 1,
+          "x_bias_mm": 0.2,
+          "pred": "white_rook",
+          "score": 0.9472,
+          "high_score_exact": true
+        }
+      ],
+      "exact_rescued_vs_165": 7,
+      "exact_lost_vs_165": 1
+    }
+  }
+}

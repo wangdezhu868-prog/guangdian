@@ -1,0 +1,720 @@
+{
+  "source": "synthetic",
+  "description": "Injected fixtures only. Oracle tests target alignment, not prediction quality.",
+  "injected": {
+    "cruise_mm_s": 300.0,
+    "zero_tx_s": 1.5,
+    "delay_s": 0.1,
+    "deceleration_s": 0.4,
+    "post_tx_mm": 90.0,
+    "fixed_gap_mm": 186.0,
+    "sensor_to_ready_ms": 45.0,
+    "model_endpoint_error_mm": 10.0
+  },
+  "results": {
+    "ideal_fixed": {
+      "rejected": false,
+      "uncertainty_ms": 0.5,
+      "ref_missing": 0,
+      "missing_camera_seq": 0,
+      "clearance": {
+        "min_sample_mm": 185.99997234481407,
+        "time_s": 2.0,
+        "footprint_error_mm": 18.88475234678878,
+        "reserve_mm": 50.0,
+        "min_sample_minus_reserve_mm": 135.99997234481407,
+        "possible_contact_at_samples": false,
+        "conditional_margin_mm": 110.81521999802516,
+        "conditional_contact_not_excluded": false,
+        "max_simultaneous_gap_ms": 20.000000000000462,
+        "time_allowance_mm": 6.300000000000139
+      },
+      "speed": 299.99997488596586,
+      "from_tx": {
+        "start_s": 1.5,
+        "until_settled_s": 0.5,
+        "max_advance_mm": 90.00000685589293,
+        "max_abs_lateral_mm": 2.4677827703290813e-13,
+        "final_advance_mm": 90.00000685589293
+      },
+      "from_sensor": {
+        "start_s": 1.4,
+        "until_settled_s": 0.6000000000000001,
+        "max_advance_mm": 120.00002194914373,
+        "max_abs_lateral_mm": 1.8451456420298552e-13,
+        "final_advance_mm": 120.00002194914373
+      },
+      "velocity_error": {
+        "n": 9,
+        "q": {
+          "p50": 0.0002,
+          "p95": 0.0002,
+          "p99": 0.0002,
+          "max": 0.0002
+        }
+      }
+    },
+    "open_lateral": {
+      "rejected": false,
+      "uncertainty_ms": 0.5,
+      "ref_missing": 0,
+      "missing_camera_seq": 0,
+      "clearance": null,
+      "speed": 300.0000231030074,
+      "from_tx": {
+        "start_s": 1.5,
+        "until_settled_s": 0.5,
+        "max_advance_mm": 90.00000699373624,
+        "max_abs_lateral_mm": 2.1597557034163658e-13,
+        "final_advance_mm": 90.00000699373624
+      },
+      "from_sensor": {
+        "start_s": 1.4,
+        "until_settled_s": 0.6000000000000001,
+        "max_advance_mm": 119.99998370393399,
+        "max_abs_lateral_mm": 3.204048735260487e-13,
+        "final_advance_mm": 119.99998370393399
+      },
+      "velocity_error": {
+        "n": 9,
+        "q": {
+          "p50": 0.0001,
+          "p95": 0.0002,
+          "p99": 0.0002,
+          "max": 0.0002
+        }
+      }
+    },
+    "pixels": {
+      "rejected": false,
+      "uncertainty_ms": 0.5,
+      "ref_missing": 0,
+      "missing_camera_seq": 0,
+      "clearance": {
+        "min_sample_mm": 185.99997234481407,
+        "time_s": 2.0,
+        "footprint_error_mm": 18.88475234678878,
+        "reserve_mm": 50.0,
+        "min_sample_minus_reserve_mm": 135.99997234481407,
+        "possible_contact_at_samples": false,
+        "conditional_margin_mm": 110.81521999802516,
+        "conditional_contact_not_excluded": false,
+        "max_simultaneous_gap_ms": 20.000000000000462,
+        "time_allowance_mm": 6.300000000000139
+      },
+      "speed": 299.99997488596586,
+      "from_tx": {
+        "start_s": 1.5,
+        "until_settled_s": 0.5,
+        "max_advance_mm": 90.00000685589293,
+        "max_abs_lateral_mm": 2.4677827703290813e-13,
+        "final_advance_mm": 90.00000685589293
+      },
+      "from_sensor": {
+        "start_s": 1.4,
+        "until_settled_s": 0.6000000000000001,
+        "max_advance_mm": 120.00002194914373,
+        "max_abs_lateral_mm": 1.8451456420298552e-13,
+        "final_advance_mm": 120.00002194914373
+      },
+      "velocity_error": {
+        "n": 9,
+        "q": {
+          "p50": 0.0002,
+          "p95": 0.0002,
+          "p99": 0.0002,
+          "max": 0.0002
+        }
+      }
+    },
+    "dual_clock": {
+      "rejected": false,
+      "uncertainty_ms": 33.918473,
+      "ref_missing": 0,
+      "missing_camera_seq": 0,
+      "clearance": {
+        "min_sample_mm": 185.99997234481407,
+        "time_s": 2.012373561,
+        "footprint_error_mm": 18.88475234678878,
+        "reserve_mm": 50.0,
+        "min_sample_minus_reserve_mm": 135.99997234481407,
+        "possible_contact_at_samples": false,
+        "conditional_margin_mm": 90.76426909802521,
+        "conditional_contact_not_excluded": false,
+        "max_simultaneous_gap_ms": 19.999557000000223,
+        "time_allowance_mm": 26.350950900000065
+      },
+      "speed": 300.0066895688796,
+      "from_tx": {
+        "start_s": 1.5,
+        "until_settled_s": 0.512373561,
+        "max_advance_mm": 93.7154928088678,
+        "max_abs_lateral_mm": 2.9357400490089894e-12,
+        "final_advance_mm": 93.7154928088678
+      },
+      "from_sensor": {
+        "start_s": 1.4,
+        "until_settled_s": 0.6123735610000001,
+        "max_advance_mm": 123.71615042397832,
+        "max_abs_lateral_mm": 3.807858700058952e-12,
+        "final_advance_mm": 123.71615042397832
+      },
+      "velocity_error": {
+        "n": 9,
+        "q": {
+          "p50": 0.0067,
+          "p95": 0.0068,
+          "p99": 0.0068,
+          "max": 0.0068
+        }
+      }
+    },
+    "noise_loss": {
+      "rejected": false,
+      "uncertainty_ms": 33.918473,
+      "ref_missing": 9,
+      "missing_camera_seq": 11,
+      "clearance": {
+        "min_sample_mm": 183.42777175152224,
+        "time_s": 2.392365117,
+        "footprint_error_mm": 18.88475234678878,
+        "reserve_mm": 50.0,
+        "min_sample_minus_reserve_mm": 133.42777175152224,
+        "possible_contact_at_samples": false,
+        "conditional_margin_mm": 82.19220200473336,
+        "conditional_contact_not_excluded": false,
+        "max_simultaneous_gap_ms": 39.99911200000028,
+        "time_allowance_mm": 32.35081740000008
+      },
+      "speed": 300.08196319497006,
+      "from_tx": {
+        "start_s": 1.5,
+        "until_settled_s": 0.512373561,
+        "max_advance_mm": 93.92175685193155,
+        "max_abs_lateral_mm": 0.32145323128429143,
+        "final_advance_mm": 93.69378798418457
+      },
+      "from_sensor": {
+        "start_s": 1.4,
+        "until_settled_s": 0.6123735610000001,
+        "max_advance_mm": 123.93571378075589,
+        "max_abs_lateral_mm": 0.2950188005444862,
+        "final_advance_mm": 123.70774491300891
+      },
+      "velocity_error": {
+        "n": 9,
+        "q": {
+          "p50": 1.001,
+          "p95": 1.9629,
+          "p99": 2.378,
+          "max": 2.4818
+        }
+      }
+    },
+    "delayed_brake": {
+      "rejected": false,
+      "uncertainty_ms": 0.5,
+      "ref_missing": 0,
+      "missing_camera_seq": 0,
+      "clearance": {
+        "min_sample_mm": 149.99999265540293,
+        "time_s": 2.12,
+        "footprint_error_mm": 18.88475234678878,
+        "reserve_mm": 50.0,
+        "min_sample_minus_reserve_mm": 99.99999265540293,
+        "possible_contact_at_samples": false,
+        "conditional_margin_mm": 74.81524030861401,
+        "conditional_contact_not_excluded": false,
+        "max_simultaneous_gap_ms": 20.000000000000462,
+        "time_allowance_mm": 6.300000000000139
+      },
+      "speed": 299.99997488596586,
+      "from_tx": {
+        "start_s": 1.5,
+        "until_settled_s": 0.6200000000000001,
+        "max_advance_mm": 125.99998654530452,
+        "max_abs_lateral_mm": 2.6940772300766457e-13,
+        "final_advance_mm": 125.99998654530452
+      },
+      "from_sensor": {
+        "start_s": 1.4,
+        "until_settled_s": 0.7200000000000002,
+        "max_advance_mm": 156.00000163855532,
+        "max_abs_lateral_mm": 2.0714401017774196e-13,
+        "final_advance_mm": 156.00000163855532
+      },
+      "velocity_error": {
+        "n": 9,
+        "q": {
+          "p50": 0.0002,
+          "p95": 0.0002,
+          "p99": 0.0002,
+          "max": 0.0002
+        }
+      }
+    },
+    "contact": {
+      "rejected": false,
+      "uncertainty_ms": 0.5,
+      "ref_missing": 0,
+      "missing_camera_seq": 0,
+      "clearance": {
+        "min_sample_mm": -23.999979500841846,
+        "time_s": 2.0,
+        "footprint_error_mm": 18.88475234678878,
+        "reserve_mm": 50.0,
+        "min_sample_minus_reserve_mm": -73.99997950084185,
+        "possible_contact_at_samples": true,
+        "conditional_margin_mm": -99.18473184763076,
+        "conditional_contact_not_excluded": true,
+        "max_simultaneous_gap_ms": 20.000000000000462,
+        "time_allowance_mm": 6.300000000000139
+      },
+      "speed": 299.99997488596586,
+      "from_tx": {
+        "start_s": 1.5,
+        "until_settled_s": 0.5,
+        "max_advance_mm": 90.00000685589293,
+        "max_abs_lateral_mm": 2.4677827703290813e-13,
+        "final_advance_mm": 90.00000685589293
+      },
+      "from_sensor": {
+        "start_s": 1.4,
+        "until_settled_s": 0.6000000000000001,
+        "max_advance_mm": 120.00002194914373,
+        "max_abs_lateral_mm": 1.8451456420298552e-13,
+        "final_advance_mm": 120.00002194914373
+      },
+      "velocity_error": {
+        "n": 9,
+        "q": {
+          "p50": 0.0002,
+          "p95": 0.0002,
+          "p99": 0.0002,
+          "max": 0.0002
+        }
+      }
+    },
+    "hand": {
+      "rejected": false,
+      "uncertainty_ms": 0.5,
+      "ref_missing": 0,
+      "missing_camera_seq": 0,
+      "clearance": {
+        "min_sample_mm": 276.02823471105467,
+        "time_s": 2.74,
+        "footprint_error_mm": 18.88475234678878,
+        "reserve_mm": 50.0,
+        "min_sample_minus_reserve_mm": 226.02823471105467,
+        "possible_contact_at_samples": false,
+        "conditional_margin_mm": 200.84348236426575,
+        "conditional_contact_not_excluded": false,
+        "max_simultaneous_gap_ms": 20.000000000000462,
+        "time_allowance_mm": 6.300000000000139
+      },
+      "model": {
+        "1.2": {
+          "all_observations": {
+            "hold_mm": {
+              "n": 127,
+              "q": {
+                "p50": 175.0704,
+                "p95": 305.0631,
+                "p99": 310.6249,
+                "max": 311.1166
+              }
+            },
+            "cv_mm": {
+              "n": 127,
+              "q": {
+                "p50": 223.2377,
+                "p95": 354.9876,
+                "p99": 365.3913,
+                "max": 365.9725
+              }
+            },
+            "late": 0
+          },
+          "network_mm": {
+            "n": 16,
+            "q": {
+              "p50": 10.0,
+              "p95": 10.0,
+              "p99": 10.0,
+              "max": 10.0
+            }
+          },
+          "outside": 3,
+          "late": 0,
+          "missing_or_stale": 1,
+          "no_velocity": 0,
+          "matched": {
+            "network_mm": {
+              "n": 15,
+              "q": {
+                "p50": 10.0,
+                "p95": 10.0,
+                "p99": 10.0,
+                "max": 10.0
+              }
+            },
+            "hold_mm": {
+              "n": 15,
+              "q": {
+                "p50": 202.5962,
+                "p95": 308.7508,
+                "p99": 314.1836,
+                "max": 315.5418
+              }
+            },
+            "cv_mm": {
+              "n": 15,
+              "q": {
+                "p50": 241.6144,
+                "p95": 353.9637,
+                "p99": 384.5726,
+                "max": 392.2249
+              }
+            },
+            "network_minus_cv_mean_mm": -187.6196185053497
+          }
+        },
+        "3.0": {
+          "all_observations": {
+            "hold_mm": {
+              "n": 91,
+              "q": {
+                "p50": 211.4719,
+                "p95": 343.3452,
+                "p99": 346.6019,
+                "max": 347.0231
+              }
+            },
+            "cv_mm": {
+              "n": 91,
+              "q": {
+                "p50": 689.1896,
+                "p95": 1120.7041,
+                "p99": 1135.8334,
+                "max": 1137.9646
+              }
+            },
+            "late": 0
+          },
+          "network_mm": {
+            "n": 12,
+            "q": {
+              "p50": 10.0,
+              "p95": 10.0,
+              "p99": 10.0,
+              "max": 10.0
+            }
+          },
+          "outside": 7,
+          "late": 0,
+          "missing_or_stale": 1,
+          "no_velocity": 0,
+          "matched": {
+            "network_mm": {
+              "n": 11,
+              "q": {
+                "p50": 10.0,
+                "p95": 10.0,
+                "p99": 10.0,
+                "max": 10.0
+              }
+            },
+            "hold_mm": {
+              "n": 11,
+              "q": {
+                "p50": 219.6056,
+                "p95": 329.739,
+                "p99": 343.5663,
+                "max": 347.0231
+              }
+            },
+            "cv_mm": {
+              "n": 11,
+              "q": {
+                "p50": 697.3706,
+                "p95": 1088.9155,
+                "p99": 1138.2015,
+                "max": 1150.523
+              }
+            },
+            "network_minus_cv_mean_mm": -685.6455818579162
+          }
+        }
+      }
+    },
+    "late": {
+      "rejected": false,
+      "uncertainty_ms": 0.5,
+      "ref_missing": 0,
+      "missing_camera_seq": 0,
+      "clearance": {
+        "min_sample_mm": 276.02823471105467,
+        "time_s": 2.74,
+        "footprint_error_mm": 18.88475234678878,
+        "reserve_mm": 50.0,
+        "min_sample_minus_reserve_mm": 226.02823471105467,
+        "possible_contact_at_samples": false,
+        "conditional_margin_mm": 200.84348236426575,
+        "conditional_contact_not_excluded": false,
+        "max_simultaneous_gap_ms": 20.000000000000462,
+        "time_allowance_mm": 6.300000000000139
+      },
+      "model": {
+        "1.2": {
+          "all_observations": {
+            "hold_mm": {
+              "n": 127,
+              "q": {
+                "p50": 175.0704,
+                "p95": 305.0631,
+                "p99": 310.6249,
+                "max": 311.1166
+              }
+            },
+            "cv_mm": {
+              "n": 127,
+              "q": {
+                "p50": 223.2377,
+                "p95": 354.9876,
+                "p99": 365.3913,
+                "max": 365.9725
+              }
+            },
+            "late": 0
+          },
+          "network_mm": {
+            "n": 0,
+            "q": null
+          },
+          "outside": 3,
+          "late": 16,
+          "missing_or_stale": 0,
+          "no_velocity": 0,
+          "matched": {
+            "network_mm": {
+              "n": 0,
+              "q": null
+            },
+            "hold_mm": {
+              "n": 0,
+              "q": null
+            },
+            "cv_mm": {
+              "n": 0,
+              "q": null
+            },
+            "network_minus_cv_mean_mm": null
+          }
+        },
+        "3.0": {
+          "all_observations": {
+            "hold_mm": {
+              "n": 91,
+              "q": {
+                "p50": 211.4719,
+                "p95": 343.3452,
+                "p99": 346.6019,
+                "max": 347.0231
+              }
+            },
+            "cv_mm": {
+              "n": 91,
+              "q": {
+                "p50": 689.1896,
+                "p95": 1120.7041,
+                "p99": 1135.8334,
+                "max": 1137.9646
+              }
+            },
+            "late": 0
+          },
+          "network_mm": {
+            "n": 12,
+            "q": {
+              "p50": 10.0,
+              "p95": 10.0,
+              "p99": 10.0,
+              "max": 10.0
+            }
+          },
+          "outside": 7,
+          "late": 0,
+          "missing_or_stale": 1,
+          "no_velocity": 0,
+          "matched": {
+            "network_mm": {
+              "n": 11,
+              "q": {
+                "p50": 10.0,
+                "p95": 10.0,
+                "p99": 10.0,
+                "max": 10.0
+              }
+            },
+            "hold_mm": {
+              "n": 11,
+              "q": {
+                "p50": 219.6056,
+                "p95": 329.739,
+                "p99": 343.5663,
+                "max": 347.0231
+              }
+            },
+            "cv_mm": {
+              "n": 11,
+              "q": {
+                "p50": 697.3706,
+                "p95": 1088.9155,
+                "p99": 1138.2015,
+                "max": 1150.523
+              }
+            },
+            "network_minus_cv_mean_mm": -685.6455818579162
+          }
+        }
+      }
+    },
+    "hand_stress": {
+      "rejected": false,
+      "uncertainty_ms": 33.918473,
+      "ref_missing": 9,
+      "missing_camera_seq": 11,
+      "clearance": {
+        "min_sample_mm": 274.9749935459809,
+        "time_s": 2.772356673,
+        "footprint_error_mm": 18.88475234678878,
+        "reserve_mm": 50.0,
+        "min_sample_minus_reserve_mm": 224.9749935459809,
+        "possible_contact_at_samples": false,
+        "conditional_margin_mm": 173.73942379919202,
+        "conditional_contact_not_excluded": false,
+        "max_simultaneous_gap_ms": 39.99911200000028,
+        "time_allowance_mm": 32.35081740000008
+      },
+      "model": {
+        "1.2": {
+          "all_observations": {
+            "hold_mm": {
+              "n": 110,
+              "q": {
+                "p50": 171.0315,
+                "p95": 303.9461,
+                "p99": 308.9062,
+                "max": 309.1092
+              }
+            },
+            "cv_mm": {
+              "n": 110,
+              "q": {
+                "p50": 222.4626,
+                "p95": 351.0701,
+                "p99": 360.4484,
+                "max": 362.0253
+              }
+            },
+            "late": 0
+          },
+          "network_mm": {
+            "n": 16,
+            "q": {
+              "p50": 10.012,
+              "p95": 12.7624,
+              "p99": 12.9759,
+              "max": 13.0293
+            }
+          },
+          "outside": 3,
+          "late": 0,
+          "missing_or_stale": 16,
+          "no_velocity": 0,
+          "matched": {
+            "network_mm": {
+              "n": 0,
+              "q": null
+            },
+            "hold_mm": {
+              "n": 0,
+              "q": null
+            },
+            "cv_mm": {
+              "n": 0,
+              "q": null
+            },
+            "network_minus_cv_mean_mm": null
+          }
+        },
+        "3.0": {
+          "all_observations": {
+            "hold_mm": {
+              "n": 78,
+              "q": {
+                "p50": 217.2192,
+                "p95": 344.6313,
+                "p99": 346.6439,
+                "max": 346.955
+              }
+            },
+            "cv_mm": {
+              "n": 78,
+              "q": {
+                "p50": 694.3034,
+                "p95": 1126.8539,
+                "p99": 1136.1881,
+                "max": 1138.0481
+              }
+            },
+            "late": 0
+          },
+          "network_mm": {
+            "n": 12,
+            "q": {
+              "p50": 10.0085,
+              "p95": 12.8974,
+              "p99": 12.9797,
+              "max": 13.0003
+            }
+          },
+          "outside": 7,
+          "late": 0,
+          "missing_or_stale": 12,
+          "no_velocity": 0,
+          "matched": {
+            "network_mm": {
+              "n": 0,
+              "q": null
+            },
+            "hold_mm": {
+              "n": 0,
+              "q": null
+            },
+            "cv_mm": {
+              "n": 0,
+              "q": null
+            },
+            "network_minus_cv_mean_mm": null
+          }
+        }
+      }
+    },
+    "occlusion": {
+      "rejected": "own reference gap"
+    },
+    "missing_command": {
+      "rejected": "missing command heartbeat"
+    },
+    "shifted_anchor": {
+      "rejected": "own not bracketed"
+    },
+    "moved_dummy": {
+      "rejected": "stationary subject moved"
+    },
+    "drive_disabled": {
+      "rejected": "disabled feedback in powered run"
+    }
+  }
+}

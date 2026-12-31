@@ -1,0 +1,121 @@
+{
+  "synthetic": true,
+  "timing": {
+    "source": "synthetic",
+    "clock": "CLOCK_BOOTTIME",
+    "cameras": {
+      "front": {
+        "valid": 24,
+        "invalid": {},
+        "storage": {
+          "saved": 24
+        },
+        "rate_hz": 20.0,
+        "request_sequence_gaps": 0,
+        "estimated_missing_periods": 0,
+        "interval_ms": {
+          "p50": 50.0,
+          "p95": 50.0,
+          "p99": 50.0,
+          "max": 50.0
+        },
+        "receive_ms": {
+          "p50": 18.0,
+          "p95": 18.0,
+          "p99": 18.0,
+          "max": 18.0
+        },
+        "copy_ready_ms": {
+          "p50": 20.0,
+          "p95": 20.0,
+          "p99": 20.0,
+          "max": 20.0
+        },
+        "expired": 0
+      },
+      "rear": {
+        "valid": 22,
+        "invalid": {},
+        "storage": {
+          "saved": 22
+        },
+        "rate_hz": 18.2609,
+        "request_sequence_gaps": 2,
+        "estimated_missing_periods": 2,
+        "interval_ms": {
+          "p50": 50.0,
+          "p95": 100.0,
+          "p99": 100.0,
+          "max": 100.0
+        },
+        "receive_ms": {
+          "p50": 18.0,
+          "p95": 18.0,
+          "p99": 18.0,
+          "max": 18.0
+        },
+        "copy_ready_ms": {
+          "p50": 20.0,
+          "p95": 20.0,
+          "p99": 20.0,
+          "max": 20.0
+        },
+        "expired": 0
+      }
+    },
+    "pairs": {
+      "order": [
+        "front",
+        "rear"
+      ],
+      "count": 22,
+      "skew_limit_ms": 35.0,
+      "unmatched": {
+        "front": 2,
+        "rear": 0
+      },
+      "median_second_minus_first_ms": 8.0,
+      "abs_skew_ms": {
+        "p50": 8.0,
+        "p95": 8.0,
+        "p99": 8.0,
+        "max": 8.0
+      },
+      "older_copy_ready_ms": {
+        "p50": 28.0,
+        "p95": 28.0,
+        "p99": 28.0,
+        "max": 28.0
+      },
+      "stale_pair_count": 0,
+      "both_saved": 22
+    }
+  },
+  "front": {
+    "found": 24,
+    "rms_px": 0.1397241747619005,
+    "outer_px": {
+      "p50": 0.0779,
+      "p95": 0.49,
+      "p99": 0.8727,
+      "max": 1.0463
+    },
+    "fx": 478.70507727853965,
+    "k1": -0.1618670766259122,
+    "reject": []
+  },
+  "rear": {
+    "found": 22,
+    "rms_px": 0.13614602189027966,
+    "outer_px": {
+      "p50": 0.0957,
+      "p95": 0.3786,
+      "p99": 0.9408,
+      "max": 1.0399
+    },
+    "fx": 480.1105411851906,
+    "k1": -0.15950654213279172,
+    "reject": []
+  },
+  "replayed": 22
+}
