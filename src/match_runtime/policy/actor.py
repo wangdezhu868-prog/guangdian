@@ -36,10 +36,20 @@ class Actor:
         if z["schema"]!=1 or tuple(z["actions"])!=ACTIONS:
             raise ValueError("actor schema")
         self.w=np.array(z["weights"],np.float32)
+        self.family=np.asarray(z.get("family",[0.,0.]),np.float32)
+        if self.family.shape!=(2,) or not np.isfinite(self.family).all():
+            raise ValueError("invalid controller policy")
         self.gold=np.array(z["gold"],np.float32)
         if self.w.shape!=(FEATURES,len(ACTIONS)) or self.gold.shape!=(2,) or not (
                 np.isfinite(self.w).all() and np.isfinite(self.gold).all()):
             raise ValueError("invalid actor")
+
+    def controller(self,rng=None):
+        """Period option: whole294 (0) or its BR2 skill head without the forecast filter (1)."""
+        if rng is None:
+            return int(self.family.argmax())
+        p=np.exp(self.family-self.family.max(),dtype=np.float64)
+        return int(rng.choice(2,p=p/p.sum()))
 
     def select(self,features,mask,rng=None,golden=False):
         logits=self.gold if golden else features@self.w

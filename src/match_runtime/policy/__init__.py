@@ -4,11 +4,11 @@ import hashlib
 
 BASE = Path(__file__).resolve().parent
 ROLES = ("ppo","br2","br3","raid")
-TRAIN = 175_000_000
-HOLDOUT = {"random":181_000_000, "brake80":183_000_000}
+TRAIN = 177_000_000
+HOLDOUT = {"random":185_000_000, "brake80":187_000_000}
 RERACK = 500_000
-# 128 independent boards × four peers × two seats per domain.
-BOARDS = 128
+# 64 independent boards × four peers × two seats per domain.
+BOARDS = 64
 BUDGET = .30
 ACTIONS = (12,13,14,15)
 SEED = 314159

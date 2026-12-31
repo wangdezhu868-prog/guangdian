@@ -141,7 +141,8 @@ def bound_fixtures(folder,monkeypatch):
     monkeypatch.setattr(audit,"BOARDS",2)
     monkeypatch.setattr(audit,"BASE",folder)
     actor = dict(schema=1,actions=list(audit.ACTIONS),seed=audit.SEED,wheel_budget=audit.BUDGET,
-                 pool=[*audit.ROLES,"raid","raid","recall","self"],completed=4,transitions=[[1,1]]*4,
+                 pool=[*audit.ROLES,"raid","raid","recall","self"],completed=2,transitions=[[1,1,1]]*2,
+                 family=[0.,0.],parent="1"*64,
                  weights=[[0.]*4]*16,gold=[0.,0.])
     model = folder/"actor.json"
     model.write_text(json.dumps(actor),encoding="utf8")

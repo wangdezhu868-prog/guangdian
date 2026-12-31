@@ -17,13 +17,13 @@ if __name__=="__main__":
 import numpy as np
 import torch
 from . import ACTIONS, BASE, BOARDS, BUDGET, HOLDOUT, RERACK, ROLES, SEED, TRAIN, digest, signature
-from .actor import Actor, FEATURES, WEIGHTS
+from .actor import Actor, WEIGHTS
 from .options import Intervention
 from .simulation import play,setup
 
-RUN=BASE.parent/"runs"/"windows"
+RUN=BASE.parent/"runs"/"controller"
 POOL=(*ROLES,"raid","raid","recall","self")
-UPDATES=4
+UPDATES=2
 SIZE=24
 MAX_SHARD=64
 
@@ -51,7 +51,7 @@ def launch(actor,seed,count,domain,gold,training,calibration=None):
         r.update(seed=r["actual_seed"]-offset,arm="baseline" if i<half else "v3")
         if i in hook.events:
             r.update(hook.events[i])
-            if not gold and training:
+            if not gold and training and (False,i) in hook.options:
                 r["experience"]=[[f.tolist(),m.tolist(),int(k)] for f,m,k in hook.options[False,i].transitions]
     print("period",seed,gold,len(raw),round(monotonic()-start,1),
           Counter(r["health"] for r in raw),Counter(v for r in raw[half:] for v in r.get("choices",[r.get("action")])),flush=True)
@@ -90,13 +90,15 @@ def train_head(x,masks,acts,adv,prior):
 def update(model,regular,golden):
     r,g=regular["rows"],golden["rows"]
     n=len(r)//2
-    pool=[[],[]]
+    pool=[[],[],[]]
     for j in range(n):
         k=n+j
         if len({(v["seed"],v["side"],v["role"]) for v in (r[j],g[j],r[k],g[k])})!=1:
             raise RuntimeError("crossed pair")
         healthy=all(r[i]["valid"] and (r[i]["winner"]>=0 or g[i]["valid"]) for i in (j,k))
         delta=outcome(r[k],g[k])-outcome(r[j],g[j])
+        if healthy:
+            pool[2].append(([1.],[True,True],r[k]["family"],delta))
         if healthy and "experience" in r[k]:
             pool[0].extend((*xp,delta) for xp in r[k]["experience"])
         # Independently played reracks provide dense supervision even if no draw.
@@ -108,17 +110,27 @@ def update(model,regular,golden):
         raise RuntimeError("too few decisions")
     w=train_head(*zip(*pool[0]),model["weights"])
     gold=train_head(*zip(*pool[1]),[model["gold"]])[0]
-    return dict(model,weights=w,gold=gold,completed=model["completed"]+1,
+    family=train_head(*zip(*pool[2]),[model["family"]])[0]
+    print("controller",[(i,len(q),sum(q)) for i in (0,1)
+                         for q in [[v[-1] for v in pool[2] if v[2]==i]]],family,flush=True)
+    return dict(model,weights=w,gold=gold,family=family,completed=model["completed"]+1,
                 transitions=model["transitions"]+[list(map(len,pool))])
 
 
+TRANSFER="6421e3eaea72bfd5349b9e166b1594b89b64bd5f"
+PARENT="f5b4be8cb24a94313e7b85579f9a33460e4e22cc282bedef1b8cdafbf2828efb"
+
+
 def initial():
-    # Transfer the ordering of the two successful delivery options and relaxed
-    # gold from the archived experiments. All logits remain trainable.
-    params=np.zeros((FEATURES,len(ACTIONS)),dtype=np.float32)
-    params[0]=(.25,.35,0.,0.)
-    return dict(schema=1,actions=list(ACTIONS),weights=params.tolist(),gold=[.45,0.],
-                seed=SEED,pool=list(POOL),completed=0,transitions=[],wheel_budget=BUDGET)
+    """Warm-start from the committed four-round actor, never its evaluation rows."""
+    import subprocess
+    import hashlib
+    data=subprocess.check_output(["git","show",TRANSFER+":src/match_runtime/policy/actor.json"],
+                                 cwd=BASE,timeout=15)
+    if hashlib.sha256(data).hexdigest()!=PARENT:
+        raise RuntimeError("unexpected transfer model")
+    prev=json.loads(data)
+    return dict(prev,parent=PARENT,completed=0,transitions=[],family=[0.,0.])
 
 
 def train(folder):
@@ -146,6 +158,10 @@ def train(folder):
         save(dest,model)
     if not WEIGHTS.exists():
         save(WEIGHTS,model)
+    elif digest(WEIGHTS)==PARENT:
+        export=WEIGHTS.with_suffix(".export")
+        save(export,model)
+        export.replace(WEIGHTS)
     if json.loads(WEIGHTS.read_bytes())!=model:
         raise RuntimeError("export already exists with different weights")
 

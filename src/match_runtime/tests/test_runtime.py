@@ -86,3 +86,18 @@ def test_packet_expires_by_earlier_exposure_and_does_not_resume():
     assert wire(349*MS)[1]=="ok"
     assert wire(350*MS)==(control.ZERO,"expired")
     assert wire(351*MS)==(control.ZERO,"expired")
+
+
+def test_br2_receives_no_invented_position_and_stale_camera_stops():
+    from src.match_runtime.perception.native import Native,UNKNOWN
+    native = Native(0,False,direct_br2=True)
+    assert native.car.regular.action_filter is None
+    obs = dict(units="mm",frame="field",decision_ns=150*MS,start_ns=0,
+               time_s=.05,earliest_ns=50*MS,new_cam=True,opponent_xy=None,
+               pieces=[],detections=[],visible_regions_mm=[])
+    out = native.step(obs,(220.,1750.),.15)
+    assert out.kin==UNKNOWN and "radar" not in out.raw["sample_age_s"]
+    assert out.raw.get("decision_reason")!="tracker_timeout"
+    assert np.isfinite(out.native).all()
+    obs.update(new_cam=False,decision_ns=400*MS)
+    assert native.step(obs,(230.,1750.),.4).native==(0.,0.)

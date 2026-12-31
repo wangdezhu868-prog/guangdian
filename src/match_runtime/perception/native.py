@@ -58,16 +58,22 @@ class Native:
     The archive helper resolves the repo path independently of cwd, verifies the
     bundle SHA and loads the CPU weights before temporary extraction is removed.
     """
-    def __init__(self,side,golden,*,relaxed=True,fast_switch=False):
+    def __init__(self,side,golden,*,relaxed=True,fast_switch=False,direct_br2=False):
         from rival_vision.closed_loop import PACK as folder, Policy, models
         from strategy_v2.flow_stream import SensorLoop
         from strategy_v2.mini_push import PushSkillLibraryCPU
         from strategy_v2.whole294_live import WholePolicy
-        _check(side in (0,1) and all(type(v) is bool for v in (golden,relaxed,fast_switch)),
+        _check(side in (0,1) and all(type(v) is bool for v in (golden,relaxed,fast_switch,direct_br2)),
                "side must be 0/1 and options boolean")
         _check(folder/PACK.name==PACK and PACK.is_file(),"missing whole294 CPU bundle")
         with models() as root:
             self.car = WholePolicy(("red","white")[int(side)],record_only=True,models_root=root)
+        self.direct_br2 = direct_br2
+        if direct_br2:
+            # Exactly the frozen BR2 head that feeds the regulation planner.
+            # Remove the forecast veto for the entire period, never mid-push.
+            _check(self.car.regular.onnx_single is not None,"missing BR2")
+            self.car.regular.action_filter = None
         bot = self.car.sprint
         _check(bot.onnx_single is not None and bot.action_filter is None and
                self.car.setting=="observe","expected record-only golden PPO")
@@ -148,9 +154,10 @@ class Native:
         reason = None
         if earliest is None or now-earliest>=300*MS:
             reason = "no_fresh_camera"
-        elif not obs["pieces"] and kin==UNKNOWN:
+        elif not obs["pieces"] and kin==UNKNOWN and not (self.direct_br2 and not self.golden):
             reason = "no_field_observation"
-        elif skills.exec_skill<0 or skills.exec_phase>=WAYPOINTS:
+        elif (skills.exec_skill<0 or skills.exec_phase>=WAYPOINTS) and not (
+                self.direct_br2 and not self.golden and raw["action"]=="midfield_cruise"):
             reason = "no_waypoint"
         if raw["action"]=="stop" or reason:
             if raw["action"]!="stop":

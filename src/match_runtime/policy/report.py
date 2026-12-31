@@ -62,9 +62,11 @@ def _binding(folder=None, *, previous=None, fixture=False):
     _check(model.get("schema")==1 and model.get("actions")==list(ACTIONS) and
            model.get("seed")==SEED and model.get("wheel_budget")==BUDGET and
            model.get("pool")==[*ROLES,"raid","raid","recall","self"] and
-           model.get("completed")==len(model.get("transitions",[]))==4,
+           model.get("completed")==len(model.get("transitions",[]))==2 and
+           len(model.get("family",[]))==2 and _sha(model.get("parent")),
            "actor training metadata mismatch")
-    info = {k:model[k] for k in ("schema","actions","seed","pool","completed","transitions","wheel_budget")}
+    info = {k:model[k] for k in ("schema","actions","seed","pool","completed","transitions","wheel_budget",
+                                 "family","parent")}
     # Preserve the exact producer bytes, including CRLF, for ledger-only recounts.
     return dict(protocol=meta, protocol_json=raw.decode("utf8"), protocol_sha256=stamp, actor_metadata=info)
 
@@ -280,8 +282,9 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("folder", nargs="?", type=Path)
     parser.add_argument("--save", action="store_true")
+    parser.add_argument("--output", type=Path, default=OUTPUT)
     args = parser.parse_args()
-    results = report(args.folder, save=args.save)
+    results = report(args.folder, save=args.save, output=args.output)
     print("raw files verified" if args.folder else "ledger only (raw file hashes not checked)")
     print("domain group phase paired/starts baseline W/D/L v3 W/D/L delta_pp CI95_pp worst_excluded_pp")
     for domain, data in results["domains"].items():

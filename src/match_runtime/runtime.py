@@ -36,7 +36,8 @@ class Runtime:
         if not baseline and not golden:
             bank()  # Parse the frozen lookup before the first decision.
         use_gold = golden and not baseline and self.actor.select(None,[True,True],golden=True)==0
-        self.native = Native(side,golden,relaxed=use_gold,fast_switch=use_gold)
+        direct = not golden and not baseline and self.actor.controller()==1
+        self.native = Native(side,golden,relaxed=use_gold,fast_switch=use_gold,direct_br2=direct)
         self.options = None if golden or baseline else Options(side,self.actor)
         self.latest = None
 
@@ -94,6 +95,7 @@ class Runtime:
         chosen = p.chosen if p and len(p.transitions)>decisions else None
         active = NATIVE if p is None else p.planner.active_skill
         return dict(decision_ns=now_ns,reason=reason,request=(vx,vy),native=tuple(map(float,native)),
+                    controller="ppo" if self.golden else "br2" if self.native.direct_br2 else "whole294",
                     native_reason=raw.get("decision_reason"),native_skill=int(bot.skills.exec_skill),
                     proposal=chosen,offered=[] if chosen is None else [a for a,m in zip(ACTIONS,p.transitions[-1][1]) if m],
                     active=active,matched=0 if p is None else p.planner.batch.matched,

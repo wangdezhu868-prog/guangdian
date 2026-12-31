@@ -27,7 +27,21 @@ class Intervention:
         self.mirror=np.array([r=="self" for _,r,_ in env.rows])
         self.counters={}
         if not self.golden:
-            yield
+            # A period decision, before play. Mode -1 is the original
+            # passthrough of feint_motion._steer. It preserves BR2's own route,
+            # waypoint and switch semantics, including the late-game calls.
+            self.families={int(i):self.actor.controller(self.rng) for i in np.flatnonzero(self.learn)}
+            override=torch.zeros_like(g.code,dtype=torch.bool)
+            ids=[2*i+int(env.side[i]) for i,v in self.families.items() if v]
+            if self.actor.controller():
+                ids.extend(2*i+1-int(env.side[i]) for i in np.flatnonzero(self.mirror))
+            override[ids]=True
+            base=g.control
+            def control(*args):
+                mode,wing=base(*args)
+                return torch.where(override,-1,mode),wing
+            with patch.object(g,"control",control):
+                yield
             return
         for i in np.flatnonzero(self.learn):
             self.picks[i]=self.actor.select(None,[True,True],self.rng,True)
@@ -91,9 +105,11 @@ class Intervention:
                 self.events[int(i)]=dict(action=GOLD[v],inserted=int(inserted[i]),switches=int(switches[i]),
                                          blitz_ticks=int(blitz[i]))
         else:
+            for i,family in self.families.items():
+                self.events[i]=dict(family=family,choices=[])
             for (other,i),p in self.options.items():
                 if not other:
-                    self.events[int(i)]=dict(action=p.chosen,start=p.start,applied=p.changed,
+                    self.events[int(i)].update(action=p.chosen,start=p.start,applied=p.changed,
                                              protected=p.protected,matched=p.matches,
                                              choices=[ACTIONS[j] for _,_,j in p.transitions])
 
