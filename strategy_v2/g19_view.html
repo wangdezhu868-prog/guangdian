@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><title>金球两步决策复盘 · G19</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f0f3f1;--paper:#fff;--ink:#102d31;--muted:#546e70;--line:#d6e0dc;--soft:#e9f4f0;--bright:#0b6c5a;--gold:#ffd261;--heat:#a54424}
+body{margin:0;background:var(--bg);font:15px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+button,input,select{min-height:37px;border:1px solid var(--line);border-radius:8px;background:white;padding:6px 10px;font:inherit;color:inherit;min-width:0;max-width:100%}
+button,select,input[type=range]{cursor:pointer}
+button{font-weight:600;transition:background 110ms,border-color 110ms}
+button:hover:not(:disabled){border-color:#16715d;background:#edf7f3}
+button:disabled,input:disabled,select:disabled{cursor:default;opacity:.46}
+:focus-visible{outline:3px solid #c3831f;outline-offset:2px}
+button.primary,button.primary:hover:not(:disabled){background:var(--bright);color:white;border-color:var(--bright)}
+select,input[type=search]{width:100%}
+button.primary:hover{filter:brightness(1.18)}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(21px,3vw,29px);letter-spacing:1px;font-weight:700}
+h2{font-size:17px;font-weight:650}
+small,.help,.muted{font-size:13px;color:var(--muted)}
+.wrap{max-width:1440px;margin:auto;padding:0 28px}
+header{background:#112f32;color:white}
+.top,.between,.head,.badges,.line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.top{min-height:90px;padding-top:15px;padding-bottom:15px}
+.kicker{font:600 11px/1.4 "Segoe UI",sans-serif;letter-spacing:2.3px;color:#95d4c1}
+.banner{font-size:13px;color:#d0e8e3;max-width:610px}
+.banner b{color:var(--gold);margin-right:8px}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}
+.stat,.card,.bench,.controls,.tip{background:var(--paper);border:1px solid var(--line);border-radius:13px;min-width:0}
+.stat{padding:11px 17px}
+.stat b{font-size:23px;display:block;line-height:1.35;letter-spacing:.2px}
+.stat small{display:block}
+.stat .tail{font-size:13px;font-weight:500;margin-left:6px;color:var(--muted)}
+.main{display:grid;grid-template-columns:294px minmax(0,1fr);gap:15px;align-items:start}
+aside,.focus{min-width:0;display:grid;gap:12px}
+.card,.controls,.tip{padding:14px}
+.plain{font-size:13px;background:none;border:none;color:var(--bright);min-height:28px;padding:2px 5px}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:10px}
+label{display:grid;gap:3px;min-width:0;color:var(--muted);font-size:13px}
+label select,label input{font-size:14px;color:var(--ink)}
+.wide{grid-column:1/-1}
+.shortcut{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}
+.shortcut button{font-size:12px;padding:5px 8px;min-height:32px;background:#f4f8f6}
+.matrix{display:grid;grid-template-columns:36px repeat(3,minmax(0,1fr));gap:4px;align-items:center;margin:10px 0}
+.matrix>span{text-align:center;font-size:13px;color:var(--muted)}
+.matrix button{display:grid;gap:2px;position:relative;justify-items:center;align-content:center;height:52px;padding:4px 0;font-size:13px}
+.matrix button i{font-size:11px;line-height:1.2;font-style:normal;font-weight:500;color:var(--muted)}
+.matrix .ok{background:#e2f3ec;color:#086050}
+.matrix .warn i,.warn{color:var(--heat);font-weight:650}
+.matrix .chosen{outline:2px solid var(--bright);outline-offset:-2px}
+.matrix .chosen:focus-visible{box-shadow:0 0 0 3px #ffca60}
+.matrix .model:before{content:"";position:absolute;width:7px;height:7px;border-radius:50%;top:5px;right:5px;background:#e6a417}
+#follow{width:100%;font-size:14px}
+#planNote{margin:10px 0 0}
+#planNote b{color:#0a614f}
+.pick{display:grid;grid-template-columns:42px minmax(0,1fr) 42px;gap:8px}
+.pick button{font-size:19px;padding:0}
+.pick select{font-weight:650;background:#fff;height:42px}
+#case{font-size:14px}
+#empty{background:#fff;padding:32px;text-align:center;border:1px solid var(--line);border-radius:13px}
+#empty p{margin-bottom:10px}
+.duel{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bench{overflow:hidden}
+.head{padding:12px 14px 7px;font-size:14px}
+.bench .head h2{font-size:16px}
+.chip{border-radius:6px;background:#edf2f2;color:#314949;padding:3px 8px;font-size:13px;font-weight:650}
+.chip.win{background:#ddf4e9;color:#086250}
+.chip.loss{background:#fff0ea;color:#9d3c1c}
+.sub{padding:0 14px 8px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;justify-content:space-between;font-size:13px;color:var(--muted)}
+.board{padding:0 10px}
+.board svg{width:100%;height:auto;display:block;background:#e6eeeb;border-radius:7px}
+.foot{display:grid;gap:7px;padding:10px 14px 12px;font-size:13px}
+.foot .readout{display:flex;justify-content:space-between;gap:5px;align-items:center;flex-wrap:wrap}
+.readout b{font-weight:650}
+.flagLink{font-size:13px;border-color:#e8c8b7;background:#fff4ea;color:#95401d;padding:3px 6px;min-height:30px}
+.insight{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:14px;color:#315051;padding:11px 13px;background:var(--soft);border:1px solid #ccdfd8;border-radius:10px;flex-wrap:wrap}
+.insight b{color:var(--ink)}
+#reason{flex:1 1 330px}
+#proposals{font-size:13px;color:#275f55}
+.controls{padding:11px 15px}
+.track{display:grid;grid-template-columns:76px 35px minmax(40px,1fr) 35px 104px;align-items:center;gap:8px}
+.track button{padding:4px 5px}
+.track b{text-align:center;font-size:17px}
+input[type=range]{width:100%;margin:0;padding:0;accent-color:var(--bright);border:none;background:none}
+.keys{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.keys button{font-size:13px;min-height:34px;padding:3px 10px}
+.keys .at{border-color:var(--bright);background:#e8f5ef;color:var(--bright)}
+#timeHint{font-size:12px;color:var(--muted);margin-top:7px}
+.tip{font-size:13px;line-height:1.65;color:var(--muted)}
+.tip summary{cursor:pointer;color:var(--ink);font-size:14px;font-weight:650}
+.tip p{margin-top:7px}
+footer{margin:16px 0 24px;color:var(--muted);font-size:12px}
+#loading{margin:22px 0;padding:14px;background:#fff;border-radius:10px}
+[hidden]{display:none!important}
+@media(max-width:1100px){.wrap{padding-left:16px;padding-right:16px}.main{grid-template-columns:254px minmax(0,1fr)}.head,.sub{padding-left:10px;padding-right:10px}.banner{max-width:460px}.bench .head h2{font-size:15px}.matrix{grid-template-columns:30px repeat(3,minmax(0,1fr))}.card{padding:11px}.stat b{font-size:21px}}
+@media(max-width:910px){.main{display:flex;flex-direction:column;align-items:stretch}aside{grid-template-columns:1fr 1fr}.banner{max-width:100%}.top{gap:5px}.stat{padding:9px 11px}.summary{gap:7px}.stat .tail{display:block;margin-left:0;font-size:12px}.wrap{padding-left:12px;padding-right:12px}.focus{gap:10px}.top{padding-top:13px;padding-bottom:13px}}
+@media(max-width:630px){.wrap{padding-left:10px;padding-right:10px}.summary{grid-template-columns:repeat(2,minmax(0,1fr));margin:10px 0}.stat b{font-size:20px}.stat small{font-size:12px}.stat .tail{display:inline;margin-left:5px}.main,aside,.duel{gap:10px}aside{grid-template-columns:minmax(0,1fr)}.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.duel{grid-template-columns:minmax(0,1fr)}.matrix{grid-template-columns:44px repeat(3,minmax(0,1fr));margin:6px 0}.matrix button{height:44px;gap:0}.matrix button i{font-size:11px}.shortcut button{min-height:35px}.head{padding-top:10px}.track{grid-template-columns:55px 30px minmax(0,1fr) 30px 79px;gap:5px}.track b{font-size:14px}.controls{padding:10px}.track button{font-size:14px}.keys button{padding:4px 7px}.pick{grid-template-columns:34px minmax(0,1fr) 34px;gap:4px}.pick select{font-size:13px}.card{padding:11px}.top{padding-top:11px;padding-bottom:10px}.banner{font-size:12px}#filtersTitle{cursor:pointer}#toggle{display:inline}.shortcut{margin-top:5px}.filters.collapsed{display:none}#planNote{margin-top:7px}}
+@media(min-width:631px){#toggle,#toggleRoutes{display:none}}
+@media(max-width:630px){.routes.collapsed{display:none}.controls{position:sticky;top:0;z-index:2;box-shadow:0 2px 7px #1739320d}.keys{gap:4px}.keys button{font-size:12px;padding:4px 6px}.insight{gap:3px}.controls #timeHint{line-height:1.3}.pick{scroll-margin-top:10px}.filters label select,.filters label input,.pick select{font-size:16px}}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
+</style></head>
+<body>
+<header><div class="wrap top">
+ <div><div class="kicker">G19　/　M294　·　GOLDEN GOAL</div><h1>换线之后，继续还是让开？</h1></div>
+ <p class="banner"><b>训练记录回看</b>全部起点都已在第 3 秒执行 G18 换线。路线建议来自按棋阵分组的四折预测。模型在这批结果中选出，胜负不能代表新棋阵盲测。</p>
+</div></header>
+<main class="wrap">
+<div id="loading" role="status">正在解压本地轨迹…</div>
+<div id="app" hidden>
+<section class="summary" aria-label="当前筛选内的折外推荐汇总">
+<div class="stat"><small>筛选起点 / 401 局</small><b id="n"></b></div>
+<div class="stat"><small>胜局 · G18 → 折外建议</small><b id="wins"></b></div>
+<div class="stat"><small>我方有预警的局数</small><b id="flags"></b></div>
+<div class="stat"><small>折外救回 / 丢胜</small><b id="flips"></b></div>
+</section>
+<div class="main">
+<aside>
+<section class="card">
+<div class="between"><h2 id="filtersTitle">筛选起点</h2><div><button id="toggle" class="plain" aria-expanded="false">展开</button><button class="plain" id="reset">重置</button></div></div>
+<div class="filters collapsed" id="filters">
+<label>物理环境<select id="domain"><option value="">全部环境</option><option value="0">标准</option><option value="1">扰动</option></select></label>
+<label>起点来源<select id="source"><option value="">全部来源</option><option value="0">G18 专项</option><option value="1">整场赛程</option></select></label>
+<label>我方执色<select id="side"><option value="">红白双方</option><option value="0">执红</option><option value="1">执白</option></select></label>
+<label>对手控制器<select id="role"><option value="">全部对手</option><option value="ppo">PPO</option><option value="br2">BR2</option><option value="br3">BR3</option><option value="raid">RAID</option></select></label>
+<label class="wide">折外对照<select id="effect">
+<option value="">全部结果</option><option value="plus">由非胜变胜</option><option value="minus">丢掉胜局</option><option value="off">预警消失</option><option value="on">新增预警</option><option value="recheck">第 2 步改变计划</option><option value="all9">九路中有不同胜负</option></select></label>
+<label class="wide">棋阵或固定编号<input id="find" type="search" placeholder="例如 38900052 或 #203" autocomplete="off"></label>
+</div>
+<div class="shortcut" aria-label="典型案例"><button data-case="203">#203 保胜</button><button data-case="20">#20 新风险</button><button data-case="147">#147 改计划</button></div>
+</section>
+<section class="card" id="choices">
+<div class="between"><h2>选一条对照路线</h2><button class="plain" id="toggleRoutes" aria-expanded="false" aria-controls="routes">展开九路</button></div>
+<div class="routes collapsed" id="routes">
+<div class="help">行 3.60 秒，列 4.80 秒。黄点为折外建议。</div>
+<div class="matrix" id="matrix"></div>
+<button class="primary" id="follow">回到折外建议</button>
+</div>
+<div class="help" id="planNote"></div>
+</section>
+</aside>
+<section class="focus">
+<div id="empty" hidden><p>没有符合条件的起点。可清空搜索或重置筛选。</p><button id="clear">查看全部</button></div>
+<div class="pick"><button id="back" aria-label="上个起点">‹</button><select id="row" aria-label="选择起点"></select><button id="ahead" aria-label="下个起点">›</button></div>
+<div class="insight" id="insight"><span id="reason"></span><span id="proposals"></span></div>
+<div class="controls" id="controls">
+<div class="track">
+<button id="play" class="primary">播放</button><button id="prev" aria-label="上一拍">◀</button>
+<input type="range" id="seek" min="0" step="1" aria-label="查看时刻"><button id="next" aria-label="下一拍">▶</button>
+<b id="time"></b>
+</div>
+<div class="keys">
+<button data-t="20">3.00 换线</button><button data-t="24">3.60 首选</button><button data-t="32">4.80 复判</button><button data-t="47">7.05 秒</button><button data-t="401">终局</button>
+</div>
+<div id="timeHint"></div>
+</div>
+<div class="duel" id="duel"><article class="bench" id="a"></article><article class="bench" id="b"></article></div>
+<details class="tip"><summary>如何读回放与预警</summary>
+<p>两边来自相同开局。左图为 G18 换线后不加新干预，右图为九条已实跑路线中的一条。每条都从开局运行到首球或 60 秒。原路线已包含 G18，不能与原 PPO 混用。每局均保留当时的对手实时控制。</p>
+<p>上方统计始终用选出的模型在四折留出棋阵上的建议。训练阶段还比较过多种模型，这些数字不提供独立胜率结论。“整场赛程”仅标识棋阵来源，包括常规赛未打平的场次。“改计划”只包括仍能执行第二步的情况。</p>
+<p>“继续”保留原执行器，“减速”最多 4 拍将高于 380 毫米每秒的指令限制到 325，“让线”最多横移 2 拍。失去新鲜观测、近墙、原避让等情况可能保留原指令。实改拍数比较本路线同一时刻干预前后的输出，与左图命令并非同一含义。</p>
+<p>画面取命令发出前的真实仿真快照，以毫米取整。车内标我或对，圆棋中为分值。青色为我方过去位置，灰色为对方。没有补帧，早终局的画面固定在首球位置。7.05 秒后只补入有预警的离散节点和终局，自动播放止于 7.05 秒。若一方已经结束，另一方仍可继续。</p>
+<p>“首次预警”取我方累计计数第一次上升的拍末。例，3.60 秒的预警来自前一拍或更早的接近过程，不能归因于刚在 3.60 秒下发的动作。仿真采用 309 毫米门槛，预警不等同于现场判罚。对手指令只用于事后解释，指令变化不能证明对手意图。</p>
+</details>
+</section>
+</div>
+<footer id="footer"></footer>
+</div>
+</main>
+<script>
+'use strict';
+const db=__PAYLOAD__;
+const el=k=>document.getElementById(k), set=(k,v)=>{el(k).textContent=v}, val=k=>el(k).value;
+const names=['继续','减速','让线'],res=['我方胜','对方胜','同时得分','未进球'],type=['冲撞','持续顶推','僵持'];
+const plan=k=>names[Math.floor(k/3)]+' → '+names[k%3],win=p=>p.result===0,risk=p=>p.first>=0;
+const delta=r=>Number(win(r.paths[r.cv]))-Number(win(r.paths[0]));
+const flag=r=>Number(risk(r.paths[r.cv]))-Number(risk(r.paths[0]));
+const sec=t=>(t*.15).toFixed(2),diff=x=>x>0?'+'+x:String(x),role=r=>r.role.toUpperCase(),side=r=>r.side?'白':'红';
+const effects={plus:r=>delta(r)>0,minus:r=>delta(r)<0,off:r=>flag(r)<0,on:r=>flag(r)>0,recheck:r=>r.pre!==r.cv&&r.paths[r.cv].live[1],all9:r=>r.paths.some(x=>win(x)!==win(r.paths[0]))};
+let frames,subset=[],current=null,branch=0,clock=null;
+function cards(){
+ const count=f=>subset.filter(f).length,n=subset.length,boards=new Set(subset.map(x=>x.board)).size;
+ const badge=(k,x,y)=>el(k).innerHTML=x+'<span class="tail">'+y+'</span>';
+ const audit=(k,f)=>{let a=count(x=>f(x.paths[0])),b=count(x=>f(x.paths[x.cv]));badge(k,a+' → '+b,'净变 '+diff(b-a))};
+ badge('n',n,boards+' 阵');audit('wins',win);audit('flags',risk);
+ badge('flips',count(effects.plus)+' / '+count(effects.minus),'局');
+}
+function refresh(id,force=false){
+ stop();
+ const q=val('find').trim(),filters=[['domain','noise'],['source','source'],['role','role'],['side','side']];
+ subset=db.rows.filter(r=>filters.every(([k,v])=>!val(k)||val(k)===String(r[v]))&&(!val('effect')||effects[val('effect')](r))&&
+   (!q||(q[0]==='#'?String(r.id)===q.slice(1):String(r.board).includes(q)||String(r.id)===q)));
+ cards();
+ const pick=el('row');
+ pick.replaceChildren();
+ for(const r of subset)pick.add(new Option('#'+r.id+'  ·  '+r.board+'  ·  '+role(r)+'  ·  '+side(r)+'  ·  '+(r.noise?'扰动':'标准'),r.id));
+ const ok=subset.length>0;
+ for(const k of ['choices','insight','controls','duel'])el(k).hidden=!ok;
+ el('empty').hidden=ok;
+ for(const k of ['back','ahead','row'])el(k).disabled=!ok;
+ if(!ok){current=null;return}
+ if(subset.some(x=>x.id===id))pick.value=id;
+ else if(!force&&current&&subset.some(x=>x.id===current.id))pick.value=current.id;
+ openCase();
+}
+function reset(id=203){
+ for(const k of ['domain','source','side','role','effect','find'])el(k).value='';
+ refresh(id,true);
+}
+function openCase(){
+ stop();
+ current=db.rows[+val('row')-1];
+ branch=current.cv;
+ el('seek').max=current.ticks.length-1;
+ el('seek').value=current.ticks.indexOf(32);
+ el('back').disabled=el('row').selectedIndex===0;
+ el('ahead').disabled=el('row').selectedIndex===subset.length-1;
+ compare();
+}
+function compare(){
+ const r=current,p=r.paths[branch],base=r.paths[0],cv=r.paths[r.cv];
+ const cell=(q,j)=>'<button data-path="'+j+'" aria-pressed="'+(j===branch)+'" aria-label="'+plan(j)+'，'+res[q.result]+'，'+(risk(q)?'有预警':'无预警')+'" class="'+
+  [win(q)?'ok':'',j===branch?'chosen':'',j===r.cv?'model':'',risk(q)?'warn':''].join(' ')+'">'+['胜','负','同进','未进'][q.result]+'<i>'+(risk(q)?'预警':'无警')+'</i></button>';
+ let m='<span>↓ →</span>'+names.map(x=>'<span>'+x+'</span>').join('');
+ for(let i=0;i<3;i++)m+='<span>'+names[i]+'</span>'+r.paths.slice(3*i,3*i+3).map((q,j)=>cell(q,i*3+j)).join('');
+ el('matrix').innerHTML=m;
+ el('follow').disabled=branch===r.cv;
+ const p2=!cv.live[1]?'第二步前已终局':r.pre===r.cv?'第二步保持原计划':'第二步改为'+names[r.cv%3];
+ el('planNote').innerHTML='折外预案 <b>'+plan(r.pre)+'</b>。'+p2+'。上方统计始终按折外建议汇总。';
+ const desc=win(base)===win(p)?(win(p)?'两条路线均赢':'两条路线均未赢'):(win(p)?'救回一局':'丢掉胜局');
+ const warn=risk(base)===risk(p)?(risk(p)?'均有预警':'均无预警'):(risk(p)?'新增预警':'预警消失');
+ const outcome=branch?desc+'，'+warn:'两边均为 G18 原路线';
+ const what=t=>t<0?'无变化':'在 '+sec(t)+' 秒首次不同';
+ el('reason').innerHTML='<b>'+outcome+'</b>。'+(branch?'对照两路指令，我方'+what(p.ours)+'，对手'+what(p.theirs)+'。':'点选其他格可看干预结果。');
+ set('proposals',(branch===r.cv?'折外推荐':'手动查看')+'　'+plan(branch));
+ draw();
+}
+function packet(k,i){
+ const at=current.offset+(k*current.ticks.length+i)*db.cols;
+ return frames.subarray(at,at+db.cols);
+}
+function field(r,k,f,i){
+ const colors=['#d94737','#fbfcff'];
+ let shape='<svg role="img" aria-label="两车与三十二枚棋子的仿真位置" viewBox="-10 -10 3020 2020">'+
+ '<rect width="3000" height="2000" fill="#e6efeb" stroke="#6c8c86" stroke-width="16"/>';
+ for(let x=500;x<3000;x+=500)shape+='<path d="M'+x+' 0v2000" stroke="#ccdbd5" stroke-width="5"/>';
+ for(let y=500;y<2000;y+=500)shape+='<path d="M0 '+y+'h3000" stroke="#ccdbd5" stroke-width="5"/>';
+ shape+='<path d="M1500 0v2000" stroke="#85a39b" stroke-width="8" stroke-dasharray="35 32"/>';
+ for(let j=0;j<2;j++){
+   shape+='<rect x="'+(j*2600)+'" y="700" width="400" height="600" fill="'+(j?'#f8fbff':'#f6d9d3')+'" stroke="'+(j?'#8ba3b8':'#d78f85')+'" stroke-width="10"/>';
+ }
+ if(r.ticks[i]<=47){
+  for(let j=0;j<2;j++){
+    let pts=[];
+    for(let z=0;z<=i;z++){const a=packet(k,z);if(!a[0])break;pts.push(a[1+j*2]+','+a[2+j*2])}
+    if(pts.length>1)shape+='<polyline points="'+pts.join(' ')+'" fill="none" stroke="'+(j===r.side?'#0b8a77':'#677985')+'" stroke-width="19" stroke-linejoin="round" stroke-dasharray="28 15" opacity=".77"/>';
+  }
+ }
+ for(let j=0;j<2;j++){
+   const x=f[1+2*j],y=f[2+2*j],mine=j===r.side;
+   shape+='<rect class="robot" x="'+(x-147)+'" y="'+(y-147)+'" width="294" height="294" rx="18" fill="'+colors[j]+'" stroke="'+(mine?'#076f5c':'#475864')+'" stroke-width="'+(mine?26:14)+'"/>'+
+   '<text x="'+x+'" y="'+(y+42)+'" text-anchor="middle" font-size="116" font-weight="700" fill="'+(j?'#223c4a':'white')+'">'+(mine?'我':'对')+'</text>';
+ }
+ for(let j=0;j<32;j++){
+   const x=f[5+2*j],y=f[6+2*j],c=r.colors[j]-1;
+   shape+='<circle class="disc" cx="'+x+'" cy="'+y+'" r="33.5" fill="'+colors[c]+'" stroke="#2e4649" stroke-width="6"><title>'+(c?'白':'红')+'棋 · '+r.values[j]+' 分 · ('+x+', '+y+') mm</title></circle>'+
+    '<text aria-hidden="true" pointer-events="none" x="'+x+'" y="'+(y+13)+'" font-size="'+(r.values[j]>9?32:40)+'" font-weight="700" text-anchor="middle" fill="'+(c?'#203442':'white')+'">'+r.values[j]+'</text>';
+ }
+ return shape+'</svg>';
+}
+const eventText=v=>v.map((n,j)=>n?type[j]+(n>1?' × '+n:''):'').filter(Boolean).join('、');
+function display(name,k,i){
+ const r=current,t=r.ticks[i],q=r.paths[k],f=packet(k,i),end=f[0]===0;
+ const first=q.first,arrived=first>=0&&t>=first;
+ const title=name==='a'?'A　G18 原路线':'B　'+plan(k);
+ const alert=first<0?'<span>全局无我方预警</span>':'<button class="flagLink" data-flag="'+first+'">首警 '+sec(first)+' 秒 · '+eventText(q.hit)+' ↗</button>';
+ const moment=end?'终局位置':(sec(t)+' 秒 · 我方 '+f[1+2*r.side]+'，'+f[2+2*r.side]+' mm');
+ const marks=q.count.reduce((a,b)=>a+b,0);
+ const requested=[Math.floor(k/3),k%3];
+ const action=[0,1].map(j=>!q.live[j]?'已结束':q.move[j]?'实改 '+q.move[j]+' 拍':q.act[j]?'指令未改':requested[j]?'请求未通过':'继续').join(' / ');
+ const command=(idx)=>'('+f[idx]+', '+f[idx+1]+')';
+ const commands=end?'终局已定，画面冻结':'速度请求　我 '+command(69)+'　对 '+command(71)+' mm/s';
+ const warnings=arrived?'累计 '+(f[73]+f[74]+f[75])+' / '+marks+' 次':'';
+ const stage=first<=24?'第一步下令前已有预警':first<=32?'第二步下令前已有预警':'第二步后首次预警';
+ const label=q.result===0?'win':q.result===1?'loss':'';
+ el(name).innerHTML='<div class="head"><h2>'+title+'</h2><span class="chip '+label+'">'+res[q.result]+'　'+q.pts[0]+' 比 '+q.pts[1]+'</span></div>'+
+  '<div class="sub"><span>'+moment+'</span><span>终局 '+q.secs.toFixed(3)+' 秒</span></div>'+
+  '<div class="board">'+field(r,k,f,i)+'</div><div class="foot">'+
+  '<div class="readout">'+alert+'<b class="warn">'+warnings+'</b></div>'+
+  '<div class="muted">'+commands+'</div>'+
+  '<div class="readout"><span>两次干预</span><b>'+action+'</b></div>'+
+  (first>=0?'<div class="muted">'+stage+'。全程'+eventText(q.count)+'</div>':'')+'</div>';
+ el(name).dataset.branch=k;
+ el(name).dataset.tick=t;
+ el(name).dataset.state=end?'end':'live';
+}
+function draw(){
+ if(!current)return;
+ let i=+val('seek'),t=current.ticks[i];
+ el('prev').disabled=i===0;
+ el('next').disabled=i===current.ticks.length-1;
+ set('time',t===401?'终局':sec(t)+' 秒');
+ set('timeHint',t===401?'两路各自停止时的真实位置，比分均按我方在前。':t>47?'7.05 秒以后只采样九条路线中出现首次预警的时刻。':'每拍 0.15 秒，取下令前位置。终局比分按我方在前。');
+ for(const btn of document.querySelectorAll('[data-t]'))btn.classList.toggle('at',+btn.dataset.t===t);
+ display('a',0,i);
+ display('b',branch,i);
+}
+function stop(){
+ if(clock!==null){clearInterval(clock);clock=null}
+ set('play','播放');
+}
+function jump(t){
+ stop();
+ if(!current)return;
+ let i=current.ticks.indexOf(t);
+ if(i<0)return;
+ el('seek').value=i;
+ draw();
+}
+function step(n){
+ stop();
+ el('seek').value=+val('seek')+n;
+ draw();
+}
+function play(){
+ if(clock!==null){stop();return}
+ if(!current)return;
+ if(current.ticks[+val('seek')]>=47)jump(20);
+ set('play','暂停');
+ clock=setInterval(()=>{
+   el('seek').value=+val('seek')+1;
+   draw();
+   if(current.ticks[+val('seek')]>=47)stop();
+ },150);
+}
+function move(n){
+ const ix=el('row').selectedIndex+n;
+ if(ix>=0&&ix<subset.length){el('row').selectedIndex=ix;openCase()}
+}
+async function start(){
+ const z=Uint8Array.from(atob(db.frames),ch=>ch.charCodeAt(0));
+ db.frames=null;
+ const raw=await new Response(new Blob([z]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ frames=new Int16Array(raw);
+ if(frames.length!==db.size||db.rows.length!==401)throw Error('归档不完整');
+ ['domain','source','side','role','effect'].forEach(k=>el(k).onchange=()=>refresh());
+ el('find').oninput=()=>refresh();
+ el('row').onchange=openCase;
+ el('reset').onclick=()=>reset();
+ el('clear').onclick=()=>reset();
+ el('toggle').onclick=()=>{
+   const collapsed=el('filters').classList.toggle('collapsed');
+   el('toggle').setAttribute('aria-expanded',String(!collapsed));
+   set('toggle',collapsed?'展开':'收起');
+ };
+ el('filtersTitle').onclick=()=>{if(innerWidth<=630)el('toggle').click()};
+ el('toggleRoutes').onclick=()=>{
+   const collapsed=el('routes').classList.toggle('collapsed');
+   el('toggleRoutes').setAttribute('aria-expanded',String(!collapsed));
+   set('toggleRoutes',collapsed?'展开九路':'收起九路');
+ };
+ for(const b of document.querySelectorAll('[data-case]'))b.onclick=()=>reset(+b.dataset.case);
+ el('matrix').onclick=e=>{const b=e.target.closest('button');if(!b)return;stop();branch=+b.dataset.path;compare();el('matrix').querySelector('[data-path="'+branch+'"]').focus({preventScroll:true})};
+ el('follow').onclick=()=>{stop();branch=current.cv;compare()};
+ el('back').onclick=()=>move(-1);
+ el('ahead').onclick=()=>move(1);
+ el('prev').onclick=()=>step(-1);
+ el('next').onclick=()=>step(1);
+ el('seek').oninput=()=>{stop();draw()};
+ el('play').onclick=play;
+ for(const b of document.querySelectorAll('[data-t]'))b.onclick=()=>jump(+b.dataset.t);
+ el('duel').onclick=e=>{const b=e.target.closest('[data-flag]');if(b)jump(+b.dataset.flag)};
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+ set('footer','本地训练复盘 · 401 个起点 · 111 个棋阵 · 3,609 条完整仿真路线 · 折外建议来自 '+(db.choice==='forest'?'ExtraTrees':db.choice)+' · 不含新阵盲测');
+ const link=new URLSearchParams(location.hash.slice(1));
+ reset(+link.get('case')||203);
+ if(link.has('plan')&&/^[012]{2}$/.test(link.get('plan'))){
+   const a=link.get('plan');branch=3*Number(a[0])+Number(a[1]);compare()
+ }
+ if(link.has('tick'))jump(+link.get('tick'));
+ el('loading').hidden=true;el('app').hidden=false;el('app').dataset.ready='1';
+}
+start().catch(e=>{set('loading','无法读取离线轨迹，请用支持 gzip 解压的新版浏览器打开。'+e.message);console.error(e)});
+</script></body></html>

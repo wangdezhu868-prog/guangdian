@@ -1,0 +1,15 @@
+from screen import *
+with sync_playwright() as p:
+    browser=launch(p)
+    page=page_for(browser,1366,768)
+    snap(page,'wide')
+    page.set_viewport_size({'width':390,'height':844})
+    snap(page,'mobile')
+    page.locator('.mode').click()
+    snap(page,'mobileSetup')
+    page.keyboard.press("Escape")
+    page.set_viewport_size({'width':854,'height':390})
+    snap(page,'small')
+    page.set_viewport_size({'width':1920,'height':1080})
+    snap(page,'screen')
+    browser.close()

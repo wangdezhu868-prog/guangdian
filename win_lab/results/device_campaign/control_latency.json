@@ -1,0 +1,23 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "policy": "switch_gate_race",
+  "repeats_each": 48,
+  "units": "ms",
+  "clock": "host wall clock, through synchronous transfer of command and expert",
+  "workload": "cached camera packets; force a new plan every call; no image inference",
+  "control_period_ms": 150,
+  "tracks": {
+    "0": {
+      "p50_ms": 0.32429999113082886,
+      "p95_ms": 0.5440999865531921
+    },
+    "8": {
+      "p50_ms": 0.4036000072956085,
+      "p95_ms": 0.6283000111579895
+    },
+    "32": {
+      "p50_ms": 0.4401000142097473,
+      "p95_ms": 0.6184999942779541
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "seed": 9137,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.13.0+cu126",
+  "params": 775959,
+  "batch": 40,
+  "epochs": 5,
+  "inputs": {
+    "mixtrain": "5eddb0fe2fa1c622034520e3252d3635eaf904a83121c797a0c352f31301af85",
+    "near_train": "9ccd5258f913a82a16c999e3ca71d84e3ac27dcb38e15a58a17115b73b67262b",
+    "mixval": "8bb36b0eebfb20eda77bd4487eae4414e6e4bcab4145a595f78762a77da6d54a",
+    "near_val": "106d29c5f7bc15e9a6dfe842b39fb021d61388aacbf4cd7a71a68457aab2054f",
+    "base": "b3efaca00b45ab63ef790d865821f0b6b81d3e3c0c2f4aef5edc56be86136918"
+  },
+  "threshold": 0.45,
+  "train": 4000,
+  "val": 640,
+  "records": [
+    [
+      1.4051399230957031,
+      1.6662706136703491
+    ],
+    [
+      1.1673132181167603,
+      1.6114397048950195
+    ],
+    [
+      1.016438364982605,
+      1.5690239667892456
+    ],
+    [
+      0.9020635485649109,
+      1.564504623413086
+    ],
+    [
+      0.8247971534729004,
+      1.5716280937194824
+    ]
+  ],
+  "selection": "minimum mixed validation loss",
+  "selected": 4,
+  "seconds_train": 83.84,
+  "gap": 9.059906005859375e-06,
+  "hashes": {
+    "foot.onnx": "08cf46290c370caff35ae90adc5ceb8e75516613b3c18a3696be9ecccbcce8d6",
+    "best.pt": "a72d88af7b29f36205e5e3989a700c88087e053a1a6672b7f67b0c5f79d8792c"
+  }
+}

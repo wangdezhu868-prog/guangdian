@@ -1,0 +1,40 @@
+{
+  "weights": "fda034d6c75ced23bb790947e138ffb6a294177053ea881142746ceb41ca69a7",
+  "source": "e79b56aa991e7221c73720f86b4c76d95cb077d16b6aaea69c5d382e7c6fab18",
+  "data": "0f438b2ed9636d97055c9fe7f9be18cf43a0c9156595eb5a501689b339c4e93b",
+  "features": "2ab13bc4e60a8857dd9f23a6c63254da09099912b05a1beb352931d1927d7638",
+  "train": 3094,
+  "val": 800,
+  "error": 2.220446049250313e-16,
+  "sklearn": "1.6.1",
+  "params": {
+    "bootstrap": false,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": 11,
+    "max_features": 0.4,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 16,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 192,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 204,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "n": 295,
+  "columns": [
+    "probe_delta",
+    "direct_delta",
+    "stay",
+    "behind",
+    "probe_contact",
+    "direct_contact",
+    "loss"
+  ]
+}

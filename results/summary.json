@@ -1,0 +1,444 @@
+{
+  "baseline": {
+    "unique_matches": 600,
+    "seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023
+    ],
+    "scoreless_final": 73,
+    "regulation_draws": 83,
+    "settings": {},
+    "policies": {
+      "rush": {
+        "games_as_side": 240,
+        "mean_margin": 0.12,
+        "mean_margin_10s": 1.27,
+        "seed_cluster_interval": [
+          -0.94,
+          1.2
+        ],
+        "outcomes": {
+          "win": 102,
+          "loss": 108,
+          "tie": 30
+        },
+        "openings": {
+          "collect": 240
+        }
+      },
+      "raid": {
+        "games_as_side": 240,
+        "mean_margin": 1.8,
+        "mean_margin_10s": -1.24,
+        "seed_cluster_interval": [
+          0.79,
+          2.71
+        ],
+        "outcomes": {
+          "win": 115,
+          "loss": 86,
+          "tie": 39
+        },
+        "openings": {
+          "raid_empty": 240
+        }
+      },
+      "scatter": {
+        "games_as_side": 240,
+        "mean_margin": -0.76,
+        "mean_margin_10s": -0.53,
+        "seed_cluster_interval": [
+          -2.13,
+          0.57
+        ],
+        "outcomes": {
+          "loss": 110,
+          "win": 100,
+          "tie": 30
+        },
+        "openings": {
+          "scatter": 240
+        }
+      },
+      "edge": {
+        "games_as_side": 240,
+        "mean_margin": -0.4,
+        "mean_margin_10s": -1.23,
+        "seed_cluster_interval": [
+          -1.19,
+          0.41
+        ],
+        "outcomes": {
+          "win": 101,
+          "loss": 105,
+          "tie": 34
+        },
+        "openings": {
+          "edge": 240
+        }
+      },
+      "adaptive": {
+        "games_as_side": 240,
+        "mean_margin": -0.76,
+        "mean_margin_10s": 1.71,
+        "seed_cluster_interval": [
+          -1.79,
+          0.21
+        ],
+        "outcomes": {
+          "loss": 108,
+          "win": 99,
+          "tie": 33
+        },
+        "openings": {
+          "collect": 240
+        }
+      }
+    },
+    "head_to_head_margin": {
+      "rush": {
+        "rush": 0.0,
+        "raid": -1.25,
+        "scatter": 1.35,
+        "edge": 0.9,
+        "adaptive": -0.38
+      },
+      "raid": {
+        "rush": 1.25,
+        "raid": 0.0,
+        "scatter": 1.4,
+        "edge": 1.29,
+        "adaptive": 5.04
+      },
+      "scatter": {
+        "rush": -1.35,
+        "raid": -1.4,
+        "scatter": 0.0,
+        "edge": 0.0,
+        "adaptive": -1.04
+      },
+      "edge": {
+        "rush": -0.9,
+        "raid": -1.29,
+        "scatter": 0.0,
+        "edge": 0.0,
+        "adaptive": 0.17
+      },
+      "adaptive": {
+        "rush": 0.38,
+        "raid": -5.04,
+        "scatter": 1.04,
+        "edge": -0.17,
+        "adaptive": 0.0
+      }
+    }
+  },
+  "narrow": {
+    "unique_matches": 200,
+    "seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007
+    ],
+    "scoreless_final": 22,
+    "regulation_draws": 30,
+    "settings": {
+      "car_width": 190.0,
+      "car_height": 190.0
+    },
+    "policies": {
+      "rush": {
+        "games_as_side": 80,
+        "mean_margin": -0.91,
+        "mean_margin_10s": 0.33,
+        "seed_cluster_interval": [
+          -2.55,
+          0.5
+        ],
+        "outcomes": {
+          "tie": 12,
+          "win": 33,
+          "loss": 35
+        },
+        "openings": {
+          "collect": 80
+        }
+      },
+      "raid": {
+        "games_as_side": 80,
+        "mean_margin": 0.67,
+        "mean_margin_10s": -0.41,
+        "seed_cluster_interval": [
+          -0.71,
+          2.15
+        ],
+        "outcomes": {
+          "loss": 34,
+          "tie": 6,
+          "win": 40
+        },
+        "openings": {
+          "raid_empty": 80
+        }
+      },
+      "scatter": {
+        "games_as_side": 80,
+        "mean_margin": 1.18,
+        "mean_margin_10s": 0.14,
+        "seed_cluster_interval": [
+          -0.1,
+          2.55
+        ],
+        "outcomes": {
+          "win": 37,
+          "loss": 30,
+          "tie": 13
+        },
+        "openings": {
+          "scatter": 80
+        }
+      },
+      "edge": {
+        "games_as_side": 80,
+        "mean_margin": -1.05,
+        "mean_margin_10s": -0.68,
+        "seed_cluster_interval": [
+          -2.1,
+          0.15
+        ],
+        "outcomes": {
+          "loss": 42,
+          "tie": 12,
+          "win": 26
+        },
+        "openings": {
+          "edge": 80
+        }
+      },
+      "adaptive": {
+        "games_as_side": 80,
+        "mean_margin": 0.11,
+        "mean_margin_10s": 0.62,
+        "seed_cluster_interval": [
+          -1.86,
+          2.05
+        ],
+        "outcomes": {
+          "win": 34,
+          "tie": 17,
+          "loss": 29
+        },
+        "openings": {
+          "collect": 80
+        }
+      }
+    },
+    "head_to_head_margin": {
+      "rush": {
+        "rush": 0.0,
+        "raid": -1.56,
+        "scatter": -1.75,
+        "edge": 3.0,
+        "adaptive": -4.25
+      },
+      "raid": {
+        "rush": 1.56,
+        "raid": 0.0,
+        "scatter": -0.06,
+        "edge": 1.81,
+        "adaptive": 0.06
+      },
+      "scatter": {
+        "rush": 1.75,
+        "raid": 0.06,
+        "scatter": 0.0,
+        "edge": -0.94,
+        "adaptive": 5.0
+      },
+      "edge": {
+        "rush": -3.0,
+        "raid": -1.81,
+        "scatter": 0.94,
+        "edge": 0.0,
+        "adaptive": -1.38
+      },
+      "adaptive": {
+        "rush": 4.25,
+        "raid": -0.06,
+        "scatter": -5.0,
+        "edge": 1.38,
+        "adaptive": 0.0
+      }
+    }
+  },
+  "slow": {
+    "unique_matches": 200,
+    "seeds": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007
+    ],
+    "scoreless_final": 31,
+    "regulation_draws": 35,
+    "settings": {
+      "max_speed": 400.0,
+      "max_accel": 950.0
+    },
+    "policies": {
+      "rush": {
+        "games_as_side": 80,
+        "mean_margin": -1.86,
+        "mean_margin_10s": 0.2,
+        "seed_cluster_interval": [
+          -3.62,
+          -0.4
+        ],
+        "outcomes": {
+          "win": 31,
+          "loss": 34,
+          "tie": 15
+        },
+        "openings": {
+          "collect": 80
+        }
+      },
+      "raid": {
+        "games_as_side": 80,
+        "mean_margin": 0.3,
+        "mean_margin_10s": -0.34,
+        "seed_cluster_interval": [
+          -1.17,
+          2.03
+        ],
+        "outcomes": {
+          "win": 28,
+          "tie": 17,
+          "loss": 35
+        },
+        "openings": {
+          "raid_empty": 80
+        }
+      },
+      "scatter": {
+        "games_as_side": 80,
+        "mean_margin": 0.31,
+        "mean_margin_10s": 0.14,
+        "seed_cluster_interval": [
+          -1.04,
+          1.61
+        ],
+        "outcomes": {
+          "tie": 13,
+          "loss": 30,
+          "win": 37
+        },
+        "openings": {
+          "scatter": 80
+        }
+      },
+      "edge": {
+        "games_as_side": 80,
+        "mean_margin": 1.49,
+        "mean_margin_10s": -0.2,
+        "seed_cluster_interval": [
+          0.5,
+          2.51
+        ],
+        "outcomes": {
+          "win": 36,
+          "loss": 31,
+          "tie": 13
+        },
+        "openings": {
+          "edge": 80
+        }
+      },
+      "adaptive": {
+        "games_as_side": 80,
+        "mean_margin": -0.24,
+        "mean_margin_10s": 0.2,
+        "seed_cluster_interval": [
+          -1.73,
+          1.16
+        ],
+        "outcomes": {
+          "win": 33,
+          "loss": 35,
+          "tie": 12
+        },
+        "openings": {
+          "collect": 80
+        }
+      }
+    },
+    "head_to_head_margin": {
+      "rush": {
+        "rush": 0.0,
+        "raid": -3.56,
+        "scatter": -1.19,
+        "edge": -2.88,
+        "adaptive": -1.69
+      },
+      "raid": {
+        "rush": 3.56,
+        "raid": 0.0,
+        "scatter": -0.38,
+        "edge": -1.94,
+        "adaptive": 0.25
+      },
+      "scatter": {
+        "rush": 1.19,
+        "raid": 0.38,
+        "scatter": 0.0,
+        "edge": -0.19,
+        "adaptive": 0.19
+      },
+      "edge": {
+        "rush": 2.88,
+        "raid": 1.94,
+        "scatter": 0.19,
+        "edge": 0.0,
+        "adaptive": 2.44
+      },
+      "adaptive": {
+        "rush": 1.69,
+        "raid": -0.25,
+        "scatter": -0.19,
+        "edge": -2.44,
+        "adaptive": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "model": "xiangqi11n_int8.onnx",
+  "bytes": 3089384,
+  "device": "CPUExecutionProvider",
+  "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "threads": 4,
+  "onnxruntime": "1.31.1",
+  "input": [
+    1,
+    3,
+    512,
+    512
+  ],
+  "detection": 0.12,
+  "identity": 0.55,
+  "latency_ms": {
+    "1": {
+      "n": 48,
+      "median": 41.0,
+      "p95": 44.57
+    },
+    "8": {
+      "n": 48,
+      "median": 41.04,
+      "p95": 44.62
+    },
+    "32": {
+      "n": 48,
+      "median": 41.54,
+      "p95": 44.74
+    }
+  },
+  "splits": {
+    "val": {
+      "frames": 24,
+      "truth": 537,
+      "predictions": 537,
+      "localized": 537,
+      "correct_team": 537,
+      "accepted": 534,
+      "correct_kind_accepted": 524,
+      "raw_correct_kind": 526,
+      "missed": 0,
+      "false_positives": 0,
+      "centroid_error_px_p95": 0.73,
+      "thresholds": {
+        "0.55": {
+          "true_kings": 95,
+          "accepted_matched": 534,
+          "correct_kind_and_team": 524,
+          "correct_value_and_team": 524,
+          "correct_kings": 93,
+          "wrongly_called_king": 1,
+          "missed_or_unconfirmed_kings": 2
+        },
+        "0.85": {
+          "true_kings": 95,
+          "accepted_matched": 509,
+          "correct_kind_and_team": 505,
+          "correct_value_and_team": 505,
+          "correct_kings": 89,
+          "wrongly_called_king": 1,
+          "missed_or_unconfirmed_kings": 6
+        }
+      }
+    },
+    "test": {
+      "frames": 32,
+      "truth": 1024,
+      "predictions": 1025,
+      "localized": 1024,
+      "correct_team": 1024,
+      "accepted": 1011,
+      "correct_kind_accepted": 898,
+      "raw_correct_kind": 906,
+      "missed": 0,
+      "false_positives": 1,
+      "centroid_error_px_p95": 0.79,
+      "thresholds": {
+        "0.55": {
+          "true_kings": 154,
+          "accepted_matched": 1011,
+          "correct_kind_and_team": 898,
+          "correct_value_and_team": 898,
+          "correct_kings": 134,
+          "wrongly_called_king": 33,
+          "missed_or_unconfirmed_kings": 20
+        },
+        "0.85": {
+          "true_kings": 154,
+          "accepted_matched": 934,
+          "correct_kind_and_team": 861,
+          "correct_value_and_team": 861,
+          "correct_kings": 132,
+          "wrongly_called_king": 23,
+          "missed_or_unconfirmed_kings": 22
+        }
+      }
+    }
+  }
+}

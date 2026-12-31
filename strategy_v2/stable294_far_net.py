@@ -23,8 +23,8 @@ class Gate(nn.Module):
         mem=self.remember(long)[0][:,-1]
         old=self.prior(past)[0][:,-1]
         obs=self.latest(x)[0][:,-1]
-        piece_features=self.piece(p)*p[:,:,13:14]
-        z=torch.cat((mem,old,obs,x[:,-1],h,piece_features.sum(1),piece_features.max(1).values),1)
+        token=self.piece(p)*p[:,:,13:14]
+        z=torch.cat((mem,old,obs,x[:,-1],h,token.sum(1),token.max(1).values),1)
         return self.fc(z).softmax(-1)
 def score(y,t):
     pmf=F.one_hot(t,65).float()

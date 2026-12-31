@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>金球预警 · 逐拍观察</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f2f2eb;color:#14343a;font:15px/1.55 "Microsoft YaHei",sans-serif}main{width:min(94%,1120px);margin:18px auto 30px;border-top:4px solid}header,nav,.space{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}header{padding:24px 0}b,small{color:#00786e}small{font:bold 13px monospace;letter-spacing:1.5px}h1{font-size:clamp(26px,4vw,40px);margin:4px 0 0;letter-spacing:-1px}h2{font-size:19px;margin:0 0 7px}p{margin:5px 0}nav{background:#13353c;color:white;padding:12px;border-radius:10px}select,input,button{min-width:0;max-width:100%;font:inherit;color:#14343a;background:white;border:1px solid #cbd7d3;padding:6px;border-radius:5px}input{width:130px}button,select{cursor:pointer}button:hover{background:#f2d29d}section{border:1px solid #c9d6ce;border-radius:9px;background:#fffef9;margin:12px 0;padding:18px}.space select{flex:1}#status{padding:5px 0 0;color:#53787b}#top{margin:15px 0 6px}svg{font:16px monospace;width:100%;display:block}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;min-width:710px}tr{border-top:1px solid #d9e1dc;text-align:left}th,td{padding:6px 8px}th{color:#466368;font-size:14px}tr:hover{background:#edefe6}.miss{color:#a94126}.hit{color:#06776c}.label{background:#f7ead2;padding:6px 10px;border-radius:6px}footer{color:#486167;font-size:14px}#plot{min-width:600px}strong{font-size:21px}
+</style><main>
+<header><div><small>MINI 294　/　G14　金球预测</small><h1>对手会先得分吗？</h1></div><div>3.00 至 4.20 秒 · 每 150 ms 观察一次<br>同一开局，两种打法，预测全场赛果</div></header>
+<nav><select id="base" aria-label="起步策略"><option value="0">原 PPO 起步</option><option value="1">视觉起步</option></select><select id="filter" aria-label="情境"><option value="1">触发过解围条件</option><option value="2">高估对手</option><option value="3">低估对手</option><option value="4">风险上升最多</option><option value="5">风险下降最多</option><option value="0">全部起点</option></select><input id="search" type="search" placeholder="棋阵或对手" aria-label="搜索"><span id="count"></span></nav>
+<div id="top" class="space"><button id="prev">上一局</button><select aria-label="对局" id="pick"></select><button id="next">下一局</button></div>
+<article id="content"><section><div class="space"><h2>对手先得分概率</h2><div id="result" class="label"></div></div><div id="status"></div>
+<div class="scroll"><div id="plot"></div></div><div class="space"><b>实线　GRU 双模型</b><span style="color:#a44d28">虚线　ExtraTrees</span><span>时间单位为秒</span></div></section>
+<section><h2>对手下一步的指令</h2><p>每行只用当拍可见的输入。百分数为预测类别的概率，右侧是之后记录的对手命令。</p><div class="scroll"><table><thead><tr><th>时间</th><th>对方先得分</th><th>0.6 秒后预测</th><th>实际</th><th>1.2 秒后预测</th><th>实际</th></tr></thead><tbody id="steps"></tbody></table></div></section></article>
+<footer>本页展示未额外执行解围的基线分支。触发条件只用于筛选。两种起步共用 48 个棋阵，含镜像、两执方、两种物理条件与五个对手，合计每组 1,920 个起点。横向取向按双方归一，竖向沿场地坐标。已结束单列。单局曲线不能证明解围有利。</footer></main>
+<script>
+const rows=%%GAMES%%,$=k=>document.getElementById(k),num=(v)=>v.toFixed(1)+'%',direction=['停','朝我方门','朝对方门','上移','下移','已结束'];let list=[];
+function draw(){
+ let i=$('pick').selectedIndex,r=list[i];$('count').textContent=(i+1)+' / '+list.length;
+ $('content').hidden=!r;if(!r)return;
+ $('result').textContent=['我方先得分','对方先得分','未分胜负'][r[6]]+(r[7]?' · 触发解围条件':'');
+ $('status').textContent='神经网络从 '+num(r[8][0]/10)+' 更新至 '+num(r[8][8]/10)+'　树模型末次 '+num(r[9][8]/10);
+ let g='<svg viewBox="0 0 980 235">',x=j=>75+107*j,y=v=>195-v*.18;
+ for(let p of [0,25,50,75,100])g+='<path d="M67 '+y(p*10)+'H949" stroke="#dde3da"/><text x="58" y="'+(y(p*10)+5)+'" fill="#577177" text-anchor="end">'+p+'%</text>';
+ let body='';
+ for(let j=0;j<9;j++){let time=(3+.15*j).toFixed(2);g+='<text x="'+x(j)+'" y="222" text-anchor="middle" fill="#456368">'+time+'</text>';body+='<tr><td>'+time+'</td><td>'+num(r[8][j]/10)+'</td>';for(let k=0;k<2;k++){let a=r[10][j][k],b=r[11][j][k];body+='<td>'+direction[a]+' '+r[12][j][k]+'%</td><td class="'+(a===b?'hit':'miss')+'">'+direction[b]+'</td>'}body+='</tr>'}
+ for(let k of [9,8]){let c=k===8?'#00786e':'#a44d28';g+='<polyline stroke="'+c+'" fill="none" stroke-width="3" stroke-dasharray="'+(k===8?'none':'7 6')+'" points="'+r[k].map((v,j)=>x(j)+','+y(v)).join(' ')+'"/>';g+=r[k].map((v,j)=>'<circle fill="'+c+'" r="4" cx="'+x(j)+'" cy="'+y(v)+'"/>').join('')}
+ $('plot').innerHTML=g+'</svg>';$('steps').innerHTML=body;
+}
+function select(){
+ let f=+$('filter').value,q=$('search').value.trim().toLowerCase();
+ list=rows.filter(r=>r[0]===+$('base').value&&(r[1]+' '+r[4]).toLowerCase().includes(q)&&(f===1?r[7]:f===2?r[6]===0:f===3?r[6]===1:true));
+ const diff=r=>r[8][8]-r[8][0];if(f>1)list.sort((a,b)=>f===2?b[8][8]-a[8][8]:f===3?a[8][8]-b[8][8]:f===4?diff(b)-diff(a):diff(a)-diff(b));
+ $('pick').replaceChildren(...list.map(r=>new Option(r[1]+' · '+r[4]+' · '+(r[3]?'白方':'红方')+' · '+(r[5]?'随机':'标准')+' '+r[2])));draw()
+}
+for(let id of ['base','filter','search'])$(id).oninput=select;$('pick').oninput=draw;
+for(let id of ['prev','next'])$(id).onclick=()=>{if(list.length){$('pick').selectedIndex=($('pick').selectedIndex+(id==='prev'?-1:1)+list.length)%list.length;draw()}};
+select();
+if(location.hash==='#check'){for(let b=0;b<2;b++)for(let j=0;j<6;j++){$('base').value=b;$('filter').value=j;select();$('next').click();if(!list.length||$('steps').children.length!==9||$('plot').innerHTML.includes('NaN'))throw Error('view');}document.body.dataset.ready=rows.length;document.body.dataset.verified='ok'}
+</script></html>

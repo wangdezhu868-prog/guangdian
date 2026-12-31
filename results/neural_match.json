@@ -1,0 +1,55 @@
+{
+  "model": "xiangqi11n.onnx",
+  "sha256": "09eeb56b5416068dada392eb3fecc4d19ca9daacf0c388b03ff20a2117ad751a",
+  "runtime": [
+    "CPUExecutionProvider"
+  ],
+  "ort_threads": 4,
+  "seed": 7719,
+  "font": "simfang.ttf",
+  "regulation_s": 120.0,
+  "openings": [
+    "scatter",
+    "direct"
+  ],
+  "final_score": [
+    19,
+    10
+  ],
+  "neural_calls": 480,
+  "per_team": {
+    "red": {
+      "frames": 240,
+      "detections": 488,
+      "unknown_kind": 51,
+      "empty_frames": 109
+    },
+    "white": {
+      "frames": 240,
+      "detections": 321,
+      "unknown_kind": 60,
+      "empty_frames": 144
+    }
+  },
+  "total_wall_s": 13.11,
+  "total_detector_s": 11.13,
+  "full_detector_median_ms": 23.38,
+  "full_detector_p95_ms": 24.57,
+  "capture_hz_each_vehicle": 2.0,
+  "per_face_hz": 0.5,
+  "tracker_ttl_s": 2.5,
+  "camera_near_far_mm_from_car_center": [
+    155.0,
+    955.0
+  ],
+  "camera_near_far_half_width_mm": [
+    70.0,
+    400.0
+  ],
+  "camera_resolution_px": [
+    512,
+    512
+  ],
+  "frame_count": 241,
+  "assumptions": "Four fixed, tilted local cameras polled in turn. Ideal chess-top-plane calibration. Rendering synthesizes texture, rotation, perspective and vehicle occlusion. Own pose and opponent pose within 1000 mm come from an independent exact navigation proxy. Controller chess inputs come exclusively from YoloDetector.detect and PieceMap. One synthetic match is a smoke test."
+}

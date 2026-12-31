@@ -1,0 +1,299 @@
+{
+  "model": "switch_gate_race",
+  "primary": "all.dwell_minus_original",
+  "paired_layout_draws": 2048,
+  "groups": {
+    "direct": {
+      "dwell_minus_original": {
+        "common_valid_games": 24,
+        "points_rate_difference": -0.125,
+        "layout_bootstrap_95": [
+          -0.4166666567325592,
+          0.125
+        ],
+        "nonempty_draws": 2048
+      },
+      "branches": {
+        "original": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 18,
+          "losses": 6,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 5,
+          "moving_commits": 1556,
+          "moving_expert_changes": 273,
+          "games_with_moving_expert_change": 24,
+          "minimum_change_interval_ticks_or_minus_one": 120,
+          "sub_3s_changes": 93,
+          "closing_expert_changes": 43,
+          "otherwise_requested_changes_suppressed": 0,
+          "closing_suppressions": 0,
+          "closing_clear_scout_alternations": 1,
+          "reference_side_ticks": 38400,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 278,
+          "games_with_a_moving_route": 24
+        },
+        "dwell_3s": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 15,
+          "losses": 9,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 2,
+          "moving_commits": 1503,
+          "moving_expert_changes": 231,
+          "games_with_moving_expert_change": 24,
+          "minimum_change_interval_ticks_or_minus_one": 600,
+          "sub_3s_changes": 0,
+          "closing_expert_changes": 30,
+          "otherwise_requested_changes_suppressed": 117,
+          "closing_suppressions": 22,
+          "closing_clear_scout_alternations": 2,
+          "reference_side_ticks": 0,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 233,
+          "games_with_a_moving_route": 24
+        }
+      }
+    },
+    "poach": {
+      "dwell_minus_original": {
+        "common_valid_games": 22,
+        "points_rate_difference": 0.09090909361839294,
+        "layout_bootstrap_95": [
+          -0.0714285746216774,
+          0.25
+        ],
+        "nonempty_draws": 2048
+      },
+      "branches": {
+        "original": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 10,
+          "losses": 14,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 20,
+          "moving_commits": 1171,
+          "moving_expert_changes": 292,
+          "games_with_moving_expert_change": 24,
+          "minimum_change_interval_ticks_or_minus_one": 210,
+          "sub_3s_changes": 105,
+          "closing_expert_changes": 17,
+          "otherwise_requested_changes_suppressed": 0,
+          "closing_suppressions": 0,
+          "closing_clear_scout_alternations": 5,
+          "reference_side_ticks": 38400,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 292,
+          "games_with_a_moving_route": 24
+        },
+        "dwell_3s": {
+          "scheduled": 24,
+          "valid": 23,
+          "wins": 12,
+          "losses": 11,
+          "pending_mass": 0,
+          "invalid": 1,
+          "overtimes": 19,
+          "moving_commits": 1149,
+          "moving_expert_changes": 221,
+          "games_with_moving_expert_change": 24,
+          "minimum_change_interval_ticks_or_minus_one": 600,
+          "sub_3s_changes": 0,
+          "closing_expert_changes": 14,
+          "otherwise_requested_changes_suppressed": 83,
+          "closing_suppressions": 5,
+          "closing_clear_scout_alternations": 4,
+          "reference_side_ticks": 0,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 222,
+          "games_with_a_moving_route": 24
+        }
+      }
+    },
+    "raid": {
+      "dwell_minus_original": {
+        "common_valid_games": 24,
+        "points_rate_difference": -0.125,
+        "layout_bootstrap_95": [
+          -0.2916666567325592,
+          0.0416666679084301
+        ],
+        "nonempty_draws": 2048
+      },
+      "branches": {
+        "original": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 13,
+          "losses": 11,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 16,
+          "moving_commits": 1230,
+          "moving_expert_changes": 310,
+          "games_with_moving_expert_change": 24,
+          "minimum_change_interval_ticks_or_minus_one": 90,
+          "sub_3s_changes": 119,
+          "closing_expert_changes": 37,
+          "otherwise_requested_changes_suppressed": 0,
+          "closing_suppressions": 0,
+          "closing_clear_scout_alternations": 4,
+          "reference_side_ticks": 38400,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 314,
+          "games_with_a_moving_route": 24
+        },
+        "dwell_3s": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 10,
+          "losses": 14,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 17,
+          "moving_commits": 1171,
+          "moving_expert_changes": 217,
+          "games_with_moving_expert_change": 24,
+          "minimum_change_interval_ticks_or_minus_one": 600,
+          "sub_3s_changes": 0,
+          "closing_expert_changes": 19,
+          "otherwise_requested_changes_suppressed": 69,
+          "closing_suppressions": 9,
+          "closing_clear_scout_alternations": 6,
+          "reference_side_ticks": 0,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 221,
+          "games_with_a_moving_route": 24
+        }
+      }
+    },
+    "switch_gate_race": {
+      "dwell_minus_original": {
+        "common_valid_games": 24,
+        "points_rate_difference": 0.0,
+        "layout_bootstrap_95": [
+          -0.25,
+          0.25
+        ],
+        "nonempty_draws": 2048
+      },
+      "branches": {
+        "original": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 15,
+          "losses": 9,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 12,
+          "moving_commits": 1313,
+          "moving_expert_changes": 358,
+          "games_with_moving_expert_change": 24,
+          "minimum_change_interval_ticks_or_minus_one": 240,
+          "sub_3s_changes": 161,
+          "closing_expert_changes": 41,
+          "otherwise_requested_changes_suppressed": 0,
+          "closing_suppressions": 0,
+          "closing_clear_scout_alternations": 4,
+          "reference_side_ticks": 38400,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 364,
+          "games_with_a_moving_route": 24
+        },
+        "dwell_3s": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 15,
+          "losses": 9,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 19,
+          "moving_commits": 1147,
+          "moving_expert_changes": 208,
+          "games_with_moving_expert_change": 24,
+          "minimum_change_interval_ticks_or_minus_one": 600,
+          "sub_3s_changes": 0,
+          "closing_expert_changes": 12,
+          "otherwise_requested_changes_suppressed": 75,
+          "closing_suppressions": 5,
+          "closing_clear_scout_alternations": 4,
+          "reference_side_ticks": 0,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 210,
+          "games_with_a_moving_route": 24
+        }
+      }
+    },
+    "all": {
+      "dwell_minus_original": {
+        "common_valid_games": 94,
+        "points_rate_difference": -0.042553190141916275,
+        "layout_bootstrap_95": [
+          -0.1354166716337204,
+          0.0555555559694767
+        ],
+        "nonempty_draws": 2048
+      },
+      "branches": {
+        "original": {
+          "scheduled": 96,
+          "valid": 96,
+          "wins": 56,
+          "losses": 40,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 53,
+          "moving_commits": 5270,
+          "moving_expert_changes": 1233,
+          "games_with_moving_expert_change": 96,
+          "minimum_change_interval_ticks_or_minus_one": 90,
+          "sub_3s_changes": 478,
+          "closing_expert_changes": 138,
+          "otherwise_requested_changes_suppressed": 0,
+          "closing_suppressions": 0,
+          "closing_clear_scout_alternations": 14,
+          "reference_side_ticks": 153600,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 1248,
+          "games_with_a_moving_route": 96
+        },
+        "dwell_3s": {
+          "scheduled": 96,
+          "valid": 95,
+          "wins": 52,
+          "losses": 43,
+          "pending_mass": 0,
+          "invalid": 1,
+          "overtimes": 57,
+          "moving_commits": 4970,
+          "moving_expert_changes": 877,
+          "games_with_moving_expert_change": 96,
+          "minimum_change_interval_ticks_or_minus_one": 600,
+          "sub_3s_changes": 0,
+          "closing_expert_changes": 75,
+          "otherwise_requested_changes_suppressed": 344,
+          "closing_suppressions": 41,
+          "closing_clear_scout_alternations": 16,
+          "reference_side_ticks": 0,
+          "reference_mismatching_side_ticks": 0,
+          "all_expert_changes": 886,
+          "games_with_a_moving_route": 96
+        }
+      }
+    }
+  },
+  "audit": {
+    "baseline_expected_side_ticks": 153600,
+    "baseline_observed_side_ticks": 153600,
+    "baseline_mismatches": 0,
+    "dwell_interval_violations": 0
+  },
+  "audit_passed": true
+}

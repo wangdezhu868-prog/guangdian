@@ -1,0 +1,352 @@
+{
+  "primary": "all.dynamic_minus_frozen_confirmed_win_rate",
+  "model": "switch_gate_race",
+  "comparisons": {
+    "direct": {
+      "dynamic_minus_frozen_confirmed_win_rate": {
+        "common_valid_games": 24,
+        "layout_bootstrap_95": [
+          -0.4166666567325592,
+          0.0833333358168602
+        ],
+        "nonempty_draws": 2048,
+        "confirmed_win_rate_difference": -0.1666666716337204
+      },
+      "dynamic_minus_frozen_half_credit_points": {
+        "common_valid_games": 24,
+        "points_rate_difference": -0.1666666716337204,
+        "layout_bootstrap_95": [
+          -0.4166666567325592,
+          0.0833333358168602
+        ],
+        "nonempty_draws": 2048
+      },
+      "paired_trigger_and_outcome_audit": {
+        "paired_games": 24,
+        "neither_triggered": 0,
+        "at_least_one_triggered": 24,
+        "both_triggered": 24,
+        "both_same_trigger_tick": 24,
+        "both_same_initial_expert": 24,
+        "both_same_initial_action": 24,
+        "both_same_fresh_count": 24,
+        "both_same_tick_expert_action_count": 24,
+        "max_pose_delta_tenth_mm_axis": 0,
+        "common_valid_games": 24,
+        "wins_gained_by_dynamic": 2,
+        "wins_lost_by_dynamic": 6
+      },
+      "branches": {
+        "dynamic": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 16,
+          "losses": 8,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 3,
+          "eligible": 24,
+          "changed_expert_after_trigger": 24,
+          "expert_switches_after_trigger": 275,
+          "action_switches": 639,
+          "commits_after_trigger": 1625,
+          "frozen_expert_violations": 0,
+          "expert_switches": 275
+        },
+        "freeze_first_expert": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 20,
+          "losses": 4,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 2,
+          "eligible": 24,
+          "changed_expert_after_trigger": 0,
+          "expert_switches_after_trigger": 0,
+          "action_switches": 589,
+          "commits_after_trigger": 1639,
+          "frozen_expert_violations": 0,
+          "expert_switches": 0
+        }
+      }
+    },
+    "poach": {
+      "dynamic_minus_frozen_confirmed_win_rate": {
+        "common_valid_games": 24,
+        "layout_bootstrap_95": [
+          -0.1666666716337204,
+          0.0833333358168602
+        ],
+        "nonempty_draws": 2048,
+        "confirmed_win_rate_difference": -0.0416666679084301
+      },
+      "dynamic_minus_frozen_half_credit_points": {
+        "common_valid_games": 24,
+        "points_rate_difference": -0.0416666679084301,
+        "layout_bootstrap_95": [
+          -0.1666666716337204,
+          0.0833333358168602
+        ],
+        "nonempty_draws": 2048
+      },
+      "paired_trigger_and_outcome_audit": {
+        "paired_games": 24,
+        "neither_triggered": 0,
+        "at_least_one_triggered": 24,
+        "both_triggered": 24,
+        "both_same_trigger_tick": 24,
+        "both_same_initial_expert": 24,
+        "both_same_initial_action": 24,
+        "both_same_fresh_count": 24,
+        "both_same_tick_expert_action_count": 24,
+        "max_pose_delta_tenth_mm_axis": 0,
+        "common_valid_games": 24,
+        "wins_gained_by_dynamic": 1,
+        "wins_lost_by_dynamic": 2
+      },
+      "branches": {
+        "dynamic": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 10,
+          "losses": 14,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 14,
+          "eligible": 24,
+          "changed_expert_after_trigger": 24,
+          "expert_switches_after_trigger": 299,
+          "action_switches": 686,
+          "commits_after_trigger": 1265,
+          "frozen_expert_violations": 0,
+          "expert_switches": 299
+        },
+        "freeze_first_expert": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 11,
+          "losses": 13,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 22,
+          "eligible": 24,
+          "changed_expert_after_trigger": 0,
+          "expert_switches_after_trigger": 0,
+          "action_switches": 623,
+          "commits_after_trigger": 1252,
+          "frozen_expert_violations": 0,
+          "expert_switches": 0
+        }
+      }
+    },
+    "sweep": {
+      "dynamic_minus_frozen_confirmed_win_rate": {
+        "common_valid_games": 24,
+        "layout_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "nonempty_draws": 2048,
+        "confirmed_win_rate_difference": 0.0
+      },
+      "dynamic_minus_frozen_half_credit_points": {
+        "common_valid_games": 24,
+        "points_rate_difference": 0.0,
+        "layout_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "nonempty_draws": 2048
+      },
+      "paired_trigger_and_outcome_audit": {
+        "paired_games": 24,
+        "neither_triggered": 0,
+        "at_least_one_triggered": 24,
+        "both_triggered": 24,
+        "both_same_trigger_tick": 24,
+        "both_same_initial_expert": 24,
+        "both_same_initial_action": 24,
+        "both_same_fresh_count": 24,
+        "both_same_tick_expert_action_count": 24,
+        "max_pose_delta_tenth_mm_axis": 0,
+        "common_valid_games": 24,
+        "wins_gained_by_dynamic": 0,
+        "wins_lost_by_dynamic": 0
+      },
+      "branches": {
+        "dynamic": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 12,
+          "losses": 12,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 23,
+          "eligible": 24,
+          "changed_expert_after_trigger": 24,
+          "expert_switches_after_trigger": 149,
+          "action_switches": 549,
+          "commits_after_trigger": 1140,
+          "frozen_expert_violations": 0,
+          "expert_switches": 149
+        },
+        "freeze_first_expert": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 12,
+          "losses": 12,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 23,
+          "eligible": 24,
+          "changed_expert_after_trigger": 0,
+          "expert_switches_after_trigger": 0,
+          "action_switches": 552,
+          "commits_after_trigger": 1103,
+          "frozen_expert_violations": 0,
+          "expert_switches": 0
+        }
+      }
+    },
+    "guard": {
+      "dynamic_minus_frozen_confirmed_win_rate": {
+        "common_valid_games": 24,
+        "layout_bootstrap_95": [
+          -0.2083333283662796,
+          0.2083333283662796
+        ],
+        "nonempty_draws": 2048,
+        "confirmed_win_rate_difference": 0.0
+      },
+      "dynamic_minus_frozen_half_credit_points": {
+        "common_valid_games": 24,
+        "points_rate_difference": 0.0,
+        "layout_bootstrap_95": [
+          -0.2083333283662796,
+          0.2083333283662796
+        ],
+        "nonempty_draws": 2048
+      },
+      "paired_trigger_and_outcome_audit": {
+        "paired_games": 24,
+        "neither_triggered": 0,
+        "at_least_one_triggered": 24,
+        "both_triggered": 24,
+        "both_same_trigger_tick": 24,
+        "both_same_initial_expert": 24,
+        "both_same_initial_action": 24,
+        "both_same_fresh_count": 24,
+        "both_same_tick_expert_action_count": 24,
+        "max_pose_delta_tenth_mm_axis": 0,
+        "common_valid_games": 24,
+        "wins_gained_by_dynamic": 3,
+        "wins_lost_by_dynamic": 3
+      },
+      "branches": {
+        "dynamic": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 16,
+          "losses": 8,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 6,
+          "eligible": 24,
+          "changed_expert_after_trigger": 23,
+          "expert_switches_after_trigger": 230,
+          "action_switches": 605,
+          "commits_after_trigger": 1655,
+          "frozen_expert_violations": 0,
+          "expert_switches": 230
+        },
+        "freeze_first_expert": {
+          "scheduled": 24,
+          "valid": 24,
+          "wins": 16,
+          "losses": 8,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 4,
+          "eligible": 24,
+          "changed_expert_after_trigger": 0,
+          "expert_switches_after_trigger": 0,
+          "action_switches": 565,
+          "commits_after_trigger": 1621,
+          "frozen_expert_violations": 0,
+          "expert_switches": 0
+        }
+      }
+    },
+    "all": {
+      "dynamic_minus_frozen_confirmed_win_rate": {
+        "common_valid_games": 96,
+        "layout_bootstrap_95": [
+          -0.125,
+          0.02083333395421505
+        ],
+        "nonempty_draws": 2048,
+        "confirmed_win_rate_difference": -0.0520833320915699
+      },
+      "dynamic_minus_frozen_half_credit_points": {
+        "common_valid_games": 96,
+        "points_rate_difference": -0.0520833320915699,
+        "layout_bootstrap_95": [
+          -0.125,
+          0.02083333395421505
+        ],
+        "nonempty_draws": 2048
+      },
+      "paired_trigger_and_outcome_audit": {
+        "paired_games": 96,
+        "neither_triggered": 0,
+        "at_least_one_triggered": 96,
+        "both_triggered": 96,
+        "both_same_trigger_tick": 96,
+        "both_same_initial_expert": 96,
+        "both_same_initial_action": 96,
+        "both_same_fresh_count": 96,
+        "both_same_tick_expert_action_count": 96,
+        "max_pose_delta_tenth_mm_axis": 0,
+        "common_valid_games": 96,
+        "wins_gained_by_dynamic": 6,
+        "wins_lost_by_dynamic": 11
+      },
+      "branches": {
+        "dynamic": {
+          "scheduled": 96,
+          "valid": 96,
+          "wins": 54,
+          "losses": 42,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 46,
+          "eligible": 96,
+          "changed_expert_after_trigger": 95,
+          "expert_switches_after_trigger": 953,
+          "action_switches": 2479,
+          "commits_after_trigger": 5685,
+          "frozen_expert_violations": 0,
+          "expert_switches": 953
+        },
+        "freeze_first_expert": {
+          "scheduled": 96,
+          "valid": 96,
+          "wins": 59,
+          "losses": 37,
+          "pending_mass": 0,
+          "invalid": 0,
+          "overtimes": 51,
+          "eligible": 96,
+          "changed_expert_after_trigger": 0,
+          "expert_switches_after_trigger": 0,
+          "action_switches": 2329,
+          "commits_after_trigger": 5615,
+          "frozen_expert_violations": 0,
+          "expert_switches": 0
+        }
+      }
+    }
+  },
+  "elapsed_this_invocation_seconds": 109.84013720000075
+}

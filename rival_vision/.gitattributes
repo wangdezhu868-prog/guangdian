@@ -1,0 +1,37 @@
+closed_loop.py text eol=lf
+plate_choice.py text eol=lf
+plate_lookup.py text eol=lf
+push_follow.py text eol=lf
+push_memory.py text eol=lf
+# Input byte hashes for the front-camera timing experiment.
+front_probe.py text eol=lf
+front_shadow.py text eol=lf
+cross_probe*.py text eol=lf
+probe_*.py text eol=lf
+cross_drive.py text eol=lf
+cross_guard.py text eol=lf
+crossing.py text eol=lf
+paired_fix.py text eol=lf
+scenes.py text eol=lf
+moving_clock.py text eol=lf
+moving_view.py text eol=lf
+pipeline.py text eol=lf
+infer.py text eol=lf
+gold_clock.py text eol=lf
+results/cross_probe/**/*.json text eol=lf
+results/cross_probe/**/*.json.gz binary
+quality_*.py text eol=lf
+velocity_init.py text eol=lf
+results/quality/**/*.json text eol=lf
+results/quality/model/*.json text eol=crlf
+results/quality/**/*.json.gz binary
+edge_*.py text eol=lf
+results/edge/**/*.json text eol=lf
+results/edge/**/*.json.gz binary
+phase_*.py text eol=lf
+results/phase/**/*.json text eol=lf
+results/phase/**/*.json.gz binary
+lane_*.py text eol=lf
+route_evidence.py text eol=lf
+results/lane/**/*.json text eol=lf
+results/lane/**/*.json.gz binary

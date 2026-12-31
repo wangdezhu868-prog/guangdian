@@ -1,0 +1,743 @@
+{
+  "source": "endgame.csv",
+  "source_sha256": "be5855b2e3a27baa283c6f48a91cc7aeee21bec7b3630b659c42c9364ecd2a34",
+  "scope": "One decision at 90 s, all four counterfactual outcomes available in fit and test",
+  "feature": "observed_margin/45",
+  "actions": [
+    "direct",
+    "poach",
+    "sweep",
+    "lock"
+  ],
+  "fit_prefixes": 40,
+  "test_prefixes": 64,
+  "fit_seed_count": 20,
+  "test_seed_count": 32,
+  "training_seed": 81417,
+  "epochs": 200,
+  "hidden": 16,
+  "activation": "tanh",
+  "output": "sigmoid, neutral-points estimate per action",
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.015,
+    "weight_decay": 0.02,
+    "full_batch": 40
+  },
+  "free_parameters": 100,
+  "fit_bce_first_last_before_update": [
+    0.6978632807731628,
+    0.642798900604248
+  ],
+  "gpu": {
+    "interpreter": "D:\\CondaEnvs\\yolo\\python.exe",
+    "torch_version": "2.13.0+cu126",
+    "cuda_runtime": "12.6",
+    "card": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "capability": [
+      8,
+      9
+    ],
+    "input": "cuda:0",
+    "target": "cuda:0",
+    "forward_logits": "cuda:0",
+    "loss": "cuda:0",
+    "gradient": "cuda:0",
+    "optimizer_exp_avg": "cuda:0",
+    "peak_allocated_bytes": 67129856,
+    "synchronized_fit_wall_s": 0.6575217999925371
+  },
+  "heldout_cuda": {
+    "n": 64,
+    "wins": 34,
+    "losses": 30,
+    "mass_pending": 0,
+    "confirmed_win_rate": 0.53125,
+    "neutral_points_rate": 0.53125,
+    "choices": {
+      "direct": 32,
+      "poach": 32
+    }
+  },
+  "heldout_cpu": {
+    "n": 64,
+    "wins": 34,
+    "losses": 30,
+    "mass_pending": 0,
+    "confirmed_win_rate": 0.53125,
+    "neutral_points_rate": 0.53125,
+    "choices": {
+      "direct": 32,
+      "poach": 32
+    }
+  },
+  "cpu_check": {
+    "all_action_indices_equal": true,
+    "max_abs_output_difference": 1.7881393432617188e-07
+  },
+  "fixed_fit_best": "poach",
+  "heldout_fixed": {
+    "n": 64,
+    "wins": 37,
+    "losses": 27,
+    "mass_pending": 0,
+    "confirmed_win_rate": 0.578125,
+    "neutral_points_rate": 0.578125,
+    "choices": {
+      "poach": 64
+    }
+  },
+  "paired_vs_fit_best": {
+    "neutral_points_difference": -0.046875,
+    "seed_ci95": [
+      -0.140625,
+      0.046875
+    ]
+  },
+  "heldout_all_fixed": {
+    "direct": {
+      "n": 64,
+      "wins": 34,
+      "losses": 30,
+      "mass_pending": 0,
+      "confirmed_win_rate": 0.53125,
+      "neutral_points_rate": 0.53125,
+      "choices": {
+        "direct": 64
+      }
+    },
+    "poach": {
+      "n": 64,
+      "wins": 37,
+      "losses": 27,
+      "mass_pending": 0,
+      "confirmed_win_rate": 0.578125,
+      "neutral_points_rate": 0.578125,
+      "choices": {
+        "poach": 64
+      }
+    },
+    "sweep": {
+      "n": 64,
+      "wins": 30,
+      "losses": 34,
+      "mass_pending": 0,
+      "confirmed_win_rate": 0.46875,
+      "neutral_points_rate": 0.46875,
+      "choices": {
+        "sweep": 64
+      }
+    },
+    "lock": {
+      "n": 64,
+      "wins": 29,
+      "losses": 35,
+      "mass_pending": 0,
+      "confirmed_win_rate": 0.453125,
+      "neutral_points_rate": 0.453125,
+      "choices": {
+        "lock": 64
+      }
+    }
+  },
+  "heldout_choices": [
+    {
+      "seed": 49000,
+      "team": "red",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49000,
+      "team": "white",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49001,
+      "team": "red",
+      "observed_margin": 3.0,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49001,
+      "team": "white",
+      "observed_margin": 19.7179,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49002,
+      "team": "red",
+      "observed_margin": 0.755722,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49002,
+      "team": "white",
+      "observed_margin": 9.655941,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49003,
+      "team": "red",
+      "observed_margin": -2.680142,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49003,
+      "team": "white",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49004,
+      "team": "red",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49004,
+      "team": "white",
+      "observed_margin": 5.584155,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49005,
+      "team": "red",
+      "observed_margin": 3.252515,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49005,
+      "team": "white",
+      "observed_margin": 1.277429,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49006,
+      "team": "red",
+      "observed_margin": -1.415845,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49006,
+      "team": "white",
+      "observed_margin": 4.0,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49007,
+      "team": "red",
+      "observed_margin": 6.414147,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49007,
+      "team": "white",
+      "observed_margin": 1.57988,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49008,
+      "team": "red",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49008,
+      "team": "white",
+      "observed_margin": 2.707061,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49009,
+      "team": "red",
+      "observed_margin": 22.572315,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49009,
+      "team": "white",
+      "observed_margin": -2.655941,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49010,
+      "team": "red",
+      "observed_margin": -4.893955,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49010,
+      "team": "white",
+      "observed_margin": 2.572556,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49011,
+      "team": "red",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49011,
+      "team": "white",
+      "observed_margin": 5.0,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49012,
+      "team": "red",
+      "observed_margin": 12.924992,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49012,
+      "team": "white",
+      "observed_margin": 24.994391,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49013,
+      "team": "red",
+      "observed_margin": -2.520551,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49013,
+      "team": "white",
+      "observed_margin": 3.765518,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49014,
+      "team": "red",
+      "observed_margin": -10.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49014,
+      "team": "white",
+      "observed_margin": 4.906669,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49015,
+      "team": "red",
+      "observed_margin": 2.232422,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49015,
+      "team": "white",
+      "observed_margin": 22.737492,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49016,
+      "team": "red",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49016,
+      "team": "white",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49017,
+      "team": "red",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49017,
+      "team": "white",
+      "observed_margin": 21.581771,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49018,
+      "team": "red",
+      "observed_margin": 1.303572,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49018,
+      "team": "white",
+      "observed_margin": 1.572556,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49019,
+      "team": "red",
+      "observed_margin": 4.0,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49019,
+      "team": "white",
+      "observed_margin": -1.85353,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49020,
+      "team": "red",
+      "observed_margin": 17.0,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49020,
+      "team": "white",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49021,
+      "team": "red",
+      "observed_margin": -2.003931,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49021,
+      "team": "white",
+      "observed_margin": -10.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49022,
+      "team": "red",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49022,
+      "team": "white",
+      "observed_margin": 5.0,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49023,
+      "team": "red",
+      "observed_margin": 1.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49023,
+      "team": "white",
+      "observed_margin": -2.1336,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49024,
+      "team": "red",
+      "observed_margin": -2.14647,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49024,
+      "team": "white",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49025,
+      "team": "red",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49025,
+      "team": "white",
+      "observed_margin": -1.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49026,
+      "team": "red",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49026,
+      "team": "white",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49027,
+      "team": "red",
+      "observed_margin": 0.100538,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49027,
+      "team": "white",
+      "observed_margin": 6.252697,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49028,
+      "team": "red",
+      "observed_margin": 1.851269,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49028,
+      "team": "white",
+      "observed_margin": -3.867674,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49029,
+      "team": "red",
+      "observed_margin": 2.319858,
+      "chosen": "poach",
+      "outcome": "win"
+    },
+    {
+      "seed": 49029,
+      "team": "white",
+      "observed_margin": 15.0,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49030,
+      "team": "red",
+      "observed_margin": 5.584155,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49030,
+      "team": "white",
+      "observed_margin": 0.0,
+      "chosen": "direct",
+      "outcome": "win"
+    },
+    {
+      "seed": 49031,
+      "team": "red",
+      "observed_margin": 2.572556,
+      "chosen": "poach",
+      "outcome": "loss"
+    },
+    {
+      "seed": 49031,
+      "team": "white",
+      "observed_margin": 10.044905,
+      "chosen": "poach",
+      "outcome": "loss"
+    }
+  ],
+  "weights": {
+    "0.weight": [
+      [
+        2.99674391746521
+      ],
+      [
+        -0.6265926957130432
+      ],
+      [
+        1.8274822235107422
+      ],
+      [
+        -0.021663723513484
+      ],
+      [
+        -1.185148000717163
+      ],
+      [
+        -0.5166696906089783
+      ],
+      [
+        1.5014296770095825
+      ],
+      [
+        -0.04510614275932312
+      ],
+      [
+        -0.29003527760505676
+      ],
+      [
+        -3.3421342372894287
+      ],
+      [
+        0.0054130470380187035
+      ],
+      [
+        -0.04331596940755844
+      ],
+      [
+        -1.2344905138015747
+      ],
+      [
+        4.04672384262085
+      ],
+      [
+        2.9753928184509277
+      ],
+      [
+        0.06460558623075485
+      ]
+    ],
+    "0.bias": [
+      -1.611103892326355,
+      0.14800570905208588,
+      0.35742539167404175,
+      -1.9632660150527954,
+      -0.8591883182525635,
+      -0.3701333701610565,
+      0.27253344655036926,
+      -1.4170901775360107,
+      -0.6643890738487244,
+      -0.18796154856681824,
+      1.5983296632766724,
+      -1.5976935625076294,
+      0.2356460690498352,
+      1.0017893314361572,
+      -1.599338412284851,
+      1.263906717300415
+    ],
+    "2.weight": [
+      [
+        2.0707876682281494,
+        0.25760936737060547,
+        -0.25655487179756165,
+        -0.7305673360824585,
+        -0.004722162615507841,
+        -0.2848367393016815,
+        -0.15958239138126373,
+        -0.48357269167900085,
+        -0.4239042103290558,
+        1.276681661605835,
+        0.6297867894172668,
+        -0.5506998896598816,
+        0.07791782170534134,
+        -0.9020184874534607,
+        1.1207702159881592,
+        0.8159766793251038
+      ],
+      [
+        0.5673722624778748,
+        -0.46450182795524597,
+        0.33931872248649597,
+        0.18788501620292664,
+        -0.14766325056552887,
+        -0.4231721758842468,
+        0.20211365818977356,
+        0.2024461179971695,
+        -0.48047447204589844,
+        -0.5349314212799072,
+        -0.174180805683136,
+        0.15833812952041626,
+        -0.6979213953018188,
+        0.8769758939743042,
+        0.3883548676967621,
+        0.011641195975244045
+      ],
+      [
+        2.342764139175415,
+        0.10907498747110367,
+        -0.011670758947730064,
+        -0.7931224703788757,
+        -0.1821916401386261,
+        -0.19627165794372559,
+        -0.15500064194202423,
+        -0.9372474551200867,
+        -0.27892807126045227,
+        1.1279021501541138,
+        0.780805230140686,
+        -0.8878396153450012,
+        0.309994637966156,
+        -1.4693584442138672,
+        1.205614447593689,
+        0.50037682056427
+      ],
+      [
+        0.7159416675567627,
+        -0.12113592773675919,
+        -0.013323494233191013,
+        -0.3230758607387543,
+        0.01572827622294426,
+        -0.051278598606586456,
+        -0.027561916038393974,
+        -0.15995295345783234,
+        -0.23096434772014618,
+        -0.23665229976177216,
+        0.2822713553905487,
+        -0.4516400396823883,
+        -0.5882696509361267,
+        -0.5822430849075317,
+        0.4434314966201782,
+        0.006128086242824793
+      ]
+    ],
+    "2.bias": [
+      0.744395911693573,
+      0.0819411426782608,
+      0.43867480754852295,
+      0.06894319504499435
+    ]
+  }
+}

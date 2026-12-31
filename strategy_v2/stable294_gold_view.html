@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>金球换线 · 同局对照</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#132f33;font:15px/1.65 "Microsoft YaHei",sans-serif}main{max-width:1150px;padding:24px;margin:auto}h1,h2,p{margin:0}h1{font-size:clamp(26px,4vw,40px);letter-spacing:-.04em}h2{font-size:18px}small,.note{font-size:13px;color:#49666c}.eyebrow{font:700 12px/2 Consolas,monospace;color:#177764;letter-spacing:.13em}.head,.controls,.samples,.steps{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.head{justify-content:space-between}.controls{margin:20px 0}.samples{padding:15px 0}.controls label,.samples label{display:flex;gap:3px;flex-direction:column;flex:1;font-size:12px;color:#416060}.samples label:nth-child(2){flex:3}label{min-width:130px}button,select{font:inherit;font-size:14px;color:#173b40;background:#fff;border-radius:7px;border:1px solid #b9cbc6;min-height:38px;padding:7px 10px;cursor:pointer;max-width:100%;min-width:0}button:hover,select:hover{border-color:#176456}button:disabled{opacity:.45;cursor:auto}button.primary{color:#fff;background:#006b5c;border-color:#006b5c}.kpis{display:grid;grid-template-columns:repeat(4,1fr);background:#13383a;color:#fff;padding:17px;border-radius:12px;gap:12px}.kpis div{display:flex;flex-direction:column;padding-left:10px}.kpis span{font-size:12px;color:#c4d5ce}.kpis b{font-size:clamp(17px,2.4vw,27px);font-family:Consolas,"Microsoft YaHei";white-space:nowrap}.kpis div:last-child b{color:#a1e5b4}#hint,#meta{margin:9px 0 12px}.steps{padding:8px;border:1px solid #dbe2da;border-radius:12px;background:#eeefe8}.steps input{flex:1;accent-color:#057365;min-width:80px}.steps b{min-width:64px}.duel{display:grid;grid-template-columns:1fr 1fr;gap:14px}.duel article{background:white;border:1px solid #dbe2da;border-radius:12px;padding:15px;min-width:0}.duel article:last-child{border-top:4px solid #14806b}.duel article:first-child{border-top:4px solid #556978}.duel svg{display:block;width:100%;margin:10px 0;border-radius:5px}.duel .stat{font-size:14px;color:#1b6865}.samples select{width:100%}details{margin-top:14px;padding-top:12px;border-top:1px solid #ccd9d2;font-size:13px;color:#49666c}summary{cursor:pointer}#test{background:#fff2bd;color:#8d4500}#error{color:#b54233}.flag{font-size:12px;padding:3px 8px;border-radius:5px;background:#e9f3ed}#view{min-height:160px}@media(max-width:690px){main{padding:14px}.kpis{grid-template-columns:1fr 1fr;padding:12px}.kpis b{font-size:20px}.duel{grid-template-columns:1fr}.steps{gap:7px}.steps input{order:2;flex-basis:100%}.samples label:nth-child(2){flex-basis:100%}button,select{padding:6px}.controls label{min-width:115px}}
+</style>
+<main>
+<div id="test"></div>
+<div class="head"><div><div class="eyebrow">M294　/　GOLD　·　G17</div><h1>平局之后，换线值不值？</h1></div><button id="reset">恢复全部筛选</button></div>
+<p class="note">常规结果保持固定。只替换打平后的金球控制器，逐局对比首次得分。</p>
+<div class="controls">
+<label>比较场景<select id="mode"><option value="whole">整场 · whole</option><option value="safe_net">整场 · safe_net</option><option value="gold">全部金球起点</option></select></label>
+<label>物理环境<select id="domain"><option value="">全部物理</option><option value="fixed">标准物理</option><option value="noise">随机物理</option></select></label>
+<label>本车执色<select id="side"><option value="">红白双方</option><option value="0">执红</option><option value="1">执白</option></select></label>
+<label>对手角色<select id="op"><option value="">八个角色</option></select></label></div>
+<div class="kpis"><div><span id="pop">有效整场 / 排定</span><b id="n"></b></div><div><span id="stage">进入金球 / 实际介入</span><b id="ties"></b></div><div><span>纯胜局 · PPO → G17</span><b id="wins"></b></div><div><span>净增胜局 · 胜率差</span><b id="delta"></b></div></div>
+<p id="hint" class="note"></p>
+<div class="samples">
+<label>回放筛选<select id="effect"><option value="">可对比金球局</option><option value="gain">换线救回</option><option value="loss">换线失胜</option><option value="20">3.00 秒早改</option><option value="24">3.60 秒晚改</option><option value="0">保持 PPO</option></select></label>
+<label>同一起点<select id="which"></select></label></div>
+<div class="steps"><button id="prev" aria-label="上一帧">←</button><button id="next" aria-label="下一帧">→</button><b id="time"></b><input type="range" id="frame" aria-label="采样时刻" min="0" step="1"><button class="primary" id="jump">介入拍</button><button id="end">终局</button></div>
+<p id="meta"></p><p id="error"></p>
+<div id="view" class="duel"><article id="left"></article><article id="right"></article></div>
+<details><summary>统计口径和回放说明</summary>黄色边框标本车，右为场地 +X，下为 +Y。每个面板展示下发速度前的位置，速度分量单位为毫米每秒。相邻采样时刻间隔不等，局面来自记录，未补帧。已得分的对局停在首球终局，其余继续显示相应时刻。位置按毫米取整，不应用作裁判依据。无得分或双方同时得分均算非胜。复盘读到的对手指令仅来自仿真日志。风险标记表示模型发现了潜在违规，尚未经过现场裁判确认。<br>常规与加赛为独立初始化，棋阵编号偏移 800000。双方车宽均为 294 毫米。本方相机观察，对手可使用雷达。八个角色的金球期中，mirror、defender 与 br2 共用控制器，buzzer、raid 与 shadow 共用同一套规则。每个棋阵的换色和多角色起点相互关联，分组仅作诊断。主统计区间见同目录报告。</details>
+</main>
+<script>
+'use strict';
+const db=__PAYLOAD__;
+const $=id=>document.getElementById(id),v=id=>$(id).value,put=(id,s)=>{$(id).textContent=s};
+if(db.test)put('test','临时交互测试数据，不代表实验成绩');
+for(let op of db.roles)$('op').add(new Option(op,op));
+const last=db.ticks.length,show=n=>(n>0?'+':'')+n;
+$('frame').max=last;
+let entries=[],current=[],rev=0,cache=null;
+const diff=r=>r.gold[1].win-r.gold[0].win;
+function update(){
+ const mode=v('mode'),g=mode==='gold';
+ const pop=db.rows.filter(r=>(!v('domain')||r.domain===v('domain'))&&(!v('op')||r.op===v('op'))&&(!v('side')||r.side===+v('side')));
+ const valid=pop.filter(r=>{const ok=r.gold.every(x=>x.valid);return g?ok:r[mode].valid&&(!r[mode].draw||ok)});
+ entries=valid.filter(r=>g||r[mode].draw);
+ const total=valid.length,base=g?0:valid.filter(r=>r[mode].reg).length;
+ const [a,b]=[0,1].map(i=>base+entries.filter(r=>r.gold[i].win).length);
+ const risk=[0,1].map(i=>valid.filter(r=>g?r.gold[i].warn:r[mode].warn||(r[mode].draw&&r.gold[i].warn)).length);
+ put('pop',g?'有效金球 / 排定':'有效整场 / 排定');put('n',total+' / '+pop.length);
+ put('stage',g?'金球起点 / 实际介入':'进入金球 / 实际介入');
+ put('ties',entries.length+' / '+entries.filter(r=>r.route).length);
+ put('wins',a+' → '+b);put('delta',total?show(b-a)+' · '+show((100*(b-a)/total).toFixed(2))+' pp':'—');
+ put('hint',(g?'':('常规直接胜 '+base+' 局。'))+'金球救回 '+entries.filter(r=>diff(r)>0).length+' 局，牺牲 '+entries.filter(r=>diff(r)<0).length+' 局。'+(g?'金球':'整场')+'风险局 '+risk[0]+' → '+risk[1]+'。下方仅筛选回放，不改变上方总数。');
+ choose();
+}
+function choose(){
+ const w=v('effect');
+ current=entries.filter(r=>!w||(w==='gain'?diff(r)>0:w==='loss'?diff(r)<0:r.route===+w));
+ current.sort((a,b)=>diff(b)-diff(a)||b.route-a.route);
+ $('which').replaceChildren();
+ current.forEach((r,i)=>$('which').add(new Option((i+1)+' / '+current.length+'　'+(diff(r)>0?'救回':diff(r)<0?'失胜':'胜负指标未变')+' · '+(r.board+800000)+' · '+r.op+' · '+(r.side?'白':'红'),i)));
+ if(!current.length)$('which').add(new Option('当前筛选没有可对比金球局',''));
+ $('which').disabled=!current.length;
+ jump();
+}
+function jump(){
+ const row=current[+v('which')];
+ $('frame').value=db.ticks.indexOf((row&&row.route)||20);
+ render();
+}
+async function data(id){
+ const block=Math.floor(id/db.chunk);
+ if(!cache||cache.block!==block){
+   const binary=Uint8Array.from(atob(db.pages[block]),c=>c.charCodeAt(0));
+   const stream=new Blob([binary]).stream().pipeThrough(new DecompressionStream('gzip'));
+   const rows=new Int16Array(await new Response(stream).arrayBuffer());
+   cache={block,rows};
+   return rows;
+ }
+ return cache.rows;
+}
+function field(x,r){
+ let html='<svg role="img" aria-label="金球场地" viewBox="-8 -8 3016 2016"><rect width="3000" height="2000" fill="#ecf2ec" stroke="#5b7472" stroke-width="14"/><path d="M1500 0V2000" stroke="#acbfba" stroke-width="9" stroke-dasharray="28 20"/>';
+ const paint=['#bc4835','#fff'];
+ for(let j=0;j<2;j++){
+  html+='<rect x="'+j*2600+'" y="700" width="400" height="600" fill="'+(j?'#fff':'#efc7bf')+'" stroke="#799891" stroke-width="8"/>';
+  html+='<rect x="'+(x[1+2*j]-147)+'" y="'+(x[2+2*j]-147)+'" width="294" height="294" fill="'+paint[j]+'" stroke="'+(j===r.side?'#e89b12':'#264949')+'" stroke-width="'+(j===r.side?28:11)+'"/>';
+ }
+ r.colors.forEach((c,i)=>{html+='<circle cx="'+x[5+2*i]+'" cy="'+x[6+2*i]+'" r="33.5" fill="'+paint[c-1]+'" stroke="#243e48" stroke-width="7"/>'});
+ return html+'</svg>';
+}
+async function render(){
+ const req=++rev,r=current[+v('which')],f=+v('frame'),t=db.ticks[f];
+ $('view').dataset.ready='0';put('error','');
+ for(let i of ['prev','next','frame','jump','end'])$(i).disabled=!r;
+ if(!r){put('meta','请选择其他条件。');put('time','—');put('left','');put('right','');return}
+ $('prev').disabled=f===0;$('next').disabled=f===last;$('jump').disabled=!r.route;
+ put('time',f===last?'终局':(.15*t).toFixed(2)+' 秒');
+ let m=v('mode'),info=m==='gold'?'单独检验金球':('常规 '+r.board+' · '+r[m].for+' 比 '+r[m].against+' 打平');
+ put('meta',info+'　'+(r.domain==='fixed'?'标准物理':'随机物理')+'　'+(r.route?(.15*r.route).toFixed(2)+' 秒换线':'保持原路')+'　黄框为我车');
+ try{
+ const raw=await data(r.id);
+ if(req!==rev)return;
+ for(let j=0;j<2;j++){
+  const row=k=>{let start=(((r.id%db.chunk)*2+j)*(last+1)+k)*75;return raw.subarray(start,start+75)};
+  const stop=!row(f)[0]||f===last,x=row(stop?last:f),ev=r.gold[j];
+  const outcome=ev.win?'我方胜':ev.own&&ev.rival?'同时进球':ev.rival?'对方胜':'未进球';
+  const describe=k=>(k?'对方':'本车')+'　技能 '+(x[73+k]<0?'—':x[73+k])+'　速度 ('+x[69+2*k]+', '+x[70+2*k]+')';
+  $(j?'right':'left').innerHTML='<div class="head"><h2>'+(j?'G17 视觉':'原 PPO')+'</h2><span class="flag">'+outcome+'</span></div>'+field(x,r)+'<div class="stat">'+(stop?'终局位置':describe(0)+'<br>'+describe(1))+'</div><small>终局 '+(ev.t||60).toFixed(3)+' 秒　风险标记 '+ev.warn+' 次</small>';
+ }
+ $('view').dataset.ready='1';
+ }catch(e){put('error','无法展开轨迹，请使用支持 gzip 解压的新版 Edge 或 Chrome。')}
+}
+for(let i of ['mode','domain','op','side'])$(i).onchange=update;
+$('effect').onchange=choose;$('which').onchange=jump;$('jump').onclick=jump;
+$('frame').oninput=render;$('prev').onclick=()=>{$('frame').stepDown();render()};$('next').onclick=()=>{$('frame').stepUp();render()};
+$('end').onclick=()=>{$('frame').value=last;render()};
+$('reset').onclick=()=>{for(let i of ['mode','domain','op','side','effect'])$(i).selectedIndex=0;update()};
+update();
+</script></html>

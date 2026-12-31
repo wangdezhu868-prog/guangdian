@@ -1,0 +1,46 @@
+{
+  "inputs": [
+    "x",
+    "p",
+    "h",
+    "past",
+    "long"
+  ],
+  "outputs": [
+    "intent",
+    "prior",
+    "natural",
+    "response",
+    "prob_turn",
+    "reward",
+    "warning",
+    "movement",
+    "loss_if_turned",
+    "wdl"
+  ],
+  "labels": [
+    "before",
+    "where",
+    "pairs",
+    "gain",
+    "alarm",
+    "flows",
+    "turn_loss",
+    "final"
+  ],
+  "seeds": [
+    937,
+    2117
+  ],
+  "epochs": 15,
+  "split": "held out board % 5 == 0",
+  "sources": {
+    "stable294_data.py": "eefcea23b1b2705fa808c4d3fc8505c071c1606168f7d8fe53b42af3e0c67c99",
+    "stable294_net.py": "2471d45f1944d0a86454def052fc862ec6b15c1b97b9df42613f63af2494f47b",
+    "both294_data.py": "697cb3c6740574168e0afe5894c609346b4fc010c2429897f55c63afc2adddb3",
+    "stable294_policy.py": "32fe27829e888983dd63f706e2f78896f6933481d8ada11b39bedcc27c25ff2a",
+    "reserve_inputs.py": "f4992e44047dee28a24754edbb9e728112c9b2b231c800c7d5fffad4dc7f3d70",
+    "pulse_data.py": "0f438b2ed9636d97055c9fe7f9be18cf43a0c9156595eb5a501689b339c4e93b",
+    "results/stable294/model/fit.json": "3e856b78a5ebf658f1855152bbf7acd68fd38559dfffb17c99a56638861c7eaa"
+  }
+}

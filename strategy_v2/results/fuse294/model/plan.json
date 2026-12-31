@@ -1,0 +1,32 @@
+{
+  "fit": "4eb67ac92fd13d19c7a06a4c6dea5ca8281acc30a5b17e4ec045717422455eb8",
+  "source": {
+    "fuse294_net.py": "61246eba46949a10823f8066db03f4efe0dbb414934ea79c3a7ca72349f249b4",
+    "fuse294_fields.py": "46d8f43599c811842aacd90dc5aa58e57c890b0614c3e3f7c88e4721c0fa1bbc",
+    "stable294_policy.py": "32fe27829e888983dd63f706e2f78896f6933481d8ada11b39bedcc27c25ff2a",
+    "stable294_data.py": "eefcea23b1b2705fa808c4d3fc8505c071c1606168f7d8fe53b42af3e0c67c99",
+    "results/stable294/model/history.onnx": "8d2f7b5a1cdf9bfc45ec63401f5cf4b55547b2651873263810750bb4423bc455",
+    "results/stable294/routes/route.onnx": "3ccccc1a9605118319069ad26a0d217693d85f140047a0cca49c7ae8c62569c8",
+    "results/stable294/far/gate.onnx": "646b9a3d08ac888aef6b0c8a7a7a757abe931ac026e92f167149ddcf4131a105",
+    "results/reserve/model/back_greedy.npz": "98413d292247aaad91da94ae86cdecf20ae725fa09034156b91f8e8a4a00cfa5",
+    "results/reserve/model/back_late.npz": "b936532467ca9309792048622418830d46d0febfea5c76000ed2d93e51b061af"
+  },
+  "epochs": 13,
+  "seeds": [
+    62731,
+    14083,
+    95519
+  ],
+  "outputs": [
+    "reward",
+    "warning",
+    "turn",
+    "gate"
+  ],
+  "modes": [
+    "local",
+    "fused"
+  ],
+  "validation": "whole board % 5 == 0",
+  "reuse": "Train one stage on stable294 fixed, noise only. All upstream models frozen, no fuse294 matches permitted."
+}

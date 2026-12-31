@@ -1,0 +1,42 @@
+{
+  "dwell": {
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "first": {
+      "action": "return",
+      "expert": "adaptive_value",
+      "vx_m_s": 0.0,
+      "vy_m_s": -0.6500000357627869
+    },
+    "stop": {
+      "action": "stop",
+      "vx_m_s": 0.0,
+      "vy_m_s": 0.0
+    },
+    "gold": {
+      "action": "return",
+      "expert": "direct",
+      "vx_m_s": 0.0,
+      "vy_m_s": -0.6500000357627869
+    }
+  },
+  "learned_gate": {
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "first": {
+      "action": "return",
+      "expert": "stage",
+      "vx_m_s": 0.0,
+      "vy_m_s": -0.6500000357627869
+    },
+    "stop": {
+      "action": "stop",
+      "vx_m_s": 0.0,
+      "vy_m_s": 0.0
+    },
+    "gold": {
+      "action": "return",
+      "expert": "direct",
+      "vx_m_s": 0.0,
+      "vy_m_s": -0.6500000357627869
+    }
+  }
+}

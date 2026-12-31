@@ -1,0 +1,42 @@
+{
+  "policy_name": "switch_gate_race",
+  "weights": [
+    0.5527753233909607,
+    0.33538469672203064,
+    0.6334007382392883,
+    0.5913497805595398,
+    0.5008995532989502,
+    0.5193390250205994,
+    0.6045891642570496,
+    0.4203357696533203,
+    0.3492390215396881,
+    1.0,
+    0.18351438641548157,
+    0.6761612296104431
+  ],
+  "features": [
+    "score",
+    "clear",
+    "advance",
+    "intercept",
+    "freeze",
+    "spread",
+    "protect",
+    "travel",
+    "contest",
+    "scout",
+    "chase",
+    "preserve"
+  ],
+  "selection_row": 16,
+  "source_sha256": {
+    "device_search.py": "d642bdb7fed4d91f57cf4891fece60d88f78a2094ba59758694b9dcd6865c196",
+    "device_policy.py": "908550c344cfd6c548f2d8eb240ea679ff35f5c326935403b1ef14d68d22e815",
+    "device_arena.py": "80e18913d781536e348c827625781234e9551155116f16e772005f2af4befd46",
+    "warp_match.py": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f",
+    "device_mixtures.py": "c54caa7d1e95dff4551fca7d5ff813fca4472a2af6ffb9ff5e14fe52f8457825"
+  },
+  "selected_before_blind": true,
+  "selected_as_overall": true,
+  "evaluated_in_blind": true
+}

@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>Mini 294 · 末局战术回放</title>
+<style>
+:root{color-scheme:dark;--back:#0a111a;--surface:#131e2b;--dim:#9baec3;--text:#edf4fb;--line:#2b3a4f;--mint:#65e4bf;--blue:#8abaff;--gold:#ffc981;--red:#ff9689;--violet:#c2aaf6}
+*{box-sizing:border-box}
+body{background:var(--back);color:var(--text);font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;margin:0}
+main{width:min(1550px,97%);padding:18px 6px;margin:auto}
+h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:.04em}h2{font-size:16px}h3{font-size:14px}
+small,.soft{color:var(--dim);font-size:12px}b{font-weight:620}strong{font-weight:690}
+button,input,select{color:inherit;font:inherit;background:#192637;cursor:pointer;min-width:0;border:1px solid #35455d;border-radius:7px;min-height:34px;padding:5px 10px}
+input[type=search]{width:124px;cursor:text}input[type=checkbox]{min-height:auto;margin:0}
+input,select{accent-color:var(--mint)}
+button:hover:not(:disabled),select:hover{border-color:var(--mint)}
+button:disabled{opacity:.42;cursor:default}
+button[aria-pressed=true]{border-color:#336c63;color:var(--mint);background:#173b39}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+[hidden]{display:none!important}
+.row,.spread,header,.bar,.cards,.links,.badges{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.spread,header,.bar{justify-content:space-between}
+.row.tight,.badges{gap:6px}
+header{gap:15px;margin:0 0 15px}header .brand{gap:13px}.mark{background:#143731;border-radius:11px;padding:7px;width:43px;height:43px}
+.brand small{font:600 11px/1.6 Consolas,monospace;color:var(--dim);letter-spacing:.1em}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:13px;min-width:0;overflow:hidden}
+#tabs{display:flex;gap:4px;padding:4px;background:#101b27;border:1px solid var(--line);border-radius:10px}
+#tabs button{padding:6px 15px;font-size:14px;font-weight:600;background:none;border-color:transparent}
+#tabs button[aria-pressed=true]{color:var(--mint);background:#1b3c3c;border-color:#315657}
+#tabs button:hover{background:#20333e}
+#trial{font-size:12px;padding:4px 10px;color:var(--gold);background:#422f1d;border-radius:6px}
+.stats{display:grid;grid-template-columns:1.15fr 1.3fr 1fr 1.4fr;gap:0;padding:12px 0;margin-bottom:13px}
+.stat{padding:0 18px;min-width:0;border-right:1px solid var(--line)}.stat:last-child{border:none}
+.stat b{display:block;font-size:21px;letter-spacing:.02em;line-height:1.45}
+.good{color:var(--mint)}.bad{color:var(--red)}.gold{color:var(--gold)}.blue{color:var(--blue)}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0;font-size:13px;align-items:center}
+.filters select{max-width:180px}
+#matched{margin-left:auto;font-size:12px}
+#match{width:100%;text-overflow:ellipsis}
+#empty{padding:48px 20px;text-align:center;color:var(--dim)}
+#problem{color:var(--red);padding:12px}
+#view{display:grid;grid-template-columns:minmax(0,2.02fr) minmax(365px,1fr);gap:13px;align-items:start}
+#view[data-ready="0"]{opacity:.57}
+#view>div{min-width:0}
+.gamebar{display:grid;grid-template-columns:35px minmax(0,1fr) 35px auto;gap:6px;align-items:center;margin-bottom:12px}
+#prevGame,#nextGame{padding:3px;font-size:20px;line-height:23px}
+#flip{font-size:12px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:stretch}
+.scene{padding:12px;min-width:0;background:#131f2d}
+.scene:first-child{border-top:2px solid #738fb0}.scene:nth-child(2){border-top:2px solid var(--mint)}
+.scene header{gap:5px;margin:0 0 7px}
+.scene h2{font-size:15px}
+.scoreline{font:700 25px/1.16 Consolas,monospace}
+.canvas{display:block;width:100%;aspect-ratio:3/2;border-radius:5px;background:#0b1624}
+.badges{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:11px 0 0}
+.step{background:#1c2b3e;border-radius:6px;font-size:13px;min-width:0;display:flex;align-items:center;justify-content:center;gap:6px;padding:6px 1px;flex-wrap:wrap}
+.step small{font:12px/1.5 Consolas,monospace}
+.step.active{background:#173d3c;color:var(--mint)}.step.active small{color:var(--mint)}
+.step.waiting{background:none;border:1px dashed var(--line);color:var(--dim)}
+.note{line-height:1.7;font-size:12px;color:var(--dim);min-height:20px;overflow-wrap:anywhere;margin-top:7px}
+.legend{margin:8px 1px 11px;color:var(--dim);font-size:12px;gap:5px 13px}
+.legend label{display:inline-flex;align-items:center;gap:5px}
+#frameType{margin-left:auto}
+.controls{padding:13px 15px}
+#play{background:var(--mint);color:#102a24;border-color:var(--mint);min-width:72px;font-weight:700}
+#clock{font:700 24px/1.2 Consolas,monospace;white-space:nowrap}
+#status{border-left:1px solid var(--line);padding-left:10px;font-size:12px;color:var(--dim)}
+#seek{width:100%;margin:9px 0 3px;min-height:19px;padding:0;display:block;background:none}
+#markers{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+#markers button{font-size:12px;white-space:nowrap;padding:4px 2px;min-height:30px;line-height:1.35}
+#readout{display:flex;gap:9px;align-items:flex-start;border-top:1px solid var(--line);margin-top:12px;padding-top:11px;min-height:43px;font-size:13px}
+#readout span{flex:0 0 auto;color:var(--mint);font-weight:bold}
+#readout p{color:#ccd9e6}
+#analysis{padding:14px 15px 10px}
+#analysis .line{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:10px}
+#analysis button,#analysis select{font-size:12px;padding:3px 8px;min-height:27px}
+#heading{margin-bottom:5px}#heading h2{font-size:15px}
+#context{font-size:12px;line-height:1.65;color:var(--dim)}
+#blind{background:#192a3a;border-radius:9px;margin:14px 0;padding:17px;color:#d2deeb;line-height:1.85;font-size:13px}
+#blind button{display:block;margin:14px 0 0}
+#memory{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:7px 0}
+.memory{background:#1b2a3b;border-radius:8px;padding:8px 10px}
+.memory div{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.memory b{font-size:16px}
+.memory .prob{font:600 15px Consolas,monospace}
+.track{height:4px;background:#2c4055;border-radius:2px;overflow:hidden;margin:7px 0}
+.track i{display:block;height:100%;background:currentColor}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:12px;margin:5px 0;white-space:nowrap}
+th{font-weight:500;color:var(--dim)}th,td{padding:5px 4px}
+th:first-child,td:first-child{text-align:left}
+tbody tr{border-top:1px solid var(--line)}
+tbody tr.chosen{background:#183637;color:var(--mint)}
+td{font-size:13px}
+#direction td:nth-last-child(1){font-weight:650}
+#scoreFlows td:first-child{color:#c9d6e4}
+#scoreFlows td:last-child{font-weight:650}
+#path{max-width:196px}#actual{margin-top:5px}
+.details{font-size:12px;line-height:1.8;color:var(--dim);padding:11px 14px;margin-top:12px}
+summary{cursor:pointer}details p{margin-top:7px}
+@media(max-width:1150px){
+ main{width:98%;padding:12px 4px}
+ .scene{padding:9px}.cards{gap:7px}.stat{padding:0 12px}
+ #view{grid-template-columns:minmax(0,1.7fr) 350px;gap:9px}
+ .step{font-size:12px;gap:3px}.step small{font-size:11px}
+ #analysis{padding:12px 11px}.scene h2{font-size:14px}
+}
+@media(max-width:961px){
+ #view{grid-template-columns:1fr}.stat b{font-size:19px}
+ #analysis{padding:12px 15px}
+ #analysis table{font-size:13px}
+ .stats{grid-template-columns:1fr 1fr;row-gap:10px;padding:9px 0}
+ .stat:nth-child(2){border:none}
+}
+@media(max-width:650px){
+ body{font-size:13px}main{width:100%;padding:10px 8px}header{gap:8px;margin-bottom:10px}
+ h1{font-size:20px}.mark{width:37px;height:37px}
+ .brand small{font-size:10px}
+ #tabs{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+ #tabs button{font-size:13px;padding:4px 2px}
+ .stat{padding:0 9px}.stat b{font-size:16px}.stat small{font-size:11px}
+ .filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;font-size:12px}
+ .filters select,.filters input{width:100%;padding:5px 4px}.filters button{padding:4px 6px}
+ #matched{grid-column:1/4;margin:0}
+ .gamebar{grid-template-columns:31px minmax(0,1fr) 31px}.gamebar #flip{grid-column:2}
+ .cards{grid-template-columns:1fr}.scene{padding:10px}.scoreline{font-size:22px}
+ .canvas{max-height:54vh;object-fit:contain}.step{gap:6px}
+ #clock{font-size:19px}#frameType{margin:0}#markers{gap:4px}
+ #markers button{font-size:11px;white-space:normal;min-height:40px}
+ #markers em{display:none}.controls{padding:11px}
+ .bar button,.bar select{font-size:12px;padding:5px 7px}
+ #analysis{padding:12px 10px}.memory{padding:8px}.memory b{font-size:14px}
+ th,td{padding:5px 2px}th,#analysis table{font-size:11px}td{font-size:12px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="row brand">
+ <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="#79ecd1" stroke-width="2.3" stroke-linecap="round"><path d="M3 12V4h8M21 4h8v8M29 20v8h-8M11 28H3v-8M8 16h6l4-6h6M14 16l4 6h6"/><circle cx="8" cy="16" r="2.8" fill="#79ecd1"/></g></svg>
+ <div><h1>末局战术回放</h1><small>MINI 294　／　102.0 — 120.0 s</small></div>
+ <span id="trial" hidden></span>
+ </div>
+ <div id="tabs" role="group" aria-label="切换对照策略">
+  <button data-model="1">长记忆网络</button><button data-model="2">保守回退树</button><button data-model="3">双方分值树</button>
+ </div>
+</header>
+<section class="stats panel" aria-label="外部对手总体配对成绩">
+ <div class="stat"><small>外部对手 · 有效配对</small><b id="total"></b><small>两方同局均有效</small></div>
+ <div class="stat"><small>原策略 → 当前候选</small><b id="rates"></b><small id="counts"></small></div>
+ <div class="stat"><small>纯胜率变化</small><b id="diff"></b><small id="swings"></small></div>
+ <div class="stat"><small>校正区间 · 百分点</small><b id="ci"></b><small id="alert"></small></div>
+</section>
+<section class="filters" aria-label="筛选对局">
+ <select id="effect" aria-label="赛果或动作">
+  <option value="swing">改变胜负</option><option value="plus">新增胜局</option><option value="minus">丢失胜局</option>
+  <option value="changed">实际改招</option><option value="late">仅最后一招不同</option><option value="warning">新增警报</option>
+  <option value="probe">首步试探</option><option value="pull">侧翼引离</option><option value="recall">诱使回防</option>
+  <option value="raid">首步直清</option><option value="revised">网络修订计划</option><option value="turn">网络招后改向</option>
+  <option value="all">全部有效</option>
+ </select>
+ <select id="role" aria-label="对手"><option value="external">八类外部对手</option><option value="family">四类内部对手</option><option value="all">所有对手</option></select>
+ <select id="side" aria-label="我方阵营"><option value="all">红白双方</option><option value="0">我方红车</option><option value="1">我方白车</option></select>
+ <select id="env" aria-label="物理环境"><option value="all">全部环境</option><option value="fixed">固定参数</option><option value="noise">参数扰动</option></select>
+ <input type="search" id="search" inputmode="numeric" placeholder="搜索棋阵编号" aria-label="搜索棋阵编号">
+ <button id="reset">清除筛选</button>
+ <span id="matched" class="soft" aria-live="polite"></span>
+</section>
+<div id="problem" hidden role="alert"></div>
+<div id="empty" hidden class="panel">没有符合条件的同局对照。可清除筛选或切换策略。</div>
+<div id="view" data-ready="0">
+<div>
+ <div class="gamebar">
+  <button id="prevGame" aria-label="上一局">‹</button>
+  <select id="match" aria-label="当前对局"></select>
+  <button id="nextGame" aria-label="下一局">›</button>
+  <select id="flip" aria-label="场地视角">
+   <option value="own">己门在左</option><option value="red">红门在左</option><option value="white">白门在左</option>
+  </select>
+ </div>
+ <div class="cards">
+  <article class="scene panel" id="left">
+    <header><div><small>原策略 · whole</small><h2>原策略</h2></div><b class="scoreline"></b></header>
+    <canvas class="canvas" width="1200" height="800" aria-label="原策略下的两车与棋子"></canvas>
+    <div class="badges"></div><div class="note"></div>
+  </article>
+  <article class="scene panel" id="right">
+    <header><div><small class="good"></small><h2></h2></div><b class="scoreline"></b></header>
+    <canvas class="canvas" width="1200" height="800" aria-label="候选策略下的两车与棋子"></canvas>
+    <div class="badges"></div><div class="note"></div>
+  </article>
+ </div>
+ <div class="legend row">
+  <b class="good">━ 我方</b><b class="gold">┅ 对手</b><span>比分按我方、对手排列</span>
+  <label><input type="checkbox" checked id="values">棋子分值</label>
+  <span id="frameType"></span>
+ </div>
+ <section class="panel controls">
+  <div class="bar">
+   <div class="row tight"><button id="play">播放</button><button id="back">上一帧</button><button id="forward">下一帧</button>
+   <select id="speed" aria-label="播放速度"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+   <div class="row"><strong id="clock"></strong><span id="status"></span></div>
+  </div>
+  <input id="seek" type="range" min="0" max="31" step="1" value="15" aria-label="同步时间">
+  <div id="markers">
+   <button data-step="0">102 秒</button><button data-step="5">105 秒</button><button data-step="10">108 秒</button>
+   <button data-step="15">111 秒</button><button data-step="20">114 秒</button><button data-step="30">停表</button><button data-step="31">静止</button>
+  </div>
+  <div id="readout"><span id="tag"></span><p id="insight"></p></div>
+ </section>
+ <details class="panel details">
+ <summary>如何读懂这些对照</summary>
+ <p>每一局的两条路线使用相同的场地、颜色、对手和前 102 秒轨迹。每 0.6 秒记录一次实际位置。横向切换视角时保持上下方向。105 和 111 秒才会决定是否变招。</p>
+ <p>中间帧用毫米坐标估分，关键时刻和停表后采用裁判记录。双方停止发令后棋子可能继续滑动，静止页展示最终常规局分数。静止页蓝色方框表示两支中计分归属不同的棋子。</p>
+ <p>顶部数字按原策略与当前候选共同有效的外部对手场次统计，不随下方筛选变化。常规平局沿用双方共用的金球比赛，未决计未胜。内部对手仅记常规局。警报数表示从第 102 秒起有新增风险记录的局数变化。校正区间为三组比较校正后的 98.34% 整棋阵重采样区间。</p>
+ <p>实际首步由 102 秒的共同选择器控制。试探可分为侧翼引离、诱使回防或直接清棋。动作名称表示我方尝试，改向表示相对同局继续操作的对手指令分类变化，都不能单独证明对手主观上受骗。</p>
+ <p>长记忆网络使用截至 102 秒的整局降采样信息及局部历史。短记忆对照去掉整局信息。模型先预测对手进入决策时刻的方向和位置，再读取此时的局部观测更新反应预测。保守回退树在预期赛果改善且警报风险不升时采用新动作。双方分值树将胜平概率、双方门内进出分值、警报和伴随改向的损失一起打分。</p>
+ <p>空格播放或暂停，左右键逐帧查看。视频只展示仿真轨迹，不控制车辆。</p>
+ </details>
+</div>
+<aside class="panel" id="analysis">
+ <div id="heading" class="spread"><h2>网络预测复核</h2><div class="row tight"><button id="early">105 秒</button><button id="late">111 秒</button></div></div>
+ <p id="context"></p>
+ <div id="blind" hidden><p id="explain"></p><button id="align">切换到相同局面的网络路线</button></div>
+ <div id="metrics">
+ <section class="line">
+  <div id="memory"></div>
+  <small id="actual"></small>
+ </section>
+ <section class="line">
+  <div class="spread"><h3>改变操作后，对手会改向吗？</h3>
+    <select id="horizon" aria-label="预测时长"><option value="0">+1.2 秒</option><option value="1" selected>+3 秒</option><option value="2">+6 秒</option></select>
+  </div>
+  <table id="direction"><thead><tr><th>我方</th><th>预测方向</th><th>长记忆</th><th>短记忆</th><th>实录</th></tr></thead><tbody></tbody></table>
+  <div class="spread"><small id="turnInfo"></small><button id="reveal">核对实录</button></div>
+ </section>
+ <section>
+  <div class="spread"><h3>门区分值变化</h3><select id="path" aria-label="预测的动作组合"></select></div>
+  <table id="scoreFlows"><thead><tr><th>项目</th><th>网络</th><th>树模型</th><th>静止实分</th></tr></thead><tbody></tbody></table>
+  <div class="spread"><small id="flowInfo"></small><button id="settle">查看终盘</button></div>
+ </section>
+ </div>
+</aside>
+</div>
+</main>
+<script type="application/json" id="meta">%%META%%</script>
+<script type="application/json" id="rows">%%ROWS%%</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), read=id=>JSON.parse($(id).textContent);
+const M=read("meta"),D=read("rows");
+const set=(key,t)=>{$(key).textContent=t},signed=x=>(x>0?"+":"")+x;
+const methods=["原策略","长记忆网络","保守回退树","双方分值树"];
+const labels=["延续","清门","送棋"], starts=["延续","试探","直清"];
+const dir=["停","回防","进攻","上移","下移"], colors=["#ff867f","#e1eaf7"];
+const team=s=>s?"白":"红",pc=x=>(x/10).toFixed(1)+"%",best=p=>p.indexOf(Math.max(...p));
+const range=(n)=>Array.from({length:n},(_,i)=>i);
+const alertColor=(el,x)=>{el.className=x>0?"good":x<0?"bad":""};
+let mode=1, list=[], item, game, step=15, ticker=0, req=0, pin=null, menu=null;
+function totals(){
+ const v=M.stats[mode-1],pp=100*(v.w-v.old)/v.n;
+ set("total",v.n.toLocaleString("zh-CN")+" 局");
+ set("rates",(100*v.old/v.n).toFixed(2)+"% → "+(100*v.w/v.n).toFixed(2)+"%");
+ set("counts",v.old+" 胜 → "+v.w+" 胜");
+ set("diff",signed(+pp.toFixed(3))+" 个百分点");alertColor($("diff"),pp);
+ set("swings","新增 "+v.plus+" 胜 · 丢失 "+v.minus+" 胜");
+ set("ci",M.preview?"旧档演示":v.ci.map(x=>signed(+x.toFixed(3))).join(" 至 "));
+ set("alert","警报局 "+signed(v.alert)+(M.preview?"":v.passed?" · 通过复验":" · 未通过复验"));
+ $("trial").hidden=!M.preview&&M.stable;
+ set("trial",M.preview?"旧档预览 · 不代表独立验证":"检测到重放漂移");
+ document.querySelectorAll("[data-model]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.model===mode));
+}
+function gameName(row){
+ const d=row.win[mode]-row.win[0];
+ const change=d>0?"新增胜局":d<0?"丢失胜局":row.paths[mode]!==row.paths[0]?"改招":"同路线";
+ return row.board+" · "+M.roles[row.role]+" · "+team(row.side)+"方 · "+(row.noise?"扰动":"固定")+" · "+change;
+}
+function keep(r){
+ if(r.paths[mode]<0)return false;
+ const role=$("role").value, side=$("side").value, env=$("env").value, number=$("search").value.trim();
+ if(role!=="all"&&!(role==="external"?r.role<8:role==="family"?r.role>=8:r.role===+role))return false;
+ if(side!=="all"&&+side!==r.side)return false;
+ if(env!=="all"&&(env==="noise")!==r.noise)return false;
+ if(number&&!String(r.board).includes(number))return false;
+ const d=r.win[mode]-r.win[0],a=r.paths[0],b=r.paths[mode];
+ return ({swing:d!==0,plus:d>0,minus:d<0,changed:a!==b,late:a!==b&&Math.floor(a/3)===Math.floor(b/3),
+          warning:r.alert[mode]>r.alert[0],turn:r.paths[1]>=0&&r.turned,
+        revised:r.paths[1]>=0&&r.revised,probe:r.probe,pull:r.opener===2,recall:r.opener===3,raid:r.opener===1,all:true})[$("effect").value];
+}
+function stop(){
+ clearInterval(ticker);ticker=0;set("play","播放");
+}
+function filter(wanted=null){
+ stop();req++;menu=null;pin=null;game=null;
+ list=D.filter(keep);
+ $("match").replaceChildren();
+ let frag=document.createDocumentFragment();
+ list.forEach((r,j)=>frag.append(new Option(gameName(r),j)));
+ $("match").append(frag);
+ set("matched","符合 "+list.length+" 局");
+ $("empty").hidden=!!list.length;
+ $("view").hidden=!list.length;$("view").dataset.ready="0";
+ $("problem").hidden=true;
+ if(list.length)select(Math.max(0,list.indexOf(wanted)));
+}
+async function unpack(r){
+ if(!window.DecompressionStream)throw Error("浏览器缺少离线解压功能，请用新版 Edge 或 Chrome。");
+ const input=Uint8Array.from(atob(r.code),c=>c.charCodeAt(0));
+ const zip=new Blob([input]).stream().pipeThrough(new DecompressionStream("gzip"));
+ const bytes=new Uint8Array(await new Response(zip).arrayBuffer()),line=bytes.indexOf(10);
+ const meta=JSON.parse(new TextDecoder().decode(bytes.slice(0,line)));
+ const data=new DataView(bytes.buffer,line+1), xy=new Int16Array(data.byteLength/2);
+ for(let i=0;i<xy.length;i++)xy[i]=data.getInt16(i*2,true)+(i<68?0:xy[i-68]);
+ if(xy.length!==68*(6+26*Object.keys(meta.routes).length))throw Error("坐标帧数量不匹配");
+ return {...meta,xy};
+}
+async function select(j){
+ stop();pin=null;menu=null;
+ const serial=++req;
+ $("match").value=String(j);$("view").dataset.ready="0";
+ const row=list[j];
+ try{
+   const loaded=await unpack(row);
+   if(serial!==req)return;
+   item=row;game=loaded;
+   $("matched").textContent="第 "+(j+1)+" / "+list.length+" 局";
+   $("view").dataset.ready="1";draw();
+ }catch(error){
+   if(serial!==req)return;
+   set("problem","无法载入此局。"+error.message);$("problem").hidden=false;
+   $("view").dataset.ready="error";
+   throw error;
+ }
+}
+function changeMode(m,align=false){
+ const current=item;
+ mode=m;totals();
+ if(align&&current&&!keep(current)){
+   $("effect").value="all";
+ }
+ filter(current);
+}
+function frame(leaf,i){
+ const j=i<=5?i:game.routes[leaf].offset+i-6;
+ return game.xy.subarray(68*j,68*(j+1));
+}
+function isPoint(x,y,c){
+ return y>733.5&&y<1266.5&&(c===1?x>33.5&&x<366.5:x>2633.5&&x<2966.5);
+}
+function currentScore(path){
+ const j=[0,5,15,30,31].indexOf(step);
+ if(j>=0)return game.routes[path].scores[j];
+ const pts=frame(path,step),red=[0,0];
+ for(let k=0;k<32;k++)if(isPoint(pts[4+2*k],pts[5+2*k],game.colors[k]))red[game.colors[k]-1]+=game.values[k];
+ return item.side?red.reverse():red;
+}
+function verdict(route){
+ const [our,their]=route.scores[4];
+ if(our!==their)return our>their?"常规胜":"常规负";
+ if(item.role>=8)return "常规平局";
+ if(game.gold<0)return "金球未决";
+ return route.win?"金球胜":"金球负";
+}
+function drawField(canvas,leaf,other){
+ const c=canvas.getContext("2d"),side=item.side,axis=$("flip").value;
+ const mirror=axis==="white"||axis==="own"&&side===1;
+ const X=x=>mirror?3000-x:x;
+ const pts=frame(leaf,step);
+ const line=(path,color,w,dash=[])=>{
+    c.strokeStyle=color;c.lineWidth=w;c.beginPath();c.setLineDash(dash);
+    path.forEach(([x,y],j)=>j?c.lineTo(X(x),y):c.moveTo(X(x),y));c.stroke();c.setLineDash([]);
+ };
+ const text=(v,x,y,size,col)=>{
+   c.fillStyle=col;c.font="bold "+size+'px "Microsoft YaHei",sans-serif';
+   c.textAlign="center";c.textBaseline="middle";c.fillText(v,X(x),y+2);
+ };
+ c.setTransform(.4,0,0,.4,0,0);c.lineCap="round";
+ c.fillStyle="#0a1623";c.fillRect(0,0,3000,2000);
+ for(let a=250;a<3000;a+=250){
+   if(a!==1500)line([[a,0],[a,2000]],a%500?"#122438":"#203346",4);
+   if(a<2000)line([[0,a],[3000,a]],a%500?"#122438":"#203346",4);
+ }
+ line([[1500,0],[1500,2000]],"#496177",6,[28,24]);
+ for(let s=0;s<2;s++){
+   const x=200+s*2600;
+   c.fillStyle=colors[s]+"21";c.fillRect(X(x)-200,700,400,600);
+   c.strokeStyle=colors[s]+"ad";c.lineWidth=7;c.strokeRect(X(x)-200,700,400,600);
+   text(team(s)+"门",x,602,75,colors[s]);
+ }
+ c.strokeStyle="#37536b";c.lineWidth=10;c.strokeRect(5,5,2990,1990);
+ for(const s of [1-side,side]){
+   const trail=[];
+   for(let j=Math.max(0,Math.min(30,step)-6);j<=step;j++){
+     const f=frame(leaf,j);trail.push([f[2*s],f[2*s+1]]);
+   }
+   line(trail,s===side?"#65e4bfaa":"#ffc981af",17,s===side?[]:[40,35]);
+ }
+ const changed=game.routes[leaf].mask[3]^game.routes[other].mask[3];
+ for(let j=0;j<32;j++){
+   const x=pts[4+2*j],y=pts[5+2*j],color=game.colors[j]-1;
+   if(step===31){
+     const prev=frame(leaf,30);
+     line([[prev[4+2*j],prev[5+2*j]],[x,y]],"#ffd598",9);
+     if((changed>>>j)&1){
+       c.lineWidth=9;c.strokeStyle="#7fb8ff";c.strokeRect(X(x)-52,y-52,104,104);
+     }
+   }
+   c.beginPath();c.arc(X(x),y,33.5,0,2*Math.PI);c.fillStyle=colors[color];c.fill();
+   if($("values").checked)text(game.values[j],x,y,game.values[j]>9?37:48,"#081523");
+ }
+ for(const s of [1-side,side]){
+   const x=pts[2*s],y=pts[2*s+1];
+   c.fillStyle=colors[s];c.fillRect(X(x)-147,y-147,294,294);
+   c.strokeStyle=s===side?"#65e4bf":"#ffc981";c.lineWidth=13;c.strokeRect(X(x)-151,y-151,302,302);
+   c.strokeStyle="#0d2332";c.lineWidth=7;c.strokeRect(X(x)-126,y-126,252,252);
+   text(s===side?"我方":"对手",x,y,92,"#101924");
+ }
+ canvas.dataset.path=leaf;canvas.dataset.mirror=+mirror;
+ canvas.dataset.pieces=32;canvas.dataset.frame=step;
+}
+function opener(){
+ return ({"1":"直清","2":"引离","3":"诱回"})[game.option]??starts[game.first];
+}
+function card(id,which,other){
+ const root=$(id),q=k=>root.querySelector(k),path=item.paths[which],route=game.routes[path];
+ const seq=[opener(),labels[Math.floor(path/3)],labels[path%3]];
+ const mark=step>=15?2:step>=5?1:0;
+ q("small").textContent=(which?"候选":"原策略")+" · "+M.names[which];
+ q("h2").textContent=which?methods[which]:"基准策略";
+ q(".scoreline").textContent=currentScore(path).join(" ∶ ");
+ drawField(q("canvas"),path,item.paths[other]);
+ q(".badges").innerHTML=[102,105,111].map((s,i)=>
+   '<div class="step '+(i===mark?"active":i>mark?"waiting":"")+'"><small>'+s+'s</small>'+
+     (i<=mark?seq[i]:"待定")+'</div>').join("");
+ const note=q(".note");
+ if(step===31){
+   const result=verdict(route);
+   note.innerHTML='<b class="'+(route.win?"good":result.endsWith("负")?"bad":"gold")+'">'+result+
+     '</b>　102 秒后警报 '+route.warnings+' 次'+(item.role<8?" · 全局 "+route.allWarnings+" 次":"");
+ }else if(step===30){
+   note.textContent="停表分数 · 正在等待棋子静止";
+ }else{
+   note.textContent=step<5?"第 102 秒的共同起步":step<15?"第 105 秒执行"+seq[1]:"第 111 秒执行"+seq[2];
+ }
+}
+function bottom(){
+ const net=game.safe,a=Math.floor(net/3),b=net%3,c=item.paths[mode];
+ set("clock",step===31?"静止":(102+step*.6).toFixed(1)+" s");
+ set("status",step===31?"裁判终分":step===30?"停止发令":step>=15?"末次复查":step>=5?"第一次复查":"共同起步");
+ set("frameType",[0,5,15,30,31].includes(step)?"裁判分数":"毫米坐标估分");
+ const old=item.paths[0],first=Math.floor(c/3),other=Math.floor(old/3);
+ const caption=step===31?"终盘":step===30?"停表":step>=15?"最后一招":step>=5?"首次分叉":"首步";
+ set("tag",caption);
+ const start=({"1":"直清对方棋子","2":"向侧翼试探，尝试引开守门车","3":"威胁对方门区，尝试诱使对手回防"})[game.option]??"延续当前操作";
+ let text="第 102 秒两支都"+start+"。此后对手也会依照当时观测改变动作。";
+ if(step>=5)text="第 105 秒，"+(first===other?"两支都选择"+labels[first]:"原策略选择"+labels[other]+"，候选选择"+labels[first])+"。";
+ if(step>=15){
+   text+="第 111 秒，"+(old%3===c%3?"两支都选择"+labels[c%3]:"原策略选择"+labels[old%3]+"，候选选择"+labels[c%3])+"。";
+   if(mode===1&&game.opening!==b)text+="网络把预案从"+labels[game.opening]+"改为"+labels[b]+"。";
+ }
+ if(step===30)text+="车已停止发令，棋子仍可能滑动。";
+ if(step===31){
+   const a=game.routes[old],d=game.routes[c];
+   text="原策略"+verdict(a)+"，"+methods[mode]+verdict(d)+"。";
+   const d0=d.scores[4][0]-a.scores[4][0],d1=d.scores[4][1]-a.scores[4][1];
+   text+="相对原策略，我方分数 "+signed(d0)+"，对手分数 "+signed(d1)+"。";
+   if(a.scores[3].join()!=a.scores[4].join()||d.scores[3].join()!=d.scores[4].join())text+="停表后有分值变化。";
+   if(a.mask[3]!==d.mask[3])text+="蓝框标出最终计分不同的棋子。";
+ }
+ set("insight",text);
+}
+function memory(f){
+ $("memory").innerHTML=f.intent.map((probs,j)=>{
+   const n=best(probs),v=probs[n];
+   return '<div class="memory"><div><small>'+(j?"短记忆":"长记忆")+'</small><span class="prob '+(j?"blue":"good")+'">'+pc(v)+'</span></div>'+
+      '<div><b>'+dir[n]+'</b><small>误差 '+f.error[j]+' mm</small></div>'+
+      '<div class="track '+(j?"blue":"good")+'"><i style="width:'+Math.min(100,v*.1)+'%"></i></div></div>';
+ }).join("");
+ set("actual","决策前实录为"+dir[f.before]+"。上方为方向预测与位置误差。");
+}
+function responses(f,base,action){
+ const h=+$("horizon").value,at=base+[2,5,10][h],known=step>=at;
+ $("direction").querySelector("tbody").innerHTML=range(3).map(a=>{
+   const pred=f.prob[a][h],truth=f.actual[a][h];
+   const turn=f.available[a]&&f.available[0]&&truth!==f.actual[0][h];
+   return '<tr class="'+(action===a?"chosen":"")+'"><td>'+labels[a]+'</td><td>'+dir[best(pred)]+'</td><td>'+
+     (a?pc(f.turn[a-1][h]):"—")+'</td><td>'+(a?pc(f.short[a-1][h]):"—")+
+     '</td><td class="'+(known&&turn?"gold":"")+'">'+(known?(f.available[a]?dir[truth]:"无效"):"待核")+'</td></tr>';
+ }).join("");
+ const when=(102+at*.6).toFixed(1);
+ set("turnInfo",known?"金色表示与延续操作相比发生改向。":"到 "+when+" 秒可核对对手方向。");
+ $("reveal").disabled=known;
+ $("reveal").onclick=()=>{pin=base;gotoStep(at,true)};
+}
+function flows(f,isLate){
+ const key=isLate?"late":"mid";
+ if(menu!==key){
+   const control=$("path");
+   control.replaceChildren();
+   for(let j=0;j<(isLate?3:9);j++){
+     control.add(new Option(isLate?labels[j]:labels[Math.floor(j/3)]+" → "+labels[j%3],j));
+   }
+   control.value=String(isLate?game.safe%3:3*Math.floor(game.safe/3)+game.opening);
+   menu=key;
+ }
+ const j=+$("path").value,leaf=isLate?Math.floor(game.safe/3)*3+j:j;
+ const ok=game.legal[leaf],reveal=step===31&&ok;
+ const net=f.net[j],tree=f.tree[j],actual=f.truth[j];
+ const fmt=(x,i)=>(x[i]/1000).toFixed(2);
+ const sign=["己方移出","己方移入","对方移出","对方移入"];
+ $("scoreFlows").querySelector("tbody").innerHTML=sign.map((s,i)=>
+   '<tr><td>'+s+'</td><td>'+fmt(net,i)+'</td><td>'+fmt(tree,i)+'</td><td>'+
+    (reveal?actual[i]:ok?"待核":"无效")+'</td></tr>').join("");
+ set("flowInfo",(isLate?"111 秒":"105 秒")+"至静止 · "+(leaf===game.safe?"网络实际路径":leaf===item.paths[mode]?"当前候选路径":"备选路径"));
+ $("settle").disabled=step===31;
+ $("settle").onclick=()=>{pin=isLate?15:5;gotoStep(31,true)};
+}
+function diagnostics(){
+ const t=pin??(step>=15?15:5),isLate=t===15,base=isLate?15:5;
+ const parent=Math.floor(game.safe/3),act=isLate?game.safe%3:parent;
+ const linked=parent===Math.floor(item.paths[mode]/3);
+ const notReached=step<base;
+ const f=isLate?game.late:game.mid;
+ $("early").setAttribute("aria-pressed",!isLate);
+ $("late").setAttribute("aria-pressed",isLate);
+ $("analysis").dataset.parent=String(parent);
+ $("analysis").dataset.stage=isLate?"111":"105";
+ const mismatch=isLate&&!linked;
+ const blocked=notReached||mismatch||!f.ready;
+ $("metrics").hidden=blocked;$("blind").hidden=!blocked;
+ $("analysis").dataset.blocked=mismatch?"other":notReached?"early":!f.ready?"stale":"no";
+ if(blocked){
+   set("context",isLate?"第 111 秒的预测只沿长记忆网络第 105 秒选择的路线存档。":"复核时只用决策点之前的观测。");
+   set("explain",notReached?"当前还没到第 "+(isLate?111:105)+" 秒，点击上方时间按钮进入该决策。":
+       mismatch?"长记忆网络先选"+labels[parent]+"，当前候选先选"+labels[Math.floor(item.paths[mode]/3)]+
+       "。两车局面已经不同，因此此处不展示这组预测。":"此刻观测失鲜，策略保持原操作。");
+   $("align").hidden=!mismatch||item.paths[1]<0;
+   return;
+ }
+ let note="绿色行标记网络动作。长短两列为相对延续操作的改向概率。";
+ if(isLate)note="沿网络 105 秒的「"+labels[parent]+"」路径。"+note;
+ else note="共同起点。"+note;
+ if(!f.eligible)note+="该样本未纳入总体预测评估。";
+ set("context",note);
+ memory(f);responses(f,base,act);flows(f,isLate);
+}
+function draw(){
+ if(!game)return;
+ $("seek").value=step;
+ card("left",0,mode);card("right",mode,0);
+ $("back").disabled=step===0;$("forward").disabled=step===31;
+ document.querySelectorAll("[data-step]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.step===step));
+ bottom();diagnostics();
+}
+function gotoStep(t,keepPin=false){
+ stop();
+ if(!keepPin)pin=null;
+ step=Math.max(0,Math.min(31,Math.round(t)));
+ draw();
+}
+function play(){
+ if(!game)return;
+ if(ticker){stop();return}
+ pin=null;
+ if(step===31){step=0;draw()}
+ set("play","暂停");
+ ticker=setInterval(()=>{step++;draw();if(step>=31)stop()},600/(+$("speed").value));
+}
+function navigate(sign){
+ if(list.length)select((+$("match").value+sign+list.length)%list.length);
+}
+function reset(){
+ $("effect").value="all";$("role").value="all";$("side").value="all";$("env").value="all";
+ $("search").value="";filter();
+}
+$("reset").onclick=reset;
+$("early").onclick=()=>{pin=5;gotoStep(Math.max(5,step),true)};
+$("late").onclick=()=>{pin=15;gotoStep(Math.max(15,step),true)};
+$("align").onclick=()=>changeMode(1,true);
+$("prevGame").onclick=()=>navigate(-1);$("nextGame").onclick=()=>navigate(1);
+$("match").onchange=e=>select(+e.target.value);
+$("search").oninput=()=>filter();
+for(const key of ["role","side","env","effect"])$(key).onchange=()=>filter();
+for(const key of ["values","flip","horizon","path"])$(key).onchange=draw;
+$("seek").oninput=e=>gotoStep(+e.target.value);
+$("play").onclick=play;
+$("back").onclick=()=>gotoStep(step-1);
+$("forward").onclick=()=>gotoStep(step+1);
+$("speed").onchange=()=>{if(ticker){stop();play()}};
+document.querySelectorAll("[data-model]").forEach(b=>b.onclick=()=>changeMode(+b.dataset.model));
+document.querySelectorAll("[data-step]").forEach(b=>b.onclick=()=>gotoStep(+b.dataset.step));
+window.addEventListener("keydown",e=>{
+  if(["INPUT","SELECT"].includes(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;
+  if(e.code==="Space"&&e.target.tagName!=="BUTTON"){e.preventDefault();play()}
+  if(["ArrowLeft","ArrowRight"].includes(e.code)){e.preventDefault();gotoStep(step+(e.code==="ArrowLeft"?-1:1))}
+});
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
+M.roles.forEach((r,j)=>$("role").add(new Option(r,j)));
+totals();
+if(!D.some(keep))$("effect").value="all";
+filter();
+</script>
+</body>
+</html>

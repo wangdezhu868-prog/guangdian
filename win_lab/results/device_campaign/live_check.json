@@ -1,0 +1,28 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "policy": "switch_gate_race",
+  "example": {
+    "action": "return",
+    "expert": "adaptive_value",
+    "vx_m_s": 0.0,
+    "vy_m_s": -0.6500000357627869
+  },
+  "filtered_tracks_check": 0,
+  "regulation_end": {
+    "action": "stop",
+    "vx_m_s": 0.0,
+    "vy_m_s": 0.0
+  },
+  "new_golden_round": {
+    "action": "return",
+    "expert": "direct",
+    "vx_m_s": 0.0,
+    "vy_m_s": -0.6500000357627869
+  },
+  "empty_white_view": {
+    "action": "search",
+    "expert": "adaptive_value",
+    "vx_m_s": -0.6500000357627869,
+    "vy_m_s": 0.0
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "errors": 0,
+  "frames": [
+    {
+      "changed_frame": 0,
+      "golden": 0,
+      "actions": [
+        [
+          0,
+          9
+        ],
+        [
+          2,
+          9
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "experts": [
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expert_switches": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "commit_events": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "changed_frame": 1,
+      "golden": 0,
+      "actions": [
+        [
+          2,
+          9
+        ],
+        [
+          0,
+          9
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "experts": [
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          7
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "expert_switches": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "commit_events": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "changed_frame": 0,
+      "golden": 1,
+      "actions": [
+        [
+          0,
+          9
+        ],
+        [
+          9,
+          9
+        ],
+        [
+          0,
+          9
+        ]
+      ],
+      "experts": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expert_switches": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "commit_events": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "action_names": [
+    "return",
+    "align",
+    "clear",
+    "intercept",
+    "freeze",
+    "scatter",
+    "stage",
+    "guard",
+    "scout",
+    "search",
+    "yield",
+    "hold"
+  ],
+  "policy_names": [
+    "direct",
+    "poach",
+    "intercept",
+    "sweep",
+    "scatter",
+    "stage",
+    "guard",
+    "raid",
+    "adaptive_balanced",
+    "adaptive_press",
+    "adaptive_guard",
+    "adaptive_boundary",
+    "adaptive_clock",
+    "adaptive_cautious",
+    "adaptive_burst",
+    "adaptive_denial",
+    "adaptive_scout",
+    "adaptive_value",
+    "adaptive_recover",
+    "adaptive_mix",
+    "switch_raid_return",
+    "switch_lead_lock",
+    "switch_split_score",
+    "switch_gate_race"
+  ]
+}

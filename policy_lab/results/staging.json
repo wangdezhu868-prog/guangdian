@@ -1,0 +1,77 @@
+{
+  "seeds": 32,
+  "first_seed": 4800,
+  "games": 192,
+  "opponents": {
+    "stage_vs_direct": {
+      "mean": -0.15625,
+      "seed_interval": [
+        -2.53125,
+        2.140625
+      ],
+      "wins": 29,
+      "draws": 11,
+      "losses": 24
+    },
+    "stage_vs_wall": {
+      "mean": 0.921875,
+      "seed_interval": [
+        -1.15625,
+        2.8441406250000014
+      ],
+      "wins": 28,
+      "draws": 13,
+      "losses": 23
+    },
+    "wall_vs_direct": {
+      "mean": -0.203125,
+      "seed_interval": [
+        -2.109375,
+        1.859375
+      ],
+      "wins": 27,
+      "draws": 14,
+      "losses": 23
+    }
+  },
+  "controlled": [
+    {
+      "nominal_clearance": 43.5,
+      "after_first_push": [
+        1500.0,
+        41.35209715200331
+      ],
+      "after_horizontal": [
+        197.77105241315832,
+        41.403611756814705
+      ],
+      "behind_center_y": -184.0963882431853,
+      "legal_return": false,
+      "red_score": 0,
+      "final_piece": [
+        197.77105241315832,
+        41.403611756814705
+      ],
+      "elapsed": 11.199999999999653
+    },
+    {
+      "nominal_clearance": 400.0,
+      "after_first_push": [
+        1500.0,
+        397.76569009155224
+      ],
+      "after_horizontal": [
+        197.77098359291006,
+        399.75810401684447
+      ],
+      "behind_center_y": 174.25810401684447,
+      "legal_return": true,
+      "red_score": 1,
+      "final_piece": [
+        199.9411293457873,
+        1002.1544507864617
+      ],
+      "elapsed": 17.51999999999896
+    }
+  ]
+}

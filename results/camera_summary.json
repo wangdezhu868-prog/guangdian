@@ -1,0 +1,75 @@
+{
+  "seeds": 8,
+  "first_seed": 2000,
+  "matches": 128,
+  "camera": {
+    "reach": 1350.0,
+    "frame_rate": 5.0,
+    "memory_s": 2.0,
+    "position_sigma": 14.0,
+    "pose_sigma": 12.0,
+    "dropout": 0.09,
+    "unknown_kind": 0.18,
+    "unknown_team": 0.04,
+    "face_fov_degrees": 84.0
+  },
+  "opponent": "rush",
+  "by_policy": {
+    "raid": {
+      "ideal": {
+        "mean_margin": 3.938,
+        "wins": 10,
+        "draws": 1,
+        "games": 16
+      },
+      "local": {
+        "mean_margin": 0.062,
+        "wins": 9,
+        "draws": 1,
+        "games": 16
+      }
+    },
+    "scatter": {
+      "ideal": {
+        "mean_margin": -0.188,
+        "wins": 7,
+        "draws": 0,
+        "games": 16
+      },
+      "local": {
+        "mean_margin": 1.625,
+        "wins": 9,
+        "draws": 0,
+        "games": 16
+      }
+    },
+    "edge": {
+      "ideal": {
+        "mean_margin": -0.75,
+        "wins": 5,
+        "draws": 5,
+        "games": 16
+      },
+      "local": {
+        "mean_margin": -2.688,
+        "wins": 7,
+        "draws": 0,
+        "games": 16
+      }
+    },
+    "adaptive": {
+      "ideal": {
+        "mean_margin": -2.062,
+        "wins": 6,
+        "draws": 1,
+        "games": 16
+      },
+      "local": {
+        "mean_margin": 0,
+        "wins": 6,
+        "draws": 4,
+        "games": 16
+      }
+    }
+  }
+}

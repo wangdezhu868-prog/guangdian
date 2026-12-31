@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>金球冲刺 · 被排除的推棋路线</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f5ef;color:#172e31;margin:0;font:15px/1.6 "Microsoft YaHei",sans-serif}
+main{max-width:1180px;margin:auto;padding:3vw}h1,h2,p{margin:0 0 .6rem}h1{font-size:clamp(22px,4vw,33px)}h2{font-size:18px}
+nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:1rem 0}select,button{font:inherit;background:white;border:1px solid #abbab2;border-radius:6px;padding:5px 10px}button{cursor:pointer}
+section{display:grid;grid-template-columns:1.6fr 1fr;gap:18px}article{background:white;border-radius:12px;padding:18px;min-width:0}
+svg{display:block;width:100%;margin:10px 0}small,footer{color:#476464}footer{margin-top:16px}b,#line{color:#006955}
+table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}td,th{padding:5px 2px;border-bottom:1px solid #e4e8e7}td:first-child,th:first-child{text-align:left}
+tr:first-child{font-weight:bold}tr[data-win="1"]{color:#046651}tr[data-win="-1"]{color:#b03322}
+@media(max-width:800px){section{display:block}article{margin-bottom:15px}}
+</style>
+<main>
+<h1>金球冲刺 · 哪一段被对手挡住了</h1>
+<p>每个开局只取第一次出现更高分、却被原搜索排除的候选。展示当拍估计位置和假设路线，未记录棋子坐标。</p>
+<nav><select aria-label="定位状态" id="filter"><option value="">全部定位状态</option><option value="fresh">新确认</option><option value="held">沿用上帧</option><option value="missing">失去确认</option></select>
+<select aria-label="路线选择" id="kind"><option value="">全部候选</option><option value="1">原冲刺无路</option><option value="0">另有可行路线</option></select>
+<button id="prev">上一局</button><select aria-label="棋阵和对手" id="pick"></select><button id="next">下一局</button><b id="count"></b></nav>
+<section id="detail">
+<article>
+<h2 id="line"></h2>
+<svg id="map" viewBox="-10 -10 3020 2020" role="img" aria-label="本车和对手位置、绕行与推棋路线示意"></svg>
+<p><b>绿方块</b> 本车　<span style="color:#c64939">红方块</span> 对手估计与推棋段占位范围</p>
+<p>蓝虚线为进场，橙实线为推棋。浅绿底线标出按轮速预算前 0.90 秒可达的路线前缀。</p>
+<small>单位为毫米，场地左下为原点。淡绿色区域是本方目标区。进场与推棋分别按 318 和 315 mm 检查，示意框只画后者。</small>
+</article>
+<article><h2 id="reason"></h2><p id="state"></p>
+<table><thead><tr><th>方案</th><th>赛果</th><th>首次改速</th><th>告警</th></tr></thead><tbody id="score"></tbody></table>
+<p><small>改速为首次与原版不同的速度请求时刻，从开局计。横线表示全局相同。绿色为新增胜局，红色为损失胜局。</small></p></article>
+</section>
+<footer>右侧每组都从开局独立运行，可能在本拍之前已走出不同路线。单局胜负不能归因于图中候选。对手点为滤波估计，未标注对手是否真正离开。仅用于离线仿真复核。</footer>
+</main>
+<script>
+const events=/*events*/[], $=id=>document.getElementById(id)
+const names=['原版','重选短路','放开推棋','放开进场','同时放开','检查近段','近段＋重选','短墙补路']
+const clocks={fresh:'新确认',held:'沿用上帧',missing:'失去确认'}
+const phase={entry:'进场',push:'推棋',other:'未执行冲刺'}
+const time=t=>(t*.15).toFixed(2)+' s'
+function board(z){
+  const p=z.route
+  const rect=([x,y],r,col,border)=>'<rect x="'+(x-r)+'" y="'+(y-r)+'" height="'+2*r+'" width="'+2*r+'" fill="'+col+'" stroke="'+border+'" stroke-width="6"/>'
+  const line=(v,c,w,d='')=>'<polyline points="'+v.map(pt=>pt.join(',')).join(' ')+'" fill="none" stroke="'+c+'" stroke-width="'+w+'" stroke-dasharray="'+d+'" stroke-linejoin="round"/>'
+  const prefix=[p[0]]
+  let left=583.2
+  for(let i=1;i<p.length&&left>0;i++){
+    const [a,b]=p[i-1],x=p[i][0]-a,y=p[i][1]-b,n=Math.abs(x)+Math.abs(y)
+    if(n>0)prefix.push([a+x*Math.min(1,left/n),b+y*Math.min(1,left/n)])
+    left-=n
+  }
+  return '<g transform="translate(0 2000) scale(1 -1)"><rect width="3000" height="2000" fill="#f4f6f5" stroke="#385658" stroke-width="11"/>'+
+    '<rect x="'+(z.seat?2600:0)+'" y="700" width="400" height="600" fill="#c5ecdb"/>'+
+    line([[1500,0],[1500,2000]],'#cad7d5',6,'20 16')+rect(z.opp,315,'#fbd8cb99','#ca7352')+
+    rect(z.opp,147,'#e17668','#98392f')+rect(p[0],147,'#198373','#08524e')+
+    line(prefix,'#8ddbb6',59)+line(p.slice(0,4),'#245fa7',17,'37 18')+line(p.slice(3),'#de7700',21)+
+    p.map(([x,y],i)=>'<circle cx="'+x+'" cy="'+y+'" r="26" fill="'+(i<3?'#245fa7':'#de7700')+'" stroke="white" stroke-width="6"/>').join('')+'</g>'
+}
+let rows=[]
+function show(){
+  const i=$('pick').selectedIndex,z=rows[i]
+  $('detail').style.display=z?'':'none'
+  $('count').textContent=(i+1)+' / '+rows.length
+  if(!z)return
+  $('line').textContent=(z.domain==='fixed'?'固定条件':'扰动条件')+'　'+time(z.tick)+'　'+clocks[z.clock]+'　'+phase[z.stage]
+  $('map').innerHTML=board(z)
+  $('reason').textContent='受阻段　'+['推棋','进场','零长度路段'].filter((v,j)=>z.reason&(1<<j)).join('、')
+  $('state').textContent=(z.alone?'原冲刺无路':'原冲刺另有可行路线')+'。候选槽 '+z.slot+'，原模型估时 '+z.eta.toFixed(2)+' s。'
+  $('score').innerHTML=z.outcomes.map(([win,t,a],j)=>'<tr data-win="'+(Number(win===z.seat)-Number(z.outcomes[0][0]===z.seat))+'"><td>'+names[j]+'</td><td>'+(win<0?'平':win===z.seat?'胜':'负')+'</td><td>'+(t<0?'—':time(t))+'</td><td>'+a+'</td></tr>').join('')
+}
+function update(){
+  rows=events.filter(z=>(!$('filter').value||z.clock===$('filter').value)&&(!$('kind').value||Number(z.alone)===Number($('kind').value)))
+  $('pick').replaceChildren(...rows.map(z=>new Option(z.seed+' · '+z.role+' · '+(z.seat?'白':'红'))))
+  show()
+}
+for(const [id,step] of [['prev',-1],['next',1]])$(id).onclick=()=>{if(rows.length){$('pick').selectedIndex=($('pick').selectedIndex+step+rows.length)%rows.length;show()}}
+$('filter').onchange=$('kind').onchange=update
+$('pick').onchange=show
+update()
+</script>
+</html>

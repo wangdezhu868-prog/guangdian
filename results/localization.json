@@ -1,0 +1,98 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "seconds_per_trace": 60.0,
+  "dt_seconds": 0.2,
+  "sensors": "Common calibrated center and echoes; four cardinal rays vs 72 evenly spaced. No beam divergence model.",
+  "noise": "Range sigma 7 mm independent + 5 mm per 45-degree sector; independent dropout 3.5%; max range 3500 mm.",
+  "pose": "Known rectangle; initial xy sigma 12 mm, yaw oscillation ±2.2°, IMU bias sigma 0.4° and noise 0.25°.",
+  "odometry": "Per-axis constant scale sigma 1.5%, constant drift sigma 1.6 mm/s, per-frame displacement noise sigma 1.2 mm.",
+  "occlusion": "240 mm square opponent orbiting at 380 mm. Sector-loss case loses forward 220° for 4 s and all rays for 1 s per 20 s.",
+  "metrics": "Euclidean xy error pooled across frames/seeds; blind indicates no accepted wall measurement on the given axis; odometry still runs.",
+  "results": [
+    {
+      "scenario": "clear",
+      "sensor": "four_wall_ranges",
+      "samples": 3600,
+      "rmse_mm": 7.91,
+      "p50_mm": 6.56,
+      "p95_mm": 13.71,
+      "max_mm": 23.08,
+      "at_least_one_axis_blind_pct": 0.44,
+      "both_axes_blind_pct": 0.0,
+      "longest_partial_or_full_blind_s": 0.2
+    },
+    {
+      "scenario": "clear",
+      "sensor": "lidar_72",
+      "samples": 3600,
+      "rmse_mm": 4.59,
+      "p50_mm": 3.51,
+      "p95_mm": 8.27,
+      "max_mm": 17.96,
+      "at_least_one_axis_blind_pct": 0.0,
+      "both_axes_blind_pct": 0.0,
+      "longest_partial_or_full_blind_s": 0.0
+    },
+    {
+      "scenario": "opponent",
+      "sensor": "four_wall_ranges",
+      "samples": 3600,
+      "rmse_mm": 8.43,
+      "p50_mm": 6.87,
+      "p95_mm": 14.85,
+      "max_mm": 25.84,
+      "at_least_one_axis_blind_pct": 1.56,
+      "both_axes_blind_pct": 0.0,
+      "longest_partial_or_full_blind_s": 0.4
+    },
+    {
+      "scenario": "opponent",
+      "sensor": "lidar_72",
+      "samples": 3600,
+      "rmse_mm": 5.08,
+      "p50_mm": 3.81,
+      "p95_mm": 9.29,
+      "max_mm": 22.94,
+      "at_least_one_axis_blind_pct": 0.0,
+      "both_axes_blind_pct": 0.0,
+      "longest_partial_or_full_blind_s": 0.0
+    },
+    {
+      "scenario": "opponent_and_sector_loss",
+      "sensor": "four_wall_ranges",
+      "samples": 3600,
+      "rmse_mm": 9.07,
+      "p50_mm": 7.23,
+      "p95_mm": 16.05,
+      "max_mm": 31.99,
+      "at_least_one_axis_blind_pct": 26.11,
+      "both_axes_blind_pct": 7.22,
+      "longest_partial_or_full_blind_s": 4.2
+    },
+    {
+      "scenario": "opponent_and_sector_loss",
+      "sensor": "lidar_72",
+      "samples": 3600,
+      "rmse_mm": 6.12,
+      "p50_mm": 4.16,
+      "p95_mm": 11.93,
+      "max_mm": 25.8,
+      "at_least_one_axis_blind_pct": 5.61,
+      "both_axes_blind_pct": 5.0,
+      "longest_partial_or_full_blind_s": 1.4
+    }
+  ]
+}

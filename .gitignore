@@ -107,3 +107,28 @@ checkpoints/
 /src/match_runtime/runs/
 /src/match_runtime/calibration/measurements/
 /src/match_runtime/calibration/device.json
+
+# Native editor files contain private project metadata and bundled libraries.
+/tmp/pcb-audit/
+/output/H750-DM/裸板打样/
+/output/H750-DM/fabrication/
+
+# Local dependencies, raw device packages and private board archives
+/.vendor/
+/1.Mini ROS小车附送资料/
+/WHEELTEC F32C无刷电机无刷云台附送资料/
+/output/H750-DM/
+/output/小车驱动板开源参考/*/
+/tmp/
+*.eprj*
+*.epro*
+*.epru
+**/.deps/
+**/.runtime/
+/vision_net/.config/
+/vision_net/work/
+/rival_vision/cache/
+/win_lab/gpu_physics_env/
+/game/.pack/
+/game/release/
+*.part

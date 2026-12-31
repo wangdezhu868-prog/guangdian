@@ -1,0 +1,104 @@
+<!DOCTYPE html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mini 294 · 预判与让行</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152d38;background:#f0f2ef;font:15px/1.56 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1300px;margin:auto;padding:20px}
+header,.tray,article{background:white;border:1px solid #d2d9d5;border-radius:14px;padding:18px}
+header{background:#132f3c;color:#ebf7f5;padding:20px 25px;border:none;display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,3.2vw,38px);letter-spacing:.01em}h2{font-size:17px;margin:0 0 10px}small,footer{font-size:13px;color:#496472}
+header small{letter-spacing:.12em;color:#87d6c1}header p{color:#d4e4eb}
+#summary b{font-size:26px;color:#b6eccf;display:inline-block;padding:0 6px}
+button,select{border:1px solid #bbcbc7;border-radius:7px;font:inherit;padding:7px 11px;color:#142f3c;background:#fff;cursor:pointer}
+button:hover,.on{background:#135f60;color:#fff;border-color:#135f60}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b77029}
+.tray{margin:14px 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:11px 16px}#meta{margin-left:auto}
+section{display:grid;grid-template-columns:minmax(0,1.38fr) minmax(0,1fr);align-items:start;gap:14px}article{margin-bottom:14px;min-width:0}
+svg{display:block;width:100%;height:auto}#field{border-radius:8px;background:#e6efe9}#bar{width:100%;accent-color:#006565;margin:14px 0 3px}#marks{display:flex;justify-content:space-between;font-size:13px}#marks button{font-size:13px;padding:3px 7px;border:0}
+#legend{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:10px;font-size:13px}#legend b:nth-child(1){color:#086f68}#legend b:nth-child(2){color:#ba5a20}#legend b:nth-child(3){color:#7756a7}
+#caption{margin:14px 0 7px;background:#eef4f3;padding:10px 12px;border-left:3px solid #247477;border-radius:4px}#extra{margin-top:7px;color:#496472}
+table{width:100%;border-collapse:collapse;text-align:center;font-size:14px}th{font-size:13px;color:#596977;font-weight:500}td,th{border-bottom:1px solid #e0e6e3;padding:7px 3px}td:first-child{text-align:left}table button{font-size:14px;padding:4px 7px}tr.focus{background:#e3f4eb}
+.good{color:#056862}.risk{color:#ad452c}.line{margin-top:12px}
+small{display:block}#type{margin-top:9px;display:grid;grid-template-columns:55px 1fr 1fr;gap:8px}#type span{padding:4px 7px;border-radius:5px}
+hr{border:0;border-top:1px solid #dae2e0;margin:16px 0}footer{padding:4px 4px 10px}details{margin:7px 0}summary{cursor:pointer;font-weight:600}
+@media(max-width:880px){header,section{grid-template-columns:1fr;gap:0}header{gap:10px}#meta{margin-left:0}main{padding:10px}}
+@media(max-width:490px){article,header{padding:11px}td,th{padding:5px 1px}table,table button,#type,.tray{font-size:13px}table button{padding:4px 3px}#marks button{padding:2px}.tray{padding:8px}button,select{padding:6px}#legend{gap:5px}}
+</style><main>
+<header><div><small>MINI 294　/　七分支对抗</small><h1>预测对手，再决定走哪侧</h1><p>第 102 秒至终场　·　每格 150 毫秒</p></div><div id="summary"></div></header>
+<div class="tray">
+<select aria-label="选择情境" id="scope"><option value="all">全部收录局面</option><option value="turn">预测后换侧</option><option value="flag">旧规则触发离门</option><option value="won">预判组翻胜</option><option value="lost">预判组丢胜</option><option value="clear">减少接触预警</option><option value="hurt">引入接触预警</option><option value="steer">实际调整速度</option><option value="new">陌生对手</option></select>
+<button id="prev">上一局</button><button id="next" class="on">下一局</button><span id="meta"></span></div>
+<section><div>
+<article><h2 id="title"></h2><div id="legend"><b>■ 我方</b><b>■ 对手</b><b>┄ 对手预测</b><label><input type="checkbox" checked id="show">显示候选路线</label></div>
+<svg id="field" viewBox="-35 -35 3070 2070" role="img" aria-label="两车观测位置、路径和可能的对方路线"></svg>
+<input id="bar" type="range" aria-label="决策时刻" min="0" max="119" value="8" step="1">
+<div id="marks"><button data-t="0">102 s 选边</button><button data-t="8">103.2 s 复查</button><button data-t="20">105 s</button><button data-t="60">111 s 再选</button><button data-t="119">119.85 s</button></div>
+<div id="caption"></div><small>车体按本车定位与对手跟踪绘制，误差可能造成假重叠。箭头显示请求速度与修正速度。场地左侧为我方，纵向保留原场地坐标。未绘制棋子。</small></article>
+<article><h2>它原来准备往哪走</h2><div id="story"></div><table id="dirs"></table>
+<div id="extra"></div><small>方向标签取对手此前 0.9 秒的平均请求速度，仿真结束后才可查看。预计变向率相对继续原计划。</small></article></div>
+<div><article><h2>同一开局，七条实跑路线</h2><table id="choices"></table><p id="result" class="line"></p>
+<small>点击路线名切换场地。试探和清门是强制干预对照。预判组包含让行，两步重跑用于衡量数值波动。内部对抗只计常规。</small></article>
+<article><h2>对手像哪种打法</h2><small>按各时刻之前的观测列出概率最高的两类。训练库只有前十类，陌生对手也会得到一个库内名称。</small><div id="type"></div>
+<hr><div id="reveal"></div><small>标签仅用于评估。没有真实意图或对方控制代码输入。</small></article></div></section>
+<details><summary>如何读这张图</summary><p id="notes"></p></details>
+<footer>来源为 294 mm 双车仿真。真实硬件没有接入。预警按第 102 秒后新增的冲撞、挤压或僵持代理量统计。全部操作在本页本地完成。</footer></main>
+<script>
+const study=/*DATA*/,rows=study.rows,tt=study.totals,$=s=>document.getElementById(s);
+const names=['延续','试探','清门','两步','让行','预判','两步重跑'],directions=['停止','回防','前压','上移','下移'],velocity=['原请求','减速到 55%','减速到 20%','沿切向','侧让 A','侧让 B','停下'],stage=['自由','侧翼威胁','引离','迫使回防','换侧','清门','送棋','回撤','守门','前压'];
+const per=n=>(n/100).toFixed(1)+'%',round=n=>Number(n).toFixed(2),ref=r=>r.win[3],end=r=>r.win[5],change=r=>end(r)-ref(r);
+const filter={all:r=>true,turn:r=>r.flip,flag:r=>r.trig,won:r=>change(r)>0,lost:r=>change(r)<0,clear:r=>r.alert[3]>r.alert[5],hurt:r=>r.alert[3]<r.alert[5],steer:r=>r.steer,new:r=>['returner','chase'].includes(r.role)};
+let group=[],r,idx=0,arm=5;
+$('summary').innerHTML='<p>有效外部对抗 <b>'+tt.total+'</b>组　预判组胜 <b>'+tt.led.win+'</b>局</p><p>相对两次原两步计划平均胜率变化 '+round(tt.effect.pp)+' 个百分点<br>配对 95% 区间 ['+tt.effect.ci.map(round).join(', ')+']</p>';
+$('notes').innerText='收录 '+rows.length+' 组七路均有效的案例。包括外部触发局、预判组选边或速度变化的对局、以及预判与两步胜负不同的对局。翻胜、丢胜和预警筛选与第一次两步计划比较。图中紫色路线为在同一初始观测下、针对第一个动作的概率最高的三条对手路径。102 秒时使用先验，103.2 秒起采用本分支的对手跟踪重新加权。105 秒之后预测隐藏。紫线只连接采样点，不代表中间的精确运动。最终统计以全量审计为准。';
+function board(){
+ const j=+$('bar').value,h=r.xy[arm],v=h[j],act=r.action[arm],vs=r.raw[arm][j],fix=r.choice[arm][j];
+ const arrow=(x,y,u,w,color)=>'<path d="M'+x+' '+y+' l'+(u*.47)+' '+(w*.47)+'" stroke="'+color+'" stroke-width="18" stroke-linecap="round"/><circle cx="'+(x+u*.47)+'" cy="'+(y+w*.47)+'" r="23" fill="'+color+'"/>';
+ let z='<rect width="3000" height="2000" fill="#f6f7ec" stroke="#81918c" stroke-width="12"/><g stroke="#bec9bc" stroke-width="8" fill="none"><circle cx="1500" cy="1000" r="300"/><path d="M1500 0V2000M0 700H400V1300H0M3000 700H2600V1300H3000"/></g><g fill="#788b82" font-size="75"><text x="95" y="640">本方</text><text x="2690" y="640">对方</text></g>';
+ for(let a=0;a<2;a++){
+ const col=a?'#ba5a20':'#086f68',pts=h.slice(0,j+1).filter(p=>p[a*2]>0).map(p=>p.slice(2*a,2*a+2).join(',')).join(' ');
+ z+='<polyline points="'+pts+'" stroke="'+col+'" opacity=".66" fill="none" stroke-width="13" stroke-linecap="round"/>';
+ const x=v[2*a],y=v[2*a+1];
+ if(x>0)z+='<rect x="'+(x-147)+'" y="'+(y-147)+'" width="294" height="294" rx="12" fill="'+col+'" stroke="#fff" stroke-width="12"/><text x="'+x+'" y="'+(y+29)+'" text-anchor="middle" font-size="90" fill="white">'+(a?'对':'我')+'</text>';
+ }
+ let lead='超过 3 秒预测窗';
+ if($('show').checked && j<=20){
+ const post=j>=8&&r.valid[arm],wt=post?r.after[arm]:r.before[act],order=wt.map((w,i)=>i).sort((a,b)=>wt[b]-wt[a]).slice(0,3);
+ lead=(post?'复查后':'初始')+'首选路线权重 '+per(wt[order[0]]);
+ for(const [n,i] of order.entries()){
+ const ps=r.points[act][i],start=h[post?8:0].slice(2,4),ends=ps.slice(post?1:0);
+ z+='<g stroke="#6f50a0" stroke-width="'+(n===0?18:10)+'" stroke-dasharray="34 21" opacity="'+(n===0?'1':'.5')+'"><polyline fill="none" points="'+[start,...ends].map(q=>q.join(',')).join(' ')+'"/>';
+ for(const xy of ends)z+='<circle cx="'+xy[0]+'" cy="'+xy[1]+'" r="23" fill="#f7f7f7"/>';z+='</g>'
+ }
+ }else if(j<=20)lead='路线已隐藏';
+ if(fix)z+=arrow(v[0],v[1],vs[0],vs[1],'#cf4767');
+ if(vs[2]||vs[3])z+=arrow(v[0],v[1],vs[2],vs[3],'#1a7cc1');
+ $('field').innerHTML=z;
+ $('caption').innerHTML='<b>'+round(102+j*.15)+' s　'+stage[r.code[arm][j]]+'　·　'+velocity[fix]+'</b><br>'+lead+'<br>蓝色执行请求 ('+vs.slice(2).join(', ')+') mm/s'+(fix?'，红色原请求 ('+vs.slice(0,2).join(', ')+')':'')+'<br>本拍结束时两车最大轴向净距 '+r.edges[arm][j]+' mm，按仿真位置计算';
+}
+function draw(){
+ $('meta').textContent=(idx+1)+' / '+group.length+'　'+(r.tag==='fast'?'标准':'随机')+'　'+r.id+'　'+(r.side?'白方':'红方');
+ $('title').innerText=names[arm]+'　·　'+(r.trig?'命中原离门判断':'其他局面');
+ $('choices').innerHTML='<tr><th>路线</th><th>常规</th><th>最终</th><th>预警</th><th>调速</th></tr>'+names.map((name,a)=>'<tr class="'+(a===arm?'focus':'')+'"><td><button class="'+(a===arm?'on':'')+'" data-a="'+a+'">'+name+'</button></td><td>'+r.score[a].join(' ∶ ')+'</td><td>'+(r.win[a]?'<b class="good">胜</b>':(r.score[a][0]===r.score[a][1]&&!r.ext?'平':'未胜'))+'</td><td>'+(r.alert[a]?'<b class="risk">有</b>':'—')+'</td><td>'+r.choice[a].filter(Boolean).length+'</td></tr>').join('');
+ let s=r.sign[arm],fl=s.map((t,i)=>t[1]!==t[0]?(i?'复查改侧':'出发改侧'):'').filter(Boolean);
+ let first=({'-1':'延续原计划',1:'直接清门',2:'侧翼引离',3:'逼对手回撤'})[r.option[arm]];
+ $('result').textContent='102 秒'+first+'。'+(fl.length?fl.join('、')+'。':'')+'111 秒'+['沿用反馈路线','清门','送棋'][r.second[arm]]+'。'+(r.ext&&r.score[arm][0]===r.score[arm][1]?'常规平局，接 PPO 金球。':'');
+ const a=r.action[arm],dir=j=>directions[j.indexOf(Math.max(...j))];
+ $('story').innerText='初始动作按'+names[a]+'预测，后续改侧或避让会使预测失准。';
+ $('dirs').innerHTML='<tr><th>经过</th><th>若延续</th><th>本动作</th><th>实际</th><th>变向率</th></tr>'+[1.2,3,6].map((t,i)=>'<tr><td>'+t+' s</td><td>'+dir(r.natural[0][i])+'</td><td>'+dir(r.natural[a][i])+'</td><td>'+directions[r.measured[arm][i]]+'</td><td>'+(a?per(r.changed[a-1][i]):'参照')+'</td></tr>').join('');
+ $('extra').textContent='冲撞、挤压、僵持预警计数　'+r.events[arm].join(' / ');
+ $('type').innerHTML=r.prob.map((v,j)=>'<small>'+[12,30,60,90,102][j]+' s</small>'+v.map((x,i)=>i).sort((x,y)=>v[y]-v[x]).slice(0,2).map(i=>'<span style="background:linear-gradient(90deg,#cde9de '+per(v[i])+',#f3f5f4 0)">'+study.roles[i]+' '+per(v[i])+'</span>').join('')).join('');
+ $('reveal').textContent='模拟对手　'+r.role+'　'+(r.ext?'外部对抗':filter.new(r)?'训练库外':'内部对抗');
+ board()
+}
+function jump(j){idx=(j+group.length)%group.length;r=group[idx];draw()}
+function reset(){group=rows.filter(filter[$('scope').value]);jump(0)}
+for(const opt of $('scope').options){const n=rows.filter(filter[opt.value]).length;opt.disabled=!n;opt.textContent+=' · '+n}
+$('scope').onchange=reset;$('prev').onclick=()=>jump(idx-1);$('next').onclick=()=>jump(idx+1);
+$('bar').oninput=board;$('show').onchange=board;
+$('choices').onclick=e=>{const b=e.target.closest('button');if(b){arm=+b.dataset.a;draw()}};
+$('marks').onclick=e=>{const b=e.target.closest('button');if(b){$('bar').value=b.dataset.t;board()}};
+reset();document.body.dataset.ready='yes';
+if(location.hash==='#check'){
+ const check=()=>{if(/undefined|NaN|Infinity/.test($('field').innerHTML+document.body.innerText))throw Error(r.id)};
+ for(const opt of $('scope').options){if(opt.disabled)continue;$('scope').value=opt.value;reset();$('prev').click();$('next').click();
+ for(let a=0;a<7;a++){$('choices').querySelectorAll('button')[a].click();if(arm!==a)throw Error(a);for(let b of $('marks').querySelectorAll('button')){b.click();check()}}}
+ $('show').click();$('scope').value='all';reset();for(let q=0;q<rows.length;q++){jump(q);check()}document.body.dataset.verified='ok';
+}
+</script></html>

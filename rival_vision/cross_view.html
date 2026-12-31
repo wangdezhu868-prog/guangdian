@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>横穿之后 · 麦轮车双摄复盘</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f4ee;--fg:#1d302d;--paper:#fffef8;--edge:#dadfd5;--self:#08756a;--opp:#b74720;--fix:#6250a3;--soft:#536761}
+@media(prefers-color-scheme:dark){:root{--bg:#111a1a;--fg:#edf6f4;--paper:#192322;--edge:#3b4c48;--self:#70e4cc;--opp:#ff9b69;--fix:#baaafa;--soft:#b1c6c0}}
+*{box-sizing:border-box}
+body{max-width:1080px;margin:auto;padding:clamp(12px,3vw,32px);font:15px/1.6 system-ui,"Microsoft Yahei",sans-serif;color:var(--fg);background:var(--bg);font-variant-numeric:tabular-nums}
+header,.row,.legend,.line{display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap}
+header,.line{justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:clamp(24px,4vw,35px);letter-spacing:.04em}h2{font-size:17px}
+small,p,.legend,footer{font-size:13px;color:var(--soft)}
+button,select{font:inherit;border-radius:8px;background:var(--paper);border:1px solid var(--edge);color:var(--fg);padding:8px 12px}
+button:disabled{opacity:.45}
+label{display:flex;align-items:center;gap:8px}
+#play{background:var(--self);color:var(--paper);min-width:74px}
+#pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{border:1px solid var(--edge);background:var(--paper);border-radius:14px;padding:14px}
+svg{display:block;width:100%;height:clamp(240px,38vw,406px);margin:6px 0}
+input{flex:1;min-width:120px;accent-color:var(--self)}
+output{font-weight:600;min-width:75px}
+#bar{margin:18px 0}.line{border-top:1px solid var(--edge);padding:5px 0}
+.legend,footer{margin:12px 0}strong{color:var(--self)}
+@media(max-width:695px){#pair{grid-template-columns:1fr}svg{height:285px}input{flex-basis:100%;order:5}}
+</style>
+<header><div><small>MINI　/　双摄决策回放　·　局部俯视</small><h1>横穿之后，何时直行</h1></div>
+<p>合成闭环　·　150 ms / 拍　·　锁航 294 mm</p></header>
+<div class="row" id="bar">
+<label>对手<select id="rival"><option value="return">刹车折返</option><option value="continue">继续横穿</option></select></label>
+<label>起步<select id="release"><option value="stand">600 ms 放行</option><option value="rolling">450 ms 放行</option><option value="free">全程自由</option></select></label>
+<label>右侧对照<select id="arm"><option value="renew">逐拍复核</option><option value="tap">直行一拍</option><option value="wait">原地等候</option></select></label>
+</div>
+<div class="row">
+<button id="prev">上一拍</button><button id="play">播放</button><button id="next">下一拍</button>
+<input type="range" min="0" max="13" id="slider" value="4" aria-label="决策拍数">
+<output id="when" aria-live="polite"></output>
+</div>
+<div class="legend"><b style="color:var(--self)">■ 本车</b><b style="color:var(--opp)">■ 对手真值</b><b style="color:var(--fix)">⊕ 上次定位</b><span>◇ 路点</span><span>虚线框为对手中心的 328 mm 保护区</span></div>
+<div id="pair"><article id="base"></article><article id="trial"></article></div>
+<footer>场地坐标向右为 +X，向下为 +Y。每格 100 mm。请求值在轮速分配前记录，真实位置仅用于事后验算。刹停余量按横穿对手的纵向位置估计，包含一拍直行、制动和停稳驻留。全程自由组在 980 ms 到达近摄建模边界，提前截断。破折号表示当拍没有进行该项试算。即使间距足够，也不能据此保证真车安全。</footer>
+<script>
+"use strict";
+const data=/*payload*/;
+const $=id=>document.getElementById(id), names={native:"原避让",renew:"逐拍复核",tap:"直行一拍",wait:"原地等候"};
+const acts={native:"原请求",advance:"直行",held:"尚未放行",clear:"主动清零",wait:"等候",end:"结束"};
+let tick=4,timer=null,last=13;
+function pathFor(arm){return data[$("release").value+"_"+$("rival").value+"_"+arm]}
+const point=p=>p.map(v=>Math.round(v)).join(", ");
+function panel(arm){
+  const path=pathFor(arm),e=path[tick],own=e.own;
+  const rect=([x,y],r,c,dash="")=>'<rect x="'+(x-r)+'" y="'+(y-r)+'" width="'+2*r+'" height="'+2*r+'" fill="var(--'+c+')" fill-opacity="'+(dash ? .035 : .17)+'" stroke="var(--'+c+')" stroke-width="5" stroke-dasharray="'+dash+'"/>';
+  const track=(tag,col)=>'<polyline points="'+path.slice(0,tick+1).map(z=>z[tag].join(",")).join(" ")+'" fill="none" stroke="var(--'+col+')" stroke-width="9" stroke-linecap="round"/>';
+  const mark=(p,c,html)=>p?'<g transform="translate('+p.join(" ")+')" stroke="var(--'+c+')" fill="var(--paper)" stroke-width="6">'+html+'</g>':"";
+  let g='<svg viewBox="100 200 1300 1700" role="img" aria-label="两车轨迹和当前路点">';
+  for(let x=100;x<=1400;x+=100)g+='<path d="M'+x+' 200v1700" stroke="var(--edge)" stroke-width="2"/>';
+  for(let y=200;y<=1900;y+=100)g+='<path d="M100 '+y+'h1300" stroke="var(--edge)" stroke-width="2"/>';
+  g+=rect(e.opp,328,"opp","19 14")+rect(e.opp,147,"opp")+rect(own,147,"self")+track("opp","opp")+track("own","self");
+  if(e.aim)g+='<path d="M'+own.join(" ")+'L'+e.aim.join(" ")+'" stroke="var(--fg)" stroke-width="4" stroke-dasharray="10 12"/>';
+  g+=mark(e.aim,"fg",'<path d="M-26 0L0-26 26 0 0 26Z"/>')+mark(own,"self",'<path d="M-18-22L27 0-18 22Z"/>')+mark(e.opp,"opp",'<circle r="15"/>')+mark(e.fix,"fix",'<circle r="33"/><path d="M-46 0H46M0-46V46"/>')+'</svg>';
+  const line=(k,v)=>'<div class="line"><small>'+k+'</small><span>'+v+'</span></div>';
+  return '<header><h2>'+names[arm]+'</h2><strong>'+acts[e.action]+'</strong></header>'+g+
+   line("位置变化 / mm",point([own[0]-450,own[1]-1000]))+
+   line("速度请求 / mm/s",e.v?point(e.v):"—")+line("定位年龄",e.age==null?"—":e.age+" ms")+
+   line("当前保护区余量",e.gap.toFixed(1)+" mm")+line("预计刹停余量",e.stop==null?"—":e.stop.toFixed(1)+" mm");
+}
+function pause(){clearInterval(timer);timer=null;$("play").textContent="播放"}
+function draw(i){
+  const path=pathFor("native");last=path.length-1;$("slider").max=last;
+  tick=Math.max(0,Math.min(last,i));
+  $("slider").value=tick;$("when").textContent=path[tick].ms+" ms";
+  $("base").innerHTML=panel("native");$("trial").innerHTML=panel($("arm").value);
+  $("prev").disabled=tick===0;$("next").disabled=tick===last;if(tick===last)pause();
+}
+$("prev").onclick=()=>{pause();draw(tick-1)};
+$("next").onclick=()=>{pause();draw(tick+1)};
+$("slider").oninput=()=>{pause();draw(+$("slider").value)};
+for(const k of ["rival","release","arm"])$(k).onchange=()=>{pause();draw(tick)};
+$("play").onclick=()=>{
+ if(timer!==null){pause();return}
+ if(tick===last)draw(0);
+ $("play").textContent="暂停";timer=setInterval(()=>draw(tick+1),600);
+};
+draw(4);
+</script>
+</html>

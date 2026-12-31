@@ -1,0 +1,43 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "protocol": {
+    "decisions": [
+      680,
+      740
+    ],
+    "trunks": 3,
+    "epochs": 18,
+    "cut": 0.015,
+    "sha": "470e779a9162c94752e2d8b430fe03f50fd5457072951efe56f0a213b8a4b0c4",
+    "prior": "89725d0e5995f9fb276d4fb63a5a9fd6f1cf451065305c6d6efff45867a28ee4",
+    "sim": {
+      "end_actions.py": "db8088cb270a0c1e578de1d085c21c4360e90cc1d70e144903de65a8b01cc247",
+      "end_collect.py": "f4c274fd0f5f02dab6214bc4721224850a52a81cf321194667f159dc4597e971",
+      "mind_arena.py": "9e5cdabb3c5e1c52611ae7a74ad58156f7521bf89ec8b6451bc64981952d5570",
+      "exit_rollout.py": "f0fad556225919f2100cd2505142da27530be49add61aba805cc929248de73a2",
+      "arena_v2.py": "b40491d7ea094814366bf57d5fba54f0844a20e7b98f266f659b2ab40664dbae"
+    },
+    "method": "Same 9 leaves per starting history. Second decision trained with observed final wins. First uses 3-fold cross-fitted second-stage actions. Advantage contrasts, direction and change supervision. Same board never crosses partitions.",
+    "split": "layout index mod 10 = 0..6 train; 7 validation; 8..9 holdout. Complete trees only.",
+    "primary": "Both decisions, fixed margin 0.015 and 0.5 ensemble std vs read/read. Final wins, stratified paired board bootstrap. No test-time label/role. Reconfirm on fresh closed-loop starts before promoting."
+  },
+  "files": {
+    "first": {
+      "sha": "5f712b02614805d5e8171f11ac975c3d1b56324f7dfd453ff2ed4bf510faf50e",
+      "max_error": 2.384185791015625e-07,
+      "params": 135522,
+      "weights": "c6985964043b1e84637513e8181ff06b8f13e89e64d53c295fec060063090301"
+    },
+    "second": {
+      "sha": "3de6fe98bd020cc057de934226720a6fbcadd9f3bdcefc4fe8f37597986081aa",
+      "max_error": 1.5087425708770752e-07,
+      "params": 135522,
+      "weights": "6ec3bba1e8a962321a96daa1fd03839afb111825305b60f699a078d61a3ab7d6"
+    }
+  },
+  "roots": 2560,
+  "complete": 2502,
+  "train": 1750,
+  "smoke": false,
+  "decisions": "8f4e1254adc264638a725818fb79239c7618636aefd0c3299ac3dc99f0078db4"
+}

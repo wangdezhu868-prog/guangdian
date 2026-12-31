@@ -1,0 +1,69 @@
+{
+  "candidate": "poach",
+  "opponents": [
+    "direct",
+    "intercept",
+    "sweep"
+  ],
+  "first_seed": 9320,
+  "unique_layouts": 8,
+  "backend_script_sha256": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f",
+  "by_opponent": {
+    "direct": {
+      "matches": 16,
+      "wins": 11,
+      "losses": 5,
+      "pending_mass": 0,
+      "golden_games": 0,
+      "regulation_with_near_line_disks": 13,
+      "regulation_outcome_sensitive": 1,
+      "points_rate": 0.6875,
+      "layout_bootstrap_95": [
+        0.375,
+        0.9375
+      ]
+    },
+    "intercept": {
+      "matches": 16,
+      "wins": 10,
+      "losses": 6,
+      "pending_mass": 0,
+      "golden_games": 7,
+      "regulation_with_near_line_disks": 9,
+      "regulation_outcome_sensitive": 3,
+      "points_rate": 0.625,
+      "layout_bootstrap_95": [
+        0.5,
+        0.8125
+      ]
+    },
+    "sweep": {
+      "matches": 16,
+      "wins": 9,
+      "losses": 7,
+      "pending_mass": 0,
+      "golden_games": 13,
+      "regulation_with_near_line_disks": 1,
+      "regulation_outcome_sensitive": 1,
+      "points_rate": 0.5625,
+      "layout_bootstrap_95": [
+        0.375,
+        0.75
+      ]
+    }
+  },
+  "combined": {
+    "matches": 48,
+    "wins": 30,
+    "losses": 18,
+    "pending_mass": 0,
+    "golden_games": 20,
+    "regulation_with_near_line_disks": 23,
+    "regulation_outcome_sensitive": 5,
+    "points_rate": 0.625,
+    "layout_bootstrap_95": [
+      0.4583,
+      0.7917
+    ]
+  }
+}

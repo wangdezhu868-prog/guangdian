@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最后 18 秒 · Mini 294 对局档案</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f2ed;color:#192e39;font:15px/1.55 'Microsoft YaHei',sans-serif}
+main{max-width:1400px;margin:auto;padding:26px 4% 52px}header{border-top:4px solid #233e4c;padding:18px 0;display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,42px);letter-spacing:-1px}h2{font-size:19px}h3{font-size:15px}
+.eyebrow{font:700 12px/2 Consolas,monospace;letter-spacing:2px;color:#157565}
+.metric{font:bold 24px/1.6 Consolas,monospace}small,.muted{color:#597176;font-size:13px}.bar,.row,.clock{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bar{background:#173543;color:#fff;padding:12px 16px;border-radius:10px}.row{justify-content:space-between}
+button,select,input{font:inherit;max-width:100%;accent-color:#0a7765}button,select{background:#fff;border:1px solid #c1cdcc;padding:6px 9px;border-radius:6px;color:#173543}
+button{cursor:pointer}button:hover{background:#ffdf9c}button:focus-visible,select:focus-visible{outline:3px solid #db8f41}#sample{flex:1;min-width:215px}
+.clock{padding:16px 1px}.clock input{flex:1;min-width:130px}.clock output{font:700 21px Consolas,monospace;min-width:90px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article,.forecast{background:#fffef9;border:1px solid #d6ddd7;border-radius:12px;padding:16px}
+svg{display:block;width:100%;margin:12px 0;border-radius:7px;background:#e6e3d3}article p{margin-top:6px}
+b.win,.good{color:#00705c}.loss{color:#b94426}.forecast{margin-top:16px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:12px 0}
+section{padding-top:10px;border-top:1px solid #d0d9d2}section b{font:700 22px/1.6 Consolas,monospace}
+.track{height:6px;background:#eee;border-radius:5px;margin:6px 0}.track i{display:block;background:#148275;height:100%;border-radius:5px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{border-bottom:1px solid #e5e7df;padding:7px 3px}th{color:#516e75;font-weight:400}
+footer{padding-top:18px;line-height:1.85;color:#415d60}footer p{margin-top:6px}
+@media(max-width:850px){.pair{grid-template-columns:1fr}.three{grid-template-columns:1fr;gap:10px}main{padding:13px 3vw}article,.forecast{padding:12px}.scroller{overflow:auto}table{min-width:500px}}
+</style>
+<main><header><div><span class="eyebrow">MINI 294 / MATCH REVIEW</span><h1>最后 18 秒，留守还是清门？</h1><p class="muted">红白双方 · 32 枚棋 · 同一时刻分叉 · 本地离线复盘</p></div>
+<div id="summary"></div></header>
+<div class="bar"><select id="kind" aria-label="筛选局面"><option value="direct">旧策略留守，改为直清</option><option value="plus">直清翻胜</option><option value="rescue">改招翻胜</option><option value="thrown">改招失胜</option><option value="probe">旧阈值触发试探</option><option value="next">105 秒网络改招</option><option value="self">同族自博弈</option><option value="all">全部出击局面</option></select><button id="prev" aria-label="上一局">←</button><select id="sample" aria-label="棋阵"></select><button id="next" aria-label="下一局">→</button><span id="count"></span></div>
+<div class="clock"><button id="play">播放</button><input type="range" min="0" max="30" value="5" id="tick" aria-label="观察时刻"><output id="time"></output><button id="early">102 秒</button><button id="second">105 秒</button><button id="end">120 秒</button></div>
+<div class="pair"><article id="left"></article><article id="right"></article></div>
+<div class="forecast" id="intent"></div>
+<footer><h3>如何看这次试探</h3>
+<p>两块场地使用相同开局和随机物理参数。车色按全局场地显示，红方在左，白方在右，棋子数字为分值。画面为每 0.6 秒采样的仿真位置，毫米取整，止于第 120 秒。胜负由仿真裁判另按静止后的棋位及配套金球结果确定。图上位置、真分和对手指令只用于核验。</p>
+<p>第 102 秒试探会根据位置选择侧翼、逼回防或直接清门。第 105 秒即使选择“延续”，车仍每 150 毫秒按局面执行反馈。表中所有预测针对本局的出击路线，替代动作只改变 105 秒后的选择。对手指令按六拍均值分为停、回防、进攻、上移、下移。第 105 秒的方向标签对应此前 0.9 秒的平均指令。改招翻胜和失胜均相对第 102 秒出击后直接延续，含配套金球。</p>
+<p id="note"></p></footer></main>
+<script>
+const S=@@SUMMARY@@,D=@@DATA@@,$=id=>document.getElementById(id);
+const P=['基础','侧翼示意','回拉','逼回防','换侧','清门','送棋','回撤','守门','遮线'],N=['延续','清门','送棋'],O=['延续','直接清门','侧翼试探','逼回防'],DIR=['停','回防','进攻','上移','下移'];
+const pct=x=>Math.round(x/10)+'%',best=a=>DIR[a.indexOf(Math.max(...a))],team=d=>d.side?'白':'红';
+let list=[],timer=null,L='old',R='selective';
+$('summary').innerHTML='<small>主比较 · 两组外部 '+S.n+' 个配对起点</small><div class="metric">'+S.candidate+' ／ '+S.old+' 胜</div><small>选择直清版 ／ 旧阈值　差 '+S.diff.pp.toFixed(2)+' 个百分点</small>';
+$('note').textContent='上方胜场包括标准和随机两组。下拉列表只收录随机物理组中八路均有效且至少有一个候选实际出击的 '+D.length+' 局。同族对抗仅计常规，外部对手共享同一起点的金球结果。主比较按棋阵重采样的 95% 区间为 ['+S.diff.ci.map(x=>x.toFixed(2)).join(', ')+'] 个百分点。';
+function win(d,j){const a=d.branch[j].score;return a[0]===a[1]?d.ext&&d.gold===d.side:a[0]>a[1]}
+function result(d,j){let a=d.branch[j].score;if(a[0]===a[1])return d.ext?(d.gold===-1?'金球未决':(win(d,j)?'金球胜':'金球负')):'常规平';return win(d,j)?'常规胜':'常规负'}
+function pos(d,j,t){let x=d.start.slice();for(let a of d.branch[j].path.slice(0,t))for(let i=0;i<a.length;i+=2)x[a[i]]=a[i+1];return x}
+function field(d,j,t){
+ let red='#b0422a',white='#fffefa',ink='#19313b',s='<svg viewBox="0 0 3000 2000" role="img" aria-label="双方车体与三十二枚棋子"><g fill="none" stroke="#aeb7a6" stroke-width="8"><circle cx="1500" cy="1000" r="300"/><path d="M1500 0V2000"/><rect x="0" y="700" width="400" height="600" fill="#e2c6b3"/><rect x="2600" y="700" width="400" height="600" fill="#f1f0e7"/></g>';
+ let q=pos(d,j,t);
+ for(let k=0;k<2;k++){
+   let l='';for(let u=0;u<=t;u++){let a=pos(d,j,u);l+=(u?'L':'M')+a[2*k]+' '+a[2*k+1]}
+   s+='<path d="'+l+'" stroke="'+(k?ink:red)+'" opacity=".5" stroke-dasharray="24 12" stroke-width="13" fill="none"/>';
+   let x=q[k*2],y=q[k*2+1];s+='<rect x="'+(x-147)+'" y="'+(y-147)+'" width="294" height="294" rx="10" fill="'+(k?white:red)+'" stroke="'+(k===d.side?'#007b66':ink)+'" stroke-width="'+(k===d.side?16:7)+'"/><text x="'+x+'" y="'+(y+34)+'" font-size="98" fill="'+(k?ink:white)+'" text-anchor="middle">'+(k===d.side?'我':'对')+'</text>'
+ }
+ for(let k=0;k<32;k++){let x=q[4+k*2],y=q[5+k*2],w=d.color[k]===2;
+ s+='<circle cx="'+x+'" cy="'+y+'" r="33.5" fill="'+(w?white:red)+'" stroke="'+ink+'" stroke-width="3"/><text x="'+x+'" y="'+(y+15)+'" font-weight="700" font-size="43" fill="'+(w?ink:white)+'" text-anchor="middle">'+d.value[k]+'</text>'}
+ if(d.inspection&&d.inspection.agree&&(j===1||j===d.selected.relay)){
+  for(let v of d.inspection.differences){
+   let k=v.index; s+='<rect x="'+(q[4+2*k]-48)+'" y="'+(q[5+2*k]-48)+'" width="96" height="96" rx="35" stroke="#006cb8" stroke-width="11" fill="none"/>'
+  }
+ }
+ return s+'</svg>'
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='播放'}
+function chooseCase(){stop();let f=$('kind').value;
+list=D.filter(d=>({direct:d.ext&&d.first===2,plus:d.ext&&d.first===2&&win(d,1)&&!win(d,0),rescue:d.ext&&win(d,d.selected.relay)&&!win(d,1),thrown:d.ext&&!win(d,d.selected.relay)&&win(d,1),probe:d.ext&&d.first===1,next:d.ext&&d.selected.relay>1,self:!d.ext,all:true}[f]));
+$('sample').innerHTML=list.map((d,i)=>'<option value="'+i+'">'+d.board+' · '+d.role+' · '+team(d)+'方</option>').join('');
+const alt=['next','rescue','thrown'].includes(f);L=alt?'selective':'old';R=alt?'relay':'selective';set(5)}
+function draw(id,d,t,key){
+ let choices={old:'旧阈值',selective:'选择直清',relay:'网络续招',raw:'不扣风险',m0:'原计划',m1:'出击并延续',m2:'出击再清门',m3:'出击再送棋'};
+ let j=key[0]==='m'?Number(key[1]):d.selected[key],u=d.branch[j];
+ let h='<div class="row"><h2>'+(id==='left'?'对照':'候选')+'</h2><select aria-label="选择分支" id="sel'+id+'">'+Object.keys(choices).map(k=>'<option value="'+k+'" '+(k===key?'selected':'')+'>'+choices[k]+'</option>').join('')+'</select></div>';
+ h+='<div class="row"><span>102 秒 '+(j?O[d.option]:'延续')+'　→　105 秒 '+N[u.second]+'</span><b>'+(t===30?'终场':P[u.phase[t]])+'</b></div>';
+ h+=field(d,j,t)+'<div class="row"><span>105 秒 '+u.mid.join('∶')+'　终场 '+u.score.join('∶')+'</span><b class="'+(win(d,j)?'win':'loss')+'">'+result(d,j)+'</b></div>';
+ h+='<p class="muted">本方为'+team(d)+'车，绿色描边。分数按本方在前。'+(u.alert?'出击窗口内出现新增预警。':'本段未出现新增预警。')+'</p>';
+ $(id).innerHTML=h;
+ $('sel'+id).onchange=e=>{stop();if(id==='left')L=e.target.value;else R=e.target.value;render()}
+}
+function diagnostic(d,n){
+ let f=d.pair[Math.min(10,n*2)],b=[0,0,0,0,0],y=b.slice(),change=0;
+ for(let i=0;i<25;i++){let r=Math.floor(i/5),c=i%5;b[r]+=f[i];y[c]+=f[i];if(r!==c)change+=f[i]}
+ const cell=(label,text,val)=>'<section><h3>'+label+'</h3><b>'+text+' '+pct(val)+'</b><div class="track"><i style="width:'+Math.min(100,val/10)+'%"></i></div></section>';
+ let h='<div class="row"><h2>对手在第 105 秒会怎么走？</h2><span>依据出击分支至 '+(102+.6*Math.min(5,n)).toFixed(1)+' 秒的观测</span></div>';
+ h+='<div class="three">'+cell('若我延续原计划',best(b),Math.max(...b))+cell('若我方'+O[d.option],best(y),Math.max(...y))+cell('预测方向不同的概率','',change)+'</div>';
+ h+='<p>102 秒比分 '+d.at0.join('∶')+'　第一招估计常规效用差 · 试探 '+(d.tree[0]/1000).toFixed(3)+'，直清 '+(d.tree[1]/1000).toFixed(3)+'</p>';
+ if(n>=5){
+  h+='<p>第 105 秒核验 · 原计划下对手'+DIR[Math.floor(d.truth/5)]+'，本方出击后对手'+DIR[d.truth%5]+'。'+(Math.floor(d.truth/5)===d.truth%5?'方向类别相同。':'两个分支方向类别不同。')+'</p>';
+  h+='<div class="scroller"><table><tr><th>105 秒本方动作</th><th>108 秒对手预测</th><th>实际</th><th>预计改变方向</th><th>扣风险后净值</th></tr>';
+  for(let k=0;k<3;k++){
+   let p=d.direction[k][1],ok=k===0||d.available;
+   h+='<tr><td>'+N[k]+'</td><td>'+(ok?best(p)+' '+pct(Math.max(...p)):'不可选')+'</td><td>'+(n>=10&&ok?DIR[d.outdir[k][1]]:'—')+'</td><td>'+(k&&ok?pct(d.turn[k-1][1]):'—')+'</td><td>'+(k&&ok?(d.val[k-1]/1000).toFixed(3):'—')+'</td></tr>'
+  }
+  h+='</table></div><p class="muted">第 105 秒预测未来三秒。推进到第 108 秒显示实际方向。净值以常规胜 1、平 0.5、负 0 计，扣除分歧和新增接触风险。</p>'
+ }else h+='<p class="muted">到第 105 秒再用这一路的新观测比较三个续招。上方棋局的比分和胜负是赛后复盘信息。</p>';
+ if(d.inspection){
+  let z=d.inspection;
+  h+='<section><h3>赛后逐棋核对 · 出击后延续与网络改招</h3>';
+  if(z.agree){
+   h+='<p>蓝框跟踪两路第 120 秒得分归属不同的棋子。仅在这两条路线标记。当前棋位按 0.6 秒采样。</p>';
+   for(let a of z.differences)h+='<p>第 '+(a.index+1)+' 枚　'+(a.own?'我方':'对方')+a.value+' 分　'+(a.at105?'105 秒已在得分区':'105 秒在得分区外')+'　→　'+(a.kept?'延续时得分':'改招时得分')+'</p>'
+  }else h+='<p>第 120 秒两路棋位按几何判定为 '+z.at120.map(a=>a.join('∶')).join(' 和 ')+'，与静止结算有差异。终场比分以静止结算为准。未保存静止后逐棋位置，无法确定全部变分棋。</p>';
+  h+='</section>'
+ }
+ $('intent').innerHTML=h;
+}
+function render(){let i=+$('sample').value,d=list[i],t=+$('tick').value;
+ $('count').textContent=list.length?(i+1)+' / '+list.length:'0 / 0';$('time').textContent=(102+.6*t).toFixed(1)+' s';
+ if(!d){$('left').textContent='本组没有有效样例';$('right').textContent=$('intent').textContent='';return}
+ draw('left',d,t,L);draw('right',d,t,R);diagnostic(d,t)}
+function set(k){stop();$('tick').value=k;render()}
+function nav(k){if(list.length){$('sample').value=(+$('sample').value+k+list.length)%list.length;set(5)}}
+$('tick').oninput=()=>set($('tick').value);$('kind').onchange=chooseCase;$('sample').onchange=()=>set(5);
+$('prev').onclick=()=>nav(-1);$('next').onclick=()=>nav(1);
+$('early').onclick=()=>set(0);$('second').onclick=()=>set(5);$('end').onclick=()=>set(30);
+$('play').onclick=()=>{if(timer)return stop();if(+$('tick').value===30)set(0);$('play').textContent='暂停';timer=setInterval(()=>{$('tick').value=+$('tick').value+1;render();if(+$('tick').value===30)stop()},300)};
+chooseCase();document.body.dataset.ready=D.length;
+if(location.hash==='#check'){
+ for(let op of $('kind').options){$('kind').value=op.value;chooseCase();if(!list.length)throw Error(op.value);if((op.value==="rescue"&&list.length!==18)||(op.value==="thrown"&&list.length!==20))throw Error("count");
+ for(let key of ['old','selective','relay','raw','m0','m1','m2','m3']){R=key;set(0);set(2);set(5);set(10);set(30);
+ if(document.querySelectorAll('svg circle').length!==66||/NaN|undefined/.test($('right').innerHTML+$('intent').innerHTML))throw Error(key)}
+ nav(-1);nav(1)}
+ if(D.filter(d=>d.inspection).length!==38||D.filter(d=>d.inspection?.agree).length!==37)throw Error();document.body.dataset.verified='ok'
+}
+</script></html>

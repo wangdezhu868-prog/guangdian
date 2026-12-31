@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>Mini 294 · 对手路线预测</title>
+<style>
+:root{color-scheme:dark;--ink:#eff5fb;--dim:#a3b5c8;--bg:#0a111a;--card:#131f2e;--line:#2c3b4e;--a:#65e5bf;--b:#ffbf69;--c:#c3a6ff;--avg:#70caff;--rival:#ff948d}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--bg);font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1410px,97%);padding:20px 8px;margin:auto}
+h1,h2,h3,p{margin:0}h1{font-size:24px;letter-spacing:.035em}h2{font-size:16px}h3{font-size:14px}
+small,.dim{color:var(--dim);font-size:12px}b{font-weight:620}
+button,select,input{font:inherit;color:inherit;min-width:0;cursor:pointer;accent-color:var(--a)}
+button,select{padding:6px 11px;border:1px solid #35465d;background:#1b2b3e;border-radius:7px;min-height:34px}
+button[aria-pressed=true]{background:#163a38;border-color:#33786a;color:var(--a)}
+button:hover:not(:disabled),select:hover{border-color:var(--a)}button:disabled{opacity:.36;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+.row,.spread,.intro,header,.switches,.check{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.spread{justify-content:space-between}
+header{margin-bottom:16px;gap:14px}
+.logo{height:43px;width:43px;padding:6px;background:#143b37;border-radius:11px}
+.intro{gap:13px}
+.intro small{font:600 11px Consolas,monospace;letter-spacing:.13em}
+.idle{border-radius:6px;color:var(--a);background:#153530;line-height:25px;padding:1px 9px;font-size:12px}
+#sample{gap:6px}
+#sample select{max-width:195px}
+#sample button{font-size:16px;line-height:1.1}
+.layout{display:grid;grid-template-columns:minmax(0,1.47fr) minmax(420px,1fr);align-items:stretch;gap:14px}
+.panel{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:15px 17px;min-width:0}
+.left{padding:13px 15px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.right{display:flex;flex-direction:column;gap:12px;min-width:0}
+.right .panel:last-child{flex:1}
+#clock{font:700 24px/1.2 Consolas,monospace}
+#ahead{border-left:1px solid var(--line);padding-left:11px;font-size:13px;color:var(--dim)}
+.row.tight{gap:5px}#horizon button{min-height:28px;padding:5px 9px;font:600 14px Consolas,monospace}
+#field{display:block;width:100%;aspect-ratio:3/2;background:#091725;border-radius:9px;max-height:540px;object-fit:contain}
+.switches{gap:5px 14px;font-size:12px}
+.check{gap:6px;white-space:nowrap;cursor:pointer}
+.check input{margin:0;width:14px;height:14px;accent-color:var(--col,var(--a))}
+[hidden]{display:none!important}
+#where{color:var(--dim);font-size:12px}
+#explanation{font-size:12px;line-height:1.7;color:var(--dim);padding-top:8px;border-top:1px solid var(--line)}
+#explanation strong{color:var(--ink)}
+#masses,#areas{border-radius:5px;padding:2px 7px;color:var(--dim);font-size:12px;background:#1d2e42}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;text-align:right}
+th,td{padding:7px 5px}th{font-weight:500;font-size:12px;color:var(--dim)}
+tbody tr{border-top:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+#routes{margin:6px 0}
+#routes .check{font-weight:600}
+#routes .badge{display:inline-block;min-width:1.3em;text-align:center;font-weight:700}
+#routes small{font-size:11px;font-family:Consolas,monospace}
+#routes .active{background:#203049;color:white;font-weight:650}
+#routes .mass{position:relative;min-width:63px}
+#routes .mass i{display:block;height:3px;border-radius:6px;margin:4px 0 0 auto;background:currentColor}
+#routes td.hovering{box-shadow:inset 2px 0 0 var(--a)}
+#others{font-size:12px;color:var(--dim)}
+#truthMeta{background:#172738;border-radius:9px;padding:10px 12px;margin-top:10px;font-size:13px}
+#truthMeta strong{color:var(--avg)}
+#zones{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:10px 0}
+.zone{background:#182738;border-radius:9px;padding:10px 12px}
+.zone .big{font:700 25px/1.5 Consolas,monospace}
+.zone .bar{height:5px;background:#304359;border-radius:4px;overflow:hidden;margin:4px 0 7px}
+.zone .bar i{display:block;height:100%;border-radius:4px;background:currentColor}
+.zone:first-child .bar,.zone:first-child .big{color:var(--avg)}
+.zone:last-child .bar,.zone:last-child .big{color:var(--rival)}
+#info,#notice{line-height:1.6;font-size:12px;color:var(--dim)}
+#notice{background:#1b2b3a;border-radius:8px;padding:9px 11px;margin-top:10px}
+.controls,.summary{margin-top:13px}
+.controls{padding:12px 17px}
+.controls .row{gap:6px}
+.controls button,.controls select{font-size:13px;padding:5px 10px}
+#play{background:var(--a);color:#0a2421;border-color:var(--a);font-weight:700;min-width:75px}
+#timeline{position:relative;margin:9px 7px 0;overflow:visible}
+#curve{width:100%;height:48px;display:block;background:#0c1724;border-radius:5px}
+#seek{width:calc(100% + 14px);position:absolute;left:-7px;top:0;height:100%;appearance:none;-webkit-appearance:none;background:none;margin:0;padding:0}
+#seek::-webkit-slider-thumb{appearance:none;width:14px;height:48px;background:#f1f7fc30;border:2px solid white;border-radius:4px}
+#seek::-moz-range-thumb{width:10px;height:44px;background:#f1f7fc30;border:2px solid white;border-radius:4px}
+#ticks{display:flex;justify-content:space-between;color:var(--dim);font:12px Consolas,monospace;margin-top:5px}
+#jump button{border-color:#33485f;background:#162738;color:#d4e0ee}
+.summary{padding-top:13px}
+.summary .row{gap:8px}
+#subset{font-size:13px;min-height:28px;padding:3px 9px}
+#results{margin-top:5px}
+#results tr.highlight{background:#1d3041}
+#results strong{color:var(--avg)}
+details{font-size:12px;line-height:1.9;color:var(--dim);margin-top:9px}
+details summary{cursor:pointer}details p{margin-top:6px}
+@media(max-width:1090px){
+ main{padding:14px 3px}.layout{grid-template-columns:minmax(0,1.3fr) minmax(390px,1fr);gap:10px}
+ .panel{padding:12px 13px}.check{gap:4px}.left{gap:10px;justify-content:flex-start}
+ .zone{padding:8px}#routes th,#routes td{padding:7px 3px}
+}
+@media(max-width:875px){
+ .layout{display:contents}
+ main{display:flex;flex-direction:column}
+ header{order:0}.left{order:1}.controls{order:2}.right{order:3;margin-top:12px}.summary{order:4}
+ .left .spread{gap:8px}#field{max-height:none}
+}
+@media(max-width:600px){
+ main{width:100%;padding:10px 8px}header{gap:11px;margin-bottom:11px}h1{font-size:20px}
+ .intro{gap:9px}.logo{height:38px;width:38px}.intro small{font-size:10px}.idle{font-size:11px}
+ #sample{width:100%;display:grid;grid-template-columns:1.1fr 30px 1.6fr 30px}
+ #sample button{padding:3px}#sample select{width:100%;padding:4px;font-size:12px}
+ .panel{padding:11px 10px}button,select{font-size:12px;padding:4px 7px;min-height:31px}
+ #clock{font-size:20px}#ahead{font-size:11px;padding-left:7px}
+ #horizon{gap:4px}#horizon button{font-size:12px;padding:5px 6px}
+ .switches{gap:7px 12px}.left{gap:8px}
+ .controls{margin-top:10px}.controls button,.controls select{font-size:12px;padding:4px 6px}#play{min-width:63px}
+ #jump{gap:6px}#jump button{font-size:12px}.row.tight{gap:5px}#ticks{font-size:11px}
+ table{font-size:12px}th{font-size:11px}td,th{padding:6px 3px}
+ #routes .mass{min-width:50px}#routes .check{gap:3px}
+ #routes small{font-size:10px}.zone .big{font-size:22px}
+ .summary table{table-layout:fixed}#results td,#results th{font-size:11px;padding:6px 1px;white-space:normal;word-break:normal}
+ #results th:last-child{width:26%}.summary h2{font-size:14px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="intro">
+  <svg class="logo" viewBox="0 0 36 36" aria-hidden="true">
+    <g stroke-linecap="round" stroke-width="2.5" fill="none"><path stroke="#65e5bf" d="M6 18C14 18 16 6 27 6"/><path stroke="#ffbf69" d="M6 18C14 18 16 30 27 30"/><path stroke="#c3a6ff" d="M6 18H27"/></g>
+    <circle cx="6" cy="18" r="4" fill="#fff"/><circle cx="29" cy="6" r="3" fill="#65e5bf"/><circle cx="29" cy="18" r="3" fill="#c3a6ff"/><circle cx="29" cy="30" r="3" fill="#ffbf69"/>
+  </svg>
+  <div><h1>对手路线预测</h1><small>MINI 294　／　0 — 96 s</small></div>
+  <span class="idle">只读回放</span>
+ </div>
+ <div id="sample" class="row">
+  <select id="domain" aria-label="物理环境"><option value="0">固定参数</option><option value="1">参数扰动</option></select>
+  <button id="prev" aria-label="上个样例">‹</button>
+  <select id="role" aria-label="对手样例"></select>
+  <button id="next" aria-label="下个样例">›</button>
+ </div>
+</header>
+<div class="layout">
+ <section class="panel left">
+  <div class="spread">
+   <div class="row"><b id="clock"></b><span id="ahead"></span></div>
+   <div id="horizon" class="row tight" role="group" aria-label="关注的预测时距">
+    <button data-h="0">+1.2 s</button><button data-h="1">+3 s</button><button data-h="2">+6 s</button>
+   </div>
+  </div>
+  <canvas id="field" width="1500" height="1000" aria-label="本车视角，当前位置和对手候选路线"></canvas>
+  <div class="spread"><div class="switches">
+   <label class="check"><input type="checkbox" id="tracks" checked>三条候选</label>
+   <label class="check" style="--col:var(--avg)"><input type="checkbox" id="average" checked>期望位置</label>
+   <label class="check" style="--col:#b6c4d8"><input type="checkbox" id="still" checked>原地</label>
+   <label class="check" style="--col:#ff9776"><input type="checkbox" id="speedline">匀速</label>
+   <label class="check" style="--col:#fff"><input type="checkbox" id="truth" checked>后续观测</label>
+  </div><div id="where"></div></div>
+  <div id="explanation"><strong>左侧是己方门区，右侧是对手门区。</strong>圆点是三个时距的预测位置，较大的点对应选中时距。彩色连线仅标记同一候选，不向电机发送指令。白色虚线是后续观测，十字标记对应时刻的落点。</div>
+ </section>
+ <aside class="right">
+  <section class="panel">
+   <div class="spread"><h2>候选路线与位置误差</h2><span id="masses">64 条候选</span></div>
+   <table id="routes">
+    <thead><tr><th>路线</th><th>概率</th><th>1.2 秒</th><th>3 秒</th><th>6 秒</th></tr></thead>
+    <tbody></tbody>
+   </table>
+   <p id="others"></p>
+   <div id="truthMeta"></div>
+  </section>
+  <section class="panel">
+   <div class="spread"><h2>对手会进入哪个区域？</h2><span id="areas"></span></div>
+   <div id="zones">
+    <div class="zone"><b id="homeName">对方门前区</b><div class="big" id="home"></div>
+     <div class="bar"><i id="homeBar"></i></div><small id="homeObs"></small></div>
+    <div class="zone"><b id="dangerName">我方受威胁区</b><div class="big" id="danger"></div>
+     <div class="bar"><i id="dangerBar"></i></div><small id="dangerObs"></small></div>
+   </div>
+   <p id="info">概率表示在选定时刻处于该区域的可能性。对手在门外时可据此观察回防倾向。两项由模型分别估计，场地中部也可以是落点。</p>
+   <div id="notice"></div>
+  </section>
+ </aside>
+</div>
+<section class="panel controls">
+ <div class="spread">
+  <div class="row"><button id="play">播放</button><button id="minus">上一帧</button><button id="plus">下一帧</button>
+    <select id="rate" aria-label="播放速度"><option value=".5">0.5×</option><option value="1">1×</option><option value="2" selected>2×</option><option value="4">4×</option><option value="8">8×</option></select>
+    <small id="counter"></small>
+  </div>
+  <div class="row" id="jump"><button id="return">回防概率最高</button><button id="threat">威胁区概率最高</button><button id="uncertain">候选分歧最大</button></div>
+ </div>
+ <div id="timeline">
+  <canvas id="curve" height="88" width="2200" aria-label="各时刻的对方门前区和我方受威胁区概率变化"></canvas>
+  <input type="range" id="seek" min="0" max="160" step="1" aria-label="预测起点，每步零点六秒">
+ </div>
+ <div id="ticks"></div>
+</section>
+<section class="panel summary">
+ <div class="spread"><h2>全体样本的平均位置误差</h2>
+  <div class="row"><small id="frames"></small>
+   <select id="subset" aria-label="统计范围">
+    <option value="all">全部时段与环境</option><option value="fixed">固定参数</option><option value="noise">参数扰动</option>
+    <option value="opening">0 – 30 秒</option><option value="mid">30.6 – 60 秒</option><option value="late">60.6 – 96 秒</option>
+   </select>
+  </div>
+ </div>
+ <table id="results"><thead><tr><th>时距</th><th>原地</th><th>匀速</th><th>概率最高</th><th>期望位置</th><th>期望减原地</th><th>差值 95% 区间</th></tr></thead>
+ <tbody></tbody></table>
+ <p class="dim">单位为毫米，数字越小越准。负差值代表期望位置比原地基线更准。全体样本按棋阵重采样，表内区间只对应全部时段与环境。路线准确度不能证明干预策略提高了胜率。</p>
+ <details><summary>样例、概率和可见帧的含义</summary>
+  <p>每个环境各取八类外部对手的一条既定样例，按档案顺序排列。选择样例只影响上方回放。坐标都转换成本车视角，横向 0 至 3000 毫米，纵向以中线为零，向下为正。对方门前区为横向至少 2080 毫米且纵向绝对值小于 580 毫米。我方受威胁区为横向小于 920 毫米且纵向绝对值小于 540 毫米。</p>
+  <p>模型对 64 条离散路线进行概率预测。前三项是整条三时距候选的原始概率，其余 61 条也参与期望位置计算。期望位置是加权平均，未必是一条可行的轨迹。匀速和原地都是对照预测，所有位置预测都限制在车体中心能够到达的场地范围内。</p>
+  <p>每 0.6 秒用当时和之前的本车观测更新预测。起点截至 96 秒，后续观测最远至 102 秒。96 秒后的帧只用于核对。后续可见位置来自本车观测，会有测量误差。汇总只统计起点和三个后续时刻均有新鲜观测的记录，采样点不能视为独立对局。</p>
+  <p>快捷定位只读模型输出和当前位置。回防定位要求起始时刻对手离开门前区。候选分歧按前三条预测落点的最大间距确定。空格播放或暂停，左右键逐帧浏览。</p>
+ </details>
+</section>
+</main>
+<script id="data" type="application/json">%%DATA%%</script>
+<script>
+"use strict";
+
+const data=JSON.parse(document.getElementById("data").textContent);
+const $=id=>document.getElementById(id), set=(id,text)=>$(id).textContent=text;
+const secs=[1.2,3,6], steps=[2,5,10], colors=["#65e5bf","#ffbf69","#c3a6ff","#70caff","#b6c4d8","#ff9776"];
+const legend=["候选 1","候选 2","候选 3","期望位置","原地","匀速"], switches=["a","b","c","average","still","speedline"];
+const pct=v=>v<.0005?"<0.1%":(100*v).toFixed(1)+"%", signed=x=>(x>0?"+":"")+x.toFixed(1);
+const dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]), showPoint=p=>Math.round(p[0])+"，"+Math.round(p[1]-1000);
+let t=5,h=1,track=null,timer=0,focus=null;
+const canSee=()=>$("truth").checked;
+function line(c,pts,col,w,dash=[]){
+ c.strokeStyle=col;c.lineWidth=w;c.setLineDash(dash);c.beginPath();
+ let seen=false;
+ for(const p of pts){
+   if(!p){seen=false;continue}
+   if(seen)c.lineTo(...p);else c.moveTo(...p);
+   seen=true;
+ }
+ c.stroke();c.setLineDash([]);
+}
+function dot(c,p,r,col,border=null,w=5){
+ c.beginPath();c.arc(p[0],p[1],r,0,Math.PI*2);
+ if(col){c.fillStyle=col;c.fill()}
+ if(border){c.strokeStyle=border;c.lineWidth=w;c.stroke()}
+}
+function label(c,x,y,txt,size,col){
+ c.font="600 "+size+'px "Microsoft YaHei",sans-serif';c.fillStyle=col;c.textAlign="center";c.textBaseline="middle";c.fillText(txt,x,y+1)
+}
+function region(c,x,y,w,r,color,name){
+ c.fillStyle=color+"10";c.fillRect(x,y,w,r);c.lineWidth=5;c.strokeStyle=color+"79";c.setLineDash([26,19]);c.strokeRect(x,y,w,r);c.setLineDash([]);
+ label(c,x+w/2,y-65,name,55,color);
+}
+function field(){
+ const c=$("field").getContext("2d"),f=track.frames[t],our=track.own[t],now=track.rival[t],end=t+steps[h];
+ $("field").dataset.time=t;$("field").dataset.horizon=h;
+ c.setTransform(.5,0,0,.5,0,0);c.lineCap="round";c.lineJoin="round";
+ c.fillStyle="#0a1725";c.fillRect(0,0,3000,2000);
+ for(let i=250;i<3000;i+=250){
+   if(i!==1500)line(c,[[i,0],[i,2000]],i%500?"#132536":"#1e3347",3);
+   if(i<2000)line(c,[[0,i],[3000,i]],i%500?"#132536":"#1e3347",3);
+ }
+ line(c,[[1500,0],[1500,2000]],"#345269",4,[16,20]);
+ region(c,0,460,920,1080,"#ff948d","我方受威胁区");
+ region(c,2080,420,920,1160,"#70caff","对方门前区");
+ for(let j=0;j<=1;j++){
+   const x=2600*j;c.strokeStyle="#587084";c.fillStyle="#27405866";c.lineWidth=6;
+   c.fillRect(x,700,400,600);c.strokeRect(x,700,400,600);
+   label(c,x+200,1000,j?"对方门":"己门",62,"#94aabd");
+ }
+ c.lineWidth=9;c.strokeStyle="#3a526a";c.strokeRect(4,4,2992,1992);
+ const history=track.rival.slice(Math.max(0,t-8),t+1);
+ line(c,history,"#ff958d75",16,[8,18]);
+ c.fillStyle="#bfcede";c.strokeStyle="#9caec3";c.lineWidth=7;
+ c.fillRect(our[0]-147,our[1]-147,294,294);c.strokeRect(our[0]-147,our[1]-147,294,294);
+ c.strokeStyle="#233647";c.strokeRect(our[0]-125,our[1]-125,250,250);
+ label(c,our[0],our[1],"我方",69,"#11202f");
+ if(!f){label(c,1500,1000,"对手观测失鲜",65,"#ff948d");return}
+ c.fillStyle="#ff948d45";c.fillRect(now[0]-147,now[1]-147,294,294);
+ c.strokeStyle="#ff948d";c.strokeRect(now[0]-147,now[1]-147,294,294);
+ if(canSee()){
+   const future=track.rival.slice(t,end+1);
+   line(c,future,"#fdfefecc",9,[24,20]);
+   for(const v of future.slice(1,-1))if(v)dot(c,v,10,"#fefefe");
+ }
+ if($("still").checked)dot(c,now,67,null,colors[4],8);
+ for(const k of [5,2,1,0,3]){
+   if(!$(switches[k]).checked)continue;
+   const xy=f.paths[k],col=colors[k],heavy=focus===k;
+   c.globalAlpha=focus===null||heavy?1:.24;
+   const dash=k<3?[]:k===3?[32,18]:[8,17];
+   const w=heavy?19:k===3?13:k===5?7:8+11*f.mass[k];
+   const pts=[now,...xy];
+   line(c,pts,"#081420bf",w+5,dash);line(c,pts,col,w,dash);
+   for(let i=0;i<3;i++){
+     const radius=i===h?(heavy?40:31):15;
+     if(k===3){
+       const [x,y]=xy[i],r=radius*1.32;
+       line(c,[[x,y-r],[x+r,y],[x,y+r],[x-r,y],[x,y-r]],col,10);
+     } else dot(c,xy[i],radius,col,"#0d1a28",6);
+   }
+   c.globalAlpha=1;
+ }
+ if(canSee()&&track.rival[end]){
+   const actual=track.rival[end];
+   if($("average").checked)line(c,[f.paths[3][h],actual],"#8bbfd477",5,[8,12]);
+   const [x,y]=actual;
+   for(const a of [[[x-40,y],[x+40,y]],[[x,y-40],[x,y+40]]]){
+     line(c,a,"#071626",22);line(c,a,"#fff",11);
+   }
+ }
+ dot(c,now,19,"#ff948d","#281a23",4);
+ const nameY=now[1]+(now[1]<290?212:-212);
+ c.fillStyle="#121d2ada";c.fillRect(now[0]-77,nameY-39,154,78);
+ label(c,now[0],nameY,"对手",60,"#ffaea7");
+}
+function probabilities(){
+ const f=track.frames[t], visible=canSee();
+ set("masses",f?"前三条合计 "+pct(f.mass.reduce((a,b)=>a+b,0)):"暂不预测");
+ set("others",f?"其余 61 条合计 "+pct(Math.max(0,1-f.mass.reduce((a,b)=>a+b,0)))+"。误差单位为毫米，越小越准。":"当前观测无效。");
+ for(let j=0;j<6;j++){
+   const row=$("r"+j), col=colors[j];
+   row.querySelector(".mode").textContent=j>=3||!f?"":"#"+f.ids[j];
+   row.querySelector(".mass").innerHTML=j<3&&f?'<span>'+pct(f.mass[j])+'</span><i style="width:'+(100*f.mass[j])+'%"></i>':"—";
+   row.querySelectorAll(".err").forEach((cell,k)=>{
+      cell.classList.toggle("active",k===h);
+      cell.textContent=visible&&f&&f.error[j][k]!==null?Math.round(f.error[j][k]):"—";
+   });
+ }
+ const target=track.rival[t+steps[h]];
+ if(!visible||!target||!f){
+   set("truthMeta",!visible?"勾选后续观测即可核对当前误差。":"起点或后续帧没有新鲜的对手位置。");
+ }else{
+   const diff=Math.round(f.error[3][h]-f.error[4][h]);
+   $("truthMeta").innerHTML="后续观测落点（"+showPoint(target)+"）mm。期望位置比原地预测"+
+     (diff===0?"误差相当。":"<strong>"+(diff<0?"少":"多")+Math.abs(diff)+" mm</strong> 误差。");
+ }
+ for(const j of [0,1]){
+   const id=j===0?"home":"danger",p=f?f.zone[h][j]:0;
+   set(id,f?pct(p):"—");$(id+"Bar").style.width=100*p+"%";
+   const observed=f?.targets[h];
+   set(id+"Obs",!visible?"后续观测已隐藏":!observed?"无有效核对帧":observed[j]?"后续观测在区内":"后续观测在区外");
+ }
+ set("areas","+"+secs[h]+" 秒");
+ set("where",f?"对手（"+showPoint(track.rival[t])+"）mm":"对手位置未知");
+ const origin=track.rival[t],guard=origin&&origin[0]>=2080&&Math.abs(origin[1]-1000)<580;
+ set("homeName",guard?"留在门前区":"回到门前区");
+ const windowHint=t+steps[h]>160?"后续时刻已超过 96 秒，这些帧只用于核对。":"";
+ set("notice",!f?"当前对手观测失鲜，已跳过预测。":(guard?"当前对手在其门前区内。":"当前对手在其门前区外。")+
+  (windowHint||"下方蓝线和红线分别表示两个区域随预测起点变化的概率。"));
+}
+function curve(){
+ const c=$("curve").getContext("2d");c.clearRect(0,0,2200,88);
+ for(let i=0;i<=8;i++)line(c,[[i*275,0],[i*275,88]],"#24354a",2);
+ line(c,[[0,44],[2200,44]],"#24354a",2,[7,9]);
+ for(const k of [0,1]){
+   const points=track.frames.map((f,i)=>f?[2200*i/160,81-f.zone[h][k]*74]:null);
+   line(c,points,k?"#ff948d":"#70caff",4);
+ }
+}
+function report(){
+ const key=$("subset").value,v=data.result[key];
+ set("frames",v.n.toLocaleString("zh-CN")+" 个可核对起点");
+ $("results").querySelector("tbody").innerHTML=secs.map((s,j)=>{
+   const ci=data.result.expected_minus_hold_ci[j];
+   return '<tr class="'+(j===h?"highlight":"")+'"><td>'+s+' 秒</td><td>'+v.hold[j].toFixed(1)+
+       '</td><td>'+v.constant[j].toFixed(1)+'</td><td>'+v.mode[j].toFixed(1)+'</td><td><strong>'+v.expected[j].toFixed(1)+
+       '</strong></td><td>'+signed(v.expected[j]-v.hold[j])+'</td><td>'+(key==="all"?ci.map(signed).join(" 至 "):"—")+'</td></tr>';
+ }).join("");
+}
+function refresh(){
+ $("seek").value=t;
+ set("clock",(t*.6).toFixed(1)+" s");
+ set("ahead","预测至 "+((t+steps[h])*.6).toFixed(1)+" s");
+ set("counter",(t+1)+" / 161");
+ $("minus").disabled=t===0;$("plus").disabled=t===160;
+ for(const b of document.querySelectorAll("[data-h]"))b.setAttribute("aria-pressed",+b.dataset.h===h);
+ field();probabilities();
+}
+function stop(){clearInterval(timer);timer=0;set("play","播放")}
+function go(i){stop();t=Math.max(0,Math.min(160,i));refresh()}
+function play(){
+ if(timer){stop();return}
+ if(t===160){t=0;refresh()}
+ set("play","暂停");
+ timer=setInterval(()=>{t++;refresh();if(t===160)stop()},600/Number($("rate").value));
+}
+function peak(kind){
+ let best=-1,at=-1;
+ track.frames.forEach((f,i)=>{
+   if(!f)return;
+   const pos=track.rival[i];
+   if(kind===0&&pos[0]>=2080&&Math.abs(pos[1]-1000)<580)return;
+   const p=f.paths.map(a=>a[h]);
+   const value=kind===2?Math.max(dist(p[0],p[1]),dist(p[1],p[2]),dist(p[0],p[2])):f.zone[h][kind];
+   if(value>best){best=value;at=i}
+ });
+ return at;
+}
+function setup(){
+ stop();
+ track=data.tapes[+$("domain").value][+$("role").value];
+ ["return","threat","uncertain"].forEach((name,k)=>{
+   const i=peak(k);$(name).disabled=i<0;$(name).onclick=()=>go(i);
+ });
+ refresh();curve();report();
+}
+function cycle(d){$("role").value=(+$("role").value+d+8)%8;setup()}
+data.roles.forEach((name,k)=>$("role").add(new Option("0"+(k+1)+" · "+name,k)));
+for(let i=0;i<9;i++){
+ const tick=document.createElement("span");tick.textContent=(i*12)+"s";$("ticks").append(tick);
+}
+for(let k=0;k<6;k++){
+ const row=document.createElement("tr");
+ row.id="r"+k;
+ const box=k<3?'<input type="checkbox" checked id="'+switches[k]+'">':"";
+ const symbol=k<3?"●":k===3?"◇":k===4?"○":"┄";
+ row.innerHTML='<td><label class="check" style="--col:'+colors[k]+';color:'+colors[k]+'" for="'+switches[k]+'">'+box+
+   '<span class="badge">'+symbol+'</span>'+legend[k]+' <small class="mode"></small></label></td>'+
+   '<td class="mass" style="color:'+colors[k]+'"></td><td class="err"></td><td class="err"></td><td class="err"></td>';
+ $("routes").querySelector("tbody").append(row);
+ row.onmouseenter=()=>{focus=$(switches[k]).checked?k:null;field()};
+ row.onmouseleave=()=>{focus=null;field()};
+}
+for(const k of switches.concat("truth"))$(k).onchange=()=>{
+ focus=null;const active=switches.slice(0,3).filter(id=>$(id).checked).length;
+ $("tracks").checked=active===3;$("tracks").indeterminate=active>0&&active<3;refresh()
+};
+$("tracks").onchange=()=>{for(const k of switches.slice(0,3))$(k).checked=$("tracks").checked;refresh()};
+$("subset").onchange=report;
+$("domain").onchange=$("role").onchange=setup;
+$("prev").onclick=()=>cycle(-1);$("next").onclick=()=>cycle(1);
+$("seek").oninput=e=>go(+e.target.value);
+$("play").onclick=play;
+$("minus").onclick=()=>go(t-1);$("plus").onclick=()=>go(t+1);
+$("rate").onchange=()=>{if(timer){stop();play()}};
+document.querySelectorAll("[data-h]").forEach(b=>b.onclick=()=>{h=+b.dataset.h;setup()});
+window.addEventListener("keydown",e=>{
+ if(["SELECT","INPUT"].includes(e.target.tagName)||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.code==="Space"&&e.target.tagName!=="BUTTON"){e.preventDefault();play()}
+ if(["ArrowLeft","ArrowRight"].includes(e.code)){e.preventDefault();go(t+(e.code==="ArrowLeft"?-1:1))}
+});
+document.addEventListener("visibilitychange",()=>{if(document.hidden)stop()});
+setup();
+document.body.dataset.ready="1";
+</script>
+</body>
+</html>

@@ -35,10 +35,10 @@ class Policy(nn.Module):
         self.value=nn.Sequential(nn.Linear(120+3*3*5+9,128),nn.SiLU(),nn.Dropout(.08),nn.Linear(128,12*10))
     def forward(self,x,p,h):
         # Last channel masks invalid slots even if a tracker has retained previous geometry.
-        piece_features=self.phi(p)*p[:,:,13:]
+        token=self.phi(p)*p[:,:,13:]
         local=self.obs(x)
         hist=self.hist(local)[0][:,-1]
-        pooled=torch.cat((piece_features.sum(1)/6.,piece_features.amax(1)),1)
+        pooled=torch.cat((token.sum(1)/6.,token.amax(1)),1)
         scene=self.scene(torch.cat((hist,local[:,-1],pooled,h),1))
         pair=self.response(scene).reshape(-1,3,3,25).softmax(-1)
         influence=(1-pair[:,:,:,::6].sum(-1)).clamp(0.,1.)

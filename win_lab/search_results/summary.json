@@ -1,0 +1,156 @@
+{
+  "unique_games": 112,
+  "seeds": [
+    14500,
+    14501,
+    14502,
+    14503,
+    14504,
+    14505,
+    14506,
+    14507
+  ],
+  "fixed_opponents": [
+    "direct",
+    "sweep"
+  ],
+  "objective": "confirmed wins + half of mass-pending",
+  "controls": {
+    "geometry": {
+      "matches": 32,
+      "confirmed_wins": 15,
+      "confirmed_losses": 17,
+      "mass_pending": 0,
+      "points_rate": 0.4688,
+      "points_ci": [
+        0.375,
+        0.5625
+      ],
+      "mean_regulation_margin": 0.688,
+      "points_by_opponent": {
+        "direct": 0.375,
+        "sweep": 0.5625
+      },
+      "searches": 57,
+      "selection_counts": {
+        "align": 6,
+        "clear_goal": 1,
+        "freeze_enemy": 3,
+        "hold": 1,
+        "return": 46
+      },
+      "changed_from_proxy": 0,
+      "max_branches": 0,
+      "single_choice_events": 0,
+      "versions_disagree": 0,
+      "latency_ms": {
+        "p50": 95.82,
+        "p95": 333.94,
+        "max": 463.27
+      }
+    },
+    "mean": {
+      "matches": 32,
+      "confirmed_wins": 16,
+      "confirmed_losses": 16,
+      "mass_pending": 0,
+      "points_rate": 0.5,
+      "points_ci": [
+        0.375,
+        0.625
+      ],
+      "mean_regulation_margin": 0.562,
+      "points_by_opponent": {
+        "direct": 0.5,
+        "sweep": 0.5
+      },
+      "searches": 57,
+      "selection_counts": {
+        "align": 6,
+        "clear_goal": 3,
+        "freeze_enemy": 7,
+        "hold": 5,
+        "intercept_lane": 3,
+        "return": 33
+      },
+      "changed_from_proxy": 16,
+      "max_branches": 6,
+      "single_choice_events": 0,
+      "versions_disagree": 3,
+      "latency_ms": {
+        "p50": 485.13,
+        "p95": 1788.74,
+        "max": 2753.54
+      }
+    },
+    "minimax": {
+      "matches": 32,
+      "confirmed_wins": 15,
+      "confirmed_losses": 17,
+      "mass_pending": 0,
+      "points_rate": 0.4688,
+      "points_ci": [
+        0.3438,
+        0.5938
+      ],
+      "mean_regulation_margin": -0.031,
+      "points_by_opponent": {
+        "direct": 0.4375,
+        "sweep": 0.5
+      },
+      "searches": 57,
+      "selection_counts": {
+        "align": 7,
+        "clear_goal": 3,
+        "freeze_enemy": 5,
+        "hold": 7,
+        "intercept_lane": 1,
+        "return": 34
+      },
+      "changed_from_proxy": 14,
+      "max_branches": 6,
+      "single_choice_events": 0,
+      "versions_disagree": 3,
+      "latency_ms": {
+        "p50": 537.86,
+        "p95": 1710.16,
+        "max": 2939.64
+      }
+    }
+  },
+  "seed_paired_differences": {
+    "mean_minus_geometry": {
+      "diff": 0.0312,
+      "seed_paired_ci": [
+        -0.0625,
+        0.125
+      ]
+    },
+    "minimax_minus_geometry": {
+      "diff": 0.0,
+      "seed_paired_ci": [
+        -0.125,
+        0.125
+      ]
+    },
+    "minimax_minus_mean": {
+      "diff": -0.0312,
+      "seed_paired_ci": [
+        -0.0938,
+        0.0
+      ]
+    }
+  },
+  "mean_vs_minimax": {
+    "mean": 8,
+    "minimax": 8,
+    "mass_pending": 0
+  },
+  "budget": {
+    "max_windows": 2,
+    "horizon": 5.4,
+    "tick": 0.18,
+    "max_actions": 3,
+    "max_replies": 2
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "phase": "confirm",
+  "seeds": [
+    9200,
+    9201,
+    9202,
+    9203,
+    9204,
+    9205,
+    9206,
+    9207,
+    9208,
+    9209,
+    9210,
+    9211,
+    9212,
+    9213,
+    9214,
+    9215,
+    9216,
+    9217,
+    9218,
+    9219
+  ],
+  "unique_matches": 880,
+  "fixed_opponents": [
+    "direct",
+    "raid",
+    "scatter",
+    "wall"
+  ],
+  "ranking": [
+    "poach",
+    "intercept",
+    "scatter",
+    "direct",
+    "wall",
+    "raid"
+  ],
+  "table": {
+    "direct": {
+      "n": 160,
+      "win": 82,
+      "loss": 78,
+      "mass_pending": 0,
+      "points_rate": 0.5125,
+      "loss_rate": 0.4875,
+      "pending_win_bounds": [
+        0.5125,
+        0.5125
+      ],
+      "seed_ci": [
+        0.4437,
+        0.575
+      ],
+      "regulation_WDL": [
+        63,
+        31,
+        66
+      ],
+      "mean_score": 6.994,
+      "mean_against": 6.763,
+      "mean_margin": 0.231,
+      "by_opponent": {
+        "direct": 0.5,
+        "raid": 0.6,
+        "scatter": 0.475,
+        "wall": 0.475
+      },
+      "worst_opponent": "scatter",
+      "worst_points": 0.475
+    },
+    "raid": {
+      "n": 160,
+      "win": 71,
+      "loss": 89,
+      "mass_pending": 0,
+      "points_rate": 0.4437,
+      "loss_rate": 0.5563,
+      "pending_win_bounds": [
+        0.4437,
+        0.4437
+      ],
+      "seed_ci": [
+        0.3812,
+        0.5062
+      ],
+      "regulation_WDL": [
+        58,
+        28,
+        74
+      ],
+      "mean_score": 5.481,
+      "mean_against": 6.756,
+      "mean_margin": -1.275,
+      "by_opponent": {
+        "direct": 0.4,
+        "raid": 0.5,
+        "scatter": 0.425,
+        "wall": 0.45
+      },
+      "worst_opponent": "direct",
+      "worst_points": 0.4
+    },
+    "scatter": {
+      "n": 160,
+      "win": 85,
+      "loss": 75,
+      "mass_pending": 0,
+      "points_rate": 0.5312,
+      "loss_rate": 0.4688,
+      "pending_win_bounds": [
+        0.5312,
+        0.5312
+      ],
+      "seed_ci": [
+        0.475,
+        0.5813
+      ],
+      "regulation_WDL": [
+        78,
+        18,
+        64
+      ],
+      "mean_score": 6.662,
+      "mean_against": 5.719,
+      "mean_margin": 0.944,
+      "by_opponent": {
+        "direct": 0.525,
+        "raid": 0.575,
+        "scatter": 0.5,
+        "wall": 0.525
+      },
+      "worst_opponent": "scatter",
+      "worst_points": 0.5
+    },
+    "wall": {
+      "n": 160,
+      "win": 82,
+      "loss": 78,
+      "mass_pending": 0,
+      "points_rate": 0.5125,
+      "loss_rate": 0.4875,
+      "pending_win_bounds": [
+        0.5125,
+        0.5125
+      ],
+      "seed_ci": [
+        0.4375,
+        0.5813
+      ],
+      "regulation_WDL": [
+        68,
+        29,
+        63
+      ],
+      "mean_score": 6.075,
+      "mean_against": 5.975,
+      "mean_margin": 0.1,
+      "by_opponent": {
+        "direct": 0.525,
+        "raid": 0.55,
+        "scatter": 0.475,
+        "wall": 0.5
+      },
+      "worst_opponent": "scatter",
+      "worst_points": 0.475
+    },
+    "poach": {
+      "n": 160,
+      "win": 106,
+      "loss": 54,
+      "mass_pending": 0,
+      "points_rate": 0.6625,
+      "loss_rate": 0.3375,
+      "pending_win_bounds": [
+        0.6625,
+        0.6625
+      ],
+      "seed_ci": [
+        0.6,
+        0.725
+      ],
+      "regulation_WDL": [
+        85,
+        40,
+        35
+      ],
+      "mean_score": 5.688,
+      "mean_against": 2.694,
+      "mean_margin": 2.994,
+      "by_opponent": {
+        "direct": 0.575,
+        "raid": 0.625,
+        "scatter": 0.725,
+        "wall": 0.725
+      },
+      "worst_opponent": "direct",
+      "worst_points": 0.575
+    },
+    "intercept": {
+      "n": 160,
+      "win": 87,
+      "loss": 73,
+      "mass_pending": 0,
+      "points_rate": 0.5437,
+      "loss_rate": 0.4562,
+      "pending_win_bounds": [
+        0.5437,
+        0.5437
+      ],
+      "seed_ci": [
+        0.475,
+        0.6188
+      ],
+      "regulation_WDL": [
+        62,
+        41,
+        57
+      ],
+      "mean_score": 5.825,
+      "mean_against": 4.725,
+      "mean_margin": 1.1,
+      "by_opponent": {
+        "direct": 0.575,
+        "raid": 0.525,
+        "scatter": 0.525,
+        "wall": 0.55
+      },
+      "worst_opponent": "raid",
+      "worst_points": 0.525
+    }
+  },
+  "physics": "nominal",
+  "regulation_ties": 260,
+  "unresolved": 0,
+  "screen_winner_vs_incumbent": {
+    "candidate": "poach",
+    "incumbent": "scatter",
+    "points_difference": 0.1313,
+    "seed_paired_ci": [
+      0.05,
+      0.225
+    ]
+  },
+  "against_new_tactics": {
+    "poach": {
+      "n": 160,
+      "win": 102,
+      "loss": 58,
+      "mass_pending": 0,
+      "points_rate": 0.6375,
+      "loss_rate": 0.3625,
+      "pending_win_bounds": [
+        0.6375,
+        0.6375
+      ],
+      "seed_ci": [
+        0.5938,
+        0.6813
+      ],
+      "regulation_WDL": [
+        59,
+        79,
+        22
+      ],
+      "mean_score": 3.144,
+      "mean_against": 1.7,
+      "mean_margin": 1.444,
+      "by_opponent": {
+        "poach": 0.5,
+        "intercept": 0.625,
+        "sweep": 0.75,
+        "lock": 0.675
+      },
+      "worst_opponent": "poach",
+      "worst_points": 0.5
+    },
+    "intercept": {
+      "n": 160,
+      "win": 75,
+      "loss": 85,
+      "mass_pending": 0,
+      "points_rate": 0.4688,
+      "loss_rate": 0.5312,
+      "pending_win_bounds": [
+        0.4688,
+        0.4688
+      ],
+      "seed_ci": [
+        0.4188,
+        0.525
+      ],
+      "regulation_WDL": [
+        34,
+        76,
+        50
+      ],
+      "mean_score": 2.381,
+      "mean_against": 3.3,
+      "mean_margin": -0.919,
+      "by_opponent": {
+        "poach": 0.375,
+        "intercept": 0.5,
+        "sweep": 0.575,
+        "lock": 0.425
+      },
+      "worst_opponent": "poach",
+      "worst_points": 0.375
+    }
+  }
+}

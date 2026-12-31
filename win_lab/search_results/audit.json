@@ -1,0 +1,1746 @@
+{
+  "first": 14800,
+  "count": 8,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "observations": 16,
+  "events": [
+    {
+      "seed": 14800,
+      "side": "red",
+      "process_ms": 78.12,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 31,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "intercept_lane",
+        "freeze_enemy"
+      ],
+      "opponent": [
+        "return",
+        "hold"
+      ],
+      "matrix": null,
+      "geometry": [
+        26.1408,
+        -0.7359,
+        0.2265
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 257.14
+    },
+    {
+      "seed": 14800,
+      "side": "red",
+      "process_ms": 312.5,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 31,
+      "mode": "mean",
+      "own": [
+        "return",
+        "intercept_lane",
+        "freeze_enemy"
+      ],
+      "opponent": [
+        "return",
+        "hold"
+      ],
+      "matrix": [
+        [
+          -0.7471,
+          -0.7471
+        ],
+        [
+          -0.7643,
+          -0.7643
+        ],
+        [
+          -0.7643,
+          -0.7643
+        ]
+      ],
+      "geometry": [
+        26.1408,
+        -0.7359,
+        0.2265
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 1192.84
+    },
+    {
+      "seed": 14800,
+      "side": "red",
+      "process_ms": 296.88,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 31,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "intercept_lane",
+        "freeze_enemy"
+      ],
+      "opponent": [
+        "return",
+        "hold"
+      ],
+      "matrix": [
+        [
+          -0.7471,
+          -0.7471
+        ],
+        [
+          -0.7643,
+          -0.7643
+        ],
+        [
+          -0.7643,
+          -0.7643
+        ]
+      ],
+      "geometry": [
+        26.1408,
+        -0.7359,
+        0.2265
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 973.09
+    },
+    {
+      "seed": 14800,
+      "side": "white",
+      "process_ms": 109.38,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 31,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "freeze_enemy"
+      ],
+      "matrix": null,
+      "geometry": [
+        29.8611,
+        0.0851
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 293.77
+    },
+    {
+      "seed": 14800,
+      "side": "white",
+      "process_ms": 375.0,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 31,
+      "mode": "mean",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "freeze_enemy"
+      ],
+      "matrix": [
+        [
+          0.0814,
+          0.086
+        ],
+        [
+          0.0844,
+          0.0585
+        ]
+      ],
+      "geometry": [
+        29.8611,
+        0.0851
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 1062.42
+    },
+    {
+      "seed": 14800,
+      "side": "white",
+      "process_ms": 265.62,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 31,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "freeze_enemy"
+      ],
+      "matrix": [
+        [
+          0.0814,
+          0.086
+        ],
+        [
+          0.0844,
+          0.0585
+        ]
+      ],
+      "geometry": [
+        29.8611,
+        0.0851
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 299.31
+    },
+    {
+      "seed": 14801,
+      "side": "red",
+      "process_ms": 109.38,
+      "window": "audit",
+      "time": 2.25,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "hold"
+      ],
+      "matrix": null,
+      "geometry": [
+        28.4474,
+        -0.9655
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 178.82
+    },
+    {
+      "seed": 14801,
+      "side": "red",
+      "process_ms": 218.75,
+      "window": "audit",
+      "time": 2.25,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "hold"
+      ],
+      "matrix": [
+        [
+          -1.312,
+          -0.9666
+        ],
+        [
+          -1.2903,
+          -0.9666
+        ]
+      ],
+      "geometry": [
+        28.4474,
+        -0.9655
+      ],
+      "selected": "hold",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 458.77
+    },
+    {
+      "seed": 14801,
+      "side": "red",
+      "process_ms": 265.62,
+      "window": "audit",
+      "time": 2.25,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "hold"
+      ],
+      "matrix": [
+        [
+          -1.312,
+          -0.9666
+        ],
+        [
+          -1.2903,
+          -0.9666
+        ]
+      ],
+      "geometry": [
+        28.4474,
+        -0.9655
+      ],
+      "selected": "hold",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 323.63
+    },
+    {
+      "seed": 14801,
+      "side": "white",
+      "process_ms": 78.12,
+      "window": "audit",
+      "time": 2.25,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        31.5494,
+        0.8359
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 115.74
+    },
+    {
+      "seed": 14801,
+      "side": "white",
+      "process_ms": 312.5,
+      "window": "audit",
+      "time": 2.25,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -0.2803,
+          0.7773
+        ],
+        [
+          -0.281,
+          0.9142
+        ]
+      ],
+      "geometry": [
+        31.5494,
+        0.8359
+      ],
+      "selected": "hold",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 877.44
+    },
+    {
+      "seed": 14801,
+      "side": "white",
+      "process_ms": 375.0,
+      "window": "audit",
+      "time": 2.25,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -0.2803,
+          0.7773
+        ],
+        [
+          -0.281,
+          0.9142
+        ]
+      ],
+      "geometry": [
+        31.5494,
+        0.8359
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 419.84
+    },
+    {
+      "seed": 14802,
+      "side": "red",
+      "process_ms": 78.12,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "intercept_lane",
+        "freeze_enemy"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        28.9499,
+        -0.942,
+        0.9908
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 94.41
+    },
+    {
+      "seed": 14802,
+      "side": "red",
+      "process_ms": 453.12,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "intercept_lane",
+        "freeze_enemy"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -0.9978,
+          -1.0311
+        ],
+        [
+          -0.9883,
+          -0.9061
+        ],
+        [
+          -1.0075,
+          -1.1003
+        ]
+      ],
+      "geometry": [
+        28.9499,
+        -0.942,
+        0.9908
+      ],
+      "selected": "intercept_lane",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 457.73
+    },
+    {
+      "seed": 14802,
+      "side": "red",
+      "process_ms": 390.62,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "intercept_lane",
+        "freeze_enemy"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -0.9978,
+          -1.0311
+        ],
+        [
+          -0.9883,
+          -0.9061
+        ],
+        [
+          -1.0075,
+          -1.1003
+        ]
+      ],
+      "geometry": [
+        28.9499,
+        -0.942,
+        0.9908
+      ],
+      "selected": "intercept_lane",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 493.09
+    },
+    {
+      "seed": 14802,
+      "side": "white",
+      "process_ms": 93.75,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        37.5991,
+        0.9567
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 89.51
+    },
+    {
+      "seed": 14802,
+      "side": "white",
+      "process_ms": 312.5,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          0.2816,
+          1.159
+        ],
+        [
+          -0.8479,
+          0.6257
+        ]
+      ],
+      "geometry": [
+        37.5991,
+        0.9567
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 493.19
+    },
+    {
+      "seed": 14802,
+      "side": "white",
+      "process_ms": 296.88,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          0.2816,
+          1.159
+        ],
+        [
+          -0.8479,
+          0.6257
+        ]
+      ],
+      "geometry": [
+        37.5991,
+        0.9567
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 470.28
+    },
+    {
+      "seed": 14803,
+      "side": "red",
+      "process_ms": 78.12,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        30.1364,
+        0.4708
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 85.28
+    },
+    {
+      "seed": 14803,
+      "side": "red",
+      "process_ms": 328.12,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -1.821,
+          0.3815
+        ],
+        [
+          -2.1067,
+          0.3681
+        ]
+      ],
+      "geometry": [
+        30.1364,
+        0.4708
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 444.35
+    },
+    {
+      "seed": 14803,
+      "side": "red",
+      "process_ms": 312.5,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -1.821,
+          0.3815
+        ],
+        [
+          -2.1067,
+          0.3681
+        ]
+      ],
+      "geometry": [
+        30.1364,
+        0.4708
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 4,
+      "elapsed_ms": 346.87
+    },
+    {
+      "seed": 14803,
+      "side": "white",
+      "process_ms": 78.12,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        35.4369,
+        -0.3533,
+        -0.3924
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 90.32
+    },
+    {
+      "seed": 14803,
+      "side": "white",
+      "process_ms": 421.88,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -0.6556,
+          -0.1583
+        ],
+        [
+          -0.6556,
+          -0.1583
+        ],
+        [
+          -0.6722,
+          -0.1667
+        ]
+      ],
+      "geometry": [
+        35.4369,
+        -0.3533,
+        -0.3924
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 460.92
+    },
+    {
+      "seed": 14803,
+      "side": "white",
+      "process_ms": 359.38,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -0.6556,
+          -0.1583
+        ],
+        [
+          -0.6556,
+          -0.1583
+        ],
+        [
+          -0.6722,
+          -0.1667
+        ]
+      ],
+      "geometry": [
+        35.4369,
+        -0.3533,
+        -0.3924
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 479.36
+    },
+    {
+      "seed": 14804,
+      "side": "red",
+      "process_ms": 78.12,
+      "window": "audit",
+      "time": 3.9,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "intercept_lane",
+        "freeze_enemy"
+      ],
+      "opponent": [
+        "return",
+        "freeze_enemy"
+      ],
+      "matrix": null,
+      "geometry": [
+        23.8035,
+        0.0298,
+        0.9448
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 88.22
+    },
+    {
+      "seed": 14804,
+      "side": "red",
+      "process_ms": 390.62,
+      "window": "audit",
+      "time": 3.9,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "intercept_lane",
+        "freeze_enemy"
+      ],
+      "opponent": [
+        "return",
+        "freeze_enemy"
+      ],
+      "matrix": [
+        [
+          0.3398,
+          -0.4468
+        ],
+        [
+          0.2721,
+          -0.2585
+        ],
+        [
+          0.2961,
+          -0.4905
+        ]
+      ],
+      "geometry": [
+        23.8035,
+        0.0298,
+        0.9448
+      ],
+      "selected": "intercept_lane",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 880.34
+    },
+    {
+      "seed": 14804,
+      "side": "red",
+      "process_ms": 453.12,
+      "window": "audit",
+      "time": 3.9,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "intercept_lane",
+        "freeze_enemy"
+      ],
+      "opponent": [
+        "return",
+        "freeze_enemy"
+      ],
+      "matrix": [
+        [
+          0.3398,
+          -0.4468
+        ],
+        [
+          0.2721,
+          -0.2585
+        ],
+        [
+          0.2961,
+          -0.4905
+        ]
+      ],
+      "geometry": [
+        23.8035,
+        0.0298,
+        0.9448
+      ],
+      "selected": "intercept_lane",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 535.64
+    },
+    {
+      "seed": 14804,
+      "side": "white",
+      "process_ms": 62.5,
+      "window": "audit",
+      "time": 3.9,
+      "observed": 31,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "freeze_enemy",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        30.0044,
+        2.2366,
+        -0.01
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 111.57
+    },
+    {
+      "seed": 14804,
+      "side": "white",
+      "process_ms": 421.88,
+      "window": "audit",
+      "time": 3.9,
+      "observed": 31,
+      "mode": "mean",
+      "own": [
+        "return",
+        "freeze_enemy",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -1.1565,
+          -0.4974
+        ],
+        [
+          -2.0227,
+          -0.3026
+        ],
+        [
+          -1.3851,
+          -0.4034
+        ]
+      ],
+      "geometry": [
+        30.0044,
+        2.2366,
+        -0.01
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 453.69
+    },
+    {
+      "seed": 14804,
+      "side": "white",
+      "process_ms": 406.25,
+      "window": "audit",
+      "time": 3.9,
+      "observed": 31,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "freeze_enemy",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -1.1565,
+          -0.4974
+        ],
+        [
+          -2.0227,
+          -0.3026
+        ],
+        [
+          -1.3851,
+          -0.4034
+        ]
+      ],
+      "geometry": [
+        30.0044,
+        2.2366,
+        -0.01
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 434.07
+    },
+    {
+      "seed": 14805,
+      "side": "red",
+      "process_ms": 78.12,
+      "window": "audit",
+      "time": 3.0,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "freeze_enemy"
+      ],
+      "matrix": null,
+      "geometry": [
+        29.8404,
+        -0.5061,
+        -0.558
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 80.82
+    },
+    {
+      "seed": 14805,
+      "side": "red",
+      "process_ms": 421.88,
+      "window": "audit",
+      "time": 3.0,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "freeze_enemy"
+      ],
+      "matrix": [
+        [
+          -2.4466,
+          -0.0701
+        ],
+        [
+          -4.2917,
+          0.0354
+        ],
+        [
+          -4.3006,
+          -0.5575
+        ]
+      ],
+      "geometry": [
+        29.8404,
+        -0.5061,
+        -0.558
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 483.75
+    },
+    {
+      "seed": 14805,
+      "side": "red",
+      "process_ms": 437.5,
+      "window": "audit",
+      "time": 3.0,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "freeze_enemy"
+      ],
+      "matrix": [
+        [
+          -2.4466,
+          -0.0701
+        ],
+        [
+          -4.2917,
+          0.0354
+        ],
+        [
+          -4.3006,
+          -0.5575
+        ]
+      ],
+      "geometry": [
+        29.8404,
+        -0.5061,
+        -0.558
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 446.53
+    },
+    {
+      "seed": 14805,
+      "side": "white",
+      "process_ms": 62.5,
+      "window": "audit",
+      "time": 3.0,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "freeze_enemy",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        36.7986,
+        2.3549,
+        1.629
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 97.98
+    },
+    {
+      "seed": 14805,
+      "side": "white",
+      "process_ms": 468.75,
+      "window": "audit",
+      "time": 3.0,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "freeze_enemy",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          3.8985,
+          3.0787
+        ],
+        [
+          1.9476,
+          1.5104
+        ],
+        [
+          1.6249,
+          1.2314
+        ]
+      ],
+      "geometry": [
+        36.7986,
+        2.3549,
+        1.629
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 534.35
+    },
+    {
+      "seed": 14805,
+      "side": "white",
+      "process_ms": 375.0,
+      "window": "audit",
+      "time": 3.0,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "freeze_enemy",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          3.8985,
+          3.0787
+        ],
+        [
+          1.9476,
+          1.5104
+        ],
+        [
+          1.6249,
+          1.2314
+        ]
+      ],
+      "geometry": [
+        36.7986,
+        2.3549,
+        1.629
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 541.21
+    },
+    {
+      "seed": 14806,
+      "side": "red",
+      "process_ms": 62.5,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "freeze_enemy",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        35.7104,
+        1.0543,
+        0.9031
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 76.58
+    },
+    {
+      "seed": 14806,
+      "side": "red",
+      "process_ms": 437.5,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "freeze_enemy",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          0.5138,
+          0.9578
+        ],
+        [
+          0.9039,
+          0.9652
+        ],
+        [
+          0.5111,
+          0.9675
+        ]
+      ],
+      "geometry": [
+        35.7104,
+        1.0543,
+        0.9031
+      ],
+      "selected": "freeze_enemy",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 859.98
+    },
+    {
+      "seed": 14806,
+      "side": "red",
+      "process_ms": 421.88,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "freeze_enemy",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          0.5138,
+          0.9578
+        ],
+        [
+          0.9039,
+          0.9652
+        ],
+        [
+          0.5111,
+          0.9675
+        ]
+      ],
+      "geometry": [
+        35.7104,
+        1.0543,
+        0.9031
+      ],
+      "selected": "freeze_enemy",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 458.5
+    },
+    {
+      "seed": 14806,
+      "side": "white",
+      "process_ms": 78.12,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 31,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        33.7675,
+        0.3615,
+        0.3485
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 77.05
+    },
+    {
+      "seed": 14806,
+      "side": "white",
+      "process_ms": 343.75,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 31,
+      "mode": "mean",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -1.9941,
+          0.9064
+        ],
+        [
+          0.3292,
+          0.5298
+        ],
+        [
+          -1.956,
+          0.8567
+        ]
+      ],
+      "geometry": [
+        33.7675,
+        0.3615,
+        0.3485
+      ],
+      "selected": "intercept_lane",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 413.89
+    },
+    {
+      "seed": 14806,
+      "side": "white",
+      "process_ms": 375.0,
+      "window": "audit",
+      "time": 2.7,
+      "observed": 31,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -1.9941,
+          0.9064
+        ],
+        [
+          0.3292,
+          0.5298
+        ],
+        [
+          -1.956,
+          0.8567
+        ]
+      ],
+      "geometry": [
+        33.7675,
+        0.3615,
+        0.3485
+      ],
+      "selected": "intercept_lane",
+      "selected_index": 1,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 420.2
+    },
+    {
+      "seed": 14807,
+      "side": "red",
+      "process_ms": 15.62,
+      "window": "audit",
+      "time": 2.85,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        22.8295,
+        -0.5117,
+        -0.5684
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 179.06
+    },
+    {
+      "seed": 14807,
+      "side": "red",
+      "process_ms": 453.12,
+      "window": "audit",
+      "time": 2.85,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          0.1274,
+          2.0758
+        ],
+        [
+          -1.0931,
+          -0.5607
+        ],
+        [
+          -4.1495,
+          -1.3313
+        ]
+      ],
+      "geometry": [
+        22.8295,
+        -0.5117,
+        -0.5684
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 485.76
+    },
+    {
+      "seed": 14807,
+      "side": "red",
+      "process_ms": 453.12,
+      "window": "audit",
+      "time": 2.85,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          0.1274,
+          2.0758
+        ],
+        [
+          -1.0931,
+          -0.5607
+        ],
+        [
+          -4.1495,
+          -1.3313
+        ]
+      ],
+      "geometry": [
+        22.8295,
+        -0.5117,
+        -0.5684
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 1000.71
+    },
+    {
+      "seed": 14807,
+      "side": "white",
+      "process_ms": 93.75,
+      "window": "audit",
+      "time": 2.85,
+      "observed": 32,
+      "mode": "geometry",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": null,
+      "geometry": [
+        31.3944,
+        0.5394,
+        0.531
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 0,
+      "elapsed_ms": 161.05
+    },
+    {
+      "seed": 14807,
+      "side": "white",
+      "process_ms": 421.88,
+      "window": "audit",
+      "time": 2.85,
+      "observed": 32,
+      "mode": "mean",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -0.7874,
+          0.2131
+        ],
+        [
+          -2.3471,
+          -0.3823
+        ],
+        [
+          -1.6223,
+          -0.3182
+        ]
+      ],
+      "geometry": [
+        31.3944,
+        0.5394,
+        0.531
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 639.21
+    },
+    {
+      "seed": 14807,
+      "side": "white",
+      "process_ms": 437.5,
+      "window": "audit",
+      "time": 2.85,
+      "observed": 32,
+      "mode": "minimax",
+      "own": [
+        "return",
+        "intercept_lane",
+        "hold"
+      ],
+      "opponent": [
+        "return",
+        "intercept_lane"
+      ],
+      "matrix": [
+        [
+          -0.7874,
+          0.2131
+        ],
+        [
+          -2.3471,
+          -0.3823
+        ],
+        [
+          -1.6223,
+          -0.3182
+        ]
+      ],
+      "geometry": [
+        31.3944,
+        0.5394,
+        0.531
+      ],
+      "selected": "return",
+      "selected_index": 0,
+      "geometry_index": 0,
+      "branches": 6,
+      "elapsed_ms": 796.52
+    }
+  ]
+}

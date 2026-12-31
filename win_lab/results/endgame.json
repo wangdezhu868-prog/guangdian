@@ -1,0 +1,238 @@
+{
+  "switch_s": 90.0,
+  "arms": [
+    "direct",
+    "poach",
+    "sweep",
+    "lock"
+  ],
+  "opponents": [
+    "direct",
+    "wall",
+    "poach",
+    "intercept"
+  ],
+  "training_cells": {
+    "ahead": {
+      "n": 23,
+      "q": {
+        "direct": 0.5222222222222223,
+        "poach": 0.7148148148148148,
+        "sweep": 0.4777777777777778,
+        "lock": 0.5925925925925926
+      }
+    },
+    "level": {
+      "n": 11,
+      "q": {
+        "direct": 0.5399999999999999,
+        "poach": 0.42,
+        "sweep": 0.39333333333333337,
+        "lock": 0.3333333333333333
+      }
+    },
+    "behind": {
+      "n": 6,
+      "q": {
+        "direct": 0.51,
+        "poach": 0.43,
+        "sweep": 0.5900000000000001,
+        "lock": 0.5
+      }
+    }
+  },
+  "table": {
+    "ahead": "poach",
+    "level": "direct",
+    "behind": "sweep"
+  },
+  "train_best_fixed": "poach",
+  "fit_games": 160,
+  "test_games": 256,
+  "heldout": {
+    "direct": {
+      "n": 64,
+      "wins": 34,
+      "losses": 30,
+      "pending_mass": 0,
+      "regulation_draws": 15,
+      "win_fraction": 0.5312
+    },
+    "poach": {
+      "n": 64,
+      "wins": 37,
+      "losses": 27,
+      "pending_mass": 0,
+      "regulation_draws": 15,
+      "win_fraction": 0.5781
+    },
+    "sweep": {
+      "n": 64,
+      "wins": 30,
+      "losses": 34,
+      "pending_mass": 0,
+      "regulation_draws": 23,
+      "win_fraction": 0.4688
+    },
+    "lock": {
+      "n": 64,
+      "wins": 29,
+      "losses": 35,
+      "pending_mass": 0,
+      "regulation_draws": 18,
+      "win_fraction": 0.4531
+    },
+    "table": {
+      "n": 64,
+      "wins": 36,
+      "losses": 28,
+      "pending_mass": 0,
+      "regulation_draws": 19,
+      "win_fraction": 0.5625
+    }
+  },
+  "conditional_true_margin": {
+    "ahead": {
+      "direct": {
+        "n": 24,
+        "wins": 14,
+        "losses": 10,
+        "pending_mass": 0,
+        "regulation_draws": 4,
+        "win_fraction": 0.5833
+      },
+      "poach": {
+        "n": 24,
+        "wins": 17,
+        "losses": 7,
+        "pending_mass": 0,
+        "regulation_draws": 4,
+        "win_fraction": 0.7083
+      },
+      "sweep": {
+        "n": 24,
+        "wins": 17,
+        "losses": 7,
+        "pending_mass": 0,
+        "regulation_draws": 5,
+        "win_fraction": 0.7083
+      },
+      "lock": {
+        "n": 24,
+        "wins": 16,
+        "losses": 8,
+        "pending_mass": 0,
+        "regulation_draws": 5,
+        "win_fraction": 0.6667
+      },
+      "table": {
+        "n": 24,
+        "wins": 17,
+        "losses": 7,
+        "pending_mass": 0,
+        "regulation_draws": 4,
+        "win_fraction": 0.7083
+      }
+    },
+    "level": {
+      "direct": {
+        "n": 18,
+        "wins": 12,
+        "losses": 6,
+        "pending_mass": 0,
+        "regulation_draws": 7,
+        "win_fraction": 0.6667
+      },
+      "poach": {
+        "n": 18,
+        "wins": 9,
+        "losses": 9,
+        "pending_mass": 0,
+        "regulation_draws": 8,
+        "win_fraction": 0.5
+      },
+      "sweep": {
+        "n": 18,
+        "wins": 6,
+        "losses": 12,
+        "pending_mass": 0,
+        "regulation_draws": 13,
+        "win_fraction": 0.3333
+      },
+      "lock": {
+        "n": 18,
+        "wins": 6,
+        "losses": 12,
+        "pending_mass": 0,
+        "regulation_draws": 9,
+        "win_fraction": 0.3333
+      },
+      "table": {
+        "n": 18,
+        "wins": 9,
+        "losses": 9,
+        "pending_mass": 0,
+        "regulation_draws": 10,
+        "win_fraction": 0.5
+      }
+    },
+    "behind": {
+      "direct": {
+        "n": 22,
+        "wins": 8,
+        "losses": 14,
+        "pending_mass": 0,
+        "regulation_draws": 4,
+        "win_fraction": 0.3636
+      },
+      "poach": {
+        "n": 22,
+        "wins": 11,
+        "losses": 11,
+        "pending_mass": 0,
+        "regulation_draws": 3,
+        "win_fraction": 0.5
+      },
+      "sweep": {
+        "n": 22,
+        "wins": 7,
+        "losses": 15,
+        "pending_mass": 0,
+        "regulation_draws": 5,
+        "win_fraction": 0.3182
+      },
+      "lock": {
+        "n": 22,
+        "wins": 7,
+        "losses": 15,
+        "pending_mass": 0,
+        "regulation_draws": 4,
+        "win_fraction": 0.3182
+      },
+      "table": {
+        "n": 22,
+        "wins": 10,
+        "losses": 12,
+        "pending_mass": 0,
+        "regulation_draws": 5,
+        "win_fraction": 0.4545
+      }
+    }
+  },
+  "observed_score_bucket_correct": 34,
+  "trace_count": 64,
+  "table_minus_direct": {
+    "point": 0.0312,
+    "interval": [
+      -0.0938,
+      0.1562
+    ]
+  },
+  "table_minus_fit_best": {
+    "point": -0.0156,
+    "interval": [
+      -0.0938,
+      0.0625
+    ]
+  }
+}

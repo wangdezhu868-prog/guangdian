@@ -44,8 +44,8 @@ def train(mode):
             mem=self.remember(long)[0][:,-1]
             old=self.prior(past)[0][:,-1]
             obs=self.latest(x)[0][:,-1]
-            piece_features=self.piece(p)*p[:,:,13:14]
-            z=torch.cat((mem,old,obs,x[:,-1],h,piece_features.sum(1),piece_features.max(1).values),1)
+            token=self.piece(p)*p[:,:,13:14]
+            z=torch.cat((mem,old,obs,x[:,-1],h,token.sum(1),token.max(1).values),1)
             return self.fc(z).reshape(-1,2,65).softmax(-1)
     torch.set_num_threads(2)
     torch.backends.cuda.matmul.allow_tf32=False

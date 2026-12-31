@@ -1,0 +1,41 @@
+Windows fatal exception: access violation
+
+Thread 0x00017444 (most recent call first):
+  File "D:\CondaEnvs\yolo\Lib\subprocess.py", line 1590 in _wait
+  File "D:\CondaEnvs\yolo\Lib\subprocess.py", line 1264 in wait
+  File "D:\CondaEnvs\yolo\Lib\subprocess.py", line 1201 in communicate
+  File "D:\CondaEnvs\yolo\Lib\subprocess.py", line 550 in run
+  File "E:\guangdian\strategy_v2\tests\test_exit_decide.py", line 88 in test_frozen_archive_is_standalone
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\python.py", line 187 in pytest_pyfunc_call
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\python.py", line 1798 in runtest
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\runner.py", line 184 in pytest_runtest_call
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\runner.py", line 250 in <lambda>
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\runner.py", line 361 in from_call
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\runner.py", line 249 in call_and_report
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\runner.py", line 139 in runtestprotocol
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\runner.py", line 118 in pytest_runtest_protocol
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\main.py", line 411 in pytest_runtestloop
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\main.py", line 387 in _main
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\main.py", line 333 in wrap_session
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\main.py", line 380 in pytest_cmdline_main
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_execution.py", line 147 in _multicall
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_manager.py", line 183 in _hookexec
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pluggy\_caller.py", line 197 in __call__
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\config\__init__.py", line 262 in _main
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\_pytest\config\__init__.py", line 286 in _console_main
+  File "E:\guangdian\.venv-strategy-gpu\Lib\site-packages\pytest\__main__.py", line 9 in <module>
+  File "<frozen runpy>", line 88 in _run_code
+  File "<frozen runpy>", line 198 in _run_module_as_main
+......EEEEF..FFFFFFFFFF......FFFFF..F

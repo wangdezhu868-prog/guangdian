@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>金球联调 · 双路复盘</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef2f3;color:#152e3c;font:15px/1.6 "Segoe UI","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1190px;margin:auto;padding:24px}h1,h2,p{margin:0}h1{font-size:clamp(23px,4vw,32px);letter-spacing:.04em}
+header,.line,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+small,p{color:#526774}small{letter-spacing:.025em}.muted{color:#547280}.small{font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px 0}
+article,.controls{background:white;border:1px solid #d6e0e3;border-radius:13px;padding:16px}
+h2{font-size:18px}.board{background:#102d39;border-radius:8px;display:block;width:100%;margin:10px 0}
+button,select{border:1px solid #b4c5cf;border-radius:7px;color:inherit;background:white;padding:8px 13px;font:inherit;cursor:pointer}
+button:hover,select:hover{background:#ecf6f5}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ea9051}
+#play{border-color:#0e5060;background:#0e5060;color:#fff;min-width:86px}#when{font:600 24px Consolas,monospace}
+input{min-width:160px;flex:1;accent-color:#0e6974;cursor:pointer}
+.track{margin-top:14px}.tag{display:inline-block;padding:4px 10px;border-radius:5px;background:#dfefeb;color:#10544c;font-size:13px}
+.row{font-size:14px;border-bottom:1px solid #e6eded;padding:4px 0}.row b{font-family:Consolas,monospace}
+nav{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}nav button{padding:5px 10px;font-size:13px;background:#f4f8f9}
+nav .danger{background:#fff1e4;color:#8b3b09;border-color:#efcdb0}
+#note{color:#224a5d;margin-top:12px}.sub{margin-top:9px;font-size:13px}
+@media(max-width:750px){main{padding:12px}.grid{grid-template-columns:1fr}.controls,article{padding:12px}input{order:4;min-width:100%}}
+</style></head><body>
+<main><header><div><small>赛题一　/　金球 · 白方　/　合成双摄</small><h1>换路后，车什么时候改速？</h1></div>
+<label>反馈条件　<select id="mode"><option value="ready">20 Hz · 决策就绪即检查</option><option value="periodic">20 Hz · 仅周期检查</option><option value="single">漏 350 ms 一帧</option><option value="pair">连漏 350、400 ms 两帧</option></select></label></header>
+<div class="controls track"><div class="line"><button id="play">播放 ×0.25</button><button id="back" aria-label="上一采样">−10 ms</button>
+<input id="slider" type="range" min="0" max="329" step="1" value="150" aria-label="回放时刻">
+<button id="next" aria-label="下一采样">+10 ms</button><output id="when"></output></div>
+<nav id="jump" aria-label="关键时刻"></nav><p id="note"></p></div>
+<div class="grid" id="panels"></div>
+<p class="small">坐标以场地左上为原点，向右为 +X，向下为 +Y。速度为场地分量 (X, Y)，单位 mm/s。实线为自车积分轨迹，虚线为决策时剩余航点，黄色箭头为当前平滑目标。棋子数字为跟踪器识别的分值，灰色问号为未知。橘框为有效对手估计，未显示时可能已失联。</p>
+<p class="sub">双摄画面按 150 ms 决策间隔重绘。锁航车宽 294 mm，轮速预算 0.30 m/s，串行帧耗时 955 µs，平滑周期 10 ms。画面中的车位由平滑目标积分得到，未模拟滑移或接触，未发送实车指令。左右键逐采样，空格播放或暂停。</p>
+</main><script>
+const data=/*payload*/{};
+const $=id=>document.getElementById(id), slider=$('slider'),mode=$('mode'),names=['push','twice'];
+let timer=null;
+const colors=['#6edbc9','#98bfff'];
+const point=p=>p.map(x=>Math.round(x*10)/10).join(',');
+const pair=p=>'('+p.map(v=>Math.round(v)).join(', ')+')';
+const poly=(pts,color,width,dash='')=>'<polyline fill="none" stroke="'+color+'" stroke-width="'+width+'" stroke-dasharray="'+dash+'" points="'+pts.map(point).join(' ')+'"/>';
+function board(a,i,n){
+ const p=a.frames[Math.floor(i/15)], [x,y,u,v]=a.history[i],color=colors[n];
+ let s='<svg class="board" viewBox="-45 -45 3090 2090" role="img" aria-label="跟踪器棋位与自车轨迹"><rect width="3000" height="2000" fill="none" stroke="#6b8b92" stroke-width="9"/>';
+ for(let j=500;j<3000;j+=500)s+=poly([[j,0],[j,2000]],'#284955',6);
+ for(let j=500;j<2000;j+=500)s+=poly([[0,j],[3000,j]],'#284955',6);
+ for(const z of [0,2600])s+='<rect x="'+z+'" y="700" width="400" height="600" fill="#385764" stroke="#829fa5" stroke-width="7"/>';
+ s+='<text x="2800" y="1020" text-anchor="middle" font-size="70" fill="#eef7fa">己方门</text>';
+ for(const [a,b,c,d] of p.pieces){
+   const fill=c===0?'#ff9284':c===1?'#f5f3e9':'#a2b7bf';
+   s+='<circle cx="'+a+'" cy="'+b+'" r="33.5" fill="'+fill+'"/><text x="'+a+'" y="'+(b+13)+'" font-size="39" font-weight="700" text-anchor="middle" fill="#152534">'+(d||'?')+'</text>'
+ }
+ if(p.rival)s+='<rect x="'+(p.rival[0]-147)+'" y="'+(p.rival[1]-147)+'" width="294" height="294" fill="#ef8f5f22" stroke="#ffaa73" stroke-dasharray="22 12" stroke-width="9"/>';
+ s+=poly([[x,y],...p.path],color,9,'32 22')+poly(a.history.slice(0,i+1).map(h=>h.slice(0,2)),color,17);
+ s+='<rect x="'+(x-147)+'" y="'+(y-147)+'" width="294" height="294" rx="8" stroke="'+color+'" fill="'+color+'44" stroke-width="14"/>';
+ const angle=Math.atan2(v,u)*180/Math.PI,len=Math.hypot(u,v);
+ if(len>0)s+='<g transform="translate('+x+' '+y+') rotate('+angle+')"><path stroke="#ffdf79" stroke-width="17" d="M0 0 H'+len+'"/><path fill="#ffdf79" d="M'+(len+28)+' 0 l-54 -27 v54 Z"/></g>';
+ return s+'</svg>'
+}
+const item=(k,v)=>'<div class="row"><span>'+k+'</span><b>'+v+'</b></div>';
+function draw(){
+ const d=data[mode.value],i=+slider.value,ms=i*10;
+ $('when').textContent=ms+' ms';
+ $('panels').innerHTML=names.map((key,n)=>{
+   const r=d[key], h=r.history[i], p=r.frames[Math.floor(i/15)];
+   return '<article><div class="line"><h2>'+(n?'连续两次提议后切换':'保留原切换条件')+'</h2><span class="tag">'+(p.fix?'本拍有新定位':'本拍无新定位')+'</span></div>'+board(r,i,n)+
+    item('提议 / 执行技能',(p.chosen??'—')+' / '+(p.skill??'—'))+
+    item('策略请求',pair(p.req))+item('下位机采样',pair(h.slice(4)))+item('平滑目标',pair(h.slice(2,4)))+
+    item('时刻起点车位',pair(h.slice(0,2))+' mm')+'<p class="sub">本拍棋子跟踪数 '+p.pieces.length+'　·　新定位累计 '+r.frames.slice(0,Math.floor(i/15)+1).filter(q=>q.fix).length+' 次</p></article>'
+ }).join('');
+ const gap=Math.hypot(...[0,1].map(j=>d.push.history[i][j]-d.twice.history[i][j])), first=d.summary.between.first_ms;
+ $('note').textContent='两种策略下的自车位置相差 '+gap.toFixed(1)+' mm。技能从 '+first.skill+' ms 起不同，平滑目标从 '+first.smoothed+' ms 起不同。'+(mode.value==='pair'?'440 ms 反馈过期，450 ms 采到零值。':'');
+}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='播放 ×0.25'}
+function seek(i){slider.value=Math.min(+slider.max,Math.max(i,0));draw()}
+function setMode(){
+ stop();const d=data[mode.value],q=d.summary.between.first_ms;
+ slider.max=Math.min(...names.map(k=>d[k].history.length))-1;
+ const events=[['换技能',q.skill],['请求分叉',q.request],['目标分叉',q.smoothed],['不同曝光',q.images],['决策读到新位置',q.odom]];
+ if(mode.value==='pair')events.unshift(['反馈过期',440],['采到零值',450]);
+ $('jump').innerHTML=events.map(([s,t])=>'<button '+(t<=450?'class="danger"':'')+' data-t="'+t+'">'+s+'　'+t+'</button>').join('');
+ draw();
+}
+$('jump').onclick=e=>{if(e.target.dataset.t){stop();seek(+e.target.dataset.t/10)}};
+slider.oninput=()=>{stop();draw()};mode.onchange=setMode;
+$('back').onclick=()=>{stop();seek(+slider.value-1)};$('next').onclick=()=>{stop();seek(+slider.value+1)};
+$('play').onclick=()=>{if(timer){stop();return}if(+slider.value>=+slider.max)seek(0);$('play').textContent='暂停';timer=setInterval(()=>{seek(+slider.value+1);if(+slider.value>=+slider.max)stop()},40)};
+document.onkeydown=e=>{if(e.target.matches('select,button,input'))return;if(e.code==='Space'){e.preventDefault();$('play').click()}if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('back').click()};
+setMode();
+</script></body></html>

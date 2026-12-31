@@ -29,13 +29,13 @@ class Actor(nn.Module):
     def forward(self,x,p,h):
         frames=self.obs(x)
         hist=self.g(frames)[0][:,-1]
-        piece_features=self.set(p)
+        token=self.set(p)
         ok=p[:,:,13:14]
         # Two history-conditioned queries over the visible set. Empty frames map to zero.
-        weights=(self.query(hist).reshape(-1,2,32)@piece_features.transpose(1,2))*.1767767
+        weights=(self.query(hist).reshape(-1,2,32)@token.transpose(1,2))*.1767767
         alpha=(weights+(ok.transpose(1,2)-1.)*10000.).softmax(-1)
-        fused=(alpha@(ok*piece_features)).flatten(1)
-        summary=self.scene(torch.cat((hist,frames[:,-1],fused,(ok*piece_features).sum(1)/6.,h),1))
+        fused=(alpha@(ok*token)).flatten(1)
+        summary=self.scene(torch.cat((hist,frames[:,-1],fused,(ok*token).sum(1)/6.,h),1))
         base=self.origin(summary).reshape(-1,3,5).softmax(-1)
         cond=self.transfer(summary).reshape(-1,2,3,5,5).softmax(-1)
         joint=(base[:,None,:,:,None]*cond).flatten(-2)

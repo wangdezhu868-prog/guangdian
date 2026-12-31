@@ -1,0 +1,6968 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "driver": [
+    12,
+    6
+  ],
+  "versions": {
+    "warp-lang": "1.17.0",
+    "mujoco-warp": "4.0.1"
+  },
+  "cuda_graph": true,
+  "backend": "MuJoCo Warp",
+  "car_size_mm": [
+    300,
+    300
+  ],
+  "field_mm": [
+    3000,
+    2000
+  ],
+  "disks": 32,
+  "diameter_mm": 67,
+  "initial_layout_count": 8,
+  "first_seed": 9320,
+  "batch_layouts": 8,
+  "requested_pair": [
+    "poach",
+    "intercept"
+  ],
+  "control_s": 0.15,
+  "physics_s": 0.005,
+  "scene_sha256": "b4bb746c760801baa2f406ce8b14ff8ff6d724eb5c1d03e1769d13a174598f07",
+  "assumptions": [
+    "Two 1.8 kg bodies have locked yaw and planar translation.",
+    "Each 30 g disk uses a horizontal circular collision envelope, fixed floor height and disk yaw inertia. No stacking.",
+    "Floor drag (mu=.32) and force-limited drive run in CUDA kernels. Four fixed walls and body contacts use MuJoCo constraints.",
+    "Grounded scoring and tournament layout come from the original rules engine. Cameras are noisy LocalObserver models, not detector frames.",
+    "Both commands use the same pre-step observation tick. Control and scoring run on CPU; every rigid-body/contact step runs on cuda:0.",
+    "The dual-jam referee proxy requires both commanded cars at adjacent body extents and stalled for the configured 2.5 s; resets preserve disks and net time.",
+    "Unknown inspection masses remain pending if an overtime has no unique first scorer. No measured vehicle performance or win-rate inference."
+  ],
+  "timing": [
+    {
+      "first_seed": 9320,
+      "worlds": 16,
+      "golden": false,
+      "setup_s": 0.024,
+      "sim_wall_s": 24.587,
+      "gpu_steps_wall_s": 16.59,
+      "three_s_prefix_wall_s": 0.322,
+      "game_steps": 24000,
+      "passive_settle_s": 0.075,
+      "max_settled_disk_speed_mm_s": 0.2792576269712299,
+      "peak_contacts_across_worlds": 258,
+      "peak_constraints_in_world": 188,
+      "physics_warning_bits": 0,
+      "capacity_overflow_bits": 0,
+      "max_disk_wall_penetration_mm_at_control_boundaries": 2.596
+    },
+    {
+      "first_seed": 9320,
+      "worlds": 7,
+      "golden": true,
+      "setup_s": 0.026,
+      "sim_wall_s": 1.586,
+      "gpu_steps_wall_s": 1.14,
+      "three_s_prefix_wall_s": 0.249,
+      "game_steps": 2700,
+      "passive_settle_s": 0.0,
+      "max_settled_disk_speed_mm_s": null,
+      "peak_contacts_across_worlds": 121,
+      "peak_constraints_in_world": 108,
+      "physics_warning_bits": 0,
+      "capacity_overflow_bits": 0,
+      "max_disk_wall_penetration_mm_at_control_boundaries": 0.0
+    }
+  ],
+  "matches": [
+    {
+      "regulation": {
+        "seed": 9320,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 120.0,
+        "score": [
+          0,
+          7
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [],
+          "red_minus_white_interval": [
+            -7,
+            -7
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            2839.8,
+            710.5
+          ],
+          "white": [
+            2539.8,
+            1008.9
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2801.865966796875,
+            "y_mm": 297.6356201171875,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 221.87701416015625,
+            "y_mm": 1562.72119140625,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 926.7307739257812,
+            "y_mm": 434.724365234375,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 994.1776123046875,
+            "y_mm": 1139.157958984375,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2513.80859375,
+            "y_mm": 1275.1419677734375,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2778.3193359375,
+            "y_mm": 1104.1064453125,
+            "counted": true
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2966.500244140625,
+            "y_mm": 288.8914489746094,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2912.025634765625,
+            "y_mm": 327.8985900878906,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 65.31903076171875,
+            "y_mm": 1620.7626953125,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2960.493896484375,
+            "y_mm": 452.1185607910156,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 865.2031860351562,
+            "y_mm": 408.2041015625,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2591.0205078125,
+            "y_mm": 408.39154052734375,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1127.6014404296875,
+            "y_mm": 1472.5892333984375,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1559.5814208984375,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2942.443359375,
+            "y_mm": 387.5958557128906,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1785.91162109375,
+            "y_mm": 657.57568359375,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1542.733642578125,
+            "y_mm": 570.6451416015625,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2795.161865234375,
+            "y_mm": 229.20021057128906,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2860.585205078125,
+            "y_mm": 209.918212890625,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 2950.430908203125,
+            "y_mm": 99.16913604736328,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2934.39453125,
+            "y_mm": 164.22171020507812,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1062.9288330078125,
+            "y_mm": 1490.0931396484375,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2723.656982421875,
+            "y_mm": 1142.8507080078125,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2932.442626953125,
+            "y_mm": 231.19325256347656,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2723.656005859375,
+            "y_mm": 1065.352294921875,
+            "counted": true
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2869.21484375,
+            "y_mm": 276.36016845703125,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 100.38922882080078,
+            "y_mm": 1563.432373046875,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 127.73524475097656,
+            "y_mm": 1502.26708984375,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 261.7135314941406,
+            "y_mm": 1503.319580078125,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 161.14537048339844,
+            "y_mm": 1591.67578125,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 50.91118621826172,
+            "y_mm": 1494.5316162109375,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 194.7390594482422,
+            "y_mm": 1501.4635009765625,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": null,
+      "winner": "white",
+      "reason": "regulation"
+    },
+    {
+      "regulation": {
+        "seed": 9320,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 120.0,
+        "score": [
+          16,
+          25
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [
+            {
+              "id": 19,
+              "team": "red",
+              "kind": "king",
+              "signed_clearance_mm": 2.2887
+            },
+            {
+              "id": 5,
+              "team": "white",
+              "kind": "rook",
+              "signed_clearance_mm": 0.1199
+            },
+            {
+              "id": 9,
+              "team": "white",
+              "kind": "pawn",
+              "signed_clearance_mm": -0.0005
+            },
+            {
+              "id": 11,
+              "team": "white",
+              "kind": "horse",
+              "signed_clearance_mm": 0.1199
+            }
+          ],
+          "red_minus_white_interval": [
+            -20,
+            -1
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            422.4,
+            286.1
+          ],
+          "white": [
+            2754.2,
+            1850.5
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 458.33929443359375,
+            "y_mm": 1483.7803955078125,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 236.20840454101562,
+            "y_mm": 1900.5048828125,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2309.95849609375,
+            "y_mm": 1179.157958984375,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2902.657470703125,
+            "y_mm": 888.3338623046875,
+            "counted": true
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 286.4851379394531,
+            "y_mm": 1964.50830078125,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2966.380126953125,
+            "y_mm": 1102.0496826171875,
+            "counted": true
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 117.6409912109375,
+            "y_mm": 1180.6390380859375,
+            "counted": true
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 164.47035217285156,
+            "y_mm": 1065.735595703125,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 41.78742980957031,
+            "y_mm": 1065.7490234375,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 832.2140502929688,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 119.267578125,
+            "y_mm": 1966.2347412109375,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2966.380126953125,
+            "y_mm": 1190.48193359375,
+            "counted": true
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 311.8401794433594,
+            "y_mm": 1901.50927734375,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2966.50048828125,
+            "y_mm": 912.0595703125,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 525.336181640625,
+            "y_mm": 1483.1505126953125,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 117.62774658203125,
+            "y_mm": 1113.639404296875,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2966.44140625,
+            "y_mm": 1767.793212890625,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2755.82177734375,
+            "y_mm": 870.2730102539062,
+            "counted": true
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2966.4375,
+            "y_mm": 1580.862060546875,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 35.78871154785156,
+            "y_mm": 1263.5184326171875,
+            "counted": true
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 53.057003021240234,
+            "y_mm": 1198.7821044921875,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 169.2069549560547,
+            "y_mm": 1915.33544921875,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2896.688720703125,
+            "y_mm": 821.600341796875,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 231.63818359375,
+            "y_mm": 1065.755615234375,
+            "counted": true
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 53.13085174560547,
+            "y_mm": 1131.7818603515625,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2961.364013671875,
+            "y_mm": 714.8694458007812,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 33.872642517089844,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2908.158203125,
+            "y_mm": 755.5894775390625,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 104.14425659179688,
+            "y_mm": 1246.265625,
+            "counted": true
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 212.9644317626953,
+            "y_mm": 1966.292724609375,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2823.140380859375,
+            "y_mm": 870.2705688476562,
+            "counted": true
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 39.418514251708984,
+            "y_mm": 1899.730224609375,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": null,
+      "winner": "white",
+      "reason": "regulation"
+    },
+    {
+      "regulation": {
+        "seed": 9321,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 120.0,
+        "score": [
+          2,
+          0
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [],
+          "red_minus_white_interval": [
+            2,
+            2
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            1814.1,
+            806.6
+          ],
+          "white": [
+            2720.1,
+            150.0
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 51.291805267333984,
+            "y_mm": 771.6138916015625,
+            "counted": true
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 155.37063598632812,
+            "y_mm": 709.371826171875,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 96.84101867675781,
+            "y_mm": 116.26543426513672,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2903.589111328125,
+            "y_mm": 100.4999771118164,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2965.1162109375,
+            "y_mm": 369.6772766113281,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2831.6796875,
+            "y_mm": 544.4979248046875,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2966.498779296875,
+            "y_mm": 123.5508041381836,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 97.31478881835938,
+            "y_mm": 33.4999885559082,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2903.59033203125,
+            "y_mm": 33.4999885559082,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2890.25634765625,
+            "y_mm": 364.996337890625,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 56.55063247680664,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1121.0765380859375,
+            "y_mm": 1428.2664794921875,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2966.50048828125,
+            "y_mm": 257.5507507324219,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2966.500244140625,
+            "y_mm": 190.55079650878906,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1252.31591796875,
+            "y_mm": 1429.809814453125,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 33.50100326538086,
+            "y_mm": 294.86065673828125,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 46.518272399902344,
+            "y_mm": 838.4434814453125,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 33.50100326538086,
+            "y_mm": 223.05604553222656,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2918.404541015625,
+            "y_mm": 304.196044921875,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2903.59033203125,
+            "y_mm": 167.4999542236328,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 207.99319458007812,
+            "y_mm": 838.3604125976562,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 33.4999885559082,
+            "y_mm": 53.91250228881836,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 136.0419158935547,
+            "y_mm": 773.5231323242188,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1261.120361328125,
+            "y_mm": 1496.2283935546875,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2847.300048828125,
+            "y_mm": 416.41375732421875,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 95.99860382080078,
+            "y_mm": 196.1412811279297,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 88.62964630126953,
+            "y_mm": 715.982177734375,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 33.50129318237305,
+            "y_mm": 441.6496276855469,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 119.53924560546875,
+            "y_mm": 838.4589233398438,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 33.50100326538086,
+            "y_mm": 369.67681884765625,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1730.2005615234375,
+            "y_mm": 1090.039794921875,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2903.590576171875,
+            "y_mm": 234.49993896484375,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": null,
+      "winner": "red",
+      "reason": "regulation"
+    },
+    {
+      "regulation": {
+        "seed": 9321,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 120.0,
+        "score": [
+          5,
+          10
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [
+            {
+              "id": 1,
+              "team": "red",
+              "kind": "king",
+              "signed_clearance_mm": -0.0
+            },
+            {
+              "id": 17,
+              "team": "white",
+              "kind": "rook",
+              "signed_clearance_mm": -0.0005
+            }
+          ],
+          "red_minus_white_interval": [
+            -10,
+            5
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            217.0,
+            157.3
+          ],
+          "white": [
+            2776.5,
+            1458.9
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 771.8966674804688,
+            "y_mm": 1611.2200927734375,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 33.4999885559082,
+            "y_mm": 796.114501953125,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2885.547119140625,
+            "y_mm": 825.9136962890625,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 33.498756408691406,
+            "y_mm": 55.93883514404297,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2966.372802734375,
+            "y_mm": 1585.9991455078125,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1155.0201416015625,
+            "y_mm": 190.42784118652344,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2966.49560546875,
+            "y_mm": 1328.6871337890625,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2774.899169921875,
+            "y_mm": 774.3663940429688,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 168.8467559814453,
+            "y_mm": 1142.4835205078125,
+            "counted": true
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2818.552001953125,
+            "y_mm": 825.1946411132812,
+            "counted": true
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 172.5044403076172,
+            "y_mm": 1075.583984375,
+            "counted": true
+          },
+          {
+            "id": 11,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2898.474609375,
+            "y_mm": 891.6546020507812,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1221.9525146484375,
+            "y_mm": 187.43075561523438,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 33.56222915649414,
+            "y_mm": 406.0480651855469,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 964.2785034179688,
+            "y_mm": 202.50843811035156,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2689.16259765625,
+            "y_mm": 891.6526489257812,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 720.416015625,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1006.872314453125,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 101.15955352783203,
+            "y_mm": 1075.5849609375,
+            "counted": true
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 452.97296142578125,
+            "y_mm": 229.56329345703125,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 33.498756408691406,
+            "y_mm": 268.45843505859375,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2964.42626953125,
+            "y_mm": 772.4201049804688,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2734.9072265625,
+            "y_mm": 828.121337890625,
+            "counted": true
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 33.498756408691406,
+            "y_mm": 146.09982299804688,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2827.03857421875,
+            "y_mm": 891.6548461914062,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1088.1778564453125,
+            "y_mm": 208.43023681640625,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1653.841552734375,
+            "y_mm": 946.1531982421875,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2756.17822265625,
+            "y_mm": 891.6551513671875,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.507625579833984,
+            "y_mm": 622.78125,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2952.89599609375,
+            "y_mm": 838.4205322265625,
+            "counted": true
+          },
+          {
+            "id": 30,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2966.50048828125,
+            "y_mm": 904.024658203125,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1306.40625,
+            "y_mm": 190.0854034423828,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": null,
+      "winner": "white",
+      "reason": "regulation"
+    },
+    {
+      "regulation": {
+        "seed": 9322,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 120.0,
+        "score": [
+          0,
+          0
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [],
+          "red_minus_white_interval": [
+            0,
+            0
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            2731.9,
+            1063.8
+          ],
+          "white": [
+            2741.1,
+            1849.8
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.97983932495117,
+            "y_mm": 1716.9017333984375,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2498.296142578125,
+            "y_mm": 996.48193359375,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2965.95166015625,
+            "y_mm": 328.6600341796875,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 105.10201263427734,
+            "y_mm": 1874.4671630859375,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2865.18310546875,
+            "y_mm": 1620.102783203125,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 106.79469299316406,
+            "y_mm": 1740.5980224609375,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2924.185546875,
+            "y_mm": 1588.358642578125,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2847.73388671875,
+            "y_mm": 213.42723083496094,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1517.0283203125,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 33.51298904418945,
+            "y_mm": 1795.235595703125,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 92.03841400146484,
+            "y_mm": 1960.292724609375,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 114.11346435546875,
+            "y_mm": 1673.9989013671875,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 863.143310546875,
+            "y_mm": 1056.122314453125,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 163.3131866455078,
+            "y_mm": 1628.1680908203125,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2874.679443359375,
+            "y_mm": 1532.64111328125,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2914.33740234375,
+            "y_mm": 206.14797973632812,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2932.396728515625,
+            "y_mm": 270.668212890625,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1847.751220703125,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 103.11585235595703,
+            "y_mm": 1807.49658203125,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2924.5732421875,
+            "y_mm": 1795.4913330078125,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 438.12738037109375,
+            "y_mm": 955.8765258789062,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2852.32421875,
+            "y_mm": 280.2698059082031,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2898.705078125,
+            "y_mm": 328.6206359863281,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 33.55120849609375,
+            "y_mm": 1636.4864501953125,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2923.59912109375,
+            "y_mm": 1691.7684326171875,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 164.10028076171875,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1743.2315673828125,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2966.218994140625,
+            "y_mm": 1914.7506103515625,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 224.671630859375,
+            "y_mm": 1664.1483154296875,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1965.2330322265625,
+            "y_mm": 1607.44091796875,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2954.64599609375,
+            "y_mm": 1528.6834716796875,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1640.3050537109375,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": {
+        "seed": 809322,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 11.0,
+        "score": [
+          4,
+          0
+        ],
+        "golden_scorers": [
+          "red"
+        ],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 0.0,
+          "nearby": [],
+          "red_minus_white_interval": [
+            4,
+            4
+          ]
+        },
+        "max_disks_moved_100mm": 26,
+        "terminal_cars_mm": {
+          "red": [
+            605.1,
+            1217.4
+          ],
+          "white": [
+            2295.8,
+            716.2
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1250.9796142578125,
+            "y_mm": 950.9426879882812,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1453.6141357421875,
+            "y_mm": 961.1089477539062,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1382.223388671875,
+            "y_mm": 1076.753173828125,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2479.2822265625,
+            "y_mm": 612.8591918945312,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 364.0108337402344,
+            "y_mm": 1188.4658203125,
+            "counted": true
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2583.04345703125,
+            "y_mm": 757.3543701171875,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1252.427978515625,
+            "y_mm": 1052.3626708984375,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1318.137939453125,
+            "y_mm": 960.0758056640625,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1311.3687744140625,
+            "y_mm": 1084.220947265625,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2537.74365234375,
+            "y_mm": 806.718505859375,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1168.254150390625,
+            "y_mm": 949.2892456054688,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2479.279296875,
+            "y_mm": 682.1220703125,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 1484.368408203125,
+            "y_mm": 1038.641845703125,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2487.329345703125,
+            "y_mm": 907.7725830078125,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1339.957275390625,
+            "y_mm": 1023.423095703125,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 1204.2598876953125,
+            "y_mm": 1005.792236328125,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2542.634033203125,
+            "y_mm": 703.912841796875,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 421.613037109375,
+            "y_mm": 1154.2470703125,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2479.279052734375,
+            "y_mm": 839.4382934570312,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 421.6112365722656,
+            "y_mm": 1222.6878662109375,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1446.921630859375,
+            "y_mm": 1094.2001953125,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 421.6099548339844,
+            "y_mm": 1294.41943359375,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1120.362548828125,
+            "y_mm": 1065.3626708984375,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2479.2822265625,
+            "y_mm": 767.2575073242188,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1518.9525146484375,
+            "y_mm": 981.2578735351562,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 421.6116943359375,
+            "y_mm": 1084.7559814453125,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1385.0517578125,
+            "y_mm": 948.83056640625,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1406.061279296875,
+            "y_mm": 1012.4545288085938,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 364.3263244628906,
+            "y_mm": 1119.503173828125,
+            "counted": true
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2110.957275390625,
+            "y_mm": 952.0189208984375,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 297.7080993652344,
+            "y_mm": 1112.375732421875,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2246.223388671875,
+            "y_mm": 919.2562255859375,
+            "counted": false
+          }
+        ]
+      },
+      "winner": "red",
+      "reason": "golden_goal"
+    },
+    {
+      "regulation": {
+        "seed": 9322,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 120.0,
+        "score": [
+          0,
+          0
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [
+            {
+              "id": 19,
+              "team": "red",
+              "kind": "elephant",
+              "signed_clearance_mm": -0.0
+            }
+          ],
+          "red_minus_white_interval": [
+            0,
+            2
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            217.0,
+            1846.8
+          ],
+          "white": [
+            217.0,
+            736.5
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1966.4998779296875,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1676.8543701171875,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1899.5,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 35.18867492675781,
+            "y_mm": 1515.8616943359375,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 113.81954193115234,
+            "y_mm": 1533.824951171875,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 2816.625,
+            "y_mm": 1611.05859375,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 167.5890655517578,
+            "y_mm": 1574.5606689453125,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2890.8740234375,
+            "y_mm": 1610.6380615234375,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 33.4999885559082,
+            "y_mm": 696.8906860351562,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 51.303306579589844,
+            "y_mm": 1450.640380859375,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 39.33782196044922,
+            "y_mm": 1584.1632080078125,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2725.04931640625,
+            "y_mm": 1612.0457763671875,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 36.01894760131836,
+            "y_mm": 468.81353759765625,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 110.22179412841797,
+            "y_mm": 1635.8768310546875,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2963.6611328125,
+            "y_mm": 1675.0594482421875,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2855.699462890625,
+            "y_mm": 1735.1646728515625,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 33.50310134887695,
+            "y_mm": 553.0062866210938,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 69.05705261230469,
+            "y_mm": 410.525634765625,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1942.9149169921875,
+            "y_mm": 1607.927978515625,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 33.4999885559082,
+            "y_mm": 772.0902099609375,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1831.493408203125,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2722.890625,
+            "y_mm": 1679.010498046875,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2789.645263671875,
+            "y_mm": 1672.385986328125,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 50.81235885620117,
+            "y_mm": 1383.5809326171875,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2960.3837890625,
+            "y_mm": 1608.1337890625,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 114.50358581542969,
+            "y_mm": 361.2954406738281,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 806.994873046875,
+            "y_mm": 237.64385986328125,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 702.588134765625,
+            "y_mm": 339.7333679199219,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1762.60009765625,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2856.537109375,
+            "y_mm": 1668.169921875,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 112.13697052001953,
+            "y_mm": 466.3106384277344,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 175.03274536132812,
+            "y_mm": 1652.974609375,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": {
+        "seed": 809322,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 11.0,
+        "score": [
+          4,
+          0
+        ],
+        "golden_scorers": [
+          "red"
+        ],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 0.0,
+          "nearby": [],
+          "red_minus_white_interval": [
+            4,
+            4
+          ]
+        },
+        "max_disks_moved_100mm": 26,
+        "terminal_cars_mm": {
+          "red": [
+            605.1,
+            1217.4
+          ],
+          "white": [
+            2295.8,
+            715.6
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1250.9798583984375,
+            "y_mm": 950.9425659179688,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1453.6142578125,
+            "y_mm": 961.1084594726562,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1382.6685791015625,
+            "y_mm": 1075.981201171875,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2479.277587890625,
+            "y_mm": 612.2626953125,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 363.9949035644531,
+            "y_mm": 1189.919677734375,
+            "counted": true
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2583.040283203125,
+            "y_mm": 756.9697875976562,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1252.39013671875,
+            "y_mm": 1053.5308837890625,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1318.0328369140625,
+            "y_mm": 959.7826538085938,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1313.25048828125,
+            "y_mm": 1084.356689453125,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2537.8046875,
+            "y_mm": 806.3922119140625,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1168.5819091796875,
+            "y_mm": 949.5528564453125,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2479.2744140625,
+            "y_mm": 681.620849609375,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 1484.3311767578125,
+            "y_mm": 1038.2923583984375,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2483.24072265625,
+            "y_mm": 906.6417846679688,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1340.191650390625,
+            "y_mm": 1023.0122680664062,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 1204.6148681640625,
+            "y_mm": 1006.1865844726562,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2542.57421875,
+            "y_mm": 703.5714721679688,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 421.61407470703125,
+            "y_mm": 1155.7291259765625,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2479.2744140625,
+            "y_mm": 838.9948120117188,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 421.6121520996094,
+            "y_mm": 1224.1136474609375,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1447.198486328125,
+            "y_mm": 1094.0606689453125,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 421.6108703613281,
+            "y_mm": 1296.9691162109375,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1106.5611572265625,
+            "y_mm": 1064.509765625,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2479.277587890625,
+            "y_mm": 766.6085205078125,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1519.1239013671875,
+            "y_mm": 981.0345458984375,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 421.6124572753906,
+            "y_mm": 1082.4967041015625,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1384.9942626953125,
+            "y_mm": 948.7625122070312,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1406.333251953125,
+            "y_mm": 1012.3224487304688,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 365.504150390625,
+            "y_mm": 1119.1142578125,
+            "counted": true
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2110.95849609375,
+            "y_mm": 952.01904296875,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 298.5061340332031,
+            "y_mm": 1118.882080078125,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2245.5634765625,
+            "y_mm": 918.992431640625,
+            "counted": false
+          }
+        ]
+      },
+      "winner": "red",
+      "reason": "golden_goal"
+    },
+    {
+      "regulation": {
+        "seed": 9323,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 120.0,
+        "score": [
+          1,
+          5
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [
+            {
+              "id": 0,
+              "team": "white",
+              "kind": "pawn",
+              "signed_clearance_mm": -0.0007
+            },
+            {
+              "id": 10,
+              "team": "white",
+              "kind": "horse",
+              "signed_clearance_mm": -0.0007
+            }
+          ],
+          "red_minus_white_interval": [
+            -8,
+            -4
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            1940.2,
+            1240.7
+          ],
+          "white": [
+            2783.0,
+            924.0
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.500732421875,
+            "y_mm": 891.1732177734375,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 254.447998046875,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2966.50048828125,
+            "y_mm": 101.1099853515625,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2966.500732421875,
+            "y_mm": 959.7092895507812,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2787.673828125,
+            "y_mm": 1193.6434326171875,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 69.86428833007812,
+            "y_mm": 1016.4219360351562,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.4736328125,
+            "y_mm": 34.106407165527344,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1899.49267578125,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1698.4815673828125,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1966.4927978515625,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2966.500732421875,
+            "y_mm": 1031.0040283203125,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 89.52254486083984,
+            "y_mm": 1646.977294921875,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1832.492431640625,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 88.76021575927734,
+            "y_mm": 1572.3431396484375,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 88.31684875488281,
+            "y_mm": 1494.4693603515625,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1534.45751953125,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2965.855224609375,
+            "y_mm": 187.0123748779297,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2966.36376953125,
+            "y_mm": 342.9804382324219,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 156.29385375976562,
+            "y_mm": 1652.50830078125,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1610.228515625,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 69.86428833007812,
+            "y_mm": 914.2042236328125,
+            "counted": true
+          },
+          {
+            "id": 21,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1455.9453125,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2966.235107421875,
+            "y_mm": 422.65228271484375,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2855.74609375,
+            "y_mm": 1172.9310302734375,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2878.167236328125,
+            "y_mm": 1109.79443359375,
+            "counted": true
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2966.435546875,
+            "y_mm": 628.0337524414062,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 155.02854919433594,
+            "y_mm": 1504.631591796875,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2796.808837890625,
+            "y_mm": 1127.26953125,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 91.39053344726562,
+            "y_mm": 1395.928466796875,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1765.490966796875,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 155.52392578125,
+            "y_mm": 1577.965087890625,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2966.500732421875,
+            "y_mm": 804.7351684570312,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": null,
+      "winner": "white",
+      "reason": "regulation"
+    },
+    {
+      "regulation": {
+        "seed": 9323,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 120.0,
+        "score": [
+          2,
+          14
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [
+            {
+              "id": 0,
+              "team": "white",
+              "kind": "pawn",
+              "signed_clearance_mm": 0.0337
+            }
+          ],
+          "red_minus_white_interval": [
+            -12,
+            -11
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            228.4,
+            355.0
+          ],
+          "white": [
+            2595.3,
+            815.3
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.46630859375,
+            "y_mm": 969.1930541992188,
+            "counted": true
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 408.6402587890625,
+            "y_mm": 572.5371704101562,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2797.007568359375,
+            "y_mm": 1204.7119140625,
+            "counted": true
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2898.63427734375,
+            "y_mm": 1147.0902099609375,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2966.44677734375,
+            "y_mm": 693.6185913085938,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1965.4921875,
+            "y_mm": 1061.2071533203125,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1892.5439453125,
+            "y_mm": 1053.2557373046875,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2966.50048828125,
+            "y_mm": 520.3214111328125,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1757.9979248046875,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 338.8041687011719,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2966.500244140625,
+            "y_mm": 33.499996185302734,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 33.51701736450195,
+            "y_mm": 1542.12890625,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2939.103271484375,
+            "y_mm": 94.64252471923828,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1892.0328369140625,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1022.2710571289062,
+            "y_mm": 455.4961242675781,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1690.664794921875,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2864.91162109375,
+            "y_mm": 1204.9842529296875,
+            "counted": true
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 145.37672424316406,
+            "y_mm": 765.8858032226562,
+            "counted": true
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2966.4462890625,
+            "y_mm": 770.98388671875,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 2892.80419921875,
+            "y_mm": 1265.9022216796875,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1784.71728515625,
+            "y_mm": 941.8877563476562,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 33.533119201660156,
+            "y_mm": 1466.799072265625,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2939.158203125,
+            "y_mm": 216.95193481445312,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 445.2467041015625,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2831.19189453125,
+            "y_mm": 1147.08837890625,
+            "counted": true
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2966.472900390625,
+            "y_mm": 278.1923828125,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 155.7849578857422,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2762.794189453125,
+            "y_mm": 1147.0892333984375,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 236.0562744140625,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 50.416141510009766,
+            "y_mm": 1957.540771484375,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1825.0096435546875,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1623.66357421875,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": null,
+      "winner": "white",
+      "reason": "regulation"
+    },
+    {
+      "regulation": {
+        "seed": 9324,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 120.0,
+        "score": [
+          2,
+          18
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [
+            {
+              "id": 30,
+              "team": "red",
+              "kind": "pawn",
+              "signed_clearance_mm": -0.0
+            },
+            {
+              "id": 0,
+              "team": "white",
+              "kind": "pawn",
+              "signed_clearance_mm": 0.4094
+            },
+            {
+              "id": 5,
+              "team": "white",
+              "kind": "pawn",
+              "signed_clearance_mm": 0.0059
+            },
+            {
+              "id": 21,
+              "team": "white",
+              "kind": "rook",
+              "signed_clearance_mm": -0.0054
+            }
+          ],
+          "red_minus_white_interval": [
+            -21,
+            -13
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            2780.7,
+            1248.8
+          ],
+          "white": [
+            2480.8,
+            1511.1
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.090576171875,
+            "y_mm": 843.318115234375,
+            "counted": true
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2446.86767578125,
+            "y_mm": 402.71282958984375,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 408.7888488769531,
+            "y_mm": 1116.6278076171875,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2873.05859375,
+            "y_mm": 853.3622436523438,
+            "counted": true
+          },
+          {
+            "id": 4,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 307.6926574707031,
+            "y_mm": 1018.5498046875,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.494140625,
+            "y_mm": 910.9688110351562,
+            "counted": true
+          },
+          {
+            "id": 6,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 890.0411987304688,
+            "y_mm": 1798.0096435546875,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2957.328369140625,
+            "y_mm": 771.6176147460938,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 307.6926574707031,
+            "y_mm": 928.6296997070312,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1421.95849609375,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2966.50048828125,
+            "y_mm": 255.62692260742188,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.4501953125,
+            "y_mm": 184.55209350585938,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 245.74758911132812,
+            "y_mm": 696.7105712890625,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2966.496826171875,
+            "y_mm": 705.2398071289062,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1139.1787109375,
+            "y_mm": 1337.018310546875,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2882.72509765625,
+            "y_mm": 723.0557250976562,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2966.47216796875,
+            "y_mm": 1037.116943359375,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2805.966552734375,
+            "y_mm": 860.4015502929688,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2899.079345703125,
+            "y_mm": 915.1723022460938,
+            "counted": true
+          },
+          {
+            "id": 19,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2966.50048828125,
+            "y_mm": 101.93415832519531,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2892.706298828125,
+            "y_mm": 789.3079223632812,
+            "counted": true
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2966.50537109375,
+            "y_mm": 1169.4898681640625,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 56.683143615722656,
+            "y_mm": 1484.9117431640625,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2594.603759765625,
+            "y_mm": 499.3929443359375,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1342.825439453125,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1101.614990234375,
+            "y_mm": 1798.0096435546875,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 2891.5810546875,
+            "y_mm": 1478.2154541015625,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 343.88555908203125,
+            "y_mm": 1099.2156982421875,
+            "counted": true
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1179.2252197265625,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2966.379638671875,
+            "y_mm": 540.109130859375,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1249.4412841796875,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2966.261474609375,
+            "y_mm": 398.0703430175781,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": null,
+      "winner": "white",
+      "reason": "regulation"
+    },
+    {
+      "regulation": {
+        "seed": 9324,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 120.0,
+        "score": [
+          0,
+          14
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [
+            {
+              "id": 11,
+              "team": "white",
+              "kind": "pawn",
+              "signed_clearance_mm": 0.0715
+            },
+            {
+              "id": 20,
+              "team": "white",
+              "kind": "king",
+              "signed_clearance_mm": 1.3196
+            }
+          ],
+          "red_minus_white_interval": [
+            -14,
+            -3
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            2838.4,
+            1244.4
+          ],
+          "white": [
+            613.7,
+            1290.3
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2574.379150390625,
+            "y_mm": 1643.5645751953125,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2852.7158203125,
+            "y_mm": 936.5120849609375,
+            "counted": true
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2785.642578125,
+            "y_mm": 936.5530395507812,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1494.43603515625,
+            "y_mm": 185.38221740722656,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 49.09047317504883,
+            "y_mm": 419.7869567871094,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2389.68212890625,
+            "y_mm": 413.4836730957031,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2833.724365234375,
+            "y_mm": 812.8546752929688,
+            "counted": true
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1801.4869384765625,
+            "y_mm": 759.6654052734375,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1801.496337890625,
+            "y_mm": 835.2516479492188,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1181.32373046875,
+            "y_mm": 1482.098388671875,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2897.607421875,
+            "y_mm": 886.7146606445312,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.428466796875,
+            "y_mm": 805.7460327148438,
+            "counted": true
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 63.16927719116211,
+            "y_mm": 291.2502136230469,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2944.811767578125,
+            "y_mm": 936.5630493164062,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1795.7794189453125,
+            "y_mm": 918.8864135742188,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2818.311767578125,
+            "y_mm": 878.0577392578125,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2900.7314453125,
+            "y_mm": 819.7694091796875,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2527.33203125,
+            "y_mm": 33.60197448730469,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2323.65283203125,
+            "y_mm": 428.7458801269531,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2717.778564453125,
+            "y_mm": 936.50146484375,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2965.180419921875,
+            "y_mm": 872.7343139648438,
+            "counted": true
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2787.25,
+            "y_mm": 33.4999885559082,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1242.646484375,
+            "y_mm": 1572.3173828125,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1599.6221923828125,
+            "y_mm": 185.3822479248047,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1105.8154296875,
+            "y_mm": 1433.5367431640625,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 38.65547561645508,
+            "y_mm": 353.6046142578125,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 102.43692779541016,
+            "y_mm": 485.3973388671875,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 35.391239166259766,
+            "y_mm": 485.3714599609375,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1097.9969482421875,
+            "y_mm": 1358.06884765625,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2962.016357421875,
+            "y_mm": 675.0216674804688,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1105.931884765625,
+            "y_mm": 1500.6138916015625,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2949.67333984375,
+            "y_mm": 740.8748779296875,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": null,
+      "winner": "white",
+      "reason": "regulation"
+    },
+    {
+      "regulation": {
+        "seed": 9325,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 120.0,
+        "score": [
+          16,
+          0
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [
+            {
+              "id": 1,
+              "team": "red",
+              "kind": "cannon",
+              "signed_clearance_mm": 1.5466
+            },
+            {
+              "id": 6,
+              "team": "red",
+              "kind": "pawn",
+              "signed_clearance_mm": 0.0268
+            },
+            {
+              "id": 17,
+              "team": "red",
+              "kind": "pawn",
+              "signed_clearance_mm": 0.0638
+            },
+            {
+              "id": 23,
+              "team": "red",
+              "kind": "horse",
+              "signed_clearance_mm": 0.0638
+            }
+          ],
+          "red_minus_white_interval": [
+            8,
+            16
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            2778.9,
+            1203.3
+          ],
+          "white": [
+            2845.3,
+            1775.2
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2915.707763671875,
+            "y_mm": 1524.9771728515625,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 35.04659652709961,
+            "y_mm": 917.1190185546875,
+            "counted": true
+          },
+          {
+            "id": 2,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2657.305419921875,
+            "y_mm": 1525.0087890625,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2848.708251953125,
+            "y_mm": 1525.8544921875,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 33.56385803222656,
+            "y_mm": 1034.9576416015625,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1466.6839599609375,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 33.5268440246582,
+            "y_mm": 743.2603149414062,
+            "counted": true
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 830.14892578125,
+            "y_mm": 1222.45361328125,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 729.82080078125,
+            "y_mm": 1225.678955078125,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 831.445556640625,
+            "y_mm": 1155.45068359375,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 33.56297302246094,
+            "y_mm": 1356.7977294921875,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 59.498226165771484,
+            "y_mm": 854.7039184570312,
+            "counted": true
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 796.283935546875,
+            "y_mm": 1614.439697265625,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 785.2315673828125,
+            "y_mm": 1714.8419189453125,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1963.7991943359375,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 89.70995330810547,
+            "y_mm": 794.4862670898438,
+            "counted": true
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1324.84130859375,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 33.56379318237305,
+            "y_mm": 1102.73828125,
+            "counted": true
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1163.5321044921875,
+            "y_mm": 1690.1854248046875,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 686.8590698242188,
+            "y_mm": 1172.178955078125,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2886.650146484375,
+            "y_mm": 1585.34765625,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2966.30419921875,
+            "y_mm": 1568.9024658203125,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.56378936767578,
+            "y_mm": 1239.0338134765625,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 33.56378936767578,
+            "y_mm": 1171.379150390625,
+            "counted": true
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1392.06298828125,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2612.9169921875,
+            "y_mm": 1575.194091796875,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 60.26178741455078,
+            "y_mm": 681.8157348632812,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2703.807861328125,
+            "y_mm": 1573.270751953125,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 665.8106689453125,
+            "y_mm": 1245.470703125,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 33.69240188598633,
+            "y_mm": 1508.49658203125,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2781.312255859375,
+            "y_mm": 1524.9927978515625,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2768.88427734375,
+            "y_mm": 1590.8297119140625,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": null,
+      "winner": "red",
+      "reason": "regulation"
+    },
+    {
+      "regulation": {
+        "seed": 9325,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 120.0,
+        "score": [
+          0,
+          0
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [],
+          "red_minus_white_interval": [
+            0,
+            0
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            249.9,
+            1473.3
+          ],
+          "white": [
+            2677.8,
+            1839.5
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2861.31982421875,
+            "y_mm": 1848.874267578125,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2791.100830078125,
+            "y_mm": 1461.6702880859375,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2899.715087890625,
+            "y_mm": 1536.2828369140625,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2965.737060546875,
+            "y_mm": 1517.4033203125,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2905.5498046875,
+            "y_mm": 1616.970703125,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 36.50952911376953,
+            "y_mm": 1362.85595703125,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2922.62109375,
+            "y_mm": 317.68389892578125,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2817.276123046875,
+            "y_mm": 1584.93408203125,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1838.361328125,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2918.00537109375,
+            "y_mm": 1884.591552734375,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2105.477294921875,
+            "y_mm": 1020.8651123046875,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1930.8218994140625,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 35.232093811035156,
+            "y_mm": 1439.4031982421875,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 33.51527786254883,
+            "y_mm": 1572.0653076171875,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2922.62109375,
+            "y_mm": 248.5286407470703,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2838.327880859375,
+            "y_mm": 1509.19384765625,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2861.295166015625,
+            "y_mm": 1920.27001953125,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1766.8968505859375,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2861.3056640625,
+            "y_mm": 1756.42578125,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1673.588623046875,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1868.661376953125,
+            "y_mm": 116.03349304199219,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2801.787353515625,
+            "y_mm": 1386.806884765625,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2860.52978515625,
+            "y_mm": 1678.922607421875,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 33.51527786254883,
+            "y_mm": 1749.761962890625,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 106.57612609863281,
+            "y_mm": 1283.3231201171875,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2965.5625,
+            "y_mm": 1586.3746337890625,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2915.572021484375,
+            "y_mm": 1717.12353515625,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2909.82080078125,
+            "y_mm": 1802.635009765625,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 79.28140258789062,
+            "y_mm": 1222.1351318359375,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2596.6533203125,
+            "y_mm": 871.8922729492188,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 33.539608001708984,
+            "y_mm": 493.1753234863281,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2909.790283203125,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": {
+        "seed": 809325,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 11.705,
+        "score": [
+          0,
+          1
+        ],
+        "golden_scorers": [
+          "white"
+        ],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 0.0,
+          "nearby": [],
+          "red_minus_white_interval": [
+            -1,
+            -1
+          ]
+        },
+        "max_disks_moved_100mm": 15,
+        "terminal_cars_mm": {
+          "red": [
+            1594.1,
+            1420.5
+          ],
+          "white": [
+            2451.6,
+            792.2
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1259.8973388671875,
+            "y_mm": 1182.398193359375,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2024.2431640625,
+            "y_mm": 961.9727783203125,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2635.110107421875,
+            "y_mm": 768.6148071289062,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1395.9337158203125,
+            "y_mm": 1050.457763671875,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1326.2896728515625,
+            "y_mm": 1191.4007568359375,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1446.147705078125,
+            "y_mm": 1231.86328125,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1529.073486328125,
+            "y_mm": 1218.405517578125,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 1669.6351318359375,
+            "y_mm": 1217.1265869140625,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1699.4259033203125,
+            "y_mm": 939.94091796875,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1251.244873046875,
+            "y_mm": 1062.05517578125,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1367.1524658203125,
+            "y_mm": 1244.4971923828125,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 1248.15625,
+            "y_mm": 1255.4271240234375,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1405.057861328125,
+            "y_mm": 1116.8927001953125,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2635.110107421875,
+            "y_mm": 846.092041015625,
+            "counted": true
+          },
+          {
+            "id": 14,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1462.46875,
+            "y_mm": 1059.0264892578125,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1226.4976806640625,
+            "y_mm": 1124.317138671875,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1182.706787109375,
+            "y_mm": 1062.25732421875,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1567.2952880859375,
+            "y_mm": 1130.831787109375,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1597.92041015625,
+            "y_mm": 973.6439819335938,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2635.110107421875,
+            "y_mm": 913.519287109375,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1502.856201171875,
+            "y_mm": 1112.4852294921875,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1759.7510986328125,
+            "y_mm": 1227.598876953125,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1635.0184326171875,
+            "y_mm": 1114.0546875,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1707.097900390625,
+            "y_mm": 1052.3173828125,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1766.2271728515625,
+            "y_mm": 1141.8487548828125,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1397.6817626953125,
+            "y_mm": 1183.61279296875,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1464.5164794921875,
+            "y_mm": 1167.4305419921875,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1326.414794921875,
+            "y_mm": 1060.1787109375,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 1649.76708984375,
+            "y_mm": 1016.0806274414062,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1756.1676025390625,
+            "y_mm": 978.1126708984375,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1312.78173828125,
+            "y_mm": 1125.7767333984375,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 1556.1317138671875,
+            "y_mm": 1059.9429931640625,
+            "counted": false
+          }
+        ]
+      },
+      "winner": "white",
+      "reason": "golden_goal"
+    },
+    {
+      "regulation": {
+        "seed": 9326,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 120.0,
+        "score": [
+          0,
+          0
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [],
+          "red_minus_white_interval": [
+            0,
+            0
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            362.0,
+            370.1
+          ],
+          "white": [
+            217.0,
+            1850.0
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 33.69392776489258,
+            "y_mm": 1363.69091796875,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 773.2890014648438,
+            "y_mm": 1610.01611328125,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1522.4842529296875,
+            "y_mm": 33.49999237060547,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1033.841064453125,
+            "y_mm": 1912.81494140625,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2888.4912109375,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 33.49856948852539,
+            "y_mm": 1803.636474609375,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 768.263671875,
+            "y_mm": 1757.1580810546875,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 120.42192077636719,
+            "y_mm": 754.6883544921875,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1098.8443603515625,
+            "y_mm": 1894.3963623046875,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2732.4296875,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2655.8896484375,
+            "y_mm": 1966.4853515625,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1966.5001220703125,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 773.418701171875,
+            "y_mm": 1677.1446533203125,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2527.277099609375,
+            "y_mm": 1915.4532470703125,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2455.171630859375,
+            "y_mm": 1950.2635498046875,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2927.495361328125,
+            "y_mm": 1912.02392578125,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2849.484619140625,
+            "y_mm": 1912.025634765625,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.49856948852539,
+            "y_mm": 1734.700439453125,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 696.00439453125,
+            "y_mm": 1875.1533203125,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.503841400146484,
+            "y_mm": 1517.93310546875,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 826.7523803710938,
+            "y_mm": 1723.7548828125,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1659.24755859375,
+            "y_mm": 1893.12890625,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1766.4410400390625,
+            "y_mm": 1952.39306640625,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2771.454345703125,
+            "y_mm": 1912.0379638671875,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2592.6708984375,
+            "y_mm": 1899.14794921875,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2274.55810546875,
+            "y_mm": 1899.821044921875,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2810.47802734375,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 33.499996185302734,
+            "y_mm": 1662.126708984375,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2588.889404296875,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2694.163818359375,
+            "y_mm": 1911.493896484375,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.49856948852539,
+            "y_mm": 1874.5599365234375,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 33.499996185302734,
+            "y_mm": 1595.126708984375,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": {
+        "seed": 809326,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 12.575,
+        "score": [
+          0,
+          2
+        ],
+        "golden_scorers": [
+          "white"
+        ],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 0.0,
+          "nearby": [],
+          "red_minus_white_interval": [
+            -2,
+            -2
+          ]
+        },
+        "max_disks_moved_100mm": 18,
+        "terminal_cars_mm": {
+          "red": [
+            1909.1,
+            1748.1
+          ],
+          "white": [
+            2395.1,
+            817.2
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1696.5892333984375,
+            "y_mm": 1265.819091796875,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2578.63134765625,
+            "y_mm": 778.3248901367188,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 2309.561279296875,
+            "y_mm": 1006.3082275390625,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2578.632568359375,
+            "y_mm": 927.3919677734375,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1542.627197265625,
+            "y_mm": 1042.8797607421875,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2634.982421875,
+            "y_mm": 891.1478881835938,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1282.2987060546875,
+            "y_mm": 1116.635498046875,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1282.9609375,
+            "y_mm": 1250.6011962890625,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2177.8525390625,
+            "y_mm": 1012.7867431640625,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1492.6890869140625,
+            "y_mm": 1226.848388671875,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1642.05029296875,
+            "y_mm": 1199.410400390625,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1739.6402587890625,
+            "y_mm": 1035.8868408203125,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1217.5601806640625,
+            "y_mm": 1051.1995849609375,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1295.7156982421875,
+            "y_mm": 1050.99267578125,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2385.4677734375,
+            "y_mm": 629.7371215820312,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1763.933837890625,
+            "y_mm": 1104.3883056640625,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1434.9482421875,
+            "y_mm": 1108.0736083984375,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1216.35302734375,
+            "y_mm": 1128.4752197265625,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1539.8819580078125,
+            "y_mm": 1140.3974609375,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2633.04150390625,
+            "y_mm": 739.2342529296875,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2578.632080078125,
+            "y_mm": 700.1417846679688,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1571.2894287109375,
+            "y_mm": 1261.955322265625,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1415.7095947265625,
+            "y_mm": 1237.08349609375,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1475.6502685546875,
+            "y_mm": 1041.136962890625,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1440.744384765625,
+            "y_mm": 1174.8223876953125,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1699.3128662109375,
+            "y_mm": 1144.869384765625,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1349.1890869140625,
+            "y_mm": 1092.0977783203125,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 1284.1019287109375,
+            "y_mm": 1183.6112060546875,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2633.6103515625,
+            "y_mm": 816.6172485351562,
+            "counted": true
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2578.63134765625,
+            "y_mm": 854.9094848632812,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1349.4012451171875,
+            "y_mm": 1159.096923828125,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1401.514892578125,
+            "y_mm": 1050.0118408203125,
+            "counted": false
+          }
+        ]
+      },
+      "winner": "white",
+      "reason": "golden_goal"
+    },
+    {
+      "regulation": {
+        "seed": 9326,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 120.0,
+        "score": [
+          0,
+          0
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [],
+          "red_minus_white_interval": [
+            0,
+            0
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            402.6,
+            1726.8
+          ],
+          "white": [
+            2634.9,
+            410.5
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2818.36279296875,
+            "y_mm": 294.462158203125,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2809.459716796875,
+            "y_mm": 192.80880737304688,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2874.107421875,
+            "y_mm": 257.29327392578125,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 34.22374725341797,
+            "y_mm": 1515.9459228515625,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2885.12158203125,
+            "y_mm": 415.9923095703125,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 141.7418212890625,
+            "y_mm": 1584.6864013671875,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 229.56825256347656,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2818.36279296875,
+            "y_mm": 534.2867431640625,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2887.080322265625,
+            "y_mm": 679.7890625,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2966.50048828125,
+            "y_mm": 389.6645812988281,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 57.0825080871582,
+            "y_mm": 1887.9669189453125,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 95.15235900878906,
+            "y_mm": 1446.6700439453125,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 148.4741668701172,
+            "y_mm": 1966.500244140625,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 33.743507385253906,
+            "y_mm": 1724.61572265625,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 100.26304626464844,
+            "y_mm": 1743.963623046875,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2962.9931640625,
+            "y_mm": 178.61082458496094,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2842.74267578125,
+            "y_mm": 357.9220886230469,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2818.36279296875,
+            "y_mm": 421.6737060546875,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 165.71839904785156,
+            "y_mm": 1901.7574462890625,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2884.18994140625,
+            "y_mm": 115.21354675292969,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 74.8780288696289,
+            "y_mm": 1588.9559326171875,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2966.50048828125,
+            "y_mm": 318.2373962402344,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 266.2587585449219,
+            "y_mm": 1910.427001953125,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2909.6103515625,
+            "y_mm": 353.6280822753906,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2885.197021484375,
+            "y_mm": 538.998779296875,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 117.75628662109375,
+            "y_mm": 1648.2489013671875,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 133.9766082763672,
+            "y_mm": 1347.678955078125,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 96.14876556396484,
+            "y_mm": 1832.7906494140625,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 1808.2886962890625,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2911.73583984375,
+            "y_mm": 477.47900390625,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2965.701904296875,
+            "y_mm": 517.1856079101562,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2798.6337890625,
+            "y_mm": 609.3856201171875,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": {
+        "seed": 809326,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 12.575,
+        "score": [
+          0,
+          2
+        ],
+        "golden_scorers": [
+          "white"
+        ],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 0.0,
+          "nearby": [],
+          "red_minus_white_interval": [
+            -2,
+            -2
+          ]
+        },
+        "max_disks_moved_100mm": 18,
+        "terminal_cars_mm": {
+          "red": [
+            1909.1,
+            1748.1
+          ],
+          "white": [
+            2395.1,
+            817.2
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1696.5892333984375,
+            "y_mm": 1265.819091796875,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2578.63037109375,
+            "y_mm": 778.3233642578125,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 2309.501220703125,
+            "y_mm": 1006.2697143554688,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2578.631591796875,
+            "y_mm": 927.3812255859375,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1542.626708984375,
+            "y_mm": 1042.8795166015625,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2634.988037109375,
+            "y_mm": 891.1470947265625,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1282.29833984375,
+            "y_mm": 1116.63623046875,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1282.96240234375,
+            "y_mm": 1250.60205078125,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2177.850341796875,
+            "y_mm": 1012.7874755859375,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1492.6890869140625,
+            "y_mm": 1226.848388671875,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1642.05029296875,
+            "y_mm": 1199.410400390625,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1739.640380859375,
+            "y_mm": 1035.88671875,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1217.5604248046875,
+            "y_mm": 1051.19970703125,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1295.7161865234375,
+            "y_mm": 1050.99365234375,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2385.521240234375,
+            "y_mm": 629.7297973632812,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1763.933837890625,
+            "y_mm": 1104.3883056640625,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1434.948486328125,
+            "y_mm": 1108.0738525390625,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1216.3525390625,
+            "y_mm": 1128.4754638671875,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1539.8819580078125,
+            "y_mm": 1140.3974609375,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2633.035400390625,
+            "y_mm": 739.225341796875,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2578.630859375,
+            "y_mm": 700.1250610351562,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1571.2894287109375,
+            "y_mm": 1261.955322265625,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1415.709228515625,
+            "y_mm": 1237.083740234375,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1475.6497802734375,
+            "y_mm": 1041.1356201171875,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1440.74560546875,
+            "y_mm": 1174.822509765625,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1699.3128662109375,
+            "y_mm": 1144.869384765625,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1349.1885986328125,
+            "y_mm": 1092.0987548828125,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 1284.1015625,
+            "y_mm": 1183.6119384765625,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2633.60546875,
+            "y_mm": 816.6194458007812,
+            "counted": true
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2578.63037109375,
+            "y_mm": 854.9165649414062,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1349.4033203125,
+            "y_mm": 1159.0980224609375,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1401.51416015625,
+            "y_mm": 1050.0126953125,
+            "counted": false
+          }
+        ]
+      },
+      "winner": "white",
+      "reason": "golden_goal"
+    },
+    {
+      "regulation": {
+        "seed": 9327,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 120.0,
+        "score": [
+          0,
+          0
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [
+            {
+              "id": 1,
+              "team": "white",
+              "kind": "horse",
+              "signed_clearance_mm": -0.0005
+            },
+            {
+              "id": 10,
+              "team": "white",
+              "kind": "horse",
+              "signed_clearance_mm": -0.0002
+            },
+            {
+              "id": 11,
+              "team": "white",
+              "kind": "pawn",
+              "signed_clearance_mm": -0.0005
+            },
+            {
+              "id": 21,
+              "team": "white",
+              "kind": "pawn",
+              "signed_clearance_mm": -0.0005
+            }
+          ],
+          "red_minus_white_interval": [
+            -8,
+            0
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            1757.2,
+            539.3
+          ],
+          "white": [
+            1833.8,
+            870.4
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2958.069580078125,
+            "y_mm": 1416.7373046875,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2966.50048828125,
+            "y_mm": 914.5936889648438,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 101.22370147705078,
+            "y_mm": 520.30126953125,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1136.1156005859375,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 42.16626739501953,
+            "y_mm": 453.80889892578125,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 2753.923828125,
+            "y_mm": 570.5094604492188,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 183.52508544921875,
+            "y_mm": 454.6340637207031,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 119.43534088134766,
+            "y_mm": 129.1354522705078,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 2905.01318359375,
+            "y_mm": 665.5169067382812,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 2966.48974609375,
+            "y_mm": 1613.451904296875,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 2966.500244140625,
+            "y_mm": 805.3486938476562,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1204.3624267578125,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2824.056884765625,
+            "y_mm": 564.4244995117188,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 2966.50048828125,
+            "y_mm": 692.130859375,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.52492904663086,
+            "y_mm": 520.2493286132812,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 119.43534088134766,
+            "y_mm": 202.86622619628906,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2878.20947265625,
+            "y_mm": 604.1123046875,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1271.3619384765625,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1350.270263671875,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 119.43534088134766,
+            "y_mm": 57.45395278930664,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 50.9701042175293,
+            "y_mm": 387.3883056640625,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 993.2177734375,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2795.376220703125,
+            "y_mm": 625.2658081054688,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 109.6609115600586,
+            "y_mm": 453.8348083496094,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 2811.40673828125,
+            "y_mm": 690.388671875,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 122.19527435302734,
+            "y_mm": 388.0177001953125,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 2960.001708984375,
+            "y_mm": 616.069091796875,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 2908.770751953125,
+            "y_mm": 371.2242431640625,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 2896.6572265625,
+            "y_mm": 939.5399169921875,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 170.22314453125,
+            "y_mm": 520.3002319335938,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 2966.50048828125,
+            "y_mm": 1061.0101318359375,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2962.799072265625,
+            "y_mm": 1483.570068359375,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": {
+        "seed": 809327,
+        "red": "poach",
+        "white": "intercept",
+        "time_s": 13.37,
+        "score": [
+          3,
+          0
+        ],
+        "golden_scorers": [
+          "red"
+        ],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 0.0,
+          "nearby": [],
+          "red_minus_white_interval": [
+            3,
+            3
+          ]
+        },
+        "max_disks_moved_100mm": 14,
+        "terminal_cars_mm": {
+          "red": [
+            547.9,
+            1211.0
+          ],
+          "white": [
+            1100.4,
+            671.6
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1479.4962158203125,
+            "y_mm": 849.229736328125,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1622.1063232421875,
+            "y_mm": 848.3792724609375,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 364.36578369140625,
+            "y_mm": 1242.89404296875,
+            "counted": true
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 1530.71044921875,
+            "y_mm": 892.4276733398438,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1798.6405029296875,
+            "y_mm": 913.3681640625,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1557.4063720703125,
+            "y_mm": 830.9745483398438,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 364.36590576171875,
+            "y_mm": 1104.3114013671875,
+            "counted": true
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1326.650634765625,
+            "y_mm": 980.7604370117188,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1470.13671875,
+            "y_mm": 962.2807006835938,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1262.2957763671875,
+            "y_mm": 1007.5738525390625,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1405.20263671875,
+            "y_mm": 1001.603271484375,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1394.3529052734375,
+            "y_mm": 1067.7183837890625,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1554.30322265625,
+            "y_mm": 955.2918701171875,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1295.091064453125,
+            "y_mm": 894.0044555664062,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1395.5279541015625,
+            "y_mm": 913.9735107421875,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1731.1795654296875,
+            "y_mm": 913.4478759765625,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1284.2991943359375,
+            "y_mm": 827.5947265625,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1640.21923828125,
+            "y_mm": 783.8742065429688,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1414.4296875,
+            "y_mm": 833.2505493164062,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 364.366455078125,
+            "y_mm": 1172.185791015625,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 1248.379150390625,
+            "y_mm": 942.0353393554688,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1544.9063720703125,
+            "y_mm": 1065.1873779296875,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1102.141845703125,
+            "y_mm": 1050.761474609375,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1215.3128662109375,
+            "y_mm": 1055.40283203125,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1687.5859375,
+            "y_mm": 862.5697021484375,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 307.4532470703125,
+            "y_mm": 1207.539306640625,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 306.5971374511719,
+            "y_mm": 1138.2489013671875,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1349.39501953125,
+            "y_mm": 849.3591918945312,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1536.2039794921875,
+            "y_mm": 767.4180908203125,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1706.5216064453125,
+            "y_mm": 798.3013916015625,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1771.59765625,
+            "y_mm": 817.3461303710938,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1638.0511474609375,
+            "y_mm": 913.4542236328125,
+            "counted": false
+          }
+        ]
+      },
+      "winner": "red",
+      "reason": "golden_goal"
+    },
+    {
+      "regulation": {
+        "seed": 9327,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 120.0,
+        "score": [
+          0,
+          0
+        ],
+        "golden_scorers": [],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 2.5959,
+          "nearby": [],
+          "red_minus_white_interval": [
+            0,
+            0
+          ]
+        },
+        "max_disks_moved_100mm": 32,
+        "terminal_cars_mm": {
+          "red": [
+            487.1,
+            434.0
+          ],
+          "white": [
+            1190.1,
+            1223.8
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 2959.694580078125,
+            "y_mm": 1549.206787109375,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 232.08616638183594,
+            "y_mm": 508.0142517089844,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 215.8949737548828,
+            "y_mm": 422.99566650390625,
+            "counted": false
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1174.6536865234375,
+            "y_mm": 854.7192993164062,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1533.1533203125,
+            "y_mm": 1031.3021240234375,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 38.268558502197266,
+            "y_mm": 630.3428344726562,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 33.746055603027344,
+            "y_mm": 283.8781433105469,
+            "counted": false
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 96.70320129394531,
+            "y_mm": 166.6137237548828,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1531.1544189453125,
+            "y_mm": 893.896484375,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 99.61405181884766,
+            "y_mm": 33.4999885559082,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1635.1651611328125,
+            "y_mm": 423.6041564941406,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1541.5013427734375,
+            "y_mm": 962.6888427734375,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1567.2581787109375,
+            "y_mm": 423.6725769042969,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1477.3846435546875,
+            "y_mm": 35.576087951660156,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2954.33837890625,
+            "y_mm": 1616.1927490234375,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 90.60636901855469,
+            "y_mm": 99.89170837402344,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 2966.475830078125,
+            "y_mm": 1687.836669921875,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1276.0013427734375,
+            "y_mm": 851.4622802734375,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1728.3028564453125,
+            "y_mm": 304.0909729003906,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 730.3773803710938,
+            "y_mm": 397.30035400390625,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1675.6876220703125,
+            "y_mm": 1902.89501953125,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 33.4999885559082,
+            "y_mm": 134.93255615234375,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 36.926795959472656,
+            "y_mm": 216.95367431640625,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 142.75140380859375,
+            "y_mm": 420.61181640625,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 120.0611801147461,
+            "y_mm": 357.46392822265625,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 46.6424446105957,
+            "y_mm": 482.0423889160156,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 100.34525299072266,
+            "y_mm": 293.397216796875,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 38.268558502197266,
+            "y_mm": 705.7388305664062,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 120.69109344482422,
+            "y_mm": 229.40057373046875,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 53.791297912597656,
+            "y_mm": 415.4248962402344,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 35.95907974243164,
+            "y_mm": 350.8415222167969,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 115.35266876220703,
+            "y_mm": 482.0303039550781,
+            "counted": false
+          }
+        ]
+      },
+      "overtime": {
+        "seed": 809327,
+        "red": "intercept",
+        "white": "poach",
+        "time_s": 13.37,
+        "score": [
+          3,
+          0
+        ],
+        "golden_scorers": [
+          "red"
+        ],
+        "mutual_resets": 0,
+        "boundary_audit": {
+          "tolerance_mm": 0.0,
+          "nearby": [],
+          "red_minus_white_interval": [
+            3,
+            3
+          ]
+        },
+        "max_disks_moved_100mm": 15,
+        "terminal_cars_mm": {
+          "red": [
+            547.8,
+            1209.7
+          ],
+          "white": [
+            1228.9,
+            680.2
+          ]
+        },
+        "terminal_disks": [
+          {
+            "id": 0,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1514.704345703125,
+            "y_mm": 829.6611328125,
+            "counted": false
+          },
+          {
+            "id": 1,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 1646.2823486328125,
+            "y_mm": 844.763916015625,
+            "counted": false
+          },
+          {
+            "id": 2,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 364.2834167480469,
+            "y_mm": 1248.2958984375,
+            "counted": true
+          },
+          {
+            "id": 3,
+            "team": "red",
+            "kind": "king",
+            "x_mm": 1545.7911376953125,
+            "y_mm": 898.0045776367188,
+            "counted": false
+          },
+          {
+            "id": 4,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1806.9854736328125,
+            "y_mm": 915.88525390625,
+            "counted": false
+          },
+          {
+            "id": 5,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1581.9248046875,
+            "y_mm": 825.9744262695312,
+            "counted": false
+          },
+          {
+            "id": 6,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 364.283447265625,
+            "y_mm": 1102.2767333984375,
+            "counted": true
+          },
+          {
+            "id": 7,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1326.650634765625,
+            "y_mm": 980.7604370117188,
+            "counted": false
+          },
+          {
+            "id": 8,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1496.3338623046875,
+            "y_mm": 985.365478515625,
+            "counted": false
+          },
+          {
+            "id": 9,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1260.724853515625,
+            "y_mm": 1007.5443725585938,
+            "counted": false
+          },
+          {
+            "id": 10,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1407.1689453125,
+            "y_mm": 1013.33154296875,
+            "counted": false
+          },
+          {
+            "id": 11,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1389.3924560546875,
+            "y_mm": 1078.082275390625,
+            "counted": false
+          },
+          {
+            "id": 12,
+            "team": "red",
+            "kind": "elephant",
+            "x_mm": 1559.6220703125,
+            "y_mm": 963.6599731445312,
+            "counted": false
+          },
+          {
+            "id": 13,
+            "team": "red",
+            "kind": "horse",
+            "x_mm": 1307.169677734375,
+            "y_mm": 910.43505859375,
+            "counted": false
+          },
+          {
+            "id": 14,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1435.5296630859375,
+            "y_mm": 952.3678588867188,
+            "counted": false
+          },
+          {
+            "id": 15,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1740.6707763671875,
+            "y_mm": 925.1436157226562,
+            "counted": false
+          },
+          {
+            "id": 16,
+            "team": "red",
+            "kind": "advisor",
+            "x_mm": 1401.379150390625,
+            "y_mm": 858.9757080078125,
+            "counted": false
+          },
+          {
+            "id": 17,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1643.148681640625,
+            "y_mm": 777.4691162109375,
+            "counted": false
+          },
+          {
+            "id": 18,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1451.9002685546875,
+            "y_mm": 805.4662475585938,
+            "counted": false
+          },
+          {
+            "id": 19,
+            "team": "white",
+            "kind": "king",
+            "x_mm": 364.2840270996094,
+            "y_mm": 1172.2645263671875,
+            "counted": false
+          },
+          {
+            "id": 20,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 1247.950439453125,
+            "y_mm": 941.7736206054688,
+            "counted": false
+          },
+          {
+            "id": 21,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1544.426513671875,
+            "y_mm": 1065.57666015625,
+            "counted": false
+          },
+          {
+            "id": 22,
+            "team": "white",
+            "kind": "horse",
+            "x_mm": 1118.8115234375,
+            "y_mm": 1051.8953857421875,
+            "counted": false
+          },
+          {
+            "id": 23,
+            "team": "red",
+            "kind": "rook",
+            "x_mm": 1220.52685546875,
+            "y_mm": 1061.1455078125,
+            "counted": false
+          },
+          {
+            "id": 24,
+            "team": "red",
+            "kind": "cannon",
+            "x_mm": 1710.072998046875,
+            "y_mm": 865.3222045898438,
+            "counted": false
+          },
+          {
+            "id": 25,
+            "team": "white",
+            "kind": "rook",
+            "x_mm": 309.140869140625,
+            "y_mm": 1210.2760009765625,
+            "counted": false
+          },
+          {
+            "id": 26,
+            "team": "white",
+            "kind": "advisor",
+            "x_mm": 307.14874267578125,
+            "y_mm": 1137.27099609375,
+            "counted": false
+          },
+          {
+            "id": 27,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1462.015869140625,
+            "y_mm": 887.09326171875,
+            "counted": false
+          },
+          {
+            "id": 28,
+            "team": "white",
+            "kind": "elephant",
+            "x_mm": 1537.287841796875,
+            "y_mm": 766.2221069335938,
+            "counted": false
+          },
+          {
+            "id": 29,
+            "team": "white",
+            "kind": "cannon",
+            "x_mm": 1707.1993408203125,
+            "y_mm": 797.19921875,
+            "counted": false
+          },
+          {
+            "id": 30,
+            "team": "white",
+            "kind": "pawn",
+            "x_mm": 1771.60498046875,
+            "y_mm": 817.3576049804688,
+            "counted": false
+          },
+          {
+            "id": 31,
+            "team": "red",
+            "kind": "pawn",
+            "x_mm": 1638.5289306640625,
+            "y_mm": 914.3024291992188,
+            "counted": false
+          }
+        ]
+      },
+      "winner": "red",
+      "reason": "golden_goal"
+    }
+  ],
+  "backend_script_sha256": "961197b647cafe7ba1e99033502be2730b418cca9a42f812ff60d1295a439b5f"
+}

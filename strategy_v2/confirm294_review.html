@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mini 294 · 独立复验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f2ed;color:#192e39;font:15px/1.55 'Microsoft YaHei',sans-serif}
+main{max-width:1400px;margin:auto;padding:26px 4% 52px}header{border-top:4px solid #233e4c;padding:18px 0;display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,42px);letter-spacing:-1px}h2{font-size:19px}h3{font-size:15px}
+.eyebrow{font:700 12px/2 Consolas,monospace;letter-spacing:2px;color:#157565}
+.metric{font:bold 24px/1.6 Consolas,monospace}small,.muted{color:#597176;font-size:13px}.bar,.row,.clock{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.bar{background:#173543;color:#fff;padding:12px 16px;border-radius:10px}.row{justify-content:space-between}
+button,select,input{font:inherit;max-width:100%;accent-color:#0a7765}button,select{background:#fff;border:1px solid #c1cdcc;padding:6px 9px;border-radius:6px;color:#173543}
+button{cursor:pointer}button:hover{background:#ffdf9c}button:focus-visible,select:focus-visible{outline:3px solid #db8f41}#sample{flex:1;min-width:215px}
+.clock{padding:16px 1px}.clock input{flex:1;min-width:130px}.clock output{font:700 21px Consolas,monospace;min-width:90px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article,.forecast{background:#fffef9;border:1px solid #d6ddd7;border-radius:12px;padding:16px}
+svg{display:block;width:100%;margin:12px 0;border-radius:7px;background:#e6e3d3}article p{margin-top:6px}
+b.win,.good{color:#00705c}.loss{color:#b94426}.forecast{margin-top:16px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:12px 0}
+section{padding-top:10px;border-top:1px solid #d0d9d2}section b{font:700 22px/1.6 Consolas,monospace}
+.track{height:6px;background:#eee;border-radius:5px;margin:6px 0}.track i{display:block;background:#148275;height:100%;border-radius:5px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}th,td{border-bottom:1px solid #e5e7df;padding:7px 3px}th{color:#516e75;font-weight:400}
+footer{padding-top:18px;line-height:1.85;color:#415d60}footer p{margin-top:6px}
+@media(max-width:850px){.pair{grid-template-columns:1fr}.three{grid-template-columns:1fr;gap:10px}main{padding:13px 3vw}article,.forecast{padding:12px}.scroller{overflow:auto}table{min-width:500px}}
+main{max-width:1480px}.meta{margin:4px 0 10px}.bar input{width:130px;padding:5px;border-radius:5px}button.active,button[aria-pressed=true]{background:#006855;color:white;border-color:#006855}
+#pair .row select{max-width:60%;font-size:14px}
+.meter{padding-top:8px;margin:8px 0;display:grid;grid-template-columns:1fr 1fr;gap:6px}.meter div{background:#f1f4ef;padding:8px 10px;border-radius:5px}.meter b{margin-left:8px;font-size:20px}
+#phase{font-size:14px;line-height:1.8}.hint{padding:4px 10px;margin-top:8px;border-left:3px solid #c9923a;background:#fff6df}
+.moves{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.moves button{text-align:left;line-height:1.7}.moves b{display:block;font-size:16px}.moves button:disabled{opacity:.56;cursor:default}
+#list{gap:10px}.bar select{max-width:100%;min-width:0}#sample{min-width:min(196px,100%)}.label{font-size:12px}
+#meter{width:100%;height:3px;background:#d9dfdb;margin-bottom:15px}#meter div{height:100%;background:#1c816f}
+.pred{display:grid;grid-template-columns:1fr 1.3fr;gap:24px}.pred p{margin:8px 0}.pred h3{padding-top:2px}
+@media(max-width:850px){.pred{grid-template-columns:1fr;gap:12px}.moves button{font-size:12px;padding:6px}.moves b{font-size:14px}.meter{font-size:13px}.meter b{font-size:16px}h1{font-size:26px}#pair .row select{max-width:72%}}
+.pair>article,.pred>section,.scroller,.moves>button{min-width:0}.pred{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
+.moves{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:850px){.pred{grid-template-columns:minmax(0,1fr)}.scroller{overflow-x:auto;max-width:100%}h1{font-size:clamp(21px,6.5vw,26px)} .moves button{text-align:center;padding:5px 2px}.bar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.bar #search,.bar #sample{width:100%;min-width:0}.bar #sample{grid-column:1/-1;grid-row:3}.bar #prev{grid-column:1;grid-row:4}.bar #next{grid-column:2;grid-row:4}.bar #count{text-align:center}.bar select{width:100%}}
+</style>
+<main><header><div><span class="eyebrow">MINI 294　/　独立复验　·　105 + 111 s</span>
+<h1>改招能把对手带离门区吗？</h1>
+<p class="muted">最后 18 秒 · 九种组合与重复对照 · 停表后核对静止棋位</p></div><div id="summary"></div></header>
+<div id="meter"><div></div></div>
+<div id="list" class="bar"><select id="kind" aria-label="筛选结果">
+<option value="swing">改招后胜负改变</option><option value="won">翻胜</option><option value="lost">失胜</option><option value="protect">已入区棋丢分</option><option value="convert">在途棋得分</option>
+<option value="rethink">111 秒再次干预</option><option value="coast">静止后变分</option><option value="repeat">重复延续有差异</option><option value="turn">对手指令改向</option><option value="depart">对手离开门区</option><option value="return">对手进入门区</option><option value="probe">首招试探</option><option value="all">外部全部</option><option value="family">同族自博弈</option>
+</select><select id="domain" aria-label="物理域"><option value="">两种物理</option><option value="fixed">标准物理</option><option value="noise">随机物理</option></select>
+<input id="search" aria-label="按棋阵或对手搜索" placeholder="棋阵或对手">
+<button id="prev">上一局</button><select id="sample" aria-label="选择棋阵"></select><button id="next">下一局</button><span id="count"></span></div>
+<div class="clock"><button id="play">播放</button><input type="range" min="0" max="31" value="31" id="tick" aria-label="观察时刻"><output id="time"></output><button data-t="0">102 秒</button><button data-t="5">105 秒</button><button data-t="10">108 秒</button><button data-t="15">111 秒</button><button data-t="20">114 秒</button><button data-t="30">停表</button><button data-t="31">静止</button></div>
+<p class="meta" id="phase"></p>
+<div class="pair" id="pair"><article id="left"></article><article id="right"></article></div>
+<div class="forecast pred" id="pred"></div>
+<footer><h3>读图方法</h3>
+<p>绿色描边标出本车，蓝框标出两条路线静止后得分归属不同的棋，橙色箭头表示该路停表后发生的位移。数字为棋子分值。静止后变分筛选优先显示规划路线和延续路线，其次是能展示变分的其它路线。事件筛选沿用右侧初始方案，手动切换两侧只改变对照画面。</p>
+<p>门区筛选按对手车心在我方换招 3 秒后是否位于它的 400 × 600 mm 得分区判定，比较同一局面下改招与延续的两条路线。指令改向筛选只比较请求方向。两种筛选均要求某一步实际切换。球场按毫米取整绘制，比分按仿真裁判原始米制坐标计算。每 0.6 秒一帧，最后一帧显示静止裁决。对手方向按最后 0.9 秒的平均请求指令分类，位置受摩擦、延时和碰撞影响。赛后真值不参与选招。预警为仿真代理。</p>
+<p id="foot"></p></footer></main>
+<script>
+const S=@@S@@, D=@@ENTRIES@@, $=id=>document.getElementById(id);
+const N=['延续','清门','送棋'],F=['延续','直清','侧翼','逼回防'],O=['停','回防','进攻','上移','下移'];
+const pct=q=>Math.round(q/10)+'%',fmt=q=>(q>0?'+':'')+(q/1000).toFixed(3),team=d=>d.side?'白':'红';
+let d=null,choices=[],L=0,R=0,timer=null,turn=0;
+$('summary').innerHTML='<small>外部主比较 · '+S.n+' 个有效配对</small><div class="metric">'+S.b+' ／ '+S.a+' 胜</div><small>两次树模型决策 ／ 首招后延续　差 '+S.effect.pp.toFixed(2)+' 个百分点</small>';
+$('foot').textContent='胜率差的 95% 区间为 ['+S.effect.ci.map(x=>x.toFixed(2)).join(', ')+'] 个百分点。下拉框收录十路全部有效的 '+D.length+' 个起点。外部对手的平局共享配套金球。同族只看常规。每个起点的多条路线存在相关性。';
+function sideDesc(d){return d.id+' · '+S.roles[d.r]+' · '+team(d)+'方'}
+function stop(){clearInterval(timer);timer=null;$('play').textContent='播放'}
+function pos(d,j,t){
+ let rec=t<6?t:(t<=15?6+(j===9?0:Math.floor(j/3))*10+t-6:36+j*16+t-16);
+ return d.frames.subarray(rec*68,(rec+1)*68)
+}
+function field(d,j,t){
+ let red='#b0422a',white='#fffefa',ink='#19313b',s='<svg viewBox="0 0 3000 2000" role="img" aria-label="双方车体与三十二枚棋子"><g fill="none" stroke="#aeb7a6" stroke-width="8"><circle cx="1500" cy="1000" r="300"/><path d="M1500 0V2000"/><rect x="0" y="700" width="400" height="600" fill="#e2c6b3"/><rect x="2600" y="700" width="400" height="600" fill="#f1f0e7"/></g>';
+ let q=pos(d,j,t);
+ for(let k=0;k<2;k++){
+   let l='';for(let u=0;u<=t;u++){let a=pos(d,j,u);l+=(u?'L':'M')+a[2*k]+' '+a[2*k+1]}
+   s+='<path d="'+l+'" stroke="'+(k?ink:red)+'" opacity=".5" stroke-dasharray="24 12" stroke-width="13" fill="none"/>';
+   let x=q[k*2],y=q[k*2+1];s+='<rect x="'+(x-147)+'" y="'+(y-147)+'" width="294" height="294" rx="10" fill="'+(k?white:red)+'" stroke="'+(k===d.side?'#007b66':ink)+'" stroke-width="'+(k===d.side?16:7)+'"/><text x="'+x+'" y="'+(y+34)+'" font-size="98" fill="'+(k?ink:white)+'" text-anchor="middle">'+(k===d.side?'我':'对')+'</text>'
+ }
+ for(let k=0;k<32;k++){let x=q[4+k*2],y=q[5+k*2],w=d.colors[k]===2;
+ s+='<circle cx="'+x+'" cy="'+y+'" r="33.5" fill="'+(w?white:red)+'" stroke="'+ink+'" stroke-width="3"/><text x="'+x+'" y="'+(y+15)+'" font-weight="700" font-size="43" fill="'+(w?ink:white)+'" text-anchor="middle">'+d.values[k]+'</text>'}
+ let mask=(d.end[L]^d.end[R])>>>0;
+ for(let k=0;k<32;k++){
+   const v=4+2*k,x=q[v],y=q[v+1];
+   if((mask>>>k)&1)s+='<rect x="'+(x-49)+'" y="'+(y-49)+'" width="98" height="98" stroke="#0079b5" rx="28" stroke-width="10" fill="none"/>';
+   if(t===31){
+     const p=pos(d,j,30),dist=Math.hypot(p[v]-x,p[v+1]-y);
+     if(dist>=4)s+='<path d="M'+p[v]+' '+p[v+1]+'L'+x+' '+y+'" stroke="#e48715" stroke-width="15" stroke-linecap="round"/><circle cx="'+p[v]+'" cy="'+p[v+1]+'" fill="none" stroke="#d97b18" r="33" stroke-width="7"/>'
+   }
+ }
+ return s+'</svg>'
+}
+function idPair(j){return j===9?[0,0]:[Math.floor(j/3),j%3]}
+function textPair(j){
+ let [a,b]=idPair(j);
+ let mid=d.decision[1]?a:0, late=d.fresh[mid]?b:0;
+ return j===9?'重复延续':(N[mid]+' → '+N[late]+(mid!==a||late!==b?'（过期）':''))
+}
+function result(j){const v=d.reg[j];if(v<0)return d.r>=8?'常规平':d.gold===-1?'金球未决':(d.gold===d.side?'金球胜':'金球负');return v===d.side?'常规胜':'常规负'}
+function explainStop(j){
+ const z=(d.stop[j]^d.end[j])>>>0,changed=[];
+ for(let k=0;k<32;k++)if((z>>>k)&1){
+   const a=pos(d,j,30),b=pos(d,j,31),u=k*2+4;
+   const dist=Math.hypot(a[u]-b[u],a[u+1]-b[u+1]);
+   changed.push('第 '+(k+1)+' 枚 '+(d.colors[k]===d.side+1?'己':'对')+'方 '+d.values[k]+' 分 '+((d.end[j]>>>k)&1?'入区':'出区')+'，停表速度 '+d.speed[j][k]+' mm/s，净移约 '+Math.round(dist)+' mm')
+ }
+ return changed.length?'<div class="hint">'+changed.join('<br>')+'</div>':''
+}
+function draw(id,j,t){
+ let a=idPair(j)[0],label=result(j),winner=label.endsWith('胜');
+ let options=Array.from({length:10},(_,k)=>'<option value="'+k+'" '+(k===j?'selected':'')+'>'+k+'　'+textPair(k)+(k===d.plan?' · 规划':'')+'</option>').join('');
+ $(id).innerHTML='<div class="row"><h2>'+(id==='left'?'对照':'候选')+'</h2><select id="pick'+id+'" aria-label="切换两步组合">'+options+'</select></div>'+
+ field(d,j,t)+'<div class="row"><span>111 秒 '+d.after[a].join('∶')+'　静止约 +'+d.clock[j]+' ms</span><b class="'+(winner?'win':'loss')+'">'+label+'</b></div>'+
+ '<div class="meter"><div>120 秒<b>'+d.stopped[j].join('∶')+'</b></div><div>静止<b>'+d.status[j].join('∶')+'</b></div></div>'+
+ '<small>本方分数在前 · '+(d.warning[j]?'有新增预警':'无新增预警')+'</small>'+explainStop(j);
+ $('pick'+id).onchange=e=>{stop();if(id==='left')L=+e.target.value;else R=+e.target.value;render()}
+}
+function plan(t){
+ let a=idPair(R)[0],late=t>=15;
+ let p=late?d.lf[a]:d.mf, change=late?d.lc[a]:d.mc, label=late?d.la[a]:d.ma;
+ let opts=Array.from({length:9},(_,k)=>'<button class="branch" value="'+k+'" '+(R===k?'aria-pressed="true"':'')+' '+((!d.decision[1]&&k>=3)||t<5?'disabled':'')+'>'+k+'　'+N[Math.floor(k/3)]+' → '+N[k%3]+(d.plan===k&&late?' ✓':'')+'</button>').join('');
+ let q=t>=5?d.estimate.slice(0,3).map((v,k)=>'<div>'+N[k]+'<b class="'+(k===Math.floor(d.plan/3)?'good':'')+'">'+fmt(v)+'</b></div>').join(''):'等待第 105 秒';
+ let h='<section><h3>105 秒评估 · 暂按后续延续</h3><div class="moves">'+q+'</div><p>超过 +0.025 且定位有效才改招。到 111 秒再按当时的观测决策。下方可点选九条赛后路线。</p><div class="moves">'+opts+'</div><p>105 秒选 <b>'+(t>=5?N[Math.floor(d.plan/3)]:'—')+'</b>，111 秒选 <b>'+(late?N[d.plan%3]:'—')+'</b>。右图当前为 '+textPair(R)+'。</p></section>';
+ h+='<section><h3>'+(late?'111 秒复查 · 右图所在分支':'105 秒预测 · 开始换招')+'</h3>';
+ if(t<5)h+='<p>继续到第 105 秒，取得当时的观测后显示预测。</p>';
+ else{
+   const ready=late?d.fresh[a]:d.decision[1];
+   h+='<p>方向预测来自神经网络。改向概率依次为网络原值、联合校准值。两项只供观察，选招按各时点的树模型净值执行。</p>';
+   let th=late?'<th>新净值</th>':'';
+   h+='<div class="scroller"><table><tr><th>我方</th><th>对手预测</th><th>指令</th><th>改向率 · 原 / 校准</th>'+th+'</tr>';
+   for(let k=0;k<3;k++){
+      let v=p[k],prob=Math.max(...v),act=k===0||ready;
+      h+='<tr><td>'+N[k]+'</td><td>'+(act?O[v.indexOf(prob)]+' '+pct(prob):'定位过期')+'</td><td>'+(act&&t>=(late?20:10)?O[label[k]]:'—')+'</td><td>'+(k&&act?pct(change[k])+' / '+pct(d.cal[late?a+1:0][k-1]):'—')+'</td>'+(late?'<td>'+(act?fmt(d.updated[a][k]):'—')+'</td>':'')+'</tr>'
+   }
+   h+='</table></div>';
+   const m=late?15:5,q=pos(d,R,m),r=pos(d,R,m+5),i=(1-d.side)*2;
+   if(t>=m+5){
+     let x=pos(d,late?3*a:0,m+5),j=late?idPair(R)[1]:a;
+     let inside=v=>(d.side?v[i]<=400:v[i]>=2600)&&v[i+1]>=700&&v[i+1]<=1300;
+     let msg=inside(r)===inside(x)?(inside(r)?'两路都在门区':'两路都在门外'):inside(r)?'改招后在门内，延续时在门外':'改招后在门外，延续时在门内';
+     if(j>0&&ready)h+='<div class="hint">与此刻延续相比，3 秒后对手请求从 '+O[label[0]]+' 变为 '+O[label[j]]+'，车心相差约 '+Math.round(Math.hypot(r[i]-x[i],r[i+1]-x[i+1]))+' mm。'+msg+'。</div>';
+   }
+   if(t>=m+5)h+='<p>同一时段，右图对手车心在场地坐标中水平移动 '+(r[i]-q[i])+' mm，竖直移动 '+(r[i+1]-q[i+1])+' mm。正值为向右或向下。</p>';
+   h+='<p class="muted">对手指令仅在时间轴走到对应未来时刻后揭示。上方终场分数是赛后核验信息。</p>';
+ }
+ $('pred').innerHTML=h+'</section>';
+ document.querySelectorAll('button.branch').forEach(el=>el.onclick=()=>{R=+el.value;stop();render()})
+}
+function render(){
+ const t=+$('tick').value;
+ $('time').textContent=t===31?'静止':(102+.6*t).toFixed(1)+' s';
+ document.querySelectorAll('[data-t]').forEach(el=>el.setAttribute('aria-pressed',+el.dataset.t===t));
+ $('meter').firstElementChild.style.width=t/31*100+'%';
+ if(!d)return;
+ $('phase').textContent=(d.domain==='fixed'?'标准':'随机')+'物理　'+team(d)+'方 · 102 秒'+F[d.decision[0]>0?d.decision[0]:0]+'，105 秒本方与对方 '+d.before.join('∶')+'。三步神经网络 '+d.gain+' 号，上版网络 '+d.prior+' 号。';
+ draw('left',L,t);draw('right',R,t);plan(t)
+}
+function set(t){stop();$('tick').value=t;render()}
+async function decode(row){
+ const bin=Uint8Array.from(atob(row.payload),c=>c.charCodeAt(0));
+ const buf=await new Response(new Blob([bin]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+ const frames=new Int16Array(buf,0,196*68);
+ for(let i=68;i<frames.length;i++)frames[i]+=frames[i-68];
+ const data=JSON.parse(new TextDecoder().decode(new Uint8Array(buf,196*68*2)));
+ return {...row,...data,frames}
+}
+async function show(i){
+ stop();const id=++turn;d=null;
+ $('sample').value=i;$('count').textContent=choices.length?(i+1)+' / '+choices.length:'0 / 0';
+ if(!choices.length){
+   $('left').textContent='没有匹配局面，请调整筛选。';$('right').textContent=$('pred').textContent=$('phase').textContent='';return
+ }
+ const active=await decode(choices[i]);if(turn!==id)return;
+ d=active;
+ const f=$('kind').value;
+ L=f==='rethink'?d.commit:0; R=f==='repeat'?9:f==='coast'?d.coast:d.plan;
+ if(f==='coast'&&R===0)L=d.plan||9;
+ set(31)
+}
+function filter(){
+ const k=$('kind').value,v=$('domain').value,q=$('search').value.trim().toLowerCase();
+ choices=D.filter(a=>(v===''||a.domain===v)&&(!q||sideDesc(a).toLowerCase().includes(q))&&(k==='family'?a.r>=8:(a.r<8&&({
+ swing:a.delta!==0,won:a.delta>0,lost:a.delta<0,protect:a.lost,convert:a.added,rethink:a.plan!==a.commit,coast:a.coast>=0,repeat:a.repeat,turn:a.turn,depart:a.depart,return:a.returned,probe:a.probe,all:true})[k])));
+ $('sample').innerHTML=choices.map((a,i)=>'<option value="'+i+'">'+sideDesc(a)+'</option>').join('');
+ return show(0)
+}
+function nav(k){if(choices.length)return show((+$('sample').value+k+choices.length)%choices.length)}
+$('tick').oninput=()=>set(+$('tick').value);
+$('prev').onclick=()=>nav(-1);$('next').onclick=()=>nav(1);
+$('sample').onchange=()=>show(+$('sample').value);
+$('kind').onchange=$('domain').onchange=$('search').oninput=filter;
+document.querySelectorAll('[data-t]').forEach(el=>el.onclick=()=>set(+el.dataset.t));
+$('play').onclick=()=>{
+ if(!d)return;if(timer)return stop();
+ if(+$('tick').value===31)set(0);$('play').textContent='暂停';
+ timer=setInterval(()=>{$('tick').value=+$('tick').value+1;render();if(+$('tick').value===31)stop()},280)
+};
+async function init(){
+ await filter();if(!d){$('kind').value='all';await filter()}
+ document.body.dataset.ready=D.length;
+ if(location.hash==='#check'){
+ for(let opt of $('kind').options){
+    $('kind').value=opt.value;await filter();if(!choices.length)continue;
+    for(let k=0;k<10;k++){
+       R=k;set(k%2?5:15);set(31);
+       if(document.querySelectorAll('svg').length!==2||/NaN|undefined/.test($('pair').textContent+$('pred').textContent))throw Error('drawing')
+    }
+    await nav(-1);await nav(1)
+ }
+ if(!D.length)throw Error('no data');
+ if(document.documentElement.scrollWidth>innerWidth+1)throw Error("horizontal overflow");
+ document.body.dataset.verified='ok'
+ }
+}
+init().catch(e=>{$('phase').textContent='读取失败，请用新版 Edge 或 Chrome 打开本地文件。'+e;document.body.dataset.error='failed'});
+</script></html>

@@ -1,0 +1,33 @@
+{
+  "scenes_per_source": 6,
+  "first_seed": 413,
+  "holdout_font": "simfang.ttf",
+  "results": {
+    "held_out_font": {
+      "truth": 192,
+      "detections": 192,
+      "matched": 192,
+      "correct_team": 192,
+      "correct_kind": 155,
+      "classified": 155,
+      "wrong_kind": 0,
+      "unknown_glyphs": 1,
+      "unknown_glyphs_rejected": 1,
+      "median_position_error_mm": 0.5,
+      "p95_position_error_mm": 2.62
+    },
+    "transformed_reference_art": {
+      "truth": 192,
+      "detections": 192,
+      "matched": 192,
+      "correct_team": 192,
+      "correct_kind": 184,
+      "classified": 184,
+      "wrong_kind": 0,
+      "unknown_glyphs": 1,
+      "unknown_glyphs_rejected": 1,
+      "median_position_error_mm": 0.74,
+      "p95_position_error_mm": 2.97
+    }
+  }
+}

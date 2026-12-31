@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>守门的机会成本 · Mini 294</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f2e9;color:#172f34;font:15px/1.6 "Microsoft YaHei",sans-serif;margin:auto;max-width:1290px;padding:34px 4vw 60px}
+header{display:flex;gap:24px;align-items:center;flex-wrap:wrap;border-top:5px solid #14464b;padding:20px 0}h1,h2,h3,p{margin:0}h1{font:700 clamp(26px,3vw,38px)/1.3 "Microsoft YaHei",sans-serif;letter-spacing:-1px}
+.k{font:700 12px/2 monospace;letter-spacing:1.6px;color:#196d67}header p,small,.hint{color:#526663;font-size:13px}
+#tiles{display:flex;flex:1;min-width:270px;justify-content:flex-end;gap:6px;flex-wrap:wrap}
+.tile{border-left:1px solid #c6cbc1;padding:0 12px;flex:auto}.tile b{display:block;font:700 27px/1.4 Consolas,monospace}.tile span{font-size:13px}
+.bar{background:#143f46;color:white;border-radius:12px;padding:14px 18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+button,select,input{font:inherit;color:inherit}button,select{border:1px solid #adc2bc;background:white;border-radius:6px;color:#153a40;padding:6px 10px;max-width:100%}
+button{cursor:pointer}button:hover{background:#fff0c7}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #dc913a}
+#scene{flex:1;min-width:210px}.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+article{background:#fffffa;border:1px solid #d0d5c9;border-radius:12px;padding:16px}article header{border:0;padding:0 0 12px;justify-content:space-between;gap:8px}
+h2{font-size:20px}h3{font-size:16px}svg{display:block;width:100%;background:#f7f7ed;border:1px solid #cdd5ca;border-radius:7px}
+.time{display:flex;align-items:center;gap:12px;padding:14px 0;flex-wrap:wrap}.time input{flex:1;accent-color:#137870;min-width:170px}.time output{min-width:80px;font:700 19px Consolas,monospace}
+.row{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;align-items:baseline;padding:6px 0;font-size:14px}
+.good{color:#006b5d}.bad{color:#b34829}.hint{padding:8px 0}.sep{margin-top:12px;padding-top:8px;border-top:1px solid #d8dccf}
+table{width:100%;font-size:13px;border-collapse:collapse;text-align:left}td,th{padding:6px 3px;border-bottom:1px solid #e8e7dd}th{color:#526663;font-weight:400}
+.title{margin-top:22px}.note{line-height:1.8;font-size:14px;color:#3c5357}.muted{opacity:.64}.key{font-weight:bold}.dot{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px}
+@media(max-width:850px){.board{grid-template-columns:1fr}body{padding:18px 3vw}article{padding:12px}header{gap:8px}.tile{padding:0 8px}}
+</style>
+<header><div><div class="k">MINI 294 / 78 S → 102 S → 120 S</div><h1>还要再守 24 秒吗？</h1><p id="intro"></p></div><div id="tiles"></div></header>
+<div class="bar"><select id="filter" aria-label="样本条件"><option value="change">提前版与旧版动作不同</option><option value="win">提前版多赢</option><option value="lose">提前版少赢</option><option value="early">第 78 秒提前出击</option><option value="credit">随机物理 · 早出击学习版</option><option value="all">任一候选主动出击</option></select>
+<button id="prev" aria-label="上一局">←</button><select id="scene" aria-label="棋阵"></select><button id="next" aria-label="下一局">→</button><span id="cnt"></span></div>
+<div class="time"><button id="play">播放</button><input type="range" aria-label="观察时刻" id="at" min="0" max="69" value="40"><output id="clock"></output><button id="a">78 秒</button><button id="b">102 秒</button><button id="c">末拍</button></div>
+<div class="row"><span><i class="dot" style="background:#08776b"></i>本车　<i class="dot" style="background:#cd542d"></i>对手　·　己门始终在左</span><span id="prior"></span></div>
+<div class="board"><article id="l"></article><article id="r"></article></div>
+<h2 class="title">如何读这两个分支</h2><div class="note">
+<p>同一棋局从第 78 秒分成继续原计划和试探两路。各自在第 102 秒根据实际观测续招，底层每 150 毫秒反馈。图中每 0.6 秒取一次局部跟踪，缺失处断线。终场结果由裁判仿真另算。画面只画双方车体，未记录每枚棋的轨迹。</p>
+<p>表格按第 102 秒的局面预测对手 3 秒后的动作。“改变”指与继续原计划相比，改招使对手方向类别变化的概率。实际方向来自模拟对手后续 0.9 秒的平均指令。两路都回防时，不能把回防归功于佯攻。换边、回防分支仅在守门且跟踪新鲜时成立。灰色行表示不可选。</p>
+<p id="foot"></p></div>
+<script>
+const D=@@DATA@@,S=@@SUMMARY@@,el=id=>document.getElementById(id),pct=x=>Math.round(100*x)+'%',names={old:'原阈值',pulse:'102 秒再定',advance:'78 秒预判',credit:'学习早出击',reaction:'反应修正',tree:'树模型',joint:'联合网络',rush:'78 秒阈值',hold:'延续原计划',repeat:'原计划重放'},st=['基础','侧翼示意','回拉','逼回防','换侧','清门','送棋','回撤','守门','遮线'],action=['延续','试探','直清','延续重放'],dir=['停','回防','进攻','上移','下移'];
+let list=[],left='old',right='advance',timer=null;
+el('intro').textContent='两组外部对手共 '+S.n+' 组完整配对，以下为含金球的胜场';
+el('tiles').innerHTML=[['原阈值',S.old],['等到 102 秒',S.late],['78 秒预判',S.advance]].map(a=>'<div class="tile"><span>'+a[0]+'</span><b>'+a[1]+'</b></div>').join('');
+el('foot').textContent='提前版相对原阈值的胜率差，按棋阵配对的 95% 区间为 ['+S.ci.map(x=>x.toFixed(2)).join(', ')+'] 个百分点。上方统计覆盖全部有效外部配对。下拉列表只展示其中至少一个候选出击的 '+D.length+' 局。学习早出击版只展示未用于该版拟合的随机物理组。预测不是实车测量。';
+function win(d,k){let j=d.sel[k];return d.win[j>>2][j%4]}
+function stop(){clearInterval(timer);timer=null;el('play').textContent='播放'}
+function pick(){stop();let f=el('filter').value;
+list=D.filter(d=>({change:d.sel.old!==d.sel.advance,win:win(d,'advance')>win(d,'old'),lose:win(d,'advance')<win(d,'old'),early:d.sel.advance>=4,credit:d.sel.credit>=4,all:true}[f]));
+el('scene').innerHTML=list.map((d,i)=>'<option value="'+i+'">'+(d.tag==='main'?'标准':'随机')+' · '+d.id+' · '+d.role+' · '+(d.side?'白':'红')+'</option>').join('');
+left=f==='credit'?'pulse':'old';right=f==='credit'?'credit':'advance';render()}
+function field(points,n){
+let s='<svg viewBox="0 0 3000 2000" role="img" aria-label="局部观测轨迹"><g stroke="#cdd5c9" stroke-width="9" fill="none"><path d="M1500 0V2000M0 700H400V1300H0M3000 700H2600V1300H3000"/><circle cx="1500" cy="1000" r="300"/></g>';
+for(const j of [0,2]){
+ let ink=j?'#cd542d':'#08776b',line='',prev=false;
+ for(let i=0;i<=n;i++){let p=points[i];if(p[j]<0){prev=false;continue}line+=(prev?'L':'M')+p[j]+' '+p[j+1];prev=true}
+ let p=points[n];s+='<path d="'+line+'" fill="none" stroke="'+ink+'" stroke-opacity=".65" stroke-width="21" stroke-linejoin="round"/>';
+ if(p[j]>=0)s+='<rect x="'+(p[j]-147)+'" y="'+(p[j+1]-147)+'" width="294" height="294" rx="22" fill="'+ink+'"/><text x="'+p[j]+'" y="'+(p[j+1]+48)+'" fill="#fff" font-size="134" text-anchor="middle">'+(j?'对':'我')+'</text>';
+}return s+'</svg>'}
+function card(id,key,d,n){
+ if(!(key in d.sel))key='pulse';
+ let j=d.sel[key],a=j>>2,b=j%4,z=d.late[a],stages=d.seq1[a].concat(d.seq2[a][b]),path=d.ee[a].concat(d.ff[a][b]),w=d.win[a][b],final=d.after[a][b];
+ let body='<header><h2>'+(id==='l'?'对照':'候选')+'</h2><select aria-label="选择策略" id="pol'+id+'">'+Object.keys(names).filter(k=>k in d.sel).map(k=>'<option value="'+k+'" '+(key===k?'selected':'')+'>'+names[k]+'</option>').join('')+'</select></header>';
+ body+='<div class="row"><strong>78 s '+(a?'试探':'延续')+'　→　102 s '+action[b]+'</strong><span>当前 · '+st[stages[n]]+'</span></div>'+field(path,n);
+ body+='<div class="row"><span>102 秒实分 '+d.mid[a].join('∶')+'　终场 '+final.join('∶')+'</span><b class="'+(w?'good':'bad')+'">'+(w?'胜':'未胜')+(final[0]===final[1]?' · 金球':'')+(d.alarm[a][b]?' · 预警':'')+'</b></div>';
+ body+='<h3 class="sep">第 102 秒的对手预测</h3><p class="hint">落后概率 '+pct(z.p[0])+'　延续的常规期望胜分 '+z.w.toFixed(2)+'</p><table><tr><th>本方</th><th>对手最可能</th><th>实际</th><th>改变</th><th>胜分差</th></tr>';
+ for(let u=0;u<3;u++){
+ let v=z.pr[u][1],max=Math.max(...v),ok=!u||z.ok;
+ body+='<tr class="'+(ok?'':'muted')+(b===u?' key':'')+'"><td>'+action[u]+'</td><td>'+(ok?dir[v.indexOf(max)]+' '+pct(max):'不可选')+'</td><td>'+(ok?dir[z.cmd[u][1]]:'—')+'</td><td>'+(u&&ok?pct(z.shift[u-1][1]):'—')+'</td><td>'+(u&&ok?z.gain[u-1].toFixed(2):'—')+'</td></tr>';
+ }
+ body+='</table>';
+ if(z.ok){let v=z.route[0][1][0],obs=z.event[0][1][0];body+='<p class="hint">第 3 秒回防 · 仅试探后发生 '+pct(v[1])+'，两路都发生 '+pct(v[3])+'。实测为'+['均未回防','仅试探后回防','仅延续时回防','均回防'][obs]+'。</p>'}
+ else body+='<p class="hint">此时不满足重新出击条件，继续执行当前反馈计划。</p>';
+ el(id).innerHTML=body;
+ el('pol'+id).onchange=e=>{if(id==='l')left=e.target.value;else right=e.target.value;stop();render()}
+}
+function render(){let i=+el('scene').value,d=list[i],n=+el('at').value;
+ el('clock').textContent=(78+.6*n).toFixed(1)+' s';
+ el('cnt').textContent=list.length?(i+1)+' / '+list.length:'0 / 0';
+ if(!d){el('l').textContent='没有符合条件的完整配对';el('r').textContent='';el('prior').textContent='';return}
+ el('prior').textContent='78 秒实分 '+d.before.join('∶')+'　当时预测落后概率 '+pct(d.prior[0]);card('l',left,d,n);card('r',right,d,n)}
+function set(t){stop();el('at').value=t;render()}
+el('at').oninput=()=>set(el('at').value);el('scene').onchange=()=>set(40);el('filter').onchange=pick;
+el('a').onclick=()=>set(0);el('b').onclick=()=>set(40);el('c').onclick=()=>set(69);
+function nav(j){if(list.length){el('scene').value=(+el('scene').value+j+list.length)%list.length;set(40)}}
+el('next').onclick=()=>nav(1);el('prev').onclick=()=>nav(-1);
+el('play').onclick=()=>{if(timer)return stop();if(+el('at').value===69)set(0);el('play').textContent='暂停';timer=setInterval(()=>{el('at').value=+el('at').value+1;render();if(+el('at').value===69)stop()},220)};
+pick();document.body.dataset.ready=D.length;
+if(location.hash==='#check'){
+ for(let op of el('filter').options){el('filter').value=op.value;pick();if(!list.length)continue;
+ for(let k of Object.keys(list[0].sel)){right=k;set(0);set(40);set(69);if(document.querySelectorAll('svg').length!==2||/NaN|undefined/.test(el('r').innerHTML))throw Error(k)}
+ nav(1);nav(-1)}
+ if(!D.length)throw Error('no data');document.body.dataset.verified='ok'
+}
+</script></html>

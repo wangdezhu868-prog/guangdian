@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08101b">
+<title>弈锋 · PUSH ARENA</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Cpath fill='%23ffb329' d='M0 6h42L25 25h17L4 47l12-18H0l15-14H0z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/style.css">
+<link rel="preload" href="/oxanium.woff2" as="font" type="font/woff2" crossorigin>
+</head>
+<body data-screen="lobby">
+<main id="stage">
+  <canvas id="arena" aria-label="三维光电象棋对抗场"></canvas>
+  <canvas id="overlay"></canvas>
+  <div class="shade"></div>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 76 68" aria-hidden="true"><path fill="#ffbc37" d="M3 8h50L40 21H23l-5 6h19L24 41H3l15-18H0z"/><path fill="white" d="M61 8h14L48 35h20L26 65H9l29-24h-8z"/></svg>
+      <div><strong>弈锋</strong><small>PUSH ARENA</small></div>
+    </div>
+    <div class="tools">
+      <button data-do="rules" title="比赛规则与操作 (H)" aria-label="规则与操作" data-icon="book"></button>
+      <button data-do="audio" title="声音 (M)" aria-label="开关声音" data-icon="sound"></button>
+      <button data-do="settings" title="设置" aria-label="设置" data-icon="gear"></button>
+      <button data-do="full" title="全屏 (F)" aria-label="全屏" data-icon="full"></button>
+    </div>
+  </header>
+  <section class="scorebar" aria-label="记分牌">
+    <button class="wing red" data-do="teams" aria-label="红方设置">
+      <span class="crest"></span><span class="team">赤隼<small id="redTitle">玩家 01</small></span>
+      <b id="a">0</b>
+    </button>
+    <div class="clock"><strong id="clock">02:00</strong><span id="phase">常 规 赛</span></div>
+    <button class="wing blue" data-do="teams" aria-label="白方设置">
+      <span class="crest"></span><span class="team">霜狼<small id="whiteTitle">AI · 动态守门</small></span>
+      <b id="b">0</b>
+    </button>
+  </section>
+  <div id="flag"></div>
+  <div id="banner"></div>
+  <div id="scorepop" role="status"></div>
+  <aside id="info"></aside>
+  <section class="lobby hudline">
+    <button class="mode" data-do="teams"><span data-icon="pad"></span><span><small>MATCH MODE</small><b id="mode">人机对战</b></span><span data-icon="swap"></span></button>
+    <button class="shuffle" data-do="shuffle" title="重新随机布棋 (R)" aria-label="重新布棋" data-icon="dice"></button>
+    <button id="start" data-do="start"><span>开始对战</span><em>ENTER</em></button>
+    <div class="shortcuts">
+      <span class="keys"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></span>移动
+      <kbd class="wide">Shift</kbd>慢推
+      <button data-do="camera"><kbd>C</kbd>视角</button>
+    </div>
+  </section>
+  <section class="running hudline">
+    <div class="telemetry red"></div>
+    <div class="bar">
+      <button data-do="pause"><span data-icon="pause"></span>暂停</button>
+      <button data-do="camera"><span data-icon="cam"></span><span id="cameraLabel">转播</span></button>
+      <button data-do="tactic"><span data-icon="target"></span>战术</button>
+      <button data-do="speed" id="speed">1×</button>
+    </div>
+    <div class="telemetry blue"></div>
+  </section>
+  <section class="replay hudline">
+    <strong>比赛回放</strong>
+    <button data-do="eventPrev" title="上一事件 (←)" aria-label="上一事件" data-icon="prev"></button>
+    <button data-do="replayPlay" aria-label="播放回放"></button>
+    <button data-do="eventNext" title="下一事件 (→)" aria-label="下一事件" data-icon="next"></button>
+    <div id="timeline"><canvas id="points"></canvas><input type="range" aria-label="回放进度" id="seek" min="0" max="1" step="0.001" value="0"></div>
+    <span id="progress"></span>
+    <button data-do="replaySpeed" id="replayRate">1×</button>
+    <button data-do="camera" data-icon="cam" title="切换视角"></button>
+    <button data-do="replayExit">返回战报</button>
+  </section>
+  <div id="stick"><div></div></div>
+</main>
+<div id="veil" hidden>
+  <section id="panel" role="dialog" aria-modal="true" aria-labelledby="panelTitle"></section>
+</div>
+<div id="toast" aria-live="polite"></div>
+<div id="load"><div><b>弈锋</b><strong>PUSH ARENA</strong><span></span><p>正在准备赛场</p></div></div>
+<script src="/arena.js" defer></script>
+</body>
+</html>

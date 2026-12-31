@@ -1,0 +1,28 @@
+{
+  "source": "c44271144f8d08e3945563c26ac17a3cb93fc555e53553cbfa6095f002b1cce3",
+  "train": 2062,
+  "split": "standard clean, board%5!=0",
+  "sklearn": "1.6.1",
+  "comparison": "auxiliary only, added after inspecting standard aggregate before any evaluation of the random domain",
+  "forest": {
+    "1": {
+      "error": 1.1102230246251565e-16,
+      "sha": "2ac452c8d6f4dc22b74805cb6753f0044ccd8f5c097233d3dbfd4a902e92726e"
+    },
+    "5": {
+      "error": 1.1102230246251565e-16,
+      "sha": "5e0682d14affd82512b440347d3c5b552c982a21eaf7efd705261649feae03f3"
+    },
+    "11": {
+      "error": 2.220446049250313e-16,
+      "sha": "fd4a882c50bda5e5e14b58ae2e567bec9dd2d818fc6e37ee65449a653400d36f"
+    }
+  },
+  "steps": [
+    1,
+    5,
+    11
+  ],
+  "labels": "baseline 0:5, actual 5:10, shift 10, regular gain 11:13, alert gain 13:15",
+  "selection": "t=105, if fresh and max(gain - .15 * positive increase in alert)>.025, choose maximizing alternative"
+}

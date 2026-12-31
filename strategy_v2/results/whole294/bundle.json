@@ -1,0 +1,253 @@
+{
+  "base": "4328425e39cb4a52432b49d854ab2dddd8329a16c92fd0bdb9a8ad45bda3680d",
+  "files": 59,
+  "links": 0,
+  "sha256": "75962471b3e5226a402d5ae43d1ae7cdaa9ee5e74b93403df1f1ece94c3dec0e",
+  "bytes": 48208099,
+  "tests": {
+    "red": "3 [] 0",
+    "white": "3 [] 0",
+    "games": {
+      "boards": 4599,
+      "routes": 13096,
+      "external": 3064,
+      "precision_changes": 51,
+      "family": 1535
+    },
+    "cpu": {
+      "tests": [
+        {
+          "team": "red",
+          "pairs": 199,
+          "windows": [
+            102.04,
+            105.04,
+            111.04
+          ],
+          "methods": {
+            "1": 24,
+            "0": 24,
+            "2": 24,
+            "6": 24,
+            "7": 15,
+            "8": 20,
+            "4": 20,
+            "3": 24,
+            "5": 24
+          },
+          "shadow_equal": 800,
+          "ms_p50_p95_p99": [
+            [
+              1.4762999926460907,
+              1.505899999756366,
+              1.4628999924752861
+            ],
+            [
+              1.890809996984899,
+              1.9779899987042882,
+              1.9058100107940843
+            ],
+            [
+              2.099836001580116,
+              2.1380920000956403,
+              2.197470002865885
+            ]
+          ]
+        },
+        {
+          "team": "white",
+          "pairs": 196,
+          "windows": [
+            102.04,
+            105.04,
+            111.04
+          ],
+          "methods": {
+            "1": 24,
+            "3": 24,
+            "7": 13,
+            "6": 24,
+            "0": 24,
+            "4": 16,
+            "2": 24,
+            "5": 24,
+            "8": 23
+          },
+          "shadow_equal": 800,
+          "ms_p50_p95_p99": [
+            [
+              1.5566000001854263,
+              1.574000001710374,
+              1.5302999963751063
+            ],
+            [
+              1.9881500011251774,
+              1.9659749959828332,
+              2.0012999993923586
+            ],
+            [
+              2.3311949997150814,
+              2.217399996879979,
+              2.2399150104320142
+            ]
+          ]
+        }
+      ],
+      "stops": {
+        "red_pose": [
+          [
+            103.69,
+            "pose_timeout"
+          ],
+          [
+            103.84,
+            "pose_timeout"
+          ],
+          [
+            103.99000000000001,
+            "pose_timeout"
+          ],
+          [
+            104.14,
+            "pose_timeout"
+          ]
+        ],
+        "red_camera": [
+          [
+            103.99000000000001,
+            "camera_timeout"
+          ],
+          [
+            104.14,
+            "camera_timeout"
+          ]
+        ],
+        "red_radar": [
+          [
+            103.84,
+            "radar_timeout"
+          ],
+          [
+            103.99000000000001,
+            "radar_timeout"
+          ],
+          [
+            104.14,
+            "radar_timeout"
+          ]
+        ],
+        "white_pose": [
+          [
+            103.69,
+            "pose_timeout"
+          ],
+          [
+            103.84,
+            "pose_timeout"
+          ],
+          [
+            103.99000000000001,
+            "pose_timeout"
+          ],
+          [
+            104.14,
+            "pose_timeout"
+          ]
+        ],
+        "white_camera": [
+          [
+            103.99000000000001,
+            "camera_timeout"
+          ],
+          [
+            104.14,
+            "camera_timeout"
+          ]
+        ],
+        "white_radar": [
+          [
+            103.84,
+            "radar_timeout"
+          ],
+          [
+            103.99000000000001,
+            "radar_timeout"
+          ],
+          [
+            104.14,
+            "radar_timeout"
+          ]
+        ]
+      },
+      "source": "e9eaccd6b8f5f0e1c7c4da4de33954d2d6ace77388f049785d5b85b7388bba48",
+      "samples": "69f07cf4d3d553803cfc1267311500879797699fb21349140ca033af97149c3b",
+      "script": "405412f23ab3c8e13094af928a530a509a5d7ff07ad3cbda9cfd027b08fc2003"
+    },
+    "study": {
+      "matrix": [
+        [
+          652,
+          71,
+          52
+        ],
+        [
+          28,
+          1091,
+          32
+        ],
+        [
+          26,
+          33,
+          1079
+        ]
+      ],
+      "net": 50,
+      "reg": 25,
+      "draw": 44,
+      "gold": 25,
+      "unresolved": -1,
+      "flip": {
+        "won": {
+          "n": 102,
+          "only_ours": 38,
+          "only_theirs": 31,
+          "both": 33,
+          "same_score": 0
+        },
+        "lost": {
+          "n": 52,
+          "only_ours": 23,
+          "only_theirs": 15,
+          "both": 14,
+          "same_score": 0
+        }
+      }
+    },
+    "reaction": {
+      "correction": {
+        "net": 129.0,
+        "pp": 4.285714285714286,
+        "ci": [
+          2.5237222261182217,
+          6.039981039258921
+        ]
+      },
+      "first": {
+        "accepted": 32.0,
+        "forced": -142.0,
+        "probe": 19.0,
+        "direct": 13.0,
+        "forced_probe": -69.0,
+        "forced_direct": -73.0
+      }
+    },
+    "gold": "Verified G14"
+  },
+  "original_bundle": {
+    "files": 1300,
+    "links": 222,
+    "bytes": 311578116,
+    "sha256": "2984e2cd638849aae9d3d3965ba6d448c407ff2ad988d0f00cb2b0b9878adae7"
+  },
+  "scope": "Public runtime subset. Unchanged models/ only. Test figures refer to the full original bundle."
+}

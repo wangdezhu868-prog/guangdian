@@ -1,0 +1,165 @@
+{
+  "algorithm": "MABWiser 2.7.4 LinUCB",
+  "alpha": 0.15,
+  "regularization": 2.0,
+  "training_layouts": 12,
+  "test_layouts": 8,
+  "train_selected_fixed": "raid",
+  "mean_margin_bandit": -1.141,
+  "mean_margin_fixed": -1.141,
+  "mean_margin_direct": -0.469,
+  "decisions": {
+    "raid": 16
+  },
+  "paired_difference_vs_fixed": 0.0,
+  "paired_layout_bootstrap_95": [
+    0.0,
+    0.0
+  ],
+  "heldout": [
+    {
+      "seed": 4500,
+      "team": "red",
+      "visible": 10,
+      "opening": "raid",
+      "bandit": -4.5,
+      "fixed": -4.5,
+      "direct": -7.75
+    },
+    {
+      "seed": 4500,
+      "team": "white",
+      "visible": 7,
+      "opening": "raid",
+      "bandit": 1.75,
+      "fixed": 1.75,
+      "direct": 4.0
+    },
+    {
+      "seed": 4501,
+      "team": "red",
+      "visible": 8,
+      "opening": "raid",
+      "bandit": 2.0,
+      "fixed": 2.0,
+      "direct": 0.25
+    },
+    {
+      "seed": 4501,
+      "team": "white",
+      "visible": 10,
+      "opening": "raid",
+      "bandit": -0.5,
+      "fixed": -0.5,
+      "direct": 1.75
+    },
+    {
+      "seed": 4502,
+      "team": "red",
+      "visible": 10,
+      "opening": "raid",
+      "bandit": 2.25,
+      "fixed": 2.25,
+      "direct": -9.0
+    },
+    {
+      "seed": 4502,
+      "team": "white",
+      "visible": 9,
+      "opening": "raid",
+      "bandit": -5.25,
+      "fixed": -5.25,
+      "direct": -1.5
+    },
+    {
+      "seed": 4503,
+      "team": "red",
+      "visible": 10,
+      "opening": "raid",
+      "bandit": 2.0,
+      "fixed": 2.0,
+      "direct": 5.75
+    },
+    {
+      "seed": 4503,
+      "team": "white",
+      "visible": 11,
+      "opening": "raid",
+      "bandit": -0.75,
+      "fixed": -0.75,
+      "direct": -2.75
+    },
+    {
+      "seed": 4504,
+      "team": "red",
+      "visible": 9,
+      "opening": "raid",
+      "bandit": -5.75,
+      "fixed": -5.75,
+      "direct": -1.25
+    },
+    {
+      "seed": 4504,
+      "team": "white",
+      "visible": 9,
+      "opening": "raid",
+      "bandit": 4.25,
+      "fixed": 4.25,
+      "direct": 2.25
+    },
+    {
+      "seed": 4505,
+      "team": "red",
+      "visible": 8,
+      "opening": "raid",
+      "bandit": -3.5,
+      "fixed": -3.5,
+      "direct": 3.25
+    },
+    {
+      "seed": 4505,
+      "team": "white",
+      "visible": 7,
+      "opening": "raid",
+      "bandit": -11.0,
+      "fixed": -11.0,
+      "direct": 1.25
+    },
+    {
+      "seed": 4506,
+      "team": "red",
+      "visible": 10,
+      "opening": "raid",
+      "bandit": -0.75,
+      "fixed": -0.75,
+      "direct": -7.75
+    },
+    {
+      "seed": 4506,
+      "team": "white",
+      "visible": 10,
+      "opening": "raid",
+      "bandit": 6.0,
+      "fixed": 6.0,
+      "direct": 8.25
+    },
+    {
+      "seed": 4507,
+      "team": "red",
+      "visible": 10,
+      "opening": "raid",
+      "bandit": -4.25,
+      "fixed": -4.25,
+      "direct": 1.25
+    },
+    {
+      "seed": 4507,
+      "team": "white",
+      "visible": 9,
+      "opening": "raid",
+      "bandit": -0.25,
+      "fixed": -0.25,
+      "direct": -5.5
+    }
+  ]
+}

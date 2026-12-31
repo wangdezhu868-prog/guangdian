@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mini 294 · 同局换招复盘</title>
+<style>
+:root{--ink:#17343c;--quiet:#546e75;--line:#d0deda;--blue:#116e73;--cream:#f3f4ee;--red:#ae4729;--slate:#213c55}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.65 -apple-system,BlinkMacSystemFont,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main,header>div{max-width:1100px;margin:auto;padding:20px 22px}header{background:#12353e;color:white}
+header>div{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header small{color:#b9d4d8;letter-spacing:2px}
+h1,h2,p{margin:0}h1{font-size:25px;font-weight:650}h2{font-size:17px}button,select,input{font:inherit;accent-color:var(--blue)}
+button,select{min-width:0;border:1px solid #b1c7c5;border-radius:7px;background:white;color:var(--ink);padding:6px 10px;cursor:pointer}
+button:hover,button.on{background:var(--blue);color:white}button:focus-visible,select:focus-visible{outline:3px solid #df9b2d}
+#nav{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:8px}#nav select{width:100%}
+.caption,.explain{font-size:13px;color:var(--quiet)}#sub{margin:6px 0 12px}
+.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.fill{flex:1}.panel{border:1px solid var(--line);border-radius:12px;background:#fff;padding:15px}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}.cards article{min-width:0}
+.board{display:block;width:100%;margin:8px auto;background:#fcf8ed;border-radius:6px}
+.score{font-size:15px;font-weight:650}.tag{background:#e6f3ef;color:#195c5e;padding:3px 8px;border-radius:5px;font-size:13px}
+#clock{font:650 22px/1.3 ui-monospace,monospace}#time{min-width:100px;width:95%}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:9px 0 4px}
+.stat{background:#f0f6f4;padding:11px;border-radius:6px}.stat b{font-size:23px;display:block;color:#116e73}
+.pill{font-size:13px;padding:3px 6px;background:#e8eeec;border-radius:5px}
+table{margin:9px 0;width:100%;border-collapse:collapse;text-align:right;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:8px 6px}th:first-child,td:first-child{text-align:left}
+details{margin-top:12px}summary{cursor:pointer;font-weight:bold}.alarm{color:var(--red)}.ok{color:var(--blue)}
+#context{line-height:1.8;margin-top:8px}article .row{justify-content:space-between}
+@media(max-width:710px){main,header>div{padding:12px}.cards{grid-template-columns:1fr;gap:8px}.panel{padding:11px}.stat{padding:6px;font-size:12px}.stat b{font-size:18px}h1{font-size:21px}button,select{font-size:13px;padding:6px 8px}.grid{gap:4px}#summary{font-size:12px}th,td{padding:6px 2px}.row{gap:5px}#sub{font-size:12px}.board{max-width:420px}#time{flex-basis:62%}}
+</style></head><body><header><div><div><small>MINI 294　/　战术复盘</small><h1>同一个起点，换招能带走对手吗？</h1></div><span>105 至 120 秒　·　仿真记录</span></div></header>
+<main>
+<div id="nav"><button id="prev">上一例</button><select id="cases" aria-label="对抗样例"></select><button id="next">下一例</button></div>
+<p class="caption" id="sub"></p>
+<section class="panel">
+<div class="row"><span>105 秒对照</span><button id="a1">清对门</button><button id="a2">送己方棋</button><span class="fill"></span>
+<label for="follow">111 秒续招　</label><select id="follow"><option value="-1">各走原策略反馈</option><option value="0">两车都延续</option><option value="1">两车都清对门</option><option value="2">两车都送棋</option></select></div>
+<div class="row" style="margin-top:14px"><button id="play">播放</button><input id="time" class="fill" type="range" min="0" max="25" value="10" aria-label="回放进度"><output id="clock"></output><button id="key">到 111 秒</button></div>
+<p class="caption">每格 0.6 秒。己方在左，青色为我方，橙色为对手。右侧虚线是守门判定区，深色矩形是计分区。棋面数字为分值。</p>
+</section>
+<div class="cards" id="pair"></div>
+<section class="panel"><div class="row"><h2>对手反应预测</h2><span class="tag">105 秒的判断</span><span class="fill"></span><select id="horizon" aria-label="预测时间"><option value="0">1.2 秒后</option><option value="1">3 秒后</option><option value="2" selected>6 秒后</option></select></div>
+<div class="grid" id="pred"></div><p id="truth"></p><p class="caption" id="context"></p></section>
+<details class="panel" open><summary>全部有效配对的结果</summary><table id="summary"></table><div class="explain">每个起点分别试清棋和送棋，和延续比较，三条路都由原策略在 111 秒重新决策。多赢和丢胜均含共用的金球结果。表中按动作对计数，同一局的两次对照有关联。样例按结果和预测挑选，修改上方续招不会改变统计。<br>离门指我方延续时对方会在门区，换招后它不在。回门反之。门区为对手朝向本门的纵向坐标大于 2.18 米，且距中线不超过 0.38 米。指令改向根据最后 0.9 秒指令均值分成五类，车位来自物理仿真，可能受阻挡或接触影响。不能由此推断对手心里想了什么。</div></details>
+</main>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const $=s=>document.getElementById(s), D=JSON.parse($("data").textContent), cases=D.examples, act=["延续","清对门","送己方棋"], dir=["停","向自家门","向我方门","向上","向下"],pct=x=>(x*100).toFixed(1)+"%";
+let n=0,move=1,timer=null,cur,frames;
+$("cases").innerHTML=cases.map((x,i)=>'<option value="'+i+'">'+String(i+1).padStart(2,"0")+"　"+x.label+"　/　"+act[x.focus]+"　"+(x.tag=="noise"?"扰动":"标准")+'</option>').join("");
+$("pair").innerHTML=[0,1].map(i=>'<article class="panel"><div class="row"><h2 id="hdr'+i+'"></h2><span class="pill" id="end'+i+'"></span></div><canvas width="1200" height="800" class="board" id="cv'+i+'"></canvas><p id="score'+i+'" class="score"></p><div class="caption" id="info'+i+'"></div></article>').join("");
+const gate=a=>a[2]>2180&&Math.abs(a[3]-1000)<=380;
+function draw(id,list,i){
+  let g=$("cv"+id).getContext("2d"),m=list[i];g.setTransform(.4,0,0,.4,0,0);
+  g.fillStyle="#fcf8ed";g.fillRect(0,0,3000,2000);
+  g.lineWidth=3;g.strokeStyle="#e2dfd4";
+  for(let a=0;a<=3000;a+=250){g.beginPath();g.moveTo(a,0);g.lineTo(a,2000);g.stroke()}
+  for(let a=0;a<=2000;a+=250){g.beginPath();g.moveTo(0,a);g.lineTo(3000,a);g.stroke()}
+  g.fillStyle="#addcd2";g.fillRect(0,700,400,600);g.fillStyle="#edc5b6";g.fillRect(2600,700,400,600);
+  g.setLineDash([30,24]);g.lineWidth=9;g.strokeStyle="#bd713b";g.strokeRect(2180,620,815,760);g.setLineDash([]);
+  let colors=["#0b7878","#bc4f2e"];
+  for(let c=0;c<2;c++){
+    g.strokeStyle=colors[c];g.lineWidth=16;g.lineJoin="round";g.globalAlpha=.48;g.beginPath();
+    for(let r=0;r<=i;r++)g.lineTo(list[r][c*2],list[r][c*2+1]);g.stroke();g.globalAlpha=1;
+  }
+  g.font="bold 49px Arial";g.textAlign="center";g.textBaseline="middle";
+  for(let j=0;j<32;j++){
+    let x=m[j*2+4],y=m[j*2+5];g.fillStyle=colors[1-cur.owner[j]];g.beginPath();g.arc(x,y,33.5,0,2*Math.PI);g.fill();
+    g.fillStyle="white";g.fillText(cur.value[j],x,y+2);
+  }
+  for(let j=0;j<2;j++){
+    let x=m[j*2],y=m[j*2+1];g.fillStyle=colors[j];g.fillRect(x-147,y-147,294,294);g.strokeStyle="white";g.lineWidth=7;g.strokeRect(x-130,y-130,260,260);
+    g.fillStyle="white";g.font='bold 97px sans-serif';g.fillText(j?"对":"我",x,y);
+  }
+  g.strokeStyle="#7c837d";g.lineWidth=10;g.strokeRect(1,1,2998,1998);
+  $("info"+id).textContent="对手"+(gate(m)?"在守门区":"在守门区外")+"　·　距中线 "+Math.abs(m[3]-1000)+" mm";
+}
+function tick(){
+  let i=+$("time").value;$("clock").textContent=(105+.6*i).toFixed(1)+" s";frames.forEach((a,j)=>draw(j,a,i));
+}
+function predict(){
+  const j=+$("horizon").value, k=[2,5,10][j], p=cur.gates[move][j],q=cur.turns[move][j],v=cur.actual[0][j],w=cur.actual[move][j];
+  $("pred").innerHTML=[["指令改向",q],["换招使其离门",p[2]],["换招使其回门",p[1]]].map(a=>'<div class="stat">'+a[0]+'<b>'+pct(a[1])+'</b></div>').join("");
+  let a=gate(frames[0][k]),b=gate(frames[1][k]);
+  $("truth").textContent="实测指令从「"+dir[v]+"」到「"+dir[w]+"」，"+(a==b?(a?"两路都守门。":"两路都在门外。"):(a?"换招使其离门。":"换招使其回门。"));
+  let f=cur.path,pre=cur.original;
+  $("context").textContent="若延续，对手守门概率 "+pct(p[2]+p[3])+"。若"+act[move]+"，守门概率 "+pct(p[1]+p[3])+"。本局原策略选「"+act[Math.floor(pre/3)]+" → "+act[pre%3]+"」。融合模型选「"+act[Math.floor(f/3)]+"」，预案为「"+act[cur.tentative]+"」，在其自身分支上重看后选「"+act[f%3]+"」。";
+}
+function refresh(){
+  $("a1").className=move==1?"on":"";$("a2").className=move==2?"on":"";
+  frames=[0,move].map((a,i)=>{
+     let b=+$("follow").value;if(b<0)b=cur.feedback[a];let path=a*3+b;
+     $("hdr"+i).textContent=(i?"换招":"原路")+" · "+act[a];$("end"+i).textContent="111 秒 "+act[b];
+     let sc=cur.score[path], tied=sc[0]==sc[1], out=tied?(cur.gold<0?"金球未决":"金球"+(cur.win[path]?"胜":"负")):(cur.win[path]?"胜":"负");
+     $("score"+i).innerHTML="结算 "+sc[0]+" ∶ "+sc[1]+"　"+out+(cur.alarm[path]?'　<span class="alarm">有预警</span>':'　<span class="ok">无预警</span>');
+     return [cur.initial,...cur.branches[a],...cur.leaves[path]];
+  });tick();predict()
+}
+function stop(){clearInterval(timer);timer=null;$("play").textContent="播放"}
+function change(i){
+ stop();n=(i+cases.length)%cases.length;cur=cases[n];move=cur.focus;$("cases").value=n;$("follow").value=-1;$("time").value=10;$("horizon").value=2;
+ $("sub").textContent="棋阵 "+cur.board+"　·　我方"+(cur.team?"白":"红")+"　·　对手 "+D.roles[cur.role]+"　·　标题对应默认对照，例子按结果选取。";refresh()
+}
+$("prev").onclick=()=>change(n-1);$("next").onclick=()=>change(n+1);$("cases").onchange=e=>change(+e.target.value);
+$("follow").onchange=refresh;$("time").oninput=tick;$("a1").onclick=()=>{move=1;refresh()};$("a2").onclick=()=>{move=2;refresh()};
+$("horizon").onchange=()=>{stop();$("time").value=[2,5,10][+$("horizon").value];tick();predict()};
+$("key").onclick=()=>{stop();$("time").value=10;tick()};
+$("play").onclick=()=>{if(timer){stop();return}if(+$("time").value>=25)$("time").value=0;$("play").textContent="暂停";
+ timer=setInterval(()=>{let v=+$("time").value;$("time").value=v+1;tick();if(v>=24)stop()},280)};
+$("summary").innerHTML="<tr><th>6 秒后</th><th>对照数</th><th>多赢</th><th>丢胜</th><th>净增</th></tr>"+[["all","全部"],["changed","指令改向"],["exit","使其离门"],["enter","使其回门"],["exit_high","预测离门最高一成"],["enter_high","预测回门最高一成"]].map(([k,t])=>{let a=D.summary[k],v=a.added-a.lost;return "<tr><td>"+t+"</td><td>"+a.n+"</td><td>"+a.added+"</td><td>"+a.lost+"</td><td>"+(v>0?"+":"")+v+"</td></tr>"}).join("");
+change(0)
+</script></body></html>

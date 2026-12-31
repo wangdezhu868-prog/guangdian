@@ -45,7 +45,7 @@ def test_policy_tree_two_level_interaction_and_ties():
         assert model["exits"] == [int(gain > 0)] * 4
 
 
-def test_contrast_magnitude_beats_simple_majority_and_no_signal_holds():
+def test_contrast_magnitude_outweighs_simple_majority_and_no_signal_holds():
     x = torch.ones(40, 2, device="cuda")
     # Three half-point setbacks weigh less than two full-point gains.
     delta = torch.tensor([-.5, -.5, -.5, 1., 1.], device="cuda").repeat(8)
